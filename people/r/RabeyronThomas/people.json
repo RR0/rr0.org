@@ -12,13 +12,32 @@
   ],
   "events": [
     {
+      "type": "image",
+      "time": "2018-07",
+      "url": "portrait.jpg",
+      "name": "Rabeyron à sa nomination à la direction du laboratoire Interpsy, en <time>2018-07</time>",
+      "sources": [
+        {
+          "title": "Thomas Rabeyron, nouveau directeur du laboratoire INTERPSY",
+          "url": "https://factuel.univ-lorraine.fr/article/thomas-rabeyron-nouveau-directeur-du-laboratoire-interpsy/",
+          "publication": {
+            "publisher": "Factuel, Université de Lorraine",
+            "time": "2018-07-12"
+          }
+        }
+      ]
+    },
+    {
       "type": "birth",
       "time": "1981",
       "place": "Rillieux-la-Pape (France)",
       "sources": [
         {
           "title": "À propos des contributeurs",
-          "authors": ["Ballester-Olmos, Vicente-Juan", "Heiden, Richard W."],
+          "authors": [
+            "Ballester-Olmos, Vicente-Juan",
+            "Heiden, Richard W."
+          ],
           "publication": {
             "publisher": "UPIAR",
             "time": "2023-05"

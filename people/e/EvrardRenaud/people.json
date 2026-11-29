@@ -9,5 +9,33 @@
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "image",
+      "time": "2024-03-06",
+      "url": "portrait.png",
+      "name": "Evrard dans l'émission <i>Entre nous</i> de Moselle TV, le <time>2024-03-06</time>",
+      "sources": [
+        {
+          "title": "Renaud Évrard : la psychologie du paranormal",
+          "url": "https://editions.univ-lorraine.fr/edul/announcement/view/10",
+          "publication": {
+            "publisher": "Éditions de l'Université de Lorraine",
+            "time": "2024-03-11"
+          },
+          "sources": [
+            {
+              "title": "Entre Nous avec Renaud Evrard",
+              "url": "https://moselle.tv/entre-nous-avec-renaud-evrard",
+              "publication": {
+                "publisher": "Moselle TV",
+                "time": "2024-03-06"
+              }
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

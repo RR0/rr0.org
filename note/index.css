@@ -1,3 +1,9 @@
+/*
+ * A note id, and the popover of its contents (see ReferencePopover in @rr0/cms):
+ * <span class="note-id"><button popovertarget="a-contents">a</button><span id="a" class="anchor"></span>
+ *   <span id="a-contents" class="note-contents" popover>…</span></span>
+ * Older pages have the id as text instead of a button, and no popover attribute: the same rules show them on hover.
+ */
 .note-id {
   text-decoration: none;
   padding: .2rem .3rem;
@@ -8,30 +14,64 @@
   font-size: smaller;
   line-height: normal;
   z-index: 1;
-}
+  /* Each id anchors its own contents only. */
+  anchor-scope: --reference;
 
-.note-contents {
-  color: grey;
-  display: none;
+  > button {
+    all: unset;
+    /* The anchor is the button, not this parent of the contents, which anchor positioning rejects. */
+    anchor-name: --reference;
+    cursor: pointer;
+    color: inherit;
+
+    &:focus-visible {
+      outline: 2px solid var(--link-color);
+      outline-offset: 1px;
+    }
+  }
 
   &:hover {
     color: var(--link-color);
   }
 }
 
-.note-id:hover .note-contents {
+.note-contents {
+  display: none;
+  /* Overrides the user agent's centered popover. */
   position: absolute;
-  margin-top: 1em;
-  display: inline-block;
+  inset: auto;
+  margin: 0;
+  overflow: visible;
+  width: max-content;
+  max-width: min(40em, calc(100vw - 2em));
   padding: 0.35em 0.5em;
   color: var(--color);
   background: var(--background-color);
   box-shadow: var(--icon-color) 0.15em 0.15em 0.3em;
   border: 1px outset var(--icon-color);
   border-radius: 0.25em;
+  line-height: normal;
+  vertical-align: baseline;
+  text-align: start;
   z-index: 2;
 }
 
+.note-id:hover .note-contents,
+.note-contents:popover-open,
 .anchor:target + .note-contents {
-  display: inline-block;
+  display: block;
+}
+
+/*
+ * Below the id and extending to the right; else to its left; else across the width of the viewport.
+ * The same above it when there is no room below.
+ */
+@supports (position-try-fallbacks: flip-block) {
+  .note-contents {
+    /* Relative to the viewport, so that the fallbacks avoid its edges wherever the page is scrolled. */
+    position: fixed;
+    position-anchor: --reference;
+    position-area: block-end span-inline-end;
+    position-try-fallbacks: flip-inline, block-end span-all, flip-block, flip-block flip-inline, block-start span-all;
+  }
 }

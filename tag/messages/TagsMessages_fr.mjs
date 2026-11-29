@@ -26,6 +26,7 @@ export const tagsMessages_fr = {
     spaceflight: "Astronautique",
     computing: "Informatique",
     archaeology: "Archéologie",
+    geology: "Géologie",
     geophysics: "Géophysique",
     religion: "Religion",
     hoax: "Canulars",

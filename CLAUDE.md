@@ -190,6 +190,11 @@ their conversion. The converter parses the value as an integer and rounds the re
 "Les drones de 2022 et 2023"): name its subject ("L'analyse", "Les incursions de drones") and give the date in the
 text of the section.
 
+**Figure captions below the picture** — in a `<figure>`, the `<figcaption>` comes after the `<img>`, so that the
+caption shows below the picture, never above it:
+`<figure class="right side"><img alt="…" src="photo.webp"><figcaption>…</figcaption></figure>`. Older pages that put
+the caption first are not rewritten wholesale; fix them when you touch them.
+
 **Case files** (`science/crypto/ufo/enquete/dossier/<Case>/`) — after a one-sentence `<p class="abstract">` and the
 untitled context paragraphs, the sections are titled without article: `<h2>Observation</h2>` and `<h2>Enquête</h2>`, or
 `<h2>Enquêtes</h2>` when several investigations are its `<h3>` subsections, not "L'observation" / "L'enquête".

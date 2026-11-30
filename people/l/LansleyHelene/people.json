@@ -12,13 +12,31 @@
   ],
   "events": [
     {
+      "type": "image",
+      "url": "portrait.png",
+      "name": "Lansley, intervenante du congrès Ex-Situ sur les enlèvements",
+      "sources": [
+        {
+          "title": "Hélène Lansley - Ex-Situ congrès - Collaboratrice au CIRCEE et au CAIPAN",
+          "url": "https://exsitu-congres.com/helene-lansley/",
+          "publication": {
+            "publisher": "Ex-Situ congrès",
+            "time": "2025-07-05"
+          }
+        }
+      ]
+    },
+    {
       "type": "birth",
       "time": "1989",
       "place": "Pontoise (France)",
       "sources": [
         {
           "title": "À propos des contributeurs",
-          "authors": ["Ballester-Olmos, Vicente-Juan", "Heiden, Richard W."],
+          "authors": [
+            "Ballester-Olmos, Vicente-Juan",
+            "Heiden, Richard W."
+          ],
           "publication": {
             "publisher": "UPIAR",
             "time": "2023-05"

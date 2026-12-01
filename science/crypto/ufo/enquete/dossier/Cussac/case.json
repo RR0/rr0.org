@@ -9,6 +9,7 @@
     {
       "type": "event",
       "eventType": "sighting",
+      "id": "francois",
       "time": "1967-08-29 10:30",
       "title": "François Delpeuch",
       "url": "sighting.json"
@@ -19,6 +20,44 @@
       "time": "1967-08-29 10:30",
       "title": "Anne-Marie Delpeuch",
       "url": "observer-cussac-anne-marie.json"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "id": "alouette",
+      "interpretationOf": "francois",
+      "time": "2004",
+      "by": [
+        {
+          "title": "Éric Maillot"
+        }
+      ],
+      "title": {
+        "fr": "Une Alouette II qui se pose, embarque son équipage et repart",
+        "en": "An Alouette II that lands, takes its crew aboard and leaves",
+        "es": "Un Alouette II que aterriza, embarca a su tripulación y se va",
+        "it": "Un Alouette II che atterra, imbarca l'equipaggio e riparte"
+      },
+      "url": "interpretation-cussac-alouette.json"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "id": "ballon",
+      "interpretationOf": "francois",
+      "time": "2025",
+      "by": [
+        {
+          "title": "Stéphane Baron"
+        }
+      ],
+      "title": {
+        "fr": "Un ballon espion en Mylar lâché du pré (hypothèse exploratoire)",
+        "en": "A Mylar spy balloon let go from the meadow (exploratory hypothesis)",
+        "es": "Un globo espía de Mylar soltado desde el prado (hipótesis exploratoria)",
+        "it": "Un pallone spia in Mylar lanciato dal prato (ipotesi esplorativa)"
+      },
+      "url": "interpretation-cussac-ballon.json"
     }
   ]
 }

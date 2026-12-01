@@ -617,5 +617,37 @@
    "id": "pahranagat@2023-10-14T19:00",
    "of": "interpretation-western-us-event-scenario-w3-1-lanterns-alamo-14.json"
   }
+ },
+ "snapshots": {
+  "relief": {
+   "src": "interpretation-western-us-event-scenario-w3-1-lanterns-pahranagat-14.relief.zip",
+   "takenOn": "2026-11-29",
+   "attribution": "Relief © IGN, LiDAR HD and RGE ALTI (Licence Ouverte 2.0) in France; © AWS Open Data (SRTM, ETOPO1) elsewhere"
+  },
+  "imagery": {
+   "src": "interpretation-western-us-event-scenario-w3-1-lanterns-pahranagat-14.imagery.zip",
+   "takenOn": "2026-11-29",
+   "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+  },
+  "roads": {
+   "src": "observer-western-us-event-w3-1.roads.json",
+   "takenOn": "2026-11-29",
+   "attribution": "Roads © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+  },
+  "water": {
+   "src": "observer-western-us-event-w3-1.railways.json",
+   "takenOn": "2026-11-29",
+   "attribution": "Water © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere"
+  },
+  "railways": {
+   "src": "observer-western-us-event-w3-1.railways.json",
+   "takenOn": "2026-11-29",
+   "attribution": "Railways © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+  },
+  "map": {
+   "src": "interpretation-western-us-event-scenario-w3-1-lanterns-pahranagat-14.map.zip",
+   "takenOn": "2026-11-29",
+   "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+  }
  }
 }

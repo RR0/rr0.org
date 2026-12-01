@@ -11182,5 +11182,21 @@
    "takenOn": "2026-10-20",
    "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
   }
- }
+ },
+ "events": [
+  {
+   "type": "event",
+   "eventType": "follow",
+   "who": "DelpeuchFrancois",
+   "t": 14000,
+   "until": 23500,
+   "params": {
+    "target": {
+     "value": "boule",
+     "basis": "derived",
+     "rationale": "Ses yeux suivent la sphère de son décollage jusqu'à ce qu'il s'en détourne, son regard étant celui de ses images clés."
+    }
+   }
+  }
+ ]
 }

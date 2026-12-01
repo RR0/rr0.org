@@ -2528,6 +2528,27 @@
    "model": {
     "id": "irahulrajput-brown-cow"
    }
+  },
+  {
+   "id": "medor",
+   "kind": "animal",
+   "title": {
+    "fr": "Médor, le chien des enfants",
+    "en": "Médor, the children's dog",
+    "es": "Médor, el perro de los niños",
+    "it": "Médor, il cane dei bambini"
+   },
+   "eastM": -6.0,
+   "northM": 0.5,
+   "headingDeg": 288,
+   "sizeM": {
+    "widthM": 0.23,
+    "lengthM": 1.0,
+    "heightM": 0.55
+   },
+   "model": {
+    "id": "neighbor-dog"
+   }
   }
  ],
  "weatherTrack": {

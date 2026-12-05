@@ -9,5 +9,17 @@
   "gender": "male",
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "image",
+      "url": "portrait.jpg",
+      "name": "Burchett",
+      "sources": [
+        {
+          "url": "https://punchbowl.news/article/campaigns/tim-burchett-eyeing-senate-run/"
+        }
+      ]
+    }
   ]
 }

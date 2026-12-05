@@ -9,5 +9,17 @@
   "gender": "male",
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "image",
+      "url": "portrait.jpg",
+      "name": "Moskowitz",
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/donald-trump/rep-jared-moskowitz-calls-palm-beach-county-tax-mar-lago-rate-trump-cl-rcna119042"
+        }
+      ]
+    }
   ]
 }

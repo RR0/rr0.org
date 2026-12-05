@@ -16,6 +16,16 @@
   "gender": "male",
   "events": [
     {
+      "type": "image",
+      "url": "portrait.jpg",
+      "name": "Burlison",
+      "sources": [
+        {
+          "url": "https://fr.wikipedia.org/wiki/Eric_Burlison"
+        }
+      ]
+    },
+    {
       "type": "birth",
       "time": "1976-10-02",
       "place": "Springfield (Missouri, USA)"

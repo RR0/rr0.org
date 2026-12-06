@@ -1,0 +1,27 @@
+{
+  "lastName": "Nostradamus",
+  "pseudonyms": [
+    "Michel de Nostredame"
+  ],
+  "occupations": [
+    "physician",
+    "astrologist",
+    "writer"
+  ],
+  "countries": [
+    "fr"
+  ],
+  "gender": "male",
+  "events": [
+    {
+      "type": "birth",
+      "time": "1503-12-14",
+      "place": "Saint-Rémy-de-Provence (Bouches-du-Rhône, France)"
+    },
+    {
+      "type": "death",
+      "time": "1566-07-02",
+      "place": "Salon-de-Provence (Bouches-du-Rhône, France)"
+    }
+  ]
+}

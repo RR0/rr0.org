@@ -14,6 +14,11 @@
   "gender": "male",
   "events": [
     {
+      "type": "image",
+      "url": "portrait.jpg",
+      "name": "Nostradamus"
+    },
+    {
       "type": "birth",
       "time": "1503-12-14",
       "place": "Saint-Rémy-de-Provence (Bouches-du-Rhône, France)"

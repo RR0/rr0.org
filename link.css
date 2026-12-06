@@ -5,10 +5,18 @@
 a {
   color: var(--link-color);
   text-decoration: none;
-  /* Horizontal only: a vertical padding (cancelled by a negative margin) made some browsers paint the link text
-     1px above the surrounding text's baseline. */
-  padding: 0 .3rem;
-  margin: 0 -.3rem;
+  /* No vertical padding: cancelled by a negative margin, it made some browsers paint the link text 1px above the
+     surrounding text's baseline. The hover highlight gets its vertical extent from a box-shadow instead. */
+  padding: 0 .1rem;
+  margin: 0 -.1rem;
+}
+
+/* Same highlight area as a .2rem .3rem padding: the shadow is drawn outside the box only, so it adds .2rem around it
+   without darkening the background, and its corners get the .2rem radius. */
+a:link:hover, a:visited:hover {
+  border-radius: 0;
+  box-shadow: 0 0 0 .2rem rgba(184, 197, 212, .19);
+  transition: background .2s ease-out, box-shadow .2s ease-out;
 }
 
 @media (prefers-color-scheme: dark) {

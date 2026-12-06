@@ -1,0 +1,37 @@
+{
+  "lastName": "Durif",
+  "firstNames": [
+    "Sylvain"
+  ],
+  "pseudonyms": [
+    "Christ cosmique",
+    "Grand Monarque",
+    "Oriana"
+  ],
+  "occupations": [
+    "contactee",
+    "musician",
+    "businessman"
+  ],
+  "countries": [
+    "fr"
+  ],
+  "gender": "male",
+  "events": [
+    {
+      "type": "image",
+      "url": "portrait.jpg",
+      "name": "Durif",
+      "sources": [
+        {
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/qui-est-sylvain-durif-le-christ-cosmique-candidat-a-la-presidentielle-2016285.html"
+        }
+      ]
+    },
+    {
+      "type": "birth",
+      "time": "1969",
+      "place": "Nantua (Ain, France)"
+    }
+  ]
+}

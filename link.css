@@ -5,8 +5,10 @@
 a {
   color: var(--link-color);
   text-decoration: none;
-  padding: .2rem .3rem;
-  margin: -.2rem -.3rem;
+  /* Horizontal only: a vertical padding (cancelled by a negative margin) made some browsers paint the link text
+     1px above the surrounding text's baseline. */
+  padding: 0 .3rem;
+  margin: 0 -.3rem;
 }
 
 @media (prefers-color-scheme: dark) {

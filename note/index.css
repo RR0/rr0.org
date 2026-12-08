@@ -62,12 +62,22 @@
   display: block;
 }
 
+/* Older pages, without popover: the contents follow the id, below its line. */
+.note-contents:not([popover]) {
+  margin-top: 1em;
+  margin-left: -0.25em;
+}
+
 /*
  * Below the id and extending to the right; else to its left; else across the width of the viewport.
  * The same above it when there is no room below.
  */
 @supports (position-try-fallbacks: flip-block) {
-  .note-contents {
+  /*
+   * Only the popover markup has an anchor (its button). Without one, a fixed position would fall back to the static
+   * position of the contents in the page, which is not scrolled with it: older pages keep the absolute position.
+   */
+  .note-contents[popover] {
     /* Relative to the viewport, so that the fallbacks avoid its edges wherever the page is scrolled. */
     position: fixed;
     position-anchor: --reference;

@@ -6,6 +6,7 @@
   "pseudonyms": [
     "Christ cosmique",
     "Grand Monarque",
+    "Pape Pierre",
     "Oriana"
   ],
   "occupations": [
@@ -30,8 +31,21 @@
     },
     {
       "type": "birth",
-      "time": "1969",
-      "place": "Nantua (Ain, France)"
+      "time": "1969-08-23",
+      "place": "Nantua (Ain, France)",
+      "sources": [
+        {
+          "authors": [
+            "Pley, Guillaume"
+          ],
+          "url": "https://www.youtube.com/watch?v=rtx3_YVCrqk",
+          "title": "Sylvain Durif : il se présente comme le Christ cosmique… et veut devenir président de la République !",
+          "publication": {
+            "publisher": "Legend",
+            "time": "2026-12"
+          }
+        }
+      ]
     }
   ]
 }

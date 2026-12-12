@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "id": "2015-07-12-BraineLeComte-FWY",
  "image": "https://ufoathome.org/demo-data/share/braine-le-comte-fwy.jpg",
  "summaryTime": 2.85,
@@ -120,7 +120,7 @@
    {
     "t": 0,
     "pose": {
-     "lat": 50.6,
+     "lat": 50.6000117,
      "lng": 4.1,
      "elevationM": 0,
      "fovDeg": 60,
@@ -145,7 +145,7 @@
    {
     "t": 2200,
     "pose": {
-     "lat": 50.6,
+     "lat": 50.6000117,
      "lng": 4.1,
      "elevationM": 0,
      "fovDeg": 60,
@@ -156,7 +156,7 @@
    {
     "t": 3000,
     "pose": {
-     "lat": 50.6,
+     "lat": 50.6000117,
      "lng": 4.1,
      "elevationM": 0,
      "fovDeg": 60,
@@ -167,7 +167,7 @@
    {
     "t": 3500,
     "pose": {
-     "lat": 50.6,
+     "lat": 50.6000117,
      "lng": 4.1,
      "elevationM": 0,
      "fovDeg": 60,
@@ -178,7 +178,7 @@
    {
     "t": 4000,
     "pose": {
-     "lat": 50.6,
+     "lat": 50.6000117,
      "lng": 4.1,
      "elevationM": 0,
      "fovDeg": 60,
@@ -189,7 +189,7 @@
    {
     "t": 4500,
     "pose": {
-     "lat": 50.6,
+     "lat": 50.6000117,
      "lng": 4.1,
      "elevationM": 0,
      "fovDeg": 60,
@@ -200,7 +200,7 @@
    {
     "t": 5000,
     "pose": {
-     "lat": 50.6,
+     "lat": 50.6000117,
      "lng": 4.1,
      "elevationM": 0,
      "fovDeg": 60,
@@ -211,7 +211,7 @@
    {
     "t": 5500,
     "pose": {
-     "lat": 50.6,
+     "lat": 50.6000117,
      "lng": 4.1,
      "elevationM": 0,
      "fovDeg": 60,
@@ -222,7 +222,7 @@
    {
     "t": 6000,
     "pose": {
-     "lat": 50.6,
+     "lat": 50.6000117,
      "lng": 4.1,
      "elevationM": 0,
      "fovDeg": 60,
@@ -233,7 +233,7 @@
    {
     "t": 6500,
     "pose": {
-     "lat": 50.6,
+     "lat": 50.6000117,
      "lng": 4.1,
      "elevationM": 0,
      "fovDeg": 60,
@@ -244,7 +244,7 @@
    {
     "t": 7000,
     "pose": {
-     "lat": 50.6,
+     "lat": 50.6000117,
      "lng": 4.1,
      "elevationM": 0,
      "fovDeg": 60,
@@ -255,7 +255,7 @@
    {
     "t": 7500,
     "pose": {
-     "lat": 50.6,
+     "lat": 50.6000117,
      "lng": 4.1,
      "elevationM": 0,
      "fovDeg": 60,
@@ -266,7 +266,7 @@
    {
     "t": 8000,
     "pose": {
-     "lat": 50.6,
+     "lat": 50.6000117,
      "lng": 4.1,
      "elevationM": 0,
      "fovDeg": 60,
@@ -2028,7 +2028,7 @@
    "eastM": 0.0,
    "northM": -1.3,
    "headingDeg": 215.0,
-   "sightingUrl": "observer-braine-le-comte-akh.json",
+   "sighting": "akh",
    "sizeM": {
     "widthM": 0.5,
     "lengthM": 0.35,
@@ -2047,7 +2047,7 @@
    "eastM": 0.0,
    "northM": 1.8,
    "headingDeg": 45.0,
-   "sightingUrl": "observer-braine-le-comte-bjn.json",
+   "sighting": "bjn",
    "sizeM": {
     "widthM": 0.5,
     "lengthM": 0.35,

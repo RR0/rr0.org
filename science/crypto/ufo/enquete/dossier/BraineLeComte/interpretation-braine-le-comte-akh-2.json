@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "id": "2015-07-12-BraineLeComte-AKH-interpretation-2",
  "time": {
   "value": "2015-07-12T00:45:00",
@@ -336,7 +336,7 @@
    "eastM": 0.0,
    "northM": 3.1,
    "headingDeg": 45.0,
-   "sightingUrl": "observer-braine-le-comte-bjn.json",
+   "sighting": "bjn",
    "sizeM": {
     "widthM": 0.5,
     "lengthM": 0.35,
@@ -355,7 +355,7 @@
    "eastM": 0.0,
    "northM": 1.3,
    "headingDeg": 337.5,
-   "sightingUrl": "observer-braine-le-comte-fwy.json",
+   "sighting": "fwy",
    "sizeM": {
     "widthM": 0.5,
     "lengthM": 0.35,

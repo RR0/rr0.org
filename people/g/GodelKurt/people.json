@@ -1,0 +1,63 @@
+{
+  "firstNames": [
+    "Kurt",
+    "Friedrich"
+  ],
+  "lastName": "Gödel",
+  "occupations": [
+    "mathematician",
+    "philosopher"
+  ],
+  "countries": [
+    "at",
+    "us"
+  ],
+  "events": [
+    {
+      "type": "image",
+      "url": "portrait.jpg",
+      "name": "Gödel",
+      "sources": [
+        {
+          "url": "https://www.flickr.com/photos/aldoaldoz/4815419616"
+        }
+      ]
+    },
+    {
+      "type": "birth",
+      "time": "1906-04-28",
+      "place": "Brünn (Autriche-Hongrie)",
+      "sources": [
+        {
+          "authors": [
+            "Kennedy, Juliette"
+          ],
+          "url": "https://plato.stanford.edu/entries/goedel/",
+          "title": "Kurt Gödel",
+          "publication": {
+            "publisher": "Stanford Encyclopedia of Philosophy",
+            "time": "2025-09-10"
+          }
+        }
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1978-01-14",
+      "place": "Princeton (New Jersey)",
+      "sources": [
+        {
+          "authors": [
+            "Kennedy, Juliette"
+          ],
+          "url": "https://plato.stanford.edu/entries/goedel/",
+          "title": "Kurt Gödel",
+          "publication": {
+            "publisher": "Stanford Encyclopedia of Philosophy",
+            "time": "2025-09-10"
+          }
+        }
+      ]
+    }
+  ]
+}

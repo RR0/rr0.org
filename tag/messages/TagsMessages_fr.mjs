@@ -36,6 +36,8 @@ export const tagsMessages_fr = {
     paleontology: "Paléontologie",
     meteorology: "Météorologie",
     cryptozoology: "Cryptozoologie",
-    conspiracy: "Complotisme"
+    conspiracy: "Complotisme",
+    mathematics: "Mathématiques",
+    philosophy: "Philosophie"
   }
 }

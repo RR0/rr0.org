@@ -186,18 +186,24 @@ export class UpdatesSection {
         // Not readable: the page's title then.
       }
       name ??= this.title(file)
-      lastName ??= name.split(" ").pop()
       // The build finds a person by its directory, "LastFirst" ("McMoneagleJo"): when the full name does not lead
       // there, the title gives the name that does ("Jo McMoneagle"), as pages write it.
       const dir = path.basename(path.dirname(file))
-      // Directories carry no accent ("GodelKurt" for "Gödel"): NFD splits "ö" into "o" and a mark, which goes.
-      const lastKey = lastName?.normalize("NFD").replace(/[^\p{L}\d]/gu, "")
+      const nameKey = name.split(" ")
+      // Without a known last name, it may be more than the last word ("von Neumann" for "VonNeumannJohn").
+      const lastNames = lastName ? [lastName] : nameKey.slice(1).map((_, i) => nameKey.slice(nameKey.length - 1 - i).join(" "))
       let title = ""
-      if (lastKey && dir.startsWith(lastKey)) {
-        const key = `${dir.substring(lastKey.length)} ${lastName}`
-        const nameKey = name.split(" ")
-        if (key !== `${nameKey[0]} ${lastName}` || nameKey.length > 2) {
-          title = ` title="${key}"`
+      for (const candidate of lastNames) {
+        // Directories carry no accent ("GodelKurt" for "Gödel"): NFD splits "ö" into "o" and a mark, which goes. Nor
+        // spaces nor case ("VonNeumannJohn" for "von Neumann"), which the title writes "vonNeumann".
+        const lastKey = candidate.normalize("NFD").replace(/[^\p{L}\d]/gu, "")
+        if (lastKey && dir.toLowerCase().startsWith(lastKey.toLowerCase())) {
+          const last = candidate.replace(/ /g, "")
+          const key = `${dir.substring(lastKey.length)} ${last}`
+          if (key !== `${nameKey[0]} ${candidate}` || nameKey.length > 2) {
+            title = ` title="${key}"`
+          }
+          break
         }
       }
       return `<span class="people"${title}>${name}</span>`

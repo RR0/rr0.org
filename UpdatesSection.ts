@@ -190,7 +190,8 @@ export class UpdatesSection {
       // The build finds a person by its directory, "LastFirst" ("McMoneagleJo"): when the full name does not lead
       // there, the title gives the name that does ("Jo McMoneagle"), as pages write it.
       const dir = path.basename(path.dirname(file))
-      const lastKey = lastName?.replace(/[^\p{L}\d]/gu, "")
+      // Directories carry no accent ("GodelKurt" for "Gödel"): NFD splits "ö" into "o" and a mark, which goes.
+      const lastKey = lastName?.normalize("NFD").replace(/[^\p{L}\d]/gu, "")
       let title = ""
       if (lastKey && dir.startsWith(lastKey)) {
         const key = `${dir.substring(lastKey.length)} ${lastName}`

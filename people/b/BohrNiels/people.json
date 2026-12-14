@@ -13,6 +13,11 @@
   ],
   "events": [
     {
+      "type": "image",
+      "url": "portrait.jpg",
+      "name": "Niels Bohr"
+    },
+    {
       "type": "birth",
       "time": "1885-10-07",
       "place": "Copenhague (Danemark)"

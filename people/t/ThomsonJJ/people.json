@@ -12,6 +12,11 @@
   ],
   "events": [
     {
+      "type": "image",
+      "url": "portrait.jpg",
+      "name": "J. J. Thomson"
+    },
+    {
       "type": "birth",
       "time": "1856-12-18",
       "place": "Cheetham Hill (Manchester)"

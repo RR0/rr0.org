@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "id": "1965-07-01-MasseMaurice-pv-1965-07-02",
   "image": "https://ufoathome.org/demo-data/share/valensole-pv-1965-07-02.jpg",
   "time": "1965-07-01T05:45",
@@ -137,10 +137,8 @@
       "northM": 9,
       "headingDeg": 49,
       "lit": false,
-      "sizeM": {
-        "widthM": 1.9,
-        "lengthM": 3.2,
-        "heightM": 2.4
+      "model": {
+        "id": "kird3rf-ferguson-te20"
       }
     },
     {

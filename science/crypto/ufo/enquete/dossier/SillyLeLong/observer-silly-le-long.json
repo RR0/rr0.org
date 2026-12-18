@@ -1,5 +1,5 @@
 {
- "version":4,
+ "version":5,
  "id":"2015-05-31-SillyLeLong-T1",
  "image":"https://ufoathome.org/demo-data/share/silly-le-long.jpg",
  "summaryTime":56,
@@ -24,11 +24,6 @@
    "es":"T1, velocidad de la simulación del GEIPAN",
    "it":"T1, velocità della simulazione del GEIPAN"
   }
- },
- "vehicle":{
-  "kind":"van",
-  "windowsOpen":false,
-  "noise":1.5
  },
  "account":{
   "observerOccupation":{
@@ -312,6 +307,20 @@
    },
    "modelParameters":{
     "paintColor":"#1f2f55"
+   },
+   "observerSide":"front-left",
+   "observerFacing":"front",
+   "engine":{
+    "kind":"van",
+    "noise":1.5
+   },
+   "headlights":"auto",
+   "windows":{
+    "front":12,
+    "front-left":12,
+    "front-right":12,
+    "behind-left":12,
+    "behind-right":12
    }
   }
  ],

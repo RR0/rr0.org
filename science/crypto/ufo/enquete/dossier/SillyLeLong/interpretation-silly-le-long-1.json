@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "id": "2015-05-31-SillyLeLong-T1-interpretation-1",
  "time": "2015-05-31T00:50:34",
  "durationSeconds": 204,
@@ -13,11 +13,6 @@
     "lng": 2.7537538
    }
   ]
- },
- "vehicle": {
-  "kind": "van",
-  "windowsOpen": false,
-  "noise": 1.5
  },
  "observerTrack": {
   "keyframes": [
@@ -2022,6 +2017,45 @@
      }
     }
    ]
+  },
+  {
+   "id": "van",
+   "kind": "vehicle",
+   "title": {
+    "fr": "Le fourgon des gendarmes (modèle supposé : Peugeot Expert)",
+    "en": "The gendarmes' van (model supposed: Peugeot Expert)",
+    "es": "La furgoneta de los gendarmes (modelo supuesto: Peugeot Expert)",
+    "it": "Il furgone dei gendarmi (modello supposto: Peugeot Expert)"
+   },
+   "eastM": -0.105,
+   "northM": -0.522,
+   "headingDeg": 73.41,
+   "lit": false,
+   "sizeM": {
+    "widthM": 2.175,
+    "lengthM": 4.838,
+    "heightM": 1.908
+   },
+   "model": {
+    "id": "tonielpro-peugeot-expert-2012"
+   },
+   "modelParameters": {
+    "paintColor": "#1f2f55"
+   },
+   "observerSide": "front-left",
+   "observerFacing": "front",
+   "engine": {
+    "kind": "van",
+    "noise": 1.5
+   },
+   "headlights": "auto",
+   "windows": {
+    "front": 12,
+    "front-left": 12,
+    "front-right": 12,
+    "behind-left": 12,
+    "behind-right": 12
+   }
   }
  ],
  "instrument": "eye",

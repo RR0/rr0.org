@@ -1,0 +1,27 @@
+{
+  "firstNames": [
+    "George",
+    "Walker"
+  ],
+  "lastName": "Bush",
+  "occupations": [
+    "politician",
+    "leader"
+  ],
+  "countries": [
+    "us"
+  ],
+  "gender": "male",
+  "events": [
+    {
+      "type": "birth",
+      "time": "1946-07-06",
+      "place": "New Haven (Connecticut)",
+      "sources": [
+        {
+          "url": "https://georgewbush-whitehouse.archives.gov/president/biography.html"
+        }
+      ]
+    }
+  ]
+}

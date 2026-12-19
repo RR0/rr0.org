@@ -12,7 +12,12 @@
    "eventType": "sighting",
    "id": "akh",
    "time": "2015-07-12 00:45",
-   "title": "AKH",
+   "title": {
+    "fr": "Le boomerang aux petites lumières rouges fixes",
+    "en": "The boomerang with small steady red lights",
+    "es": "El bumerán con pequeñas luces rojas fijas",
+    "it": "Il boomerang con piccole luci rosse fisse"
+   },
    "url": "observer-braine-le-comte-akh.json"
   },
   {
@@ -20,7 +25,12 @@
    "eventType": "sighting",
    "id": "bjn",
    "time": "2015-07-12 00:45",
-   "title": "BJN",
+   "title": {
+    "fr": "Une forme faiblement phosphorescente au-delà de la voie ferrée",
+    "en": "A faintly glowing shape beyond the railway",
+    "es": "Una forma con una leve fosforescencia al otro lado de la vía férrea",
+    "it": "Una forma debolmente fosforescente oltre la ferrovia"
+   },
    "url": "observer-braine-le-comte-bjn.json"
   },
   {
@@ -28,7 +38,12 @@
    "eventType": "sighting",
    "id": "fwy",
    "time": "2015-07-12 00:45",
-   "title": "FWY",
+   "title": {
+    "fr": "Des lumières orange en boomerang vers l’horizon",
+    "en": "Orange lights in a boomerang shape moving toward the horizon",
+    "es": "Luces naranjas en forma de bumerán hacia el horizonte",
+    "it": "Luci arancioni a forma di boomerang verso l’orizzonte"
+   },
    "url": "observer-braine-le-comte-fwy.json"
   },
   {

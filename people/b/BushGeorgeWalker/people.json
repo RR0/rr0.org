@@ -14,6 +14,21 @@
   "gender": "male",
   "events": [
     {
+      "type": "image",
+      "url": "/time/2/0/1/4/04/BushGeorgeW.jpg",
+      "time": "2014-04-10",
+      "place": "Austin (Texas)",
+      "name": "George W. Bush arrivant au sommet sur les droits civiques de la bibliothèque présidentielle LBJ",
+      "sources": [
+        {
+          "title": "LBJ Library Photo",
+          "authors": [
+            "Eric Draper"
+          ]
+        }
+      ]
+    },
+    {
       "type": "birth",
       "time": "1946-07-06",
       "place": "New Haven (Connecticut)",

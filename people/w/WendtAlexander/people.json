@@ -1,5 +1,9 @@
 {
-  "birthTime": "1958-06-12",
+  "firstNames": [
+    "Alexander"
+  ],
+  "lastName": "Wendt",
+  "url": "https://polisci.osu.edu/people/wendt.23",
   "occupations": [
     "sociologist",
     "philosopher"
@@ -7,5 +11,18 @@
   "countries": [
     "de",
     "us"
+  ],
+  "gender": "male",
+  "events": [
+    {
+      "type": "birth",
+      "time": "1958-06-12",
+      "place": "Mayence (Allemagne)",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alexander_Wendt"
+        }
+      ]
+    }
   ]
 }

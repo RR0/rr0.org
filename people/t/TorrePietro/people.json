@@ -1,0 +1,40 @@
+{
+  "firstNames": [
+    "Pietro"
+  ],
+  "lastName": "Torre",
+  "occupations": [
+    "ufologist",
+    "teacher",
+    "writer"
+  ],
+  "countries": [
+    "it"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1949",
+      "place": "Milazzo (Sicile, Italie)",
+      "sources": [
+        {
+          "title": "Pietro Torre",
+          "publisher": "CISU",
+          "url": "https://www.cisu.org/pietro-torre/"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "portrait.jpg",
+      "title": "Torre",
+      "sources": [
+        {
+          "title": "Pietro Torre",
+          "publisher": "CISU",
+          "url": "https://www.cisu.org/pietro-torre/"
+        }
+      ]
+    }
+  ]
+}

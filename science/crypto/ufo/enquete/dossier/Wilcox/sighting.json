@@ -590,7 +590,7 @@
     "url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.229162&longitude=-76.181&start_date=1964-04-24&end_date=1964-04-24&hourly=cloud_cover%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high%2Cprecipitation%2Csnowfall%2Cweather_code%2Cwind_speed_10m%2Cwind_direction_10m%2Ctemperature_2m%2Cdew_point_2m&wind_speed_unit=ms&timezone=UTC"
   },
   "instrument": "eye",
-  "interpretation": {
+  "witnessReading": {
     "title": {
       "fr": "Un engin d'aluminium de six mètres posé au bord du champ, et deux êtres d'un mètre vingt",
       "en": "A six-metre aluminium craft standing at the field's edge, and two beings four feet tall",

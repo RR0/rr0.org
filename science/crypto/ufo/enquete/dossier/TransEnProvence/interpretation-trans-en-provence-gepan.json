@@ -689,7 +689,8 @@
         "widthM": 120.0,
         "lengthM": 16.2,
         "heightM": 1.45
-      }
+      },
+     "localEdit": {"eastM":18.4,"northM":-24.1}
     },
     {
       "id": "level-2",
@@ -707,7 +708,8 @@
         "widthM": 120.0,
         "lengthM": 5.8,
         "heightM": 1.3
-      }
+      },
+     "localEdit": {"eastM":22.1,"northM":-13.8}
     },
     {
       "id": "level-3",
@@ -725,7 +727,8 @@
         "widthM": 120.0,
         "lengthM": 7.5,
         "heightM": 0.7
-      }
+      },
+     "localEdit": {"eastM":24.4,"northM":-7.5}
     },
     {
       "id": "level-4",
@@ -743,7 +746,8 @@
         "widthM": 120.0,
         "lengthM": 6.5,
         "heightM": 0.1
-      }
+      },
+     "localEdit": {"eastM":26.8,"northM":-1.0}
     },
     {
       "id": "pump-house",
@@ -763,7 +767,8 @@
         "lengthM": 1.6,
         "heightM": 1.3
       },
-      "color": "#a9a395"
+      "color": "#a9a395",
+     "localEdit": {"eastM":0.5,"northM":1.4,"matchSurvey":true}
     },
     {
       "id": "cabin",
@@ -783,7 +788,8 @@
         "lengthM": 3.2,
         "heightM": 2.4
       },
-      "color": "#9b9484"
+      "color": "#9b9484",
+     "localEdit": {"eastM":17.3,"northM":-3.5,"matchSurvey":true}
     },
     {
       "id": "house",
@@ -803,7 +809,8 @@
         "lengthM": 9.0,
         "heightM": 6.0
       },
-      "color": "#d8d0bf"
+      "color": "#d8d0bf",
+     "localEdit": {"eastM":-0.1,"northM":-19.1,"matchSurvey":true}
     },
     {
       "id": "tree-1",
@@ -821,7 +828,8 @@
         "widthM": 2.8,
         "lengthM": 2.8,
         "heightM": 5.1
-      }
+      },
+     "localEdit": {"eastM":-18.2,"northM":1.0,"matchSurvey":true}
     },
     {
       "id": "tree-2",
@@ -839,7 +847,8 @@
         "widthM": 2.3,
         "lengthM": 2.3,
         "heightM": 4.2
-      }
+      },
+     "localEdit": {"eastM":-7.6,"northM":-3.6,"matchSurvey":true}
     },
     {
       "id": "tree-3",
@@ -857,7 +866,8 @@
         "widthM": 2.3,
         "lengthM": 2.3,
         "heightM": 4.2
-      }
+      },
+     "localEdit": {"eastM":-0.8,"northM":-4.8,"matchSurvey":true}
     },
     {
       "id": "tree-4",
@@ -875,7 +885,8 @@
         "widthM": 2.3,
         "lengthM": 2.3,
         "heightM": 4.1
-      }
+      },
+     "localEdit": {"eastM":26.5,"northM":-14.5,"matchSurvey":true}
     },
     {
       "id": "tree-5",
@@ -893,7 +904,8 @@
         "widthM": 2.7,
         "lengthM": 2.7,
         "heightM": 4.9
-      }
+      },
+     "localEdit": {"eastM":32.9,"northM":-17.7,"matchSurvey":true}
     },
     {
       "id": "tree-6",
@@ -911,7 +923,8 @@
         "widthM": 2.5,
         "lengthM": 2.5,
         "heightM": 4.6
-      }
+      },
+     "localEdit": {"eastM":39.3,"northM":-19.8,"matchSurvey":true}
     },
     {
       "id": "tree-7",
@@ -929,7 +942,8 @@
         "widthM": 2.4,
         "lengthM": 2.4,
         "heightM": 4.4
-      }
+      },
+     "localEdit": {"eastM":50.5,"northM":-24.1,"matchSurvey":true}
     },
     {
       "id": "tree-8",
@@ -947,7 +961,8 @@
         "widthM": 2.8,
         "lengthM": 2.8,
         "heightM": 5.0
-      }
+      },
+     "localEdit": {"eastM":60.7,"northM":-28.0,"matchSurvey":true}
     },
     {
       "id": "tree-9",
@@ -965,7 +980,8 @@
         "widthM": 2.9,
         "lengthM": 2.9,
         "heightM": 5.2
-      }
+      },
+     "localEdit": {"eastM":70.8,"northM":-31.2,"matchSurvey":true}
     },
     {
       "id": "tree-10",
@@ -983,7 +999,8 @@
         "widthM": 2.2,
         "lengthM": 2.2,
         "heightM": 4.1
-      }
+      },
+     "localEdit": {"eastM":-12.5,"northM":7.1,"matchSurvey":true}
     },
     {
       "id": "tree-11",
@@ -1001,7 +1018,8 @@
         "widthM": 2.4,
         "lengthM": 2.4,
         "heightM": 4.4
-      }
+      },
+     "localEdit": {"eastM":-6.9,"northM":4.6,"matchSurvey":true}
     },
     {
       "id": "tree-12",
@@ -1019,7 +1037,8 @@
         "widthM": 2.3,
         "lengthM": 2.3,
         "heightM": 4.2
-      }
+      },
+     "localEdit": {"eastM":12.4,"northM":-2.6,"matchSurvey":true}
     },
     {
       "id": "tree-13",
@@ -1037,7 +1056,8 @@
         "widthM": 2.7,
         "lengthM": 2.7,
         "heightM": 4.9
-      }
+      },
+     "localEdit": {"eastM":32.1,"northM":-9.4,"matchSurvey":true}
     },
     {
       "id": "tree-14",
@@ -1055,7 +1075,8 @@
         "widthM": 2.3,
         "lengthM": 2.3,
         "heightM": 4.1
-      }
+      },
+     "localEdit": {"eastM":40.6,"northM":-13.6,"matchSurvey":true}
     },
     {
       "id": "tree-15",
@@ -1073,7 +1094,8 @@
         "widthM": 2.2,
         "lengthM": 2.2,
         "heightM": 4.1
-      }
+      },
+     "localEdit": {"eastM":47.8,"northM":-15.1,"matchSurvey":true}
     },
     {
       "id": "tree-16",
@@ -1091,7 +1113,8 @@
         "widthM": 2.5,
         "lengthM": 2.5,
         "heightM": 4.6
-      }
+      },
+     "localEdit": {"eastM":58.4,"northM":-19.0,"matchSurvey":true}
     },
     {
       "id": "tree-17",
@@ -1109,7 +1132,8 @@
         "widthM": 2.8,
         "lengthM": 2.8,
         "heightM": 5.0
-      }
+      },
+     "localEdit": {"eastM":64.6,"northM":-22.7,"matchSurvey":true}
     },
     {
       "id": "tree-18",
@@ -1127,7 +1151,8 @@
         "widthM": 2.7,
         "lengthM": 2.7,
         "heightM": 5.0
-      }
+      },
+     "localEdit": {"eastM":72.1,"northM":-25.8,"matchSurvey":true}
     },
     {
       "id": "tree-19",
@@ -1145,7 +1170,8 @@
         "widthM": 2.6,
         "lengthM": 2.6,
         "heightM": 4.8
-      }
+      },
+     "localEdit": {"eastM":-11.8,"northM":13.2,"matchSurvey":true}
     },
     {
       "id": "tree-20",
@@ -1163,7 +1189,8 @@
         "widthM": 2.9,
         "lengthM": 2.9,
         "heightM": 5.2
-      }
+      },
+     "localEdit": {"eastM":-1.0,"northM":9.8,"matchSurvey":true}
     },
     {
       "id": "tree-21",
@@ -1181,7 +1208,8 @@
         "widthM": 2.7,
         "lengthM": 2.7,
         "heightM": 5.0
-      }
+      },
+     "localEdit": {"eastM":5.8,"northM":6.7,"matchSurvey":true}
     },
     {
       "id": "tree-22",
@@ -1199,7 +1227,8 @@
         "widthM": 2.3,
         "lengthM": 2.3,
         "heightM": 4.1
-      }
+      },
+     "localEdit": {"eastM":13.9,"northM":2.7,"matchSurvey":true}
     },
     {
       "id": "tree-23",
@@ -1217,7 +1246,8 @@
         "widthM": 2.2,
         "lengthM": 2.2,
         "heightM": 4.0
-      }
+      },
+     "localEdit": {"eastM":24.5,"northM":-0.8,"matchSurvey":true}
     },
     {
       "id": "tree-24",
@@ -1235,7 +1265,8 @@
         "widthM": 2.5,
         "lengthM": 2.5,
         "heightM": 4.5
-      }
+      },
+     "localEdit": {"eastM":31.8,"northM":-3.5,"matchSurvey":true}
     },
     {
       "id": "tree-25",
@@ -1253,7 +1284,8 @@
         "widthM": 2.6,
         "lengthM": 2.6,
         "heightM": 4.8
-      }
+      },
+     "localEdit": {"eastM":41.2,"northM":-7.0,"matchSurvey":true}
     },
     {
       "id": "tree-26",
@@ -1271,7 +1303,8 @@
         "widthM": 2.2,
         "lengthM": 2.2,
         "heightM": 4.0
-      }
+      },
+     "localEdit": {"eastM":50.9,"northM":-9.7,"matchSurvey":true}
     },
     {
       "id": "tree-27",
@@ -1289,7 +1322,8 @@
         "widthM": 2.3,
         "lengthM": 2.3,
         "heightM": 4.3
-      }
+      },
+     "localEdit": {"eastM":56.5,"northM":-12.8,"matchSurvey":true}
     },
     {
       "id": "tree-28",
@@ -1307,7 +1341,8 @@
         "widthM": 2.8,
         "lengthM": 2.8,
         "heightM": 5.1
-      }
+      },
+     "localEdit": {"eastM":66.8,"northM":-15.9,"matchSurvey":true}
     },
     {
       "id": "tree-29",
@@ -1325,7 +1360,8 @@
         "widthM": 2.8,
         "lengthM": 2.8,
         "heightM": 5.1
-      }
+      },
+     "localEdit": {"eastM":76.1,"northM":-19.9,"matchSurvey":true}
     },
     {
       "id": "tree-30",
@@ -1343,7 +1379,8 @@
         "widthM": 2.6,
         "lengthM": 2.6,
         "heightM": 4.8
-      }
+      },
+     "localEdit": {"eastM":14.5,"northM":-12.7,"matchSurvey":true}
     },
     {
       "id": "tree-31",
@@ -1361,7 +1398,8 @@
         "widthM": 2.4,
         "lengthM": 2.4,
         "heightM": 4.3
-      }
+      },
+     "localEdit": {"eastM":20.0,"northM":-15.2,"matchSurvey":true}
     },
     {
       "id": "tree-32",
@@ -1379,7 +1417,8 @@
         "widthM": 2.8,
         "lengthM": 2.8,
         "heightM": 5.0
-      }
+      },
+     "localEdit": {"eastM":9.2,"northM":-9.9,"matchSurvey":true}
     },
     {
       "id": "tree-33",
@@ -1397,7 +1436,8 @@
         "widthM": 2.6,
         "lengthM": 2.6,
         "heightM": 4.7
-      }
+      },
+     "localEdit": {"eastM":7.3,"northM":-26.9,"matchSurvey":true}
     },
     {
       "id": "tree-34",
@@ -1415,7 +1455,8 @@
         "widthM": 2.3,
         "lengthM": 2.3,
         "heightM": 4.2
-      }
+      },
+     "localEdit": {"eastM":24.7,"northM":-32.6,"matchSurvey":true}
     },
     {
       "id": "tree-35",
@@ -1433,7 +1474,8 @@
         "widthM": 2.5,
         "lengthM": 2.5,
         "heightM": 4.5
-      }
+      },
+     "localEdit": {"eastM":47.8,"northM":-42.2,"matchSurvey":true}
     },
     {
       "id": "tree-36",
@@ -1451,7 +1493,8 @@
         "widthM": 2.5,
         "lengthM": 2.5,
         "heightM": 4.6
-      }
+      },
+     "localEdit": {"eastM":57.1,"northM":-46.2,"matchSurvey":true}
     },
     {
       "id": "tree-37",
@@ -1469,7 +1512,8 @@
         "widthM": 8.2,
         "lengthM": 8.2,
         "heightM": 14.9
-      }
+      },
+     "localEdit": {"eastM":-30.4,"northM":31.8,"matchSurvey":true}
     },
     {
       "id": "tree-38",
@@ -1487,7 +1531,8 @@
         "widthM": 7.8,
         "lengthM": 7.8,
         "heightM": 14.2
-      }
+      },
+     "localEdit": {"eastM":88.9,"northM":15.7,"matchSurvey":true}
     },
     {
       "id": "tree-39",
@@ -1505,7 +1550,8 @@
         "widthM": 5.9,
         "lengthM": 5.9,
         "heightM": 10.7
-      }
+      },
+     "localEdit": {"eastM":100.1,"northM":-15.2,"matchSurvey":true}
     },
     {
       "id": "tree-40",
@@ -1523,7 +1569,8 @@
         "widthM": 7.8,
         "lengthM": 7.8,
         "heightM": 14.2
-      }
+      },
+     "localEdit": {"eastM":5.4,"northM":43.2,"matchSurvey":true}
     },
     {
       "id": "tree-41",
@@ -1541,7 +1588,8 @@
         "widthM": 7.1,
         "lengthM": 7.1,
         "heightM": 13.0
-      }
+      },
+     "localEdit": {"eastM":98.6,"northM":33.3,"matchSurvey":true}
     },
     {
       "id": "tree-42",
@@ -1559,7 +1607,8 @@
         "widthM": 6.5,
         "lengthM": 6.5,
         "heightM": 11.8
-      }
+      },
+     "localEdit": {"eastM":11.3,"northM":60.6,"matchSurvey":true}
     },
     {
       "id": "tree-43",
@@ -1577,7 +1626,8 @@
         "widthM": 6.4,
         "lengthM": 6.4,
         "heightM": 11.6
-      }
+      },
+     "localEdit": {"eastM":131.3,"northM":21.4,"matchSurvey":true}
     },
     {
       "id": "tree-44",
@@ -1595,7 +1645,8 @@
         "widthM": 5.8,
         "lengthM": 5.8,
         "heightM": 10.5
-      }
+      },
+     "localEdit": {"eastM":-34.0,"northM":46.0,"matchSurvey":true}
     },
     {
       "id": "tree-45",
@@ -1613,7 +1664,8 @@
         "widthM": 5.8,
         "lengthM": 5.8,
         "heightM": 10.6
-      }
+      },
+     "localEdit": {"eastM":9.6,"northM":75.0,"matchSurvey":true}
     },
     {
       "id": "tree-46",
@@ -1631,7 +1683,8 @@
         "widthM": 6.6,
         "lengthM": 6.6,
         "heightM": 12.1
-      }
+      },
+     "localEdit": {"eastM":-41.4,"northM":33.9,"matchSurvey":true}
     },
     {
       "id": "tree-47",
@@ -1649,7 +1702,8 @@
         "widthM": 5.5,
         "lengthM": 5.5,
         "heightM": 9.9
-      }
+      },
+     "localEdit": {"eastM":48.0,"northM":5.6,"matchSurvey":true}
     },
     {
       "id": "tree-48",
@@ -1667,7 +1721,8 @@
         "widthM": 6.1,
         "lengthM": 6.1,
         "heightM": 11.1
-      }
+      },
+     "localEdit": {"eastM":122.3,"northM":-10.8,"matchSurvey":true}
     },
     {
       "id": "tree-49",
@@ -1685,7 +1740,8 @@
         "widthM": 6.7,
         "lengthM": 6.7,
         "heightM": 12.3
-      }
+      },
+     "localEdit": {"eastM":119.4,"northM":-12.8,"matchSurvey":true}
     },
     {
       "id": "tree-50",
@@ -1703,7 +1759,8 @@
         "widthM": 5.3,
         "lengthM": 5.3,
         "heightM": 9.6
-      }
+      },
+     "localEdit": {"eastM":-18.2,"northM":85.7,"matchSurvey":true}
     },
     {
       "id": "tree-51",
@@ -1721,7 +1778,8 @@
         "widthM": 6.7,
         "lengthM": 6.7,
         "heightM": 12.2
-      }
+      },
+     "localEdit": {"eastM":62.9,"northM":10.5,"matchSurvey":true}
     },
     {
       "id": "tree-52",
@@ -1739,7 +1797,8 @@
         "widthM": 7.9,
         "lengthM": 7.9,
         "heightM": 14.4
-      }
+      },
+     "localEdit": {"eastM":137.4,"northM":39.6,"matchSurvey":true}
     },
     {
       "id": "tree-53",
@@ -1757,7 +1816,8 @@
         "widthM": 7.2,
         "lengthM": 7.2,
         "heightM": 13.1
-      }
+      },
+     "localEdit": {"eastM":-4.2,"northM":77.5,"matchSurvey":true}
     },
     {
       "id": "tree-54",
@@ -1775,7 +1835,8 @@
         "widthM": 5.3,
         "lengthM": 5.3,
         "heightM": 9.6
-      }
+      },
+     "localEdit": {"eastM":-26.5,"northM":92.9,"matchSurvey":true}
     },
     {
       "id": "tree-55",
@@ -1793,7 +1854,8 @@
         "widthM": 6.7,
         "lengthM": 6.7,
         "heightM": 12.1
-      }
+      },
+     "localEdit": {"eastM":38.8,"northM":3.3,"matchSurvey":true}
     },
     {
       "id": "tree-56",
@@ -1811,7 +1873,8 @@
         "widthM": 5.7,
         "lengthM": 5.7,
         "heightM": 10.5
-      }
+      },
+     "localEdit": {"eastM":-33.0,"northM":89.6,"matchSurvey":true}
     },
     {
       "id": "tree-57",
@@ -1829,7 +1892,8 @@
         "widthM": 5.5,
         "lengthM": 5.5,
         "heightM": 10.0
-      }
+      },
+     "localEdit": {"eastM":-17.8,"northM":88.3,"matchSurvey":true}
     },
     {
       "id": "tree-58",
@@ -1847,7 +1911,8 @@
         "widthM": 5.4,
         "lengthM": 5.4,
         "heightM": 9.8
-      }
+      },
+     "localEdit": {"eastM":16.3,"northM":60.4,"matchSurvey":true}
     },
     {
       "id": "tree-59",
@@ -1865,7 +1930,8 @@
         "widthM": 7.7,
         "lengthM": 7.7,
         "heightM": 14.0
-      }
+      },
+     "localEdit": {"eastM":42.7,"northM":71.4,"matchSurvey":true}
     },
     {
       "id": "tree-60",
@@ -1883,7 +1949,8 @@
         "widthM": 7.7,
         "lengthM": 7.7,
         "heightM": 14.0
-      }
+      },
+     "localEdit": {"eastM":123.0,"northM":-12.1,"matchSurvey":true}
     },
     {
       "id": "tree-61",
@@ -1901,7 +1968,8 @@
         "widthM": 7.8,
         "lengthM": 7.8,
         "heightM": 14.2
-      }
+      },
+     "localEdit": {"eastM":2.9,"northM":83.2,"matchSurvey":true}
     },
     {
       "id": "tree-62",
@@ -1919,7 +1987,8 @@
         "widthM": 7.8,
         "lengthM": 7.8,
         "heightM": 14.1
-      }
+      },
+     "localEdit": {"eastM":71.5,"northM":-3.5,"matchSurvey":true}
     },
     {
       "id": "tree-63",
@@ -1937,7 +2006,8 @@
         "widthM": 5.3,
         "lengthM": 5.3,
         "heightM": 9.6
-      }
+      },
+     "localEdit": {"eastM":57.8,"northM":26.4,"matchSurvey":true}
     },
     {
       "id": "tree-64",
@@ -1955,7 +2025,8 @@
         "widthM": 7.1,
         "lengthM": 7.1,
         "heightM": 13.0
-      }
+      },
+     "localEdit": {"eastM":24.2,"northM":70.8,"matchSurvey":true}
     },
     {
       "id": "tree-65",
@@ -1973,7 +2044,8 @@
         "widthM": 5.7,
         "lengthM": 5.7,
         "heightM": 10.3
-      }
+      },
+     "localEdit": {"eastM":-13.1,"northM":84.1,"matchSurvey":true}
     },
     {
       "id": "tree-66",
@@ -1991,7 +2063,8 @@
         "widthM": 6.7,
         "lengthM": 6.7,
         "heightM": 12.3
-      }
+      },
+     "localEdit": {"eastM":82.6,"northM":0.0,"matchSurvey":true}
     },
     {
       "id": "tree-67",
@@ -2009,7 +2082,8 @@
         "widthM": 7.6,
         "lengthM": 7.6,
         "heightM": 13.8
-      }
+      },
+     "localEdit": {"eastM":21.8,"northM":34.5,"matchSurvey":true}
     },
     {
       "id": "tree-68",
@@ -2027,7 +2101,8 @@
         "widthM": 6.6,
         "lengthM": 6.6,
         "heightM": 12.1
-      }
+      },
+     "localEdit": {"eastM":19.0,"northM":55.1,"matchSurvey":true}
     },
     {
       "id": "tree-69",
@@ -2045,7 +2120,8 @@
         "widthM": 7.6,
         "lengthM": 7.6,
         "heightM": 13.8
-      }
+      },
+     "localEdit": {"eastM":66.1,"northM":45.5,"matchSurvey":true}
     },
     {
       "id": "tree-70",
@@ -2063,7 +2139,8 @@
         "widthM": 5.4,
         "lengthM": 5.4,
         "heightM": 9.9
-      }
+      },
+     "localEdit": {"eastM":120.1,"northM":-10.9,"matchSurvey":true}
     },
     {
       "id": "tree-71",
@@ -2081,7 +2158,8 @@
         "widthM": 6.7,
         "lengthM": 6.7,
         "heightM": 12.2
-      }
+      },
+     "localEdit": {"eastM":-64.2,"northM":32.6,"matchSurvey":true}
     },
     {
       "id": "tree-72",
@@ -2099,7 +2177,8 @@
         "widthM": 6.7,
         "lengthM": 6.7,
         "heightM": 12.1
-      }
+      },
+     "localEdit": {"eastM":-66.3,"northM":36.2,"matchSurvey":true}
     },
     {
       "id": "tree-73",
@@ -2117,7 +2196,8 @@
         "widthM": 6.9,
         "lengthM": 6.9,
         "heightM": 12.6
-      }
+      },
+     "localEdit": {"eastM":-85.1,"northM":49.7,"matchSurvey":true}
     },
     {
       "id": "tree-74",
@@ -2135,7 +2215,8 @@
         "widthM": 5.1,
         "lengthM": 5.1,
         "heightM": 9.3
-      }
+      },
+     "localEdit": {"eastM":-58.4,"northM":1.7,"matchSurvey":true}
     },
     {
       "id": "tree-75",
@@ -2153,7 +2234,8 @@
         "widthM": 5.3,
         "lengthM": 5.3,
         "heightM": 9.7
-      }
+      },
+     "localEdit": {"eastM":-81.2,"northM":27.0,"matchSurvey":true}
     },
     {
       "id": "tree-76",
@@ -2171,7 +2253,8 @@
         "widthM": 6.3,
         "lengthM": 6.3,
         "heightM": 11.4
-      }
+      },
+     "localEdit": {"eastM":127.7,"northM":-54.5,"matchSurvey":true}
     },
     {
       "id": "tree-77",
@@ -2189,7 +2272,8 @@
         "widthM": 6.3,
         "lengthM": 6.3,
         "heightM": 11.5
-      }
+      },
+     "localEdit": {"eastM":-65.4,"northM":4.3,"matchSurvey":true}
     },
     {
       "id": "tree-78",
@@ -2207,7 +2291,8 @@
         "widthM": 6.9,
         "lengthM": 6.9,
         "heightM": 12.5
-      }
+      },
+     "localEdit": {"eastM":114.1,"northM":-67.1,"matchSurvey":true}
     },
     {
       "id": "tree-79",
@@ -2225,7 +2310,8 @@
         "widthM": 6.6,
         "lengthM": 6.6,
         "heightM": 11.9
-      }
+      },
+     "localEdit": {"eastM":-43.2,"northM":32.4,"matchSurvey":true}
     },
     {
       "id": "tree-80",
@@ -2243,7 +2329,8 @@
         "widthM": 4.6,
         "lengthM": 4.6,
         "heightM": 8.4
-      }
+      },
+     "localEdit": {"eastM":-83.0,"northM":25.2,"matchSurvey":true}
     },
     {
       "id": "tree-81",
@@ -2261,7 +2348,8 @@
         "widthM": 6.5,
         "lengthM": 6.5,
         "heightM": 11.8
-      }
+      },
+     "localEdit": {"eastM":-55.2,"northM":18.1,"matchSurvey":true}
     },
     {
       "id": "tree-82",
@@ -2279,7 +2367,8 @@
         "widthM": 5.5,
         "lengthM": 5.5,
         "heightM": 9.9
-      }
+      },
+     "localEdit": {"eastM":124.7,"northM":-32.2,"matchSurvey":true}
     },
     {
       "id": "tree-83",
@@ -2297,7 +2386,8 @@
         "widthM": 5.3,
         "lengthM": 5.3,
         "heightM": 9.7
-      }
+      },
+     "localEdit": {"eastM":-45.4,"northM":21.6,"matchSurvey":true}
     },
     {
       "id": "tree-84",
@@ -2315,7 +2405,8 @@
         "widthM": 6.1,
         "lengthM": 6.1,
         "heightM": 11.2
-      }
+      },
+     "localEdit": {"eastM":-53.3,"northM":33.8,"matchSurvey":true}
     },
     {
       "id": "conifer-1",
@@ -2333,7 +2424,8 @@
         "widthM": 6.0,
         "lengthM": 6.0,
         "heightM": 24.0
-      }
+      },
+     "localEdit": {"eastM":59.5,"northM":-25.1,"matchSurvey":true}
     },
     {
       "id": "conifer-2",
@@ -2351,7 +2443,8 @@
         "widthM": 6.0,
         "lengthM": 6.0,
         "heightM": 24.0
-      }
+      },
+     "localEdit": {"eastM":64.5,"northM":-29.0,"matchSurvey":true}
     },
     {
       "id": "wood-1",
@@ -2370,7 +2463,8 @@
         "widthM": 12.0,
         "lengthM": 10.0,
         "heightM": 9.0
-      }
+      },
+     "localEdit": {"eastM":-30.0,"northM":70.0}
     },
     {
       "id": "wood-2",
@@ -2389,7 +2483,8 @@
         "widthM": 12.0,
         "lengthM": 10.0,
         "heightM": 9.0
-      }
+      },
+     "localEdit": {"eastM":0.0,"northM":82.0}
     },
     {
       "id": "wood-3",
@@ -2408,7 +2503,8 @@
         "widthM": 12.0,
         "lengthM": 10.0,
         "heightM": 9.0
-      }
+      },
+     "localEdit": {"eastM":40.0,"northM":76.0}
     },
     {
       "id": "wood-4",
@@ -2427,7 +2523,8 @@
         "widthM": 12.0,
         "lengthM": 10.0,
         "heightM": 9.0
-      }
+      },
+     "localEdit": {"eastM":75.0,"northM":70.0}
     },
     {
       "id": "wood-5",
@@ -2446,7 +2543,8 @@
         "widthM": 12.0,
         "lengthM": 10.0,
         "heightM": 9.0
-      }
+      },
+     "localEdit": {"eastM":110.0,"northM":62.0}
     },
     {
       "id": "wood-6",
@@ -2465,7 +2563,8 @@
         "widthM": 12.0,
         "lengthM": 10.0,
         "heightM": 9.0
-      }
+      },
+     "localEdit": {"eastM":-75.0,"northM":12.0}
     },
     {
       "id": "wood-7",
@@ -2484,7 +2583,8 @@
         "widthM": 12.0,
         "lengthM": 10.0,
         "heightM": 9.0
-      }
+      },
+     "localEdit": {"eastM":-85.0,"northM":-22.0}
     },
     {
       "id": "wood-8",
@@ -2503,7 +2603,8 @@
         "widthM": 12.0,
         "lengthM": 10.0,
         "heightM": 9.0
-      }
+      },
+     "localEdit": {"eastM":125.0,"northM":22.0}
     },
     {
       "id": "wood-9",
@@ -2522,7 +2623,8 @@
         "widthM": 12.0,
         "lengthM": 10.0,
         "heightM": 9.0
-      }
+      },
+     "localEdit": {"eastM":135.0,"northM":-12.0}
     },
     {
       "id": "wood-10",
@@ -2541,7 +2643,8 @@
         "widthM": 12.0,
         "lengthM": 10.0,
         "heightM": 9.0
-      }
+      },
+     "localEdit": {"eastM":95.0,"northM":110.0}
     }
   ],
   "weatherTrack": {
@@ -2664,6 +2767,7 @@
           "id": "ufoathome-trans-en-provence-craft"
         },
         "outlineNode": "hull",
+        "explains": ["silhouette"],
         "track": {
           "value": [
             {

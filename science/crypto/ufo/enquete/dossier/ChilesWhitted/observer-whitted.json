@@ -1872,7 +1872,7 @@
     "url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.380852&longitude=-86.306059&start_date=1948-07-24&end_date=1948-07-24&hourly=cloud_cover%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high%2Cprecipitation%2Csnowfall%2Cweather_code%2Cwind_speed_10m%2Cwind_direction_10m%2Ctemperature_2m%2Cdew_point_2m&wind_speed_unit=ms&timezone=UTC"
   },
   "instrument": "eye",
-  "interpretation": {
+  "witnessReading": {
     "title": {
       "fr": "Le cylindre à deux rangées de hublots que Whitted a dessiné, à trente mètres de long",
       "en": "The cylinder with two rows of windows Whitted drew, thirty metres long",

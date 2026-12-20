@@ -69,12 +69,9237 @@
   "keyframes": [
    {
     "t": 0,
-    "shapes": []
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "kind": "oval",
+       "title": {
+        "fr": "Sphère brillante",
+        "en": "Bright sphere",
+        "es": "Esfera brillante",
+        "it": "Sfera luminosa"
+       },
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 1
+       },
+       "selected": false,
+       "angle": 0,
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.3,
+         "altitudeDeg": -1.09961
+        },
+        "basis": "fitted",
+        "rationale": {
+         "fr": "Projection de la lecture 3D du témoin depuis son point de vue, avec le relief de Cussac.",
+         "en": "Projected from the witness's 3D reading using their viewpoint and the Cussac terrain."
+        }
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.40056,
+         "heightDeg": 2.40278
+        },
+        "basis": "fitted",
+        "rationale": {
+         "fr": "Projection de la lecture 3D du témoin depuis son point de vue, avec le relief de Cussac.",
+         "en": "Projected from the witness's 3D reading using their viewpoint and the Cussac terrain."
+        }
+       },
+       "color": "#dce3ee",
+       "haloScale": 1,
+       "brightness": 0.45,
+       "transparency": 0
+      }
+     },
+     {
+      "sourceId": "silhouette-1",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 0.30964,
+         "y": 0
+        },
+        {
+         "x": 0.31248,
+         "y": 0.05263
+        },
+        {
+         "x": 0.20259,
+         "y": 0.10526
+        },
+        {
+         "x": 0.0166,
+         "y": 0.15789
+        },
+        {
+         "x": 0.01592,
+         "y": 0.21053
+        },
+        {
+         "x": 0.02814,
+         "y": 0.26316
+        },
+        {
+         "x": 0.02231,
+         "y": 0.31579
+        },
+        {
+         "x": 0.03511,
+         "y": 0.36842
+        },
+        {
+         "x": 0.0667,
+         "y": 0.42105
+        },
+        {
+         "x": 0.12412,
+         "y": 0.47368
+        },
+        {
+         "x": 0.1075,
+         "y": 0.52632
+        },
+        {
+         "x": 0.0938,
+         "y": 0.57895
+        },
+        {
+         "x": 0.09979,
+         "y": 0.63158
+        },
+        {
+         "x": 0.07064,
+         "y": 0.68421
+        },
+        {
+         "x": 0.03527,
+         "y": 0.73684
+        },
+        {
+         "x": 0.02461,
+         "y": 0.78947
+        },
+        {
+         "x": 0.02609,
+         "y": 0.84211
+        },
+        {
+         "x": 0,
+         "y": 0.89474
+        },
+        {
+         "x": 0.00398,
+         "y": 0.94737
+        },
+        {
+         "x": 0.03732,
+         "y": 1
+        },
+        {
+         "x": 0.94367,
+         "y": 1
+        },
+        {
+         "x": 0.88785,
+         "y": 0.94737
+        },
+        {
+         "x": 0.86856,
+         "y": 0.89474
+        },
+        {
+         "x": 0.85602,
+         "y": 0.84211
+        },
+        {
+         "x": 0.85575,
+         "y": 0.78947
+        },
+        {
+         "x": 0.84535,
+         "y": 0.73684
+        },
+        {
+         "x": 0.82305,
+         "y": 0.68421
+        },
+        {
+         "x": 0.82666,
+         "y": 0.63158
+        },
+        {
+         "x": 0.82458,
+         "y": 0.57895
+        },
+        {
+         "x": 0.9911,
+         "y": 0.52632
+        },
+        {
+         "x": 1,
+         "y": 0.47368
+        },
+        {
+         "x": 0.98611,
+         "y": 0.42105
+        },
+        {
+         "x": 0.94066,
+         "y": 0.36842
+        },
+        {
+         "x": 0.89683,
+         "y": 0.31579
+        },
+        {
+         "x": 0.88351,
+         "y": 0.26316
+        },
+        {
+         "x": 0.88631,
+         "y": 0.21053
+        },
+        {
+         "x": 0.87097,
+         "y": 0.15789
+        },
+        {
+         "x": 0.62725,
+         "y": 0.10526
+        },
+        {
+         "x": 0.62544,
+         "y": 0.05263
+        },
+        {
+         "x": 0.63114,
+         "y": 0
+        }
+       ],
+       "title": {
+        "fr": "Silhouette 1",
+        "en": "Silhouette 1",
+        "es": "Silueta 1",
+        "it": "Sagoma 1"
+       },
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 1
+       },
+       "selected": false,
+       "angle": 0,
+       "aim": {
+        "value": {
+         "azimuthDeg": 291.44189,
+         "altitudeDeg": -1.94017
+        },
+        "basis": "fitted",
+        "rationale": {
+         "fr": "Projection de la lecture 3D du témoin depuis son point de vue, avec le relief de Cussac.",
+         "en": "Projected from the witness's 3D reading using their viewpoint and the Cussac terrain."
+        }
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.46966,
+         "heightDeg": 1.06849
+        },
+        "basis": "fitted",
+        "rationale": {
+         "fr": "Projection de la lecture 3D du témoin depuis son point de vue, avec le relief de Cussac.",
+         "en": "Projected from the witness's 3D reading using their viewpoint and the Cussac terrain."
+        }
+       },
+       "color": "#101114",
+       "haloScale": 0,
+       "brightness": 0,
+       "transparency": 0
+      }
+     },
+     {
+      "sourceId": "silhouette-2",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 0.40903,
+         "y": 0
+        },
+        {
+         "x": 0.41354,
+         "y": 0.05263
+        },
+        {
+         "x": 0.38761,
+         "y": 0.10526
+        },
+        {
+         "x": 0.18458,
+         "y": 0.15789
+        },
+        {
+         "x": 0.17636,
+         "y": 0.21053
+        },
+        {
+         "x": 0.17616,
+         "y": 0.26316
+        },
+        {
+         "x": 0.15852,
+         "y": 0.31579
+        },
+        {
+         "x": 0.10263,
+         "y": 0.36842
+        },
+        {
+         "x": 0.03223,
+         "y": 0.42105
+        },
+        {
+         "x": 0,
+         "y": 0.47368
+        },
+        {
+         "x": 0.01274,
+         "y": 0.52632
+        },
+        {
+         "x": 0.22309,
+         "y": 0.57895
+        },
+        {
+         "x": 0.22531,
+         "y": 0.63158
+        },
+        {
+         "x": 0.22649,
+         "y": 0.68421
+        },
+        {
+         "x": 0.21103,
+         "y": 0.73684
+        },
+        {
+         "x": 0.20185,
+         "y": 0.78947
+        },
+        {
+         "x": 0.21068,
+         "y": 0.84211
+        },
+        {
+         "x": 0.17891,
+         "y": 0.89474
+        },
+        {
+         "x": 0.16964,
+         "y": 0.94737
+        },
+        {
+         "x": 0.09578,
+         "y": 1
+        },
+        {
+         "x": 0.98151,
+         "y": 1
+        },
+        {
+         "x": 1,
+         "y": 0.94737
+        },
+        {
+         "x": 0.98911,
+         "y": 0.89474
+        },
+        {
+         "x": 0.99755,
+         "y": 0.84211
+        },
+        {
+         "x": 0.99332,
+         "y": 0.78947
+        },
+        {
+         "x": 0.97423,
+         "y": 0.73684
+        },
+        {
+         "x": 0.95144,
+         "y": 0.68421
+        },
+        {
+         "x": 0.92295,
+         "y": 0.63158
+        },
+        {
+         "x": 0.91429,
+         "y": 0.57895
+        },
+        {
+         "x": 0.90997,
+         "y": 0.52632
+        },
+        {
+         "x": 0.89491,
+         "y": 0.47368
+        },
+        {
+         "x": 0.91434,
+         "y": 0.42105
+        },
+        {
+         "x": 0.96886,
+         "y": 0.36842
+        },
+        {
+         "x": 0.98255,
+         "y": 0.31579
+        },
+        {
+         "x": 0.97766,
+         "y": 0.26316
+        },
+        {
+         "x": 0.99616,
+         "y": 0.21053
+        },
+        {
+         "x": 0.99498,
+         "y": 0.15789
+        },
+        {
+         "x": 0.85028,
+         "y": 0.10526
+        },
+        {
+         "x": 0.7213,
+         "y": 0.05263
+        },
+        {
+         "x": 0.7179,
+         "y": 0
+        }
+       ],
+       "title": {
+        "fr": "Silhouette 2",
+        "en": "Silhouette 2",
+        "es": "Silueta 2",
+        "it": "Sagoma 2"
+       },
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 1
+       },
+       "selected": false,
+       "angle": 0,
+       "aim": {
+        "value": {
+         "azimuthDeg": 296.75993,
+         "altitudeDeg": -2.00413
+        },
+        "basis": "fitted",
+        "rationale": {
+         "fr": "Projection de la lecture 3D du témoin depuis son point de vue, avec le relief de Cussac.",
+         "en": "Projected from the witness's 3D reading using their viewpoint and the Cussac terrain."
+        }
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.47121,
+         "heightDeg": 1.0598
+        },
+        "basis": "fitted",
+        "rationale": {
+         "fr": "Projection de la lecture 3D du témoin depuis son point de vue, avec le relief de Cussac.",
+         "en": "Projected from the witness's 3D reading using their viewpoint and the Cussac terrain."
+        }
+       },
+       "color": "#101114",
+       "haloScale": 0,
+       "brightness": 0,
+       "transparency": 0
+      }
+     },
+     {
+      "sourceId": "silhouette-3",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 0.18323,
+         "y": 0
+        },
+        {
+         "x": 0.18,
+         "y": 0.05263
+        },
+        {
+         "x": 0.13467,
+         "y": 0.10526
+        },
+        {
+         "x": 0.01879,
+         "y": 0.15789
+        },
+        {
+         "x": 0.00195,
+         "y": 0.21053
+        },
+        {
+         "x": 0,
+         "y": 0.26316
+        },
+        {
+         "x": 0.0178,
+         "y": 0.31579
+        },
+        {
+         "x": 0.03078,
+         "y": 0.36842
+        },
+        {
+         "x": 0.058,
+         "y": 0.42105
+        },
+        {
+         "x": 0.04228,
+         "y": 0.47368
+        },
+        {
+         "x": 0.0596,
+         "y": 0.52632
+        },
+        {
+         "x": 0.08079,
+         "y": 0.57895
+        },
+        {
+         "x": 0.08912,
+         "y": 0.63158
+        },
+        {
+         "x": 0.06869,
+         "y": 0.68421
+        },
+        {
+         "x": 0.03076,
+         "y": 0.73684
+        },
+        {
+         "x": 0.02592,
+         "y": 0.78947
+        },
+        {
+         "x": 0.03427,
+         "y": 0.84211
+        },
+        {
+         "x": 0.04156,
+         "y": 0.89474
+        },
+        {
+         "x": 0.03293,
+         "y": 0.94737
+        },
+        {
+         "x": 0.04992,
+         "y": 1
+        },
+        {
+         "x": 0.76134,
+         "y": 1
+        },
+        {
+         "x": 0.5795,
+         "y": 0.94737
+        },
+        {
+         "x": 0.52045,
+         "y": 0.89474
+        },
+        {
+         "x": 0.50537,
+         "y": 0.84211
+        },
+        {
+         "x": 0.51166,
+         "y": 0.78947
+        },
+        {
+         "x": 0.53521,
+         "y": 0.73684
+        },
+        {
+         "x": 0.54566,
+         "y": 0.68421
+        },
+        {
+         "x": 0.56146,
+         "y": 0.63158
+        },
+        {
+         "x": 0.56673,
+         "y": 0.57895
+        },
+        {
+         "x": 0.99631,
+         "y": 0.52632
+        },
+        {
+         "x": 1,
+         "y": 0.47368
+        },
+        {
+         "x": 0.90744,
+         "y": 0.42105
+        },
+        {
+         "x": 0.68872,
+         "y": 0.36842
+        },
+        {
+         "x": 0.56808,
+         "y": 0.31579
+        },
+        {
+         "x": 0.58696,
+         "y": 0.26316
+        },
+        {
+         "x": 0.59289,
+         "y": 0.21053
+        },
+        {
+         "x": 0.54235,
+         "y": 0.15789
+        },
+        {
+         "x": 0.53015,
+         "y": 0.10526
+        },
+        {
+         "x": 0.54745,
+         "y": 0.05263
+        },
+        {
+         "x": 0.54339,
+         "y": 0
+        }
+       ],
+       "title": {
+        "fr": "Silhouette 3",
+        "en": "Silhouette 3",
+        "es": "Silueta 3",
+        "it": "Sagoma 3"
+       },
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 1
+       },
+       "selected": false,
+       "angle": 0,
+       "aim": {
+        "value": {
+         "azimuthDeg": 285.21043,
+         "altitudeDeg": -1.767
+        },
+        "basis": "fitted",
+        "rationale": {
+         "fr": "Projection de la lecture 3D du témoin depuis son point de vue, avec le relief de Cussac.",
+         "en": "Projected from the witness's 3D reading using their viewpoint and the Cussac terrain."
+        }
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.35385,
+         "heightDeg": 1.0317
+        },
+        "basis": "fitted",
+        "rationale": {
+         "fr": "Projection de la lecture 3D du témoin depuis son point de vue, avec le relief de Cussac.",
+         "en": "Projected from the witness's 3D reading using their viewpoint and the Cussac terrain."
+        }
+       },
+       "color": "#101114",
+       "haloScale": 0,
+       "brightness": 0,
+       "transparency": 0
+      }
+     },
+     {
+      "sourceId": "silhouette-4",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 0.44424,
+         "y": 0
+        },
+        {
+         "x": 0.44921,
+         "y": 0.05263
+        },
+        {
+         "x": 0.4673,
+         "y": 0.10526
+        },
+        {
+         "x": 0.34838,
+         "y": 0.15789
+        },
+        {
+         "x": 0.33878,
+         "y": 0.21053
+        },
+        {
+         "x": 0.33613,
+         "y": 0.26316
+        },
+        {
+         "x": 0.3205,
+         "y": 0.31579
+        },
+        {
+         "x": 0.21737,
+         "y": 0.36842
+        },
+        {
+         "x": 0.07868,
+         "y": 0.42105
+        },
+        {
+         "x": 0,
+         "y": 0.47368
+        },
+        {
+         "x": 0.00395,
+         "y": 0.52632
+        },
+        {
+         "x": 0.34724,
+         "y": 0.57895
+        },
+        {
+         "x": 0.35463,
+         "y": 0.63158
+        },
+        {
+         "x": 0.36441,
+         "y": 0.68421
+        },
+        {
+         "x": 0.36467,
+         "y": 0.73684
+        },
+        {
+         "x": 0.36758,
+         "y": 0.78947
+        },
+        {
+         "x": 0.37874,
+         "y": 0.84211
+        },
+        {
+         "x": 0.36296,
+         "y": 0.89474
+        },
+        {
+         "x": 0.31888,
+         "y": 0.94737
+        },
+        {
+         "x": 0.17794,
+         "y": 1
+        },
+        {
+         "x": 0.9752,
+         "y": 1
+        },
+        {
+         "x": 0.97161,
+         "y": 0.94737
+        },
+        {
+         "x": 0.97331,
+         "y": 0.89474
+        },
+        {
+         "x": 0.98069,
+         "y": 0.84211
+        },
+        {
+         "x": 0.986,
+         "y": 0.78947
+        },
+        {
+         "x": 0.97155,
+         "y": 0.73684
+        },
+        {
+         "x": 0.93834,
+         "y": 0.68421
+        },
+        {
+         "x": 0.92806,
+         "y": 0.63158
+        },
+        {
+         "x": 0.92271,
+         "y": 0.57895
+        },
+        {
+         "x": 0.92637,
+         "y": 0.52632
+        },
+        {
+         "x": 0.9296,
+         "y": 0.47368
+        },
+        {
+         "x": 0.90492,
+         "y": 0.42105
+        },
+        {
+         "x": 0.9399,
+         "y": 0.36842
+        },
+        {
+         "x": 0.95441,
+         "y": 0.31579
+        },
+        {
+         "x": 0.96866,
+         "y": 0.26316
+        },
+        {
+         "x": 1,
+         "y": 0.21053
+        },
+        {
+         "x": 0.99377,
+         "y": 0.15789
+        },
+        {
+         "x": 0.86262,
+         "y": 0.10526
+        },
+        {
+         "x": 0.77626,
+         "y": 0.05263
+        },
+        {
+         "x": 0.77715,
+         "y": 0
+        }
+       ],
+       "title": {
+        "fr": "Silhouette 4",
+        "en": "Silhouette 4",
+        "es": "Silueta 4",
+        "it": "Sagoma 4"
+       },
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 1
+       },
+       "selected": false,
+       "angle": 0,
+       "aim": {
+        "value": {
+         "azimuthDeg": 301.81703,
+         "altitudeDeg": -2.14909
+        },
+        "basis": "fitted",
+        "rationale": {
+         "fr": "Projection de la lecture 3D du témoin depuis son point de vue, avec le relief de Cussac.",
+         "en": "Projected from the witness's 3D reading using their viewpoint and the Cussac terrain."
+        }
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.43698,
+         "heightDeg": 1.0826
+        },
+        "basis": "fitted",
+        "rationale": {
+         "fr": "Projection de la lecture 3D du témoin depuis son point de vue, avec le relief de Cussac.",
+         "en": "Projected from the witness's 3D reading using their viewpoint and the Cussac terrain."
+        }
+       },
+       "color": "#101114",
+       "haloScale": 0,
+       "brightness": 0,
+       "transparency": 0
+      }
+     }
+    ]
+   },
+   {
+    "t": 3000,
+    "shapes": [
+     {
+      "sourceId": "silhouette-1",
+      "shape": {}
+     }
+    ]
+   },
+   {
+    "t": 3200,
+    "shapes": [
+     {
+      "sourceId": "silhouette-1",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 292.07779,
+         "altitudeDeg": -1.93037
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.46446,
+         "heightDeg": 1.05849
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 3400,
+    "shapes": [
+     {
+      "sourceId": "silhouette-1",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 292.702,
+         "altitudeDeg": -1.9204
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.45926,
+         "heightDeg": 1.04853
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 3600,
+    "shapes": [
+     {
+      "sourceId": "silhouette-1",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 293.31467,
+         "altitudeDeg": -1.9104
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.45407,
+         "heightDeg": 1.03865
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 3800,
+    "shapes": [
+     {
+      "sourceId": "silhouette-1",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 293.916,
+         "altitudeDeg": -1.90027
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.44889,
+         "heightDeg": 1.02883
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 4000,
+    "shapes": [
+     {
+      "sourceId": "silhouette-1",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 294.50617,
+         "altitudeDeg": -1.89022
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.44373,
+         "heightDeg": 1.01908
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 4200,
+    "shapes": [
+     {
+      "sourceId": "silhouette-1",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 295.08536,
+         "altitudeDeg": -1.88017
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.43859,
+         "heightDeg": 1.00941
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 4400,
+    "shapes": [
+     {
+      "sourceId": "silhouette-1",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 295.65376,
+         "altitudeDeg": -1.87011
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.43347,
+         "heightDeg": 0.99982
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 4600,
+    "shapes": [
+     {
+      "sourceId": "silhouette-1",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 296.21156,
+         "altitudeDeg": -1.86106
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.42839,
+         "heightDeg": 0.99033
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 4800,
+    "shapes": [
+     {
+      "sourceId": "silhouette-1",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 296.75895,
+         "altitudeDeg": -1.85596
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.42335,
+         "heightDeg": 0.98093
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 5000,
+    "shapes": [
+     {
+      "sourceId": "silhouette-1",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.29613,
+         "altitudeDeg": -1.85088
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.41834,
+         "heightDeg": 0.97163
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 5199,
+    "shapes": [
+     {
+      "sourceId": "silhouette-1",
+      "shape": {}
+     }
+    ]
+   },
+   {
+    "t": 5200,
+    "shapes": [
+     {
+      "sourceId": "silhouette-1",
+      "shape": {
+       "transparency": 1
+      }
+     }
+    ]
+   },
+   {
+    "t": 6000,
+    "shapes": [
+     {
+      "sourceId": "silhouette-2",
+      "shape": {}
+     }
+    ]
+   },
+   {
+    "t": 6200,
+    "shapes": [
+     {
+      "sourceId": "silhouette-2",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 296.81774,
+         "altitudeDeg": -1.98643
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.46712,
+         "heightDeg": 1.05049
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 6400,
+    "shapes": [
+     {
+      "sourceId": "silhouette-2",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 296.87456,
+         "altitudeDeg": -1.96903
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.46309,
+         "heightDeg": 1.04135
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 6600,
+    "shapes": [
+     {
+      "sourceId": "silhouette-2",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 296.93041,
+         "altitudeDeg": -1.95182
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.45914,
+         "heightDeg": 1.03236
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 6800,
+    "shapes": [
+     {
+      "sourceId": "silhouette-2",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 296.98531,
+         "altitudeDeg": -1.93541
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.45525,
+         "heightDeg": 1.02352
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 7000,
+    "shapes": [
+     {
+      "sourceId": "silhouette-2",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.03928,
+         "altitudeDeg": -1.9206
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.45142,
+         "heightDeg": 1.01484
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 7200,
+    "shapes": [
+     {
+      "sourceId": "silhouette-2",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.09236,
+         "altitudeDeg": -1.90613
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.44766,
+         "heightDeg": 1.00631
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 7400,
+    "shapes": [
+     {
+      "sourceId": "silhouette-2",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.14457,
+         "altitudeDeg": -1.8919
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.44396,
+         "heightDeg": 0.99792
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 7600,
+    "shapes": [
+     {
+      "sourceId": "silhouette-2",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.19591,
+         "altitudeDeg": -1.87791
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.44032,
+         "heightDeg": 0.98967
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 7800,
+    "shapes": [
+     {
+      "sourceId": "silhouette-2",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.24643,
+         "altitudeDeg": -1.86424
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.43674,
+         "heightDeg": 0.98155
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 8000,
+    "shapes": [
+     {
+      "sourceId": "silhouette-2",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.29613,
+         "altitudeDeg": -1.85078
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.43321,
+         "heightDeg": 0.97356
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 8199,
+    "shapes": [
+     {
+      "sourceId": "silhouette-2",
+      "shape": {}
+     }
+    ]
+   },
+   {
+    "t": 8200,
+    "shapes": [
+     {
+      "sourceId": "silhouette-2",
+      "shape": {
+       "transparency": 1
+      }
+     }
+    ]
+   },
+   {
+    "t": 9000,
+    "shapes": [
+     {
+      "sourceId": "silhouette-3",
+      "shape": {}
+     }
+    ]
+   },
+   {
+    "t": 9200,
+    "shapes": [
+     {
+      "sourceId": "silhouette-3",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 286.47705,
+         "altitudeDeg": -1.77843
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.35884,
+         "heightDeg": 1.02787
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 9400,
+    "shapes": [
+     {
+      "sourceId": "silhouette-3",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 287.73331,
+         "altitudeDeg": -1.78891
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.36339,
+         "heightDeg": 1.02357
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 9600,
+    "shapes": [
+     {
+      "sourceId": "silhouette-3",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 288.97814,
+         "altitudeDeg": -1.79845
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.3675,
+         "heightDeg": 1.01881
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 9800,
+    "shapes": [
+     {
+      "sourceId": "silhouette-3",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 290.21053,
+         "altitudeDeg": -1.80706
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.37117,
+         "heightDeg": 1.01361
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 10000,
+    "shapes": [
+     {
+      "sourceId": "silhouette-3",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 291.42954,
+         "altitudeDeg": -1.81475
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.3744,
+         "heightDeg": 1.00799
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 10200,
+    "shapes": [
+     {
+      "sourceId": "silhouette-3",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 292.63432,
+         "altitudeDeg": -1.82154
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.3772,
+         "heightDeg": 1.00197
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 10400,
+    "shapes": [
+     {
+      "sourceId": "silhouette-3",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 293.82406,
+         "altitudeDeg": -1.82736
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.37958,
+         "heightDeg": 0.99559
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 10600,
+    "shapes": [
+     {
+      "sourceId": "silhouette-3",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 294.99803,
+         "altitudeDeg": -1.83243
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.38154,
+         "heightDeg": 0.98885
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 10800,
+    "shapes": [
+     {
+      "sourceId": "silhouette-3",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 296.15558,
+         "altitudeDeg": -1.83983
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.3831,
+         "heightDeg": 0.98181
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 11000,
+    "shapes": [
+     {
+      "sourceId": "silhouette-3",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.29613,
+         "altitudeDeg": -1.85137
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.38427,
+         "heightDeg": 0.97451
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 11199,
+    "shapes": [
+     {
+      "sourceId": "silhouette-3",
+      "shape": {}
+     }
+    ]
+   },
+   {
+    "t": 11200,
+    "shapes": [
+     {
+      "sourceId": "silhouette-3",
+      "shape": {
+       "transparency": 1
+      }
+     }
+    ]
+   },
+   {
+    "t": 15000,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {}
+     }
+    ]
+   },
+   {
+    "t": 15695,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.3,
+         "altitudeDeg": 1.93
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.401,
+         "heightDeg": 2.4023
+        },
+        "basis": "fitted"
+       },
+       "color": "#ffffff",
+       "haloScale": 4.25941,
+       "brightness": 0.80854
+      }
+     }
+    ]
+   },
+   {
+    "t": 16391,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.31,
+         "altitudeDeg": 3.92
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.39767,
+         "heightDeg": 2.3947
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.35819,
+       "brightness": 0.8194
+      }
+     },
+     {
+      "sourceId": "silhouette-4",
+      "shape": {}
+     }
+    ]
+   },
+   {
+    "t": 16591,
+    "shapes": [
+     {
+      "sourceId": "silhouette-4",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 301.34177,
+         "altitudeDeg": -1.11546
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.43437,
+         "heightDeg": 1.06428
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 16791,
+    "shapes": [
+     {
+      "sourceId": "silhouette-4",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 300.87596,
+         "altitudeDeg": -0.10175
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.43159,
+         "heightDeg": 1.04917
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 16991,
+    "shapes": [
+     {
+      "sourceId": "silhouette-4",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 300.41941,
+         "altitudeDeg": 0.89202
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.42877,
+         "heightDeg": 1.04148
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 17086,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.3,
+         "altitudeDeg": 5.91
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.39097,
+         "heightDeg": 2.38092
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.45694,
+       "brightness": 0.83026
+      }
+     }
+    ]
+   },
+   {
+    "t": 17191,
+    "shapes": [
+     {
+      "sourceId": "silhouette-4",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 299.97188,
+         "altitudeDeg": 1.86546
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.42581,
+         "heightDeg": 1.03814
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 17391,
+    "shapes": [
+     {
+      "sourceId": "silhouette-4",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 299.53317,
+         "altitudeDeg": 2.81857
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.42271,
+         "heightDeg": 1.03408
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 17591,
+    "shapes": [
+     {
+      "sourceId": "silhouette-4",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 299.10307,
+         "altitudeDeg": 3.75131
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.41949,
+         "heightDeg": 1.02935
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 17782,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.3,
+         "altitudeDeg": 7.88
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.37773,
+         "heightDeg": 2.36632
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.55564,
+       "brightness": 0.84112
+      }
+     }
+    ]
+   },
+   {
+    "t": 17791,
+    "shapes": [
+     {
+      "sourceId": "silhouette-4",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 298.68138,
+         "altitudeDeg": 4.66368
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.41616,
+         "heightDeg": 1.024
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 17991,
+    "shapes": [
+     {
+      "sourceId": "silhouette-4",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 298.26789,
+         "altitudeDeg": 5.55557
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.41273,
+         "heightDeg": 1.01808
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 18191,
+    "shapes": [
+     {
+      "sourceId": "silhouette-4",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.86242,
+         "altitudeDeg": 6.42699
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.40921,
+         "heightDeg": 1.01163
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 18391,
+    "shapes": [
+     {
+      "sourceId": "silhouette-4",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.46476,
+         "altitudeDeg": 7.27841
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.40562,
+         "heightDeg": 1.00472
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 18477,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.3,
+         "altitudeDeg": 9.84
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.36789,
+         "heightDeg": 2.36081
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.65464,
+       "brightness": 0.85201
+      }
+     },
+     {
+      "sourceId": "silhouette-4",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.29613,
+         "altitudeDeg": 7.63849
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.40406,
+         "heightDeg": 1.00161
+        },
+        "basis": "fitted"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 18651,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 298.05003,
+         "altitudeDeg": 9.72223
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.31699,
+         "heightDeg": 2.30845
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.6834,
+       "brightness": 0.85517
+      }
+     }
+    ]
+   },
+   {
+    "t": 18754,
+    "shapes": [
+     {
+      "sourceId": "silhouette-4",
+      "shape": {}
+     }
+    ]
+   },
+   {
+    "t": 18755,
+    "shapes": [
+     {
+      "sourceId": "silhouette-4",
+      "shape": {
+       "transparency": 1
+      }
+     }
+    ]
+   },
+   {
+    "t": 18825,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 298.76711,
+         "altitudeDeg": 9.60803
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.2675,
+         "heightDeg": 2.25798
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.70904,
+       "brightness": 0.85799
+      }
+     }
+    ]
+   },
+   {
+    "t": 18999,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 299.45318,
+         "altitudeDeg": 9.49732
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.21943,
+         "heightDeg": 2.20931
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.73216,
+       "brightness": 0.86054
+      }
+     }
+    ]
+   },
+   {
+    "t": 19173,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 300.11,
+         "altitudeDeg": 9.39
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.17277,
+         "heightDeg": 2.16238
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.75322,
+       "brightness": 0.86285
+      }
+     }
+    ]
+   },
+   {
+    "t": 19242,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 299.5,
+         "altitudeDeg": 9.42
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.15634,
+         "heightDeg": 2.14621
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.76319,
+       "brightness": 0.86395
+      }
+     }
+    ]
+   },
+   {
+    "t": 19312,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 298.85,
+         "altitudeDeg": 9.48
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.14791,
+         "heightDeg": 2.13837
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.77302,
+       "brightness": 0.86503
+      }
+     }
+    ]
+   },
+   {
+    "t": 19381,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 298.16,
+         "altitudeDeg": 9.53
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.13655,
+         "heightDeg": 2.12788
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.78297,
+       "brightness": 0.86613
+      }
+     }
+    ]
+   },
+   {
+    "t": 19451,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.44,
+         "altitudeDeg": 9.6
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.13022,
+         "heightDeg": 2.1228
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.79277,
+       "brightness": 0.8672
+      }
+     }
+    ]
+   },
+   {
+    "t": 19520,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 296.68,
+         "altitudeDeg": 9.7
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.12614,
+         "heightDeg": 2.12046
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.80264,
+       "brightness": 0.86829
+      }
+     }
+    ]
+   },
+   {
+    "t": 19590,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 295.92,
+         "altitudeDeg": 9.79
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.12432,
+         "heightDeg": 2.12068
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.8119,
+       "brightness": 0.86931
+      }
+     }
+    ]
+   },
+   {
+    "t": 19660,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 295.15,
+         "altitudeDeg": 9.91
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.12736,
+         "heightDeg": 2.12625
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.82298,
+       "brightness": 0.87053
+      }
+     }
+    ]
+   },
+   {
+    "t": 19729,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 294.4,
+         "altitudeDeg": 10.05
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.13277,
+         "heightDeg": 2.13454
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.83148,
+       "brightness": 0.87146
+      }
+     }
+    ]
+   },
+   {
+    "t": 19799,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 293.63,
+         "altitudeDeg": 10.19
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.14044,
+         "heightDeg": 2.14554
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.84169,
+       "brightness": 0.87259
+      }
+     }
+    ]
+   },
+   {
+    "t": 19868,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 292.91,
+         "altitudeDeg": 10.37
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.15666,
+         "heightDeg": 2.16219
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.85148,
+       "brightness": 0.87366
+      }
+     }
+    ]
+   },
+   {
+    "t": 19938,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 292.23,
+         "altitudeDeg": 10.57
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.17596,
+         "heightDeg": 2.18202
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.86272,
+       "brightness": 0.8749
+      }
+     }
+    ]
+   },
+   {
+    "t": 20007,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 291.6,
+         "altitudeDeg": 10.78
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.19817,
+         "heightDeg": 2.20522
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.87169,
+       "brightness": 0.87589
+      }
+     }
+    ]
+   },
+   {
+    "t": 20077,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 291.03,
+         "altitudeDeg": 11.01
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.22546,
+         "heightDeg": 2.2318
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.88203,
+       "brightness": 0.87702
+      }
+     }
+    ]
+   },
+   {
+    "t": 20146,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 290.55,
+         "altitudeDeg": 11.27
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.25673,
+         "heightDeg": 2.26201
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.89193,
+       "brightness": 0.87811
+      }
+     }
+    ]
+   },
+   {
+    "t": 20216,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 290.17,
+         "altitudeDeg": 11.54
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.29138,
+         "heightDeg": 2.29605
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.90143,
+       "brightness": 0.87916
+      }
+     }
+    ]
+   },
+   {
+    "t": 20285,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 289.91,
+         "altitudeDeg": 11.84
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.32971,
+         "heightDeg": 2.33427
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.91056,
+       "brightness": 0.88016
+      }
+     }
+    ]
+   },
+   {
+    "t": 20355,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 289.77,
+         "altitudeDeg": 12.16
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.36885,
+         "heightDeg": 2.37371
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.92079,
+       "brightness": 0.88129
+      }
+     }
+    ]
+   },
+   {
+    "t": 20425,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 289.8,
+         "altitudeDeg": 12.49
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.41211,
+         "heightDeg": 2.41779
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.93059,
+       "brightness": 0.88237
+      }
+     }
+    ]
+   },
+   {
+    "t": 20494,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 289.97,
+         "altitudeDeg": 12.84
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.45646,
+         "heightDeg": 2.46344
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.94132,
+       "brightness": 0.88354
+      }
+     }
+    ]
+   },
+   {
+    "t": 20564,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 290.33,
+         "altitudeDeg": 13.19
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.49807,
+         "heightDeg": 2.50701
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.95032,
+       "brightness": 0.88454
+      }
+     }
+    ]
+   },
+   {
+    "t": 20633,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 290.88,
+         "altitudeDeg": 13.55
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.54021,
+         "heightDeg": 2.55199
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.9602,
+       "brightness": 0.88562
+      }
+     }
+    ]
+   },
+   {
+    "t": 20703,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 291.61,
+         "altitudeDeg": 13.9
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.58093,
+         "heightDeg": 2.59449
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.97085,
+       "brightness": 0.88679
+      }
+     }
+    ]
+   },
+   {
+    "t": 20772,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 292.53,
+         "altitudeDeg": 14.24
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.62093,
+         "heightDeg": 2.63419
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.97992,
+       "brightness": 0.88779
+      }
+     }
+    ]
+   },
+   {
+    "t": 20842,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 293.63,
+         "altitudeDeg": 14.55
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.65304,
+         "heightDeg": 2.66742
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 4.9908,
+       "brightness": 0.88899
+      }
+     }
+    ]
+   },
+   {
+    "t": 20911,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 294.87,
+         "altitudeDeg": 14.81
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.68289,
+         "heightDeg": 2.69293
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.00017,
+       "brightness": 0.89002
+      }
+     }
+    ]
+   },
+   {
+    "t": 20981,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 296.25,
+         "altitudeDeg": 15.04
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.70486,
+         "heightDeg": 2.71026
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.01017,
+       "brightness": 0.89112
+      }
+     }
+    ]
+   },
+   {
+    "t": 21050,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.69,
+         "altitudeDeg": 15.19
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.71702,
+         "heightDeg": 2.71906
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.01976,
+       "brightness": 0.89217
+      }
+     }
+    ]
+   },
+   {
+    "t": 21120,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 299.16,
+         "altitudeDeg": 15.28
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.71036,
+         "heightDeg": 2.7106
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.02988,
+       "brightness": 0.89329
+      }
+     }
+    ]
+   },
+   {
+    "t": 21190,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 300.61,
+         "altitudeDeg": 15.3
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.69351,
+         "heightDeg": 2.69362
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.03958,
+       "brightness": 0.89435
+      }
+     }
+    ]
+   },
+   {
+    "t": 21259,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 301.99,
+         "altitudeDeg": 15.27
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.66283,
+         "heightDeg": 2.6643
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.04973,
+       "brightness": 0.89547
+      }
+     }
+    ]
+   },
+   {
+    "t": 21329,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 303.25,
+         "altitudeDeg": 15.17
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.62357,
+         "heightDeg": 2.62749
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.05946,
+       "brightness": 0.89654
+      }
+     }
+    ]
+   },
+   {
+    "t": 21398,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 304.34,
+         "altitudeDeg": 15.02
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.57693,
+         "heightDeg": 2.58384
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.06957,
+       "brightness": 0.89765
+      }
+     }
+    ]
+   },
+   {
+    "t": 21468,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 305.22,
+         "altitudeDeg": 14.83
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.52058,
+         "heightDeg": 2.53036
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.07926,
+       "brightness": 0.89872
+      }
+     }
+    ]
+   },
+   {
+    "t": 21537,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 305.89,
+         "altitudeDeg": 14.61
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.45978,
+         "heightDeg": 2.47191
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.08927,
+       "brightness": 0.89982
+      }
+     }
+    ]
+   },
+   {
+    "t": 21607,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 306.32,
+         "altitudeDeg": 14.37
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.40251,
+         "heightDeg": 2.4161
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.09887,
+       "brightness": 0.90088
+      }
+     }
+    ]
+   },
+   {
+    "t": 21676,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 306.5,
+         "altitudeDeg": 14.13
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.3431,
+         "heightDeg": 2.35629
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.10875,
+       "brightness": 0.90196
+      }
+     }
+    ]
+   },
+   {
+    "t": 21746,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 306.46,
+         "altitudeDeg": 13.89
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.28649,
+         "heightDeg": 2.29939
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.11884,
+       "brightness": 0.90307
+      }
+     }
+    ]
+   },
+   {
+    "t": 21815,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 306.19,
+         "altitudeDeg": 13.66
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.23352,
+         "heightDeg": 2.24519
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.12852,
+       "brightness": 0.90414
+      }
+     }
+    ]
+   },
+   {
+    "t": 21885,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 305.72,
+         "altitudeDeg": 13.46
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.18405,
+         "heightDeg": 2.19352
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.13839,
+       "brightness": 0.90522
+      }
+     }
+    ]
+   },
+   {
+    "t": 21955,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 305.06,
+         "altitudeDeg": 13.27
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.14265,
+         "heightDeg": 2.14955
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.14841,
+       "brightness": 0.90632
+      }
+     }
+    ]
+   },
+   {
+    "t": 22024,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 304.21,
+         "altitudeDeg": 13.12
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.10312,
+         "heightDeg": 2.10734
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.15802,
+       "brightness": 0.90738
+      }
+     }
+    ]
+   },
+   {
+    "t": 22094,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 303.23,
+         "altitudeDeg": 12.99
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.07241,
+         "heightDeg": 2.07424
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.16825,
+       "brightness": 0.90851
+      }
+     }
+    ]
+   },
+   {
+    "t": 22163,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 302.11,
+         "altitudeDeg": 12.9
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.04467,
+         "heightDeg": 2.04461
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.17806,
+       "brightness": 0.90959
+      }
+     }
+    ]
+   },
+   {
+    "t": 22233,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 300.87,
+         "altitudeDeg": 12.85
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.02176,
+         "heightDeg": 2.02056
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.18795,
+       "brightness": 0.91067
+      }
+     }
+    ]
+   },
+   {
+    "t": 22302,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 299.55,
+         "altitudeDeg": 12.83
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.00542,
+         "heightDeg": 2.00404
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.19787,
+       "brightness": 0.91177
+      }
+     }
+    ]
+   },
+   {
+    "t": 22372,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 298.17,
+         "altitudeDeg": 12.85
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.99284,
+         "heightDeg": 1.99239
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.20782,
+       "brightness": 0.91286
+      }
+     }
+    ]
+   },
+   {
+    "t": 22441,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 296.75,
+         "altitudeDeg": 12.92
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.98834,
+         "heightDeg": 1.99005
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.21737,
+       "brightness": 0.91391
+      }
+     }
+    ]
+   },
+   {
+    "t": 22511,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 295.3,
+         "altitudeDeg": 13.03
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.98715,
+         "heightDeg": 1.99228
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.22732,
+       "brightness": 0.91501
+      }
+     }
+    ]
+   },
+   {
+    "t": 22580,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 293.86,
+         "altitudeDeg": 13.19
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.99399,
+         "heightDeg": 2.0038
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.23725,
+       "brightness": 0.9161
+      }
+     }
+    ]
+   },
+   {
+    "t": 22650,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 292.44,
+         "altitudeDeg": 13.4
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.0092,
+         "heightDeg": 2.02019
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.24713,
+       "brightness": 0.91718
+      }
+     }
+    ]
+   },
+   {
+    "t": 22720,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 291.09,
+         "altitudeDeg": 13.67
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.03452,
+         "heightDeg": 2.0448
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.25697,
+       "brightness": 0.91827
+      }
+     }
+    ]
+   },
+   {
+    "t": 22789,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 289.84,
+         "altitudeDeg": 13.98
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.07081,
+         "heightDeg": 2.07742
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.26706,
+       "brightness": 0.91938
+      }
+     }
+    ]
+   },
+   {
+    "t": 22859,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 288.7,
+         "altitudeDeg": 14.35
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.11219,
+         "heightDeg": 2.11618
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.27675,
+       "brightness": 0.92044
+      }
+     }
+    ]
+   },
+   {
+    "t": 22928,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 287.73,
+         "altitudeDeg": 14.78
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.16484,
+         "heightDeg": 2.16712
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.28666,
+       "brightness": 0.92153
+      }
+     }
+    ]
+   },
+   {
+    "t": 22998,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 286.97,
+         "altitudeDeg": 15.29
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.22205,
+         "heightDeg": 2.22324
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.29646,
+       "brightness": 0.92261
+      }
+     }
+    ]
+   },
+   {
+    "t": 23067,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 286.44,
+         "altitudeDeg": 15.84
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.28471,
+         "heightDeg": 2.28514
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.30642,
+       "brightness": 0.92371
+      }
+     }
+    ]
+   },
+   {
+    "t": 23137,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 286.23,
+         "altitudeDeg": 16.46
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.35698,
+         "heightDeg": 2.35671
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.31626,
+       "brightness": 0.92479
+      }
+     }
+    ]
+   },
+   {
+    "t": 23206,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 286.36,
+         "altitudeDeg": 17.12
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.43361,
+         "heightDeg": 2.43258
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.32621,
+       "brightness": 0.92588
+      }
+     }
+    ]
+   },
+   {
+    "t": 23276,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 286.87,
+         "altitudeDeg": 17.82
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.51123,
+         "heightDeg": 2.50943
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.336,
+       "brightness": 0.92696
+      }
+     }
+    ]
+   },
+   {
+    "t": 23345,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 287.81,
+         "altitudeDeg": 18.52
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.58901,
+         "heightDeg": 2.58699
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.34588,
+       "brightness": 0.92805
+      }
+     }
+    ]
+   },
+   {
+    "t": 23380,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 288.49345,
+         "altitudeDeg": 18.8662
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.62514,
+         "heightDeg": 2.62363
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.34939,
+       "brightness": 0.92843
+      }
+     }
+    ]
+   },
+   {
+    "t": 23415,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 289.2,
+         "altitudeDeg": 19.22
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.66142,
+         "heightDeg": 2.66074
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.35285,
+       "brightness": 0.92881
+      }
+     }
+    ]
+   },
+   {
+    "t": 23450,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 290.10173,
+         "altitudeDeg": 19.5284
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.69178,
+         "heightDeg": 2.69313
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.35626,
+       "brightness": 0.92919
+      }
+     }
+    ]
+   },
+   {
+    "t": 23485,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 291.03,
+         "altitudeDeg": 19.84
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.72142,
+         "heightDeg": 2.72547
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.35963,
+       "brightness": 0.92956
+      }
+     }
+    ]
+   },
+   {
+    "t": 23519,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 292.10735,
+         "altitudeDeg": 20.10226
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.74527,
+         "heightDeg": 2.74803
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.36289,
+       "brightness": 0.92992
+      }
+     }
+    ]
+   },
+   {
+    "t": 23554,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 293.24,
+         "altitudeDeg": 20.37
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.76949,
+         "heightDeg": 2.77136
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.36621,
+       "brightness": 0.93028
+      }
+     }
+    ]
+   },
+   {
+    "t": 23624,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 295.75,
+         "altitudeDeg": 20.73
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.80493,
+         "heightDeg": 2.79791
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.37262,
+       "brightness": 0.93099
+      }
+     }
+    ]
+   },
+   {
+    "t": 23693,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 298.41,
+         "altitudeDeg": 20.9
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.81617,
+         "heightDeg": 2.80226
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.37885,
+       "brightness": 0.93167
+      }
+     }
+    ]
+   },
+   {
+    "t": 23763,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 301.07,
+         "altitudeDeg": 20.88
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.79842,
+         "heightDeg": 2.78416
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.38493,
+       "brightness": 0.93234
+      }
+     }
+    ]
+   },
+   {
+    "t": 23797,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 302.30402,
+         "altitudeDeg": 20.76512
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.77276,
+         "heightDeg": 2.76078
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.38787,
+       "brightness": 0.93267
+      }
+     }
+    ]
+   },
+   {
+    "t": 23832,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 303.55,
+         "altitudeDeg": 20.64
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.7444,
+         "heightDeg": 2.7359
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.39085,
+       "brightness": 0.93299
+      }
+     }
+    ]
+   },
+   {
+    "t": 23867,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 304.63999,
+         "altitudeDeg": 20.44077
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.70648,
+         "heightDeg": 2.70235
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.39472,
+       "brightness": 0.93342
+      }
+     }
+    ]
+   },
+   {
+    "t": 23902,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 305.7,
+         "altitudeDeg": 20.24
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.66782,
+         "heightDeg": 2.66869
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.39852,
+       "brightness": 0.93384
+      }
+     }
+    ]
+   },
+   {
+    "t": 23936,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 306.57718,
+         "altitudeDeg": 19.98692
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.62527,
+         "heightDeg": 2.62926
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.4013,
+       "brightness": 0.93414
+      }
+     }
+    ]
+   },
+   {
+    "t": 23971,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 307.45,
+         "altitudeDeg": 19.73
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.58494,
+         "heightDeg": 2.58921
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.40412,
+       "brightness": 0.93445
+      }
+     }
+    ]
+   },
+   {
+    "t": 24006,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 308.08682,
+         "altitudeDeg": 19.43102
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.54067,
+         "heightDeg": 2.54646
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.40778,
+       "brightness": 0.93486
+      }
+     }
+    ]
+   },
+   {
+    "t": 24041,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 308.7,
+         "altitudeDeg": 19.14
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.49741,
+         "heightDeg": 2.50474
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.41138,
+       "brightness": 0.93525
+      }
+     }
+    ]
+   },
+   {
+    "t": 24110,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 309.44,
+         "altitudeDeg": 18.52
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.40921,
+         "heightDeg": 2.41509
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.41842,
+       "brightness": 0.93603
+      }
+     }
+    ]
+   },
+   {
+    "t": 24180,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 309.7,
+         "altitudeDeg": 17.91
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.31883,
+         "heightDeg": 2.32498
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.42357,
+       "brightness": 0.93659
+      }
+     }
+    ]
+   },
+   {
+    "t": 24250,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 309.52,
+         "altitudeDeg": 17.34
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.23343,
+         "heightDeg": 2.24101
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.43026,
+       "brightness": 0.93733
+      }
+     }
+    ]
+   },
+   {
+    "t": 24319,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 308.92,
+         "altitudeDeg": 16.82
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.15241,
+         "heightDeg": 2.16257
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.43677,
+       "brightness": 0.93804
+      }
+     }
+    ]
+   },
+   {
+    "t": 24389,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 307.98,
+         "altitudeDeg": 16.36
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.08272,
+         "heightDeg": 2.09422
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.44466,
+       "brightness": 0.93891
+      }
+     }
+    ]
+   },
+   {
+    "t": 24458,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 306.71,
+         "altitudeDeg": 15.98
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.02087,
+         "heightDeg": 2.03267
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.45079,
+       "brightness": 0.93959
+      }
+     }
+    ]
+   },
+   {
+    "t": 24528,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 305.21,
+         "altitudeDeg": 15.67
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.97873,
+         "heightDeg": 1.98623
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.45677,
+       "brightness": 0.94024
+      }
+     }
+    ]
+   },
+   {
+    "t": 24597,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 303.5,
+         "altitudeDeg": 15.44
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.94281,
+         "heightDeg": 1.94613
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.46402,
+       "brightness": 0.94104
+      }
+     }
+    ]
+   },
+   {
+    "t": 24667,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 301.63,
+         "altitudeDeg": 15.29
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.91529,
+         "heightDeg": 1.91599
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.46968,
+       "brightness": 0.94166
+      }
+     }
+    ]
+   },
+   {
+    "t": 24736,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 299.62,
+         "altitudeDeg": 15.22
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.897,
+         "heightDeg": 1.89702
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.47655,
+       "brightness": 0.94242
+      }
+     }
+    ]
+   },
+   {
+    "t": 24806,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.54,
+         "altitudeDeg": 15.23
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.88489,
+         "heightDeg": 1.88649
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.48324,
+       "brightness": 0.94316
+      }
+     }
+    ]
+   },
+   {
+    "t": 24875,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 295.43,
+         "altitudeDeg": 15.33
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.8827,
+         "heightDeg": 1.88826
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.48974,
+       "brightness": 0.94387
+      }
+     }
+    ]
+   },
+   {
+    "t": 24945,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 293.33,
+         "altitudeDeg": 15.52
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.88871,
+         "heightDeg": 1.90026
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.49606,
+       "brightness": 0.94457
+      }
+     }
+    ]
+   },
+   {
+    "t": 25015,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 291.27,
+         "altitudeDeg": 15.8
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.91101,
+         "heightDeg": 1.9215
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.50344,
+       "brightness": 0.94538
+      }
+     }
+    ]
+   },
+   {
+    "t": 25084,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 289.31,
+         "altitudeDeg": 16.17
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.95199,
+         "heightDeg": 1.95672
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.50941,
+       "brightness": 0.94604
+      }
+     }
+    ]
+   },
+   {
+    "t": 25119,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 288.4215,
+         "altitudeDeg": 16.41409
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.97679,
+         "heightDeg": 1.97945
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.51292,
+       "brightness": 0.94642
+      }
+     }
+    ]
+   },
+   {
+    "t": 25154,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 287.51,
+         "altitudeDeg": 16.66
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.00122,
+         "heightDeg": 2.00216
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.51638,
+       "brightness": 0.9468
+      }
+     }
+    ]
+   },
+   {
+    "t": 25188,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 286.73906,
+         "altitudeDeg": 16.95294
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.03041,
+         "heightDeg": 2.03009
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.51919,
+       "brightness": 0.94711
+      }
+     }
+    ]
+   },
+   {
+    "t": 25223,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 285.92,
+         "altitudeDeg": 17.26
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.06051,
+         "heightDeg": 2.05916
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.52204,
+       "brightness": 0.94742
+      }
+     }
+    ]
+   },
+   {
+    "t": 25258,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 285.2873,
+         "altitudeDeg": 17.6149
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.09609,
+         "heightDeg": 2.09393
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.52537,
+       "brightness": 0.94779
+      }
+     }
+    ]
+   },
+   {
+    "t": 25293,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 284.63,
+         "altitudeDeg": 17.98
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.13231,
+         "heightDeg": 2.12947
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.52866,
+       "brightness": 0.94815
+      }
+     }
+    ]
+   },
+   {
+    "t": 25327,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 284.18683,
+         "altitudeDeg": 18.39589
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.17344,
+         "heightDeg": 2.16983
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.53185,
+       "brightness": 0.9485
+      }
+     }
+    ]
+   },
+   {
+    "t": 25362,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 283.71,
+         "altitudeDeg": 18.84
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.21706,
+         "heightDeg": 2.2126
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.53509,
+       "brightness": 0.94886
+      }
+     }
+    ]
+   },
+   {
+    "t": 25397,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 283.49543,
+         "altitudeDeg": 19.30969
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.26517,
+         "heightDeg": 2.25948
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.53877,
+       "brightness": 0.94926
+      }
+     }
+    ]
+   },
+   {
+    "t": 25432,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 283.27,
+         "altitudeDeg": 19.8
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.31517,
+         "heightDeg": 2.30802
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.54238,
+       "brightness": 0.94966
+      }
+     }
+    ]
+   },
+   {
+    "t": 25466,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 283.3276,
+         "altitudeDeg": 20.32029
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.3656,
+         "heightDeg": 2.35633
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.5454,
+       "brightness": 0.94999
+      }
+     }
+    ]
+   },
+   {
+    "t": 25501,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 283.39,
+         "altitudeDeg": 20.88
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.41963,
+         "heightDeg": 2.40778
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.54846,
+       "brightness": 0.95033
+      }
+     }
+    ]
+   },
+   {
+    "t": 25536,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 283.79865,
+         "altitudeDeg": 21.44715
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.47602,
+         "heightDeg": 2.46183
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.55193,
+       "brightness": 0.95071
+      }
+     }
+    ]
+   },
+   {
+    "t": 25571,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 284.23,
+         "altitudeDeg": 22.04
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.53457,
+         "heightDeg": 2.52028
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.55535,
+       "brightness": 0.95109
+      }
+     }
+    ]
+   },
+   {
+    "t": 25605,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 284.99688,
+         "altitudeDeg": 22.61009
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.59163,
+         "heightDeg": 2.57707
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.55868,
+       "brightness": 0.95145
+      }
+     }
+    ]
+   },
+   {
+    "t": 25640,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 285.83,
+         "altitudeDeg": 23.22
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.65183,
+         "heightDeg": 2.63714
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.56205,
+       "brightness": 0.95183
+      }
+     }
+    ]
+   },
+   {
+    "t": 25675,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 287.02177,
+         "altitudeDeg": 23.76932
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.70109,
+         "heightDeg": 2.687
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.56533,
+       "brightness": 0.95219
+      }
+     }
+    ]
+   },
+   {
+    "t": 25710,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 288.27,
+         "altitudeDeg": 24.33
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.7496,
+         "heightDeg": 2.7397
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.56857,
+       "brightness": 0.95254
+      }
+     }
+    ]
+   },
+   {
+    "t": 25745,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 289.8309,
+         "altitudeDeg": 24.78674
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.78542,
+         "heightDeg": 2.78171
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.57176,
+       "brightness": 0.95289
+      }
+     }
+    ]
+   },
+   {
+    "t": 25780,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 291.45,
+         "altitudeDeg": 25.24
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.81935,
+         "heightDeg": 2.82225
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.57491,
+       "brightness": 0.95324
+      }
+     }
+    ]
+   },
+   {
+    "t": 25814,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 293.30677,
+         "altitudeDeg": 25.54547
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.84402,
+         "heightDeg": 2.84758
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.57797,
+       "brightness": 0.95358
+      }
+     }
+    ]
+   },
+   {
+    "t": 25849,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 295.26,
+         "altitudeDeg": 25.84
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.87356,
+         "heightDeg": 2.87367
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.58108,
+       "brightness": 0.95392
+      }
+     }
+    ]
+   },
+   {
+    "t": 25884,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.28363,
+         "altitudeDeg": 25.93407
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.88163,
+         "heightDeg": 2.87691
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.58454,
+       "brightness": 0.9543
+      }
+     }
+    ]
+   },
+   {
+    "t": 25919,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 299.31,
+         "altitudeDeg": 26
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.8832,
+         "heightDeg": 2.87635
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.58795,
+       "brightness": 0.95467
+      }
+     }
+    ]
+   },
+   {
+    "t": 25953,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 301.27693,
+         "altitudeDeg": 25.86957
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.86515,
+         "heightDeg": 2.85828
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.59126,
+       "brightness": 0.95504
+      }
+     }
+    ]
+   },
+   {
+    "t": 25988,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 303.27,
+         "altitudeDeg": 25.71
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.84061,
+         "heightDeg": 2.83627
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.59462,
+       "brightness": 0.95541
+      }
+     }
+    ]
+   },
+   {
+    "t": 26023,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 305.03522,
+         "altitudeDeg": 25.38533
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.79376,
+         "heightDeg": 2.79317
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.59788,
+       "brightness": 0.95577
+      }
+     }
+    ]
+   },
+   {
+    "t": 26058,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 306.74,
+         "altitudeDeg": 25.05
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.74689,
+         "heightDeg": 2.7486
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.6011,
+       "brightness": 0.95612
+      }
+     }
+    ]
+   },
+   {
+    "t": 26092,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 308.10418,
+         "altitudeDeg": 24.58284
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.69005,
+         "heightDeg": 2.68966
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.60424,
+       "brightness": 0.95647
+      }
+     }
+    ]
+   },
+   {
+    "t": 26127,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 309.44,
+         "altitudeDeg": 24.11
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.63558,
+         "heightDeg": 2.63152
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.60742,
+       "brightness": 0.95682
+      }
+     }
+    ]
+   },
+   {
+    "t": 26162,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 310.40131,
+         "altitudeDeg": 23.56492
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.57642,
+         "heightDeg": 2.56846
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.61089,
+       "brightness": 0.9572
+      }
+     }
+    ]
+   },
+   {
+    "t": 26197,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 311.31,
+         "altitudeDeg": 23.04
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.51841,
+         "heightDeg": 2.50836
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.61432,
+       "brightness": 0.95758
+      }
+     }
+    ]
+   },
+   {
+    "t": 26231,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 311.80241,
+         "altitudeDeg": 22.47947
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.45595,
+         "heightDeg": 2.44502
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.61728,
+       "brightness": 0.9579
+      }
+     }
+    ]
+   },
+   {
+    "t": 26266,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 312.28,
+         "altitudeDeg": 21.93
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.39427,
+         "heightDeg": 2.38246
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.6203,
+       "brightness": 0.95823
+      }
+     }
+    ]
+   },
+   {
+    "t": 26301,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 312.37779,
+         "altitudeDeg": 21.39147
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.33276,
+         "heightDeg": 2.32062
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.62359,
+       "brightness": 0.95859
+      }
+     }
+    ]
+   },
+   {
+    "t": 26336,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 312.47,
+         "altitudeDeg": 20.88
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.27414,
+         "heightDeg": 2.26419
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.62684,
+       "brightness": 0.95895
+      }
+     }
+    ]
+   },
+   {
+    "t": 26370,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 312.21166,
+         "altitudeDeg": 20.40546
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.21875,
+         "heightDeg": 2.21127
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.63035,
+       "brightness": 0.95934
+      }
+     }
+    ]
+   },
+   {
+    "t": 26405,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 311.96,
+         "altitudeDeg": 19.94
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.16425,
+         "heightDeg": 2.15899
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.6339,
+       "brightness": 0.95973
+      }
+     }
+    ]
+   },
+   {
+    "t": 26440,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 311.39607,
+         "altitudeDeg": 19.52148
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.11386,
+         "heightDeg": 2.1111
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.63701,
+       "brightness": 0.96007
+      }
+     }
+    ]
+   },
+   {
+    "t": 26475,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 310.86,
+         "altitudeDeg": 19.12
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.06531,
+         "heightDeg": 2.0649
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.64008,
+       "brightness": 0.96041
+      }
+     }
+    ]
+   },
+   {
+    "t": 26510,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 310.05301,
+         "altitudeDeg": 18.77503
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.023,
+         "heightDeg": 2.02553
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.64345,
+       "brightness": 0.96078
+      }
+     }
+    ]
+   },
+   {
+    "t": 26545,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 309.28,
+         "altitudeDeg": 18.44
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.98163,
+         "heightDeg": 1.98714
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.64677,
+       "brightness": 0.96114
+      }
+     }
+    ]
+   },
+   {
+    "t": 26579,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 308.29594,
+         "altitudeDeg": 18.17178
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.94547,
+         "heightDeg": 1.95421
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.64999,
+       "brightness": 0.9615
+      }
+     }
+    ]
+   },
+   {
+    "t": 26614,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 307.32,
+         "altitudeDeg": 17.9
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.91217,
+         "heightDeg": 1.92094
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.65327,
+       "brightness": 0.96186
+      }
+     }
+    ]
+   },
+   {
+    "t": 26649,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 306.17314,
+         "altitudeDeg": 17.70047
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.88743,
+         "heightDeg": 1.89546
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.65677,
+       "brightness": 0.96224
+      }
+     }
+    ]
+   },
+   {
+    "t": 26684,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 305.06,
+         "altitudeDeg": 17.5
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.86495,
+         "heightDeg": 1.8699
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.66022,
+       "brightness": 0.96262
+      }
+     }
+    ]
+   },
+   {
+    "t": 26718,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 303.81934,
+         "altitudeDeg": 17.36445
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.84964,
+         "heightDeg": 1.85186
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.66326,
+       "brightness": 0.96296
+      }
+     }
+    ]
+   },
+   {
+    "t": 26753,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 302.57,
+         "altitudeDeg": 17.22
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.83244,
+         "heightDeg": 1.83277
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.66636,
+       "brightness": 0.9633
+      }
+     }
+    ]
+   },
+   {
+    "t": 26823,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 299.94,
+         "altitudeDeg": 17.08
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.8111,
+         "heightDeg": 1.8099
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.67294,
+       "brightness": 0.96402
+      }
+     }
+    ]
+   },
+   {
+    "t": 26892,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 297.2,
+         "altitudeDeg": 17.08
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.80134,
+         "heightDeg": 1.80214
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.67934,
+       "brightness": 0.96473
+      }
+     }
+    ]
+   },
+   {
+    "t": 26962,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 294.43,
+         "altitudeDeg": 17.22
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.79876,
+         "heightDeg": 1.80528
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.68613,
+       "brightness": 0.96547
+      }
+     }
+    ]
+   },
+   {
+    "t": 27031,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 291.7,
+         "altitudeDeg": 17.49
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.81429,
+         "heightDeg": 1.8238
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.69273,
+       "brightness": 0.9662
+      }
+     }
+    ]
+   },
+   {
+    "t": 27066,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 290.38863,
+         "altitudeDeg": 17.70252
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.83545,
+         "heightDeg": 1.84091
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.69596,
+       "brightness": 0.96656
+      }
+     }
+    ]
+   },
+   {
+    "t": 27101,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 289.05,
+         "altitudeDeg": 17.91
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.85545,
+         "heightDeg": 1.85732
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.69915,
+       "brightness": 0.96691
+      }
+     }
+    ]
+   },
+   {
+    "t": 27135,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 287.85124,
+         "altitudeDeg": 18.20079
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.88229,
+         "heightDeg": 1.88149
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.70225,
+       "brightness": 0.96725
+      }
+     }
+    ]
+   },
+   {
+    "t": 27170,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 286.58,
+         "altitudeDeg": 18.5
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.90896,
+         "heightDeg": 1.90606
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.7054,
+       "brightness": 0.96759
+      }
+     }
+    ]
+   },
+   {
+    "t": 27205,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 285.50674,
+         "altitudeDeg": 18.88637
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.94343,
+         "heightDeg": 1.93903
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.70872,
+       "brightness": 0.96796
+      }
+     }
+    ]
+   },
+   {
+    "t": 27240,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 284.39,
+         "altitudeDeg": 19.28
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.97768,
+         "heightDeg": 1.97227
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.71199,
+       "brightness": 0.96832
+      }
+     }
+    ]
+   },
+   {
+    "t": 27275,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 283.50687,
+         "altitudeDeg": 19.75212
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.01923,
+         "heightDeg": 2.01291
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.71546,
+       "brightness": 0.9687
+      }
+     }
+    ]
+   },
+   {
+    "t": 27310,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 282.58,
+         "altitudeDeg": 20.24
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.06141,
+         "heightDeg": 2.05447
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.71888,
+       "brightness": 0.96908
+      }
+     }
+    ]
+   },
+   {
+    "t": 27344,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 281.95314,
+         "altitudeDeg": 20.80338
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.11049,
+         "heightDeg": 2.10238
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.72197,
+       "brightness": 0.96942
+      }
+     }
+    ]
+   },
+   {
+    "t": 27379,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 281.27,
+         "altitudeDeg": 21.41
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.16271,
+         "heightDeg": 2.15333
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.72511,
+       "brightness": 0.96976
+      }
+     }
+    ]
+   },
+   {
+    "t": 27414,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 280.96512,
+         "altitudeDeg": 22.0864
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.22092,
+         "heightDeg": 2.21214
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.7284,
+       "brightness": 0.97012
+      }
+     }
+    ]
+   },
+   {
+    "t": 27449,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 280.64,
+         "altitudeDeg": 22.8
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.28186,
+         "heightDeg": 2.27381
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.73164,
+       "brightness": 0.97048
+      }
+     }
+    ]
+   },
+   {
+    "t": 27483,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 280.75401,
+         "altitudeDeg": 23.55533
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.34867,
+         "heightDeg": 2.33987
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.73502,
+       "brightness": 0.97085
+      }
+     }
+    ]
+   },
+   {
+    "t": 27518,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 280.88,
+         "altitudeDeg": 24.38
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.42116,
+         "heightDeg": 2.41448
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.73844,
+       "brightness": 0.97123
+      }
+     }
+    ]
+   },
+   {
+    "t": 27553,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 281.51612,
+         "altitudeDeg": 25.22132
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.49377,
+         "heightDeg": 2.48873
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.74177,
+       "brightness": 0.97159
+      }
+     }
+    ]
+   },
+   {
+    "t": 27588,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 282.2,
+         "altitudeDeg": 26.11
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.56966,
+         "heightDeg": 2.56614
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.74505,
+       "brightness": 0.97196
+      }
+     }
+    ]
+   },
+   {
+    "t": 27605,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 282.80612,
+         "altitudeDeg": 26.5271
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.60701,
+         "heightDeg": 2.60371
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.74665,
+       "brightness": 0.97213
+      }
+     }
+    ]
+   },
+   {
+    "t": 27622,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 283.43405,
+         "altitudeDeg": 26.95335
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.64475,
+         "heightDeg": 2.64178
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.74824,
+       "brightness": 0.97231
+      }
+     }
+    ]
+   },
+   {
+    "t": 27639,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 284.08483,
+         "altitudeDeg": 27.38882
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.68286,
+         "heightDeg": 2.68034
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.74982,
+       "brightness": 0.97248
+      }
+     }
+    ]
+   },
+   {
+    "t": 27657,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 284.8,
+         "altitudeDeg": 27.86
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.72352,
+         "heightDeg": 2.72163
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.75148,
+       "brightness": 0.97266
+      }
+     }
+    ]
+   },
+   {
+    "t": 27674,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 285.70703,
+         "altitudeDeg": 28.22266
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.7519,
+         "heightDeg": 2.75073
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.75311,
+       "brightness": 0.97284
+      }
+     }
+    ]
+   },
+   {
+    "t": 27692,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 286.69504,
+         "altitudeDeg": 28.60816
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.78107,
+         "heightDeg": 2.78117
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.75484,
+       "brightness": 0.97303
+      }
+     }
+    ]
+   },
+   {
+    "t": 27709,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 287.65486,
+         "altitudeDeg": 28.97316
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.80765,
+         "heightDeg": 2.80948
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.75645,
+       "brightness": 0.97321
+      }
+     }
+    ]
+   },
+   {
+    "t": 27727,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 288.7,
+         "altitudeDeg": 29.36
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.83462,
+         "heightDeg": 2.8389
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.75815,
+       "brightness": 0.9734
+      }
+     }
+    ]
+   },
+   {
+    "t": 27744,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 289.90983,
+         "altitudeDeg": 29.62823
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.85146,
+         "heightDeg": 2.85929
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.75976,
+       "brightness": 0.97357
+      }
+     }
+    ]
+   },
+   {
+    "t": 27761,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 291.14406,
+         "altitudeDeg": 29.88916
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.86609,
+         "heightDeg": 2.8785
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.76137,
+       "brightness": 0.97375
+      }
+     }
+    ]
+   },
+   {
+    "t": 27778,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 292.40226,
+         "altitudeDeg": 30.142
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.88593,
+         "heightDeg": 2.89643
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.76296,
+       "brightness": 0.97393
+      }
+     }
+    ]
+   },
+   {
+    "t": 27796,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 293.76,
+         "altitudeDeg": 30.4
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.90533,
+         "heightDeg": 2.91817
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.76463,
+       "brightness": 0.97411
+      }
+     }
+    ]
+   },
+   {
+    "t": 27831,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 296.54888,
+         "altitudeDeg": 30.55974
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.92239,
+         "heightDeg": 2.92621
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.76781,
+       "brightness": 0.97446
+      }
+     }
+    ]
+   },
+   {
+    "t": 27866,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 299.35,
+         "altitudeDeg": 30.66
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.92741,
+         "heightDeg": 2.92736
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.77095,
+       "brightness": 0.9748
+      }
+     }
+    ]
+   },
+   {
+    "t": 27900,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 302.06048,
+         "altitudeDeg": 30.42425
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.89899,
+         "heightDeg": 2.90031
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.77419,
+       "brightness": 0.97516
+      }
+     }
+    ]
+   },
+   {
+    "t": 27917,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 303.39094,
+         "altitudeDeg": 30.28754
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.88086,
+         "heightDeg": 2.88459
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.77579,
+       "brightness": 0.97534
+      }
+     }
+    ]
+   },
+   {
+    "t": 27935,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 304.78,
+         "altitudeDeg": 30.13
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.85901,
+         "heightDeg": 2.86646
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.77747,
+       "brightness": 0.97552
+      }
+     }
+    ]
+   },
+   {
+    "t": 27952,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 305.92407,
+         "altitudeDeg": 29.84907
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.82641,
+         "heightDeg": 2.83779
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.77912,
+       "brightness": 0.9757
+      }
+     }
+    ]
+   },
+   {
+    "t": 27970,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 307.10454,
+         "altitudeDeg": 29.54713
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.79583,
+         "heightDeg": 2.80675
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.78086,
+       "brightness": 0.97589
+      }
+     }
+    ]
+   },
+   {
+    "t": 27987,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 308.19049,
+         "altitudeDeg": 29.25851
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.76772,
+         "heightDeg": 2.77904
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.78248,
+       "brightness": 0.97607
+      }
+     }
+    ]
+   },
+   {
+    "t": 28005,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 309.31,
+         "altitudeDeg": 28.95
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.74052,
+         "heightDeg": 2.75033
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.78419,
+       "brightness": 0.97626
+      }
+     }
+    ]
+   },
+   {
+    "t": 28022,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 310.13706,
+         "altitudeDeg": 28.55959
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.70709,
+         "heightDeg": 2.71367
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.7858,
+       "brightness": 0.97644
+      }
+     }
+    ]
+   },
+   {
+    "t": 28040,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 310.98213,
+         "altitudeDeg": 28.15245
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.67139,
+         "heightDeg": 2.67502
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.78748,
+       "brightness": 0.97662
+      }
+     }
+    ]
+   },
+   {
+    "t": 28057,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 311.75249,
+         "altitudeDeg": 27.77403
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.63749,
+         "heightDeg": 2.63875
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.78906,
+       "brightness": 0.9768
+      }
+     }
+    ]
+   },
+   {
+    "t": 28075,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 312.54,
+         "altitudeDeg": 27.38
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.60151,
+         "heightDeg": 2.60064
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.79073,
+       "brightness": 0.97698
+      }
+     }
+    ]
+   },
+   {
+    "t": 28092,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 313.02303,
+         "altitudeDeg": 26.94585
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.56168,
+         "heightDeg": 2.55922
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.79231,
+       "brightness": 0.97715
+      }
+     }
+    ]
+   },
+   {
+    "t": 28109,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 313.4876,
+         "altitudeDeg": 26.52356
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.5226,
+         "heightDeg": 2.51864
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.79388,
+       "brightness": 0.97733
+      }
+     }
+    ]
+   },
+   {
+    "t": 28144,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 314.39,
+         "altitudeDeg": 25.69
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.44455,
+         "heightDeg": 2.43775
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.79708,
+       "brightness": 0.97768
+      }
+     }
+    ]
+   },
+   {
+    "t": 28179,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 314.70166,
+         "altitudeDeg": 24.85926
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.36586,
+         "heightDeg": 2.35638
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.80054,
+       "brightness": 0.97806
+      }
+     }
+    ]
+   },
+   {
+    "t": 28214,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 314.99,
+         "altitudeDeg": 24.08
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.29153,
+         "heightDeg": 2.27932
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.80395,
+       "brightness": 0.97843
+      }
+     }
+    ]
+   },
+   {
+    "t": 28248,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 314.74985,
+         "altitudeDeg": 23.35336
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.22165,
+         "heightDeg": 2.20801
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.8071,
+       "brightness": 0.97878
+      }
+     }
+    ]
+   },
+   {
+    "t": 28283,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 314.52,
+         "altitudeDeg": 22.65
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.15365,
+         "heightDeg": 2.14053
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.8103,
+       "brightness": 0.97913
+      }
+     }
+    ]
+   },
+   {
+    "t": 28318,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 313.83828,
+         "altitudeDeg": 22.02387
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.09193,
+         "heightDeg": 2.07929
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.81357,
+       "brightness": 0.97949
+      }
+     }
+    ]
+   },
+   {
+    "t": 28353,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 313.2,
+         "altitudeDeg": 21.43
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.03295,
+         "heightDeg": 2.02108
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.8168,
+       "brightness": 0.97985
+      }
+     }
+    ]
+   },
+   {
+    "t": 28387,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 312.19651,
+         "altitudeDeg": 20.93274
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.98217,
+         "heightDeg": 1.9737
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.82009,
+       "brightness": 0.98021
+      }
+     }
+    ]
+   },
+   {
+    "t": 28422,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 311.22,
+         "altitudeDeg": 20.44
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.93128,
+         "heightDeg": 1.92639
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.82344,
+       "brightness": 0.98058
+      }
+     }
+    ]
+   },
+   {
+    "t": 28457,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 309.96254,
+         "altitudeDeg": 20.0516
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.89014,
+         "heightDeg": 1.88945
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.82669,
+       "brightness": 0.98094
+      }
+     }
+    ]
+   },
+   {
+    "t": 28492,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 308.76,
+         "altitudeDeg": 19.67
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.84908,
+         "heightDeg": 1.85296
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.82989,
+       "brightness": 0.98129
+      }
+     }
+    ]
+   },
+   {
+    "t": 28526,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 307.32467,
+         "altitudeDeg": 19.39503
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.81828,
+         "heightDeg": 1.82371
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.83316,
+       "brightness": 0.98165
+      }
+     }
+    ]
+   },
+   {
+    "t": 28561,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 305.9,
+         "altitudeDeg": 19.11
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.79019,
+         "heightDeg": 1.79429
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.83647,
+       "brightness": 0.98201
+      }
+     }
+    ]
+   },
+   {
+    "t": 28596,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 304.31634,
+         "altitudeDeg": 18.93966
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.7757,
+         "heightDeg": 1.77612
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.83984,
+       "brightness": 0.98238
+      }
+     }
+    ]
+   },
+   {
+    "t": 28631,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 302.77,
+         "altitudeDeg": 18.76
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.75895,
+         "heightDeg": 1.75704
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.84316,
+       "brightness": 0.98275
+      }
+     }
+    ]
+   },
+   {
+    "t": 28665,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 301.13139,
+         "altitudeDeg": 18.6878
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.74896,
+         "heightDeg": 1.74565
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.84624,
+       "brightness": 0.98309
+      }
+     }
+    ]
+   },
+   {
+    "t": 28700,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 299.47,
+         "altitudeDeg": 18.6
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.73603,
+         "heightDeg": 1.73267
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.84938,
+       "brightness": 0.98343
+      }
+     }
+    ]
+   },
+   {
+    "t": 28770,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 296.09,
+         "altitudeDeg": 18.62
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.72857,
+         "heightDeg": 1.72882
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.85599,
+       "brightness": 0.98416
+      }
+     }
+    ]
+   },
+   {
+    "t": 28840,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 292.69,
+         "altitudeDeg": 18.84
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.73324,
+         "heightDeg": 1.73981
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.86268,
+       "brightness": 0.98489
+      }
+     }
+    ]
+   },
+   {
+    "t": 28874,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 291.07469,
+         "altitudeDeg": 19.0575
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.74978,
+         "heightDeg": 1.75442
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.86591,
+       "brightness": 0.98525
+      }
+     }
+    ]
+   },
+   {
+    "t": 28909,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 289.38,
+         "altitudeDeg": 19.27
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.76854,
+         "heightDeg": 1.76836
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.86919,
+       "brightness": 0.98561
+      }
+     }
+    ]
+   },
+   {
+    "t": 28944,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 287.83619,
+         "altitudeDeg": 19.59703
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.79814,
+         "heightDeg": 1.79437
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.8725,
+       "brightness": 0.98598
+      }
+     }
+    ]
+   },
+   {
+    "t": 28979,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 286.24,
+         "altitudeDeg": 19.92
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.82606,
+         "heightDeg": 1.81973
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.87577,
+       "brightness": 0.98633
+      }
+     }
+    ]
+   },
+   {
+    "t": 29013,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 284.86203,
+         "altitudeDeg": 20.3656
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.86115,
+         "heightDeg": 1.853
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.87895,
+       "brightness": 0.98668
+      }
+     }
+    ]
+   },
+   {
+    "t": 29048,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 283.38,
+         "altitudeDeg": 20.83
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.89628,
+         "heightDeg": 1.88716
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.88217,
+       "brightness": 0.98704
+      }
+     }
+    ]
+   },
+   {
+    "t": 29083,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 282.21398,
+         "altitudeDeg": 21.40505
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.94132,
+         "heightDeg": 1.93127
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.88555,
+       "brightness": 0.98741
+      }
+     }
+    ]
+   },
+   {
+    "t": 29118,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 280.98,
+         "altitudeDeg": 22
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.98665,
+         "heightDeg": 1.97821
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.88888,
+       "brightness": 0.98778
+      }
+     }
+    ]
+   },
+   {
+    "t": 29152,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 280.12788,
+         "altitudeDeg": 22.71584
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.03944,
+         "heightDeg": 2.03295
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.89246,
+       "brightness": 0.98817
+      }
+     }
+    ]
+   },
+   {
+    "t": 29187,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 279.19,
+         "altitudeDeg": 23.49
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.09541,
+         "heightDeg": 2.09126
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.89609,
+       "brightness": 0.98857
+      }
+     }
+    ]
+   },
+   {
+    "t": 29222,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 278.74845,
+         "altitudeDeg": 24.37074
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.16293,
+         "heightDeg": 2.16271
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.8995,
+       "brightness": 0.98894
+      }
+     }
+    ]
+   },
+   {
+    "t": 29257,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 278.27,
+         "altitudeDeg": 25.31
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.23528,
+         "heightDeg": 2.23871
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.90286,
+       "brightness": 0.98931
+      }
+     }
+    ]
+   },
+   {
+    "t": 29291,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 278.39685,
+         "altitudeDeg": 26.33012
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.3164,
+         "heightDeg": 2.32291
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.90613,
+       "brightness": 0.98967
+      }
+     }
+    ]
+   },
+   {
+    "t": 29308,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 278.46468,
+         "altitudeDeg": 26.86831
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.3589,
+         "heightDeg": 2.36682
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.90775,
+       "brightness": 0.98985
+      }
+     }
+    ]
+   },
+   {
+    "t": 29326,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 278.54,
+         "altitudeDeg": 27.46
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.40537,
+         "heightDeg": 2.41467
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.90945,
+       "brightness": 0.99004
+      }
+     }
+    ]
+   },
+   {
+    "t": 29343,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 278.94672,
+         "altitudeDeg": 28.00697
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.44866,
+         "heightDeg": 2.45767
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.91102,
+       "brightness": 0.99021
+      }
+     }
+    ]
+   },
+   {
+    "t": 29361,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 279.39768,
+         "altitudeDeg": 28.60561
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.49588,
+         "heightDeg": 2.50424
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.91267,
+       "brightness": 0.99039
+      }
+     }
+    ]
+   },
+   {
+    "t": 29378,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 279.84408,
+         "altitudeDeg": 29.1901
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.54166,
+         "heightDeg": 2.5492
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.91422,
+       "brightness": 0.99056
+      }
+     }
+    ]
+   },
+   {
+    "t": 29396,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 280.34,
+         "altitudeDeg": 29.83
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.59138,
+         "heightDeg": 2.59782
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.91585,
+       "brightness": 0.99074
+      }
+     }
+    ]
+   },
+   {
+    "t": 29413,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 281.1941,
+         "altitudeDeg": 30.39073
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.63561,
+         "heightDeg": 2.6399
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.9174,
+       "brightness": 0.99091
+      }
+     }
+    ]
+   },
+   {
+    "t": 29430,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 282.08594,
+         "altitudeDeg": 30.96358
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.68004,
+         "heightDeg": 2.68223
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.91895,
+       "brightness": 0.99108
+      }
+     }
+    ]
+   },
+   {
+    "t": 29447,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 283.01763,
+         "altitudeDeg": 31.54832
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.72451,
+         "heightDeg": 2.72472
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.92048,
+       "brightness": 0.99125
+      }
+     }
+    ]
+   },
+   {
+    "t": 29465,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 284.05,
+         "altitudeDeg": 32.18
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.77146,
+         "heightDeg": 2.76973
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.92209,
+       "brightness": 0.99143
+      }
+     }
+    ]
+   },
+   {
+    "t": 29482,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 285.34958,
+         "altitudeDeg": 32.65015
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.8045,
+         "heightDeg": 2.80154
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.92358,
+       "brightness": 0.99159
+      }
+     }
+    ]
+   },
+   {
+    "t": 29500,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 286.77411,
+         "altitudeDeg": 33.14467
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.83729,
+         "heightDeg": 2.83401
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.92515,
+       "brightness": 0.99177
+      }
+     }
+    ]
+   },
+   {
+    "t": 29517,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 288.16611,
+         "altitudeDeg": 33.60708
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.86585,
+         "heightDeg": 2.86334
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.92662,
+       "brightness": 0.99193
+      }
+     }
+    ]
+   },
+   {
+    "t": 29535,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 289.69,
+         "altitudeDeg": 34.09
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.89317,
+         "heightDeg": 2.89278
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.92816,
+       "brightness": 0.9921
+      }
+     }
+    ]
+   },
+   {
+    "t": 29552,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 291.36951,
+         "altitudeDeg": 34.34237
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.90128,
+         "heightDeg": 2.90541
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.92962,
+       "brightness": 0.99226
+      }
+     }
+    ]
+   },
+   {
+    "t": 29570,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 293.1776,
+         "altitudeDeg": 34.58689
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.91671,
+         "heightDeg": 2.9187
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.93114,
+       "brightness": 0.99243
+      }
+     }
+    ]
+   },
+   {
+    "t": 29587,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 294.91081,
+         "altitudeDeg": 34.79505
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.9349,
+         "heightDeg": 2.93289
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.93258,
+       "brightness": 0.99258
+      }
+     }
+    ]
+   },
+   {
+    "t": 29605,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 296.77,
+         "altitudeDeg": 34.99
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.95312,
+         "heightDeg": 2.94528
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.93409,
+       "brightness": 0.99275
+      }
+     }
+    ]
+   },
+   {
+    "t": 29622,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 298.59209,
+         "altitudeDeg": 34.92885
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.94996,
+         "heightDeg": 2.9397
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.936,
+       "brightness": 0.99296
+      }
+     }
+    ]
+   },
+   {
+    "t": 29639,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 300.4011,
+         "altitudeDeg": 34.8411
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.94186,
+         "heightDeg": 2.93144
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.9379,
+       "brightness": 0.99317
+      }
+     }
+    ]
+   },
+   {
+    "t": 29656,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 302.19361,
+         "altitudeDeg": 34.72748
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.92897,
+         "heightDeg": 2.92055
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.93978,
+       "brightness": 0.99338
+      }
+     }
+    ]
+   },
+   {
+    "t": 29674,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 304.07,
+         "altitudeDeg": 34.58
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.91031,
+         "heightDeg": 2.90627
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.94176,
+       "brightness": 0.99359
+      }
+     }
+    ]
+   },
+   {
+    "t": 29691,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 305.6372,
+         "altitudeDeg": 34.2224
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.87396,
+         "heightDeg": 2.87616
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.94313,
+       "brightness": 0.99374
+      }
+     }
+    ]
+   },
+   {
+    "t": 29709,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 307.24681,
+         "altitudeDeg": 33.831
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.83864,
+         "heightDeg": 2.8427
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.94457,
+       "brightness": 0.9939
+      }
+     }
+    ]
+   },
+   {
+    "t": 29726,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 308.71991,
+         "altitudeDeg": 33.45114
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.80698,
+         "heightDeg": 2.81413
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.94593,
+       "brightness": 0.99405
+      }
+     }
+    ]
+   },
+   {
+    "t": 29744,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 310.23,
+         "altitudeDeg": 33.04
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.78018,
+         "heightDeg": 2.78327
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.94736,
+       "brightness": 0.99421
+      }
+     }
+    ]
+   },
+   {
+    "t": 29761,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 311.35184,
+         "altitudeDeg": 32.48714
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.73963,
+         "heightDeg": 2.74111
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.94916,
+       "brightness": 0.99441
+      }
+     }
+    ]
+   },
+   {
+    "t": 29778,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 312.42477,
+         "altitudeDeg": 31.94252
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.69829,
+         "heightDeg": 2.69874
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.95096,
+       "brightness": 0.99461
+      }
+     }
+    ]
+   },
+   {
+    "t": 29795,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 313.45123,
+         "altitudeDeg": 31.40683
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.65641,
+         "heightDeg": 2.65632
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.95274,
+       "brightness": 0.9948
+      }
+     }
+    ]
+   },
+   {
+    "t": 29813,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 314.49,
+         "altitudeDeg": 30.85
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.61171,
+         "heightDeg": 2.6115
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.95461,
+       "brightness": 0.99501
+      }
+     }
+    ]
+   },
+   {
+    "t": 29830,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 315.08056,
+         "altitudeDeg": 30.25022
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.56428,
+         "heightDeg": 2.56425
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.95591,
+       "brightness": 0.99515
+      }
+     }
+    ]
+   },
+   {
+    "t": 29848,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 315.67535,
+         "altitudeDeg": 29.63593
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.51513,
+         "heightDeg": 2.51521
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.95728,
+       "brightness": 0.9953
+      }
+     }
+    ]
+   },
+   {
+    "t": 29865,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 316.21021,
+         "altitudeDeg": 29.07477
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.46977,
+         "heightDeg": 2.46986
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.95856,
+       "brightness": 0.99544
+      }
+     }
+    ]
+   },
+   {
+    "t": 29883,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 316.75,
+         "altitudeDeg": 28.5
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.42287,
+         "heightDeg": 2.4229
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.95992,
+       "brightness": 0.99559
+      }
+     }
+    ]
+   },
+   {
+    "t": 29900,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 316.88519,
+         "altitudeDeg": 27.93328
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.37518,
+         "heightDeg": 2.37462
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.96163,
+       "brightness": 0.99578
+      }
+     }
+    ]
+   },
+   {
+    "t": 29917,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 317.01383,
+         "altitudeDeg": 27.3883
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.3291,
+         "heightDeg": 2.32779
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.96334,
+       "brightness": 0.99597
+      }
+     }
+    ]
+   },
+   {
+    "t": 29934,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 317.13639,
+         "altitudeDeg": 26.86393
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.28456,
+         "heightDeg": 2.28237
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.96503,
+       "brightness": 0.99615
+      }
+     }
+    ]
+   },
+   {
+    "t": 29952,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 317.26,
+         "altitudeDeg": 26.33
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.23901,
+         "heightDeg": 2.23577
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.96681,
+       "brightness": 0.99635
+      }
+     }
+    ]
+   },
+   {
+    "t": 29987,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 316.81127,
+         "altitudeDeg": 25.36212
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.15975,
+         "heightDeg": 2.15353
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.97018,
+       "brightness": 0.99672
+      }
+     }
+    ]
+   },
+   {
+    "t": 30022,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 316.4,
+         "altitudeDeg": 24.46
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.08516,
+         "heightDeg": 2.07592
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.9735,
+       "brightness": 0.99708
+      }
+     }
+    ]
+   },
+   {
+    "t": 30039,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 315.90968,
+         "altitudeDeg": 24.06662
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.0521,
+         "heightDeg": 2.04132
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.97512,
+       "brightness": 0.99726
+      }
+     }
+    ]
+   },
+   {
+    "t": 30056,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 315.43775,
+         "altitudeDeg": 23.68421
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 2.01973,
+         "heightDeg": 2.00753
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.97673,
+       "brightness": 0.99744
+      }
+     }
+    ]
+   },
+   {
+    "t": 30091,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 314.52,
+         "altitudeDeg": 22.93
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.95523,
+         "heightDeg": 1.94283
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.98001,
+       "brightness": 0.9978
+      }
+     }
+    ]
+   },
+   {
+    "t": 30108,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 313.84543,
+         "altitudeDeg": 22.6331
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.92921,
+         "heightDeg": 1.91724
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.98156,
+       "brightness": 0.99797
+      }
+     }
+    ]
+   },
+   {
+    "t": 30126,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 313.15341,
+         "altitudeDeg": 22.32424
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.90184,
+         "heightDeg": 1.89049
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.9832,
+       "brightness": 0.99815
+      }
+     }
+    ]
+   },
+   {
+    "t": 30161,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 311.87,
+         "altitudeDeg": 21.74
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.84931,
+         "heightDeg": 1.83956
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.98634,
+       "brightness": 0.9985
+      }
+     }
+    ]
+   },
+   {
+    "t": 30195,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 310.25891,
+         "altitudeDeg": 21.30942
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.80708,
+         "heightDeg": 1.80172
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.99016,
+       "brightness": 0.99892
+      }
+     }
+    ]
+   },
+   {
+    "t": 30230,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 308.68,
+         "altitudeDeg": 20.87
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.76295,
+         "heightDeg": 1.76343
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.99403,
+       "brightness": 0.99934
+      }
+     }
+    ]
+   },
+   {
+    "t": 30265,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 306.85231,
+         "altitudeDeg": 20.57437
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.73387,
+         "heightDeg": 1.7363
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 5.99703,
+       "brightness": 0.99967
+      }
+     }
+    ]
+   },
+   {
+    "t": 30300,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 305.09,
+         "altitudeDeg": 20.27
+        },
+        "basis": "fitted"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 1.71026,
+         "heightDeg": 1.70917
+        },
+        "basis": "fitted"
+       },
+       "haloScale": 6,
+       "brightness": 1
+      }
+     }
+    ]
+   },
+   {
+    "t": 30717,
+    "shapes": [
+     {
+      "sourceId": "boule",
+      "shape": {
+       "transparency": 1
+      }
+     }
+    ]
    },
    {
     "t": 32000,
     "shapes": []
    }
+  ],
+  "order": [
+   "boule",
+   "silhouette-1",
+   "silhouette-2",
+   "silhouette-3",
+   "silhouette-4"
   ]
  },
  "observerTrack": {
@@ -120,6 +9345,10 @@
     "widthM": 0.6,
     "lengthM": 80,
     "heightM": 1
+   },
+   "localEdit": {
+    "eastM": 11.6,
+    "northM": 7.3
    }
   },
   {
@@ -136,14 +9365,23 @@
    "sizeM": {
     "widthM": 6.1,
     "lengthM": 6.1,
-    "heightM": 13.0
+    "heightM": 13
    },
    "model": {
     "id": "jagobo-tree-maple-a"
    },
    "occludesSourceIds": [
-    "boule"
-   ]
+    "boule",
+    "silhouette-1",
+    "silhouette-2",
+    "silhouette-3",
+    "silhouette-4"
+   ],
+   "localEdit": {
+    "eastM": -50.1,
+    "northM": 3.9,
+    "matchSurvey": true
+   }
   },
   {
    "id": "haie-1b",
@@ -165,8 +9403,17 @@
     "id": "jungle-jim-tree-large-b"
    },
    "occludesSourceIds": [
-    "boule"
-   ]
+    "boule",
+    "silhouette-1",
+    "silhouette-2",
+    "silhouette-3",
+    "silhouette-4"
+   ],
+   "localEdit": {
+    "eastM": -52.6,
+    "northM": 3.9,
+    "matchSurvey": true
+   }
   },
   {
    "id": "haie-2",
@@ -188,8 +9435,17 @@
     "id": "jagobo-tree-aspen-a"
    },
    "occludesSourceIds": [
-    "boule"
-   ]
+    "boule",
+    "silhouette-1",
+    "silhouette-2",
+    "silhouette-3",
+    "silhouette-4"
+   ],
+   "localEdit": {
+    "eastM": -51.6,
+    "northM": 9.7,
+    "matchSurvey": true
+   }
   },
   {
    "id": "haie-3",
@@ -200,19 +9456,28 @@
     "es": "Árbol del seto",
     "it": "Albero della siepe"
    },
-   "eastM": -53.0,
+   "eastM": -53,
    "northM": 14.9,
    "sizeM": {
-    "widthM": 6.0,
-    "lengthM": 6.0,
-    "heightM": 6.0
+    "widthM": 6,
+    "lengthM": 6,
+    "heightM": 6
    },
    "model": {
     "id": "jungle-jim-tree-medium-c"
    },
    "occludesSourceIds": [
-    "boule"
-   ]
+    "boule",
+    "silhouette-1",
+    "silhouette-2",
+    "silhouette-3",
+    "silhouette-4"
+   ],
+   "localEdit": {
+    "eastM": -53,
+    "northM": 14.9,
+    "matchSurvey": true
+   }
   },
   {
    "id": "haie-4",
@@ -234,8 +9499,17 @@
     "id": "jungle-jim-tree-medium-b"
    },
    "occludesSourceIds": [
-    "boule"
-   ]
+    "boule",
+    "silhouette-1",
+    "silhouette-2",
+    "silhouette-3",
+    "silhouette-4"
+   ],
+   "localEdit": {
+    "eastM": -55.8,
+    "northM": 25.4,
+    "matchSurvey": true
+   }
   },
   {
    "id": "haie-5",
@@ -257,8 +9531,17 @@
     "id": "jungle-jim-tree-medium-a"
    },
    "occludesSourceIds": [
-    "boule"
-   ]
+    "boule",
+    "silhouette-1",
+    "silhouette-2",
+    "silhouette-3",
+    "silhouette-4"
+   ],
+   "localEdit": {
+    "eastM": -58.7,
+    "northM": 36.1,
+    "matchSurvey": true
+   }
   },
   {
    "id": "haie-6",
@@ -274,14 +9557,23 @@
    "sizeM": {
     "widthM": 6.3,
     "lengthM": 6.3,
-    "heightM": 11.0
+    "heightM": 11
    },
    "model": {
     "id": "jungle-jim-tree-large-b"
    },
    "occludesSourceIds": [
-    "boule"
-   ]
+    "boule",
+    "silhouette-1",
+    "silhouette-2",
+    "silhouette-3",
+    "silhouette-4"
+   ],
+   "localEdit": {
+    "eastM": -60.9,
+    "northM": 44.5,
+    "matchSurvey": true
+   }
   },
   {
    "id": "haie-7",
@@ -303,8 +9595,17 @@
     "id": "jungle-jim-tree-medium-a"
    },
    "occludesSourceIds": [
-    "boule"
-   ]
+    "boule",
+    "silhouette-1",
+    "silhouette-2",
+    "silhouette-3",
+    "silhouette-4"
+   ],
+   "localEdit": {
+    "eastM": -63.9,
+    "northM": 55.5,
+    "matchSurvey": true
+   }
   },
   {
    "id": "francois",
@@ -343,6 +9644,10 @@
     "widthM": 1.8,
     "lengthM": 3.2,
     "heightM": 2.2
+   },
+   "localEdit": {
+    "eastM": -134.8,
+    "northM": 106.6
    }
   },
   {
@@ -364,6 +9669,10 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
+   },
+   "localEdit": {
+    "eastM": 28.2,
+    "northM": -10.8
    }
   },
   {
@@ -385,6 +9694,10 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
+   },
+   "localEdit": {
+    "eastM": 30.7,
+    "northM": -18.5
    }
   },
   {
@@ -406,6 +9719,10 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
+   },
+   "localEdit": {
+    "eastM": 22.7,
+    "northM": -13.3
    }
   },
   {
@@ -427,6 +9744,10 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
+   },
+   "localEdit": {
+    "eastM": 26.7,
+    "northM": -30.3
    }
   },
   {
@@ -448,6 +9769,10 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
+   },
+   "localEdit": {
+    "eastM": 18.6,
+    "northM": -23.6
    }
   },
   {
@@ -469,6 +9794,10 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
+   },
+   "localEdit": {
+    "eastM": 42.1,
+    "northM": -27.3
    }
   },
   {
@@ -480,7 +9809,7 @@
     "es": "Vaca del rebaño familiar (lugar supuesto)",
     "it": "Mucca della mandria di famiglia (posto supposto)"
    },
-   "eastM": 42.0,
+   "eastM": 42,
    "northM": -40.4,
    "headingDeg": 281,
    "sizeM": {
@@ -490,6 +9819,10 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
+   },
+   "localEdit": {
+    "eastM": 42,
+    "northM": -40.4
    }
   },
   {
@@ -511,6 +9844,10 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
+   },
+   "localEdit": {
+    "eastM": 32.5,
+    "northM": -35.8
    }
   },
   {
@@ -532,6 +9869,10 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
+   },
+   "localEdit": {
+    "eastM": 29.4,
+    "northM": -44.1
    }
   },
   {
@@ -553,6 +9894,10 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
+   },
+   "localEdit": {
+    "eastM": 19.2,
+    "northM": -31.3
    }
   },
   {
@@ -569,11 +9914,15 @@
    "headingDeg": 288,
    "sizeM": {
     "widthM": 0.23,
-    "lengthM": 1.0,
+    "lengthM": 1,
     "heightM": 0.55
    },
    "model": {
     "id": "neighbor-dog"
+   },
+   "localEdit": {
+    "eastM": 6.6,
+    "northM": 3.9
    }
   }
  ],
@@ -713,7 +10062,7 @@
   "name": "ERA5 (Open-Meteo)",
   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=44.98127&longitude=2.917384&start_date=1967-08-29&end_date=1967-08-29&hourly=cloud_cover%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high%2Cprecipitation%2Csnowfall%2Cweather_code%2Cwind_speed_10m%2Cwind_direction_10m%2Ctemperature_2m%2Cdew_point_2m&wind_speed_unit=ms&timezone=UTC"
  },
- "interpretation": {
+ "witnessReading": {
   "title": {
    "fr": "Une sphère de trois mètres posée dans le pré, et quatre êtres qui y plongent",
    "en": "A three-metre sphere standing in the meadow, and four beings who dive into it",
@@ -834,7 +10183,7 @@
        "t": 19312,
        "azimuthDeg": 298.85,
        "altitudeDeg": 9.48,
-       "distanceM": 80.0,
+       "distanceM": 80,
        "appearance": {
         "luminanceCdM2": 8820000
        }
@@ -978,7 +10327,7 @@
        "t": 20425,
        "azimuthDeg": 289.8,
        "altitudeDeg": 12.49,
-       "distanceM": 71.0,
+       "distanceM": 71,
        "appearance": {
         "luminanceCdM2": 17200000
        }
@@ -1203,7 +10552,7 @@
        "t": 22163,
        "azimuthDeg": 302.11,
        "altitudeDeg": 12.9,
-       "distanceM": 84.0,
+       "distanceM": 84,
        "appearance": {
         "luminanceCdM2": 49100000
        }
@@ -1212,7 +10561,7 @@
        "t": 22233,
        "azimuthDeg": 300.87,
        "altitudeDeg": 12.85,
-       "distanceM": 85.0,
+       "distanceM": 85,
        "appearance": {
         "luminanceCdM2": 51200000
        }
@@ -1266,7 +10615,7 @@
        "t": 22650,
        "azimuthDeg": 292.44,
        "altitudeDeg": 13.4,
-       "distanceM": 85.0,
+       "distanceM": 85,
        "appearance": {
         "luminanceCdM2": 65800000
        }
@@ -1275,7 +10624,7 @@
        "t": 22720,
        "azimuthDeg": 291.09,
        "altitudeDeg": 13.67,
-       "distanceM": 84.0,
+       "distanceM": 84,
        "appearance": {
         "luminanceCdM2": 68600000
        }
@@ -1403,7 +10752,7 @@
        "t": 23693,
        "azimuthDeg": 298.41,
        "altitudeDeg": 20.9,
-       "distanceM": 61.0,
+       "distanceM": 61,
        "appearance": {
         "luminanceCdM2": 115000000
        }
@@ -1457,7 +10806,7 @@
        "t": 24110,
        "azimuthDeg": 309.44,
        "altitudeDeg": 18.52,
-       "distanceM": 71.0,
+       "distanceM": 71,
        "appearance": {
         "luminanceCdM2": 136000000
        }
@@ -1493,7 +10842,7 @@
        "t": 24389,
        "azimuthDeg": 307.98,
        "altitudeDeg": 16.36,
-       "distanceM": 82.0,
+       "distanceM": 82,
        "appearance": {
         "luminanceCdM2": 152000000
        }
@@ -1556,7 +10905,7 @@
        "t": 24875,
        "azimuthDeg": 295.43,
        "altitudeDeg": 15.33,
-       "distanceM": 91.0,
+       "distanceM": 91,
        "appearance": {
         "luminanceCdM2": 184000000
        }
@@ -1637,7 +10986,7 @@
        "t": 25501,
        "azimuthDeg": 283.39,
        "altitudeDeg": 20.88,
-       "distanceM": 71.0,
+       "distanceM": 71,
        "appearance": {
         "luminanceCdM2": 236000000
        }
@@ -1690,7 +11039,7 @@
       {
        "t": 25919,
        "azimuthDeg": 299.31,
-       "altitudeDeg": 26.0,
+       "altitudeDeg": 26,
        "distanceM": 59.6,
        "appearance": {
         "luminanceCdM2": 279000000
@@ -1763,7 +11112,7 @@
        "t": 26475,
        "azimuthDeg": 310.86,
        "altitudeDeg": 19.12,
-       "distanceM": 83.0,
+       "distanceM": 83,
        "appearance": {
         "luminanceCdM2": 348000000
        }
@@ -1853,7 +11202,7 @@
        "t": 27170,
        "azimuthDeg": 286.58,
        "altitudeDeg": 18.5,
-       "distanceM": 90.0,
+       "distanceM": 90,
        "appearance": {
         "luminanceCdM2": 459000000
        }
@@ -1970,7 +11319,7 @@
        "t": 28075,
        "azimuthDeg": 312.54,
        "altitudeDeg": 27.38,
-       "distanceM": 66.0,
+       "distanceM": 66,
        "appearance": {
         "luminanceCdM2": 659000000
        }
@@ -1988,7 +11337,7 @@
        "t": 28214,
        "azimuthDeg": 314.99,
        "altitudeDeg": 24.08,
-       "distanceM": 75.0,
+       "distanceM": 75,
        "appearance": {
         "luminanceCdM2": 697000000
        }
@@ -2051,7 +11400,7 @@
        "t": 28700,
        "azimuthDeg": 299.47,
        "altitudeDeg": 18.6,
-       "distanceM": 99.0,
+       "distanceM": 99,
        "appearance": {
         "luminanceCdM2": 845000000
        }
@@ -2104,7 +11453,7 @@
       {
        "t": 29118,
        "azimuthDeg": 280.98,
-       "altitudeDeg": 22.0,
+       "altitudeDeg": 22,
        "distanceM": 86.3,
        "appearance": {
         "luminanceCdM2": 999000000
@@ -2132,7 +11481,7 @@
        "t": 29326,
        "azimuthDeg": 278.54,
        "altitudeDeg": 27.46,
-       "distanceM": 71.0,
+       "distanceM": 71,
        "appearance": {
         "luminanceCdM2": 1090000000
        }
@@ -2150,7 +11499,7 @@
        "t": 29465,
        "azimuthDeg": 284.05,
        "altitudeDeg": 32.18,
-       "distanceM": 62.0,
+       "distanceM": 62,
        "appearance": {
         "luminanceCdM2": 1150000000
        }
@@ -2314,6 +11663,9 @@
       "t": 5200,
       "present": false
      }
+    ],
+    "explains": [
+     "silhouette-1"
     ]
    },
    {
@@ -2356,6 +11708,9 @@
       "t": 8200,
       "present": false
      }
+    ],
+    "explains": [
+     "silhouette-2"
     ]
    },
    {
@@ -2398,6 +11753,9 @@
       "t": 11200,
       "present": false
      }
+    ],
+    "explains": [
+     "silhouette-3"
     ]
    },
    {
@@ -2409,7 +11767,7 @@
      {
       "t": 0,
       "eastM": -54.8,
-      "northM": 34.0,
+      "northM": 34,
       "onGround": true,
       "sizeM": {
        "widthM": 0.45,
@@ -2427,7 +11785,7 @@
      {
       "t": 16391,
       "eastM": -54.8,
-      "northM": 34.0,
+      "northM": 34,
       "onGround": true
      },
      {
@@ -2440,6 +11798,9 @@
       "t": 18755,
       "present": false
      }
+    ],
+    "explains": [
+     "silhouette-4"
     ]
    }
   ]

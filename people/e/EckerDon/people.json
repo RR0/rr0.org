@@ -1,7 +1,39 @@
 {
-  "birthTime": "1942",
-  "occupations": ["ufologist"],
+  "firstNames": [
+    "Donald",
+    "Francis"
+  ],
+  "lastName": "Ecker",
+  "qualifier": "III",
+  "surname": "Don",
+  "occupations": [
+    "ufologist"
+  ],
   "countries": [
     "us"
+  ],
+  "gender": "male",
+  "events": [
+    {
+      "type": "birth",
+      "time": "1942"
+    },
+    {
+      "type": "death",
+      "time": "2026-12",
+      "sources": [
+        {
+          "url": "https://www.facebook.com/PeterRobbinsNY/posts/pfbid02UxnhvXwKRkmkGrQ9ZqCNXquXzBp7otje7BFAYhvaRArKy2eTpSgJrxfCns1DSRz7l",
+          "title": "Farewell to an esteemed colleague and old friend",
+          "authors": [
+            "Peter Robbins"
+          ],
+          "publication": {
+            "publisher": "Facebook",
+            "time": "2026-12-24"
+          }
+        }
+      ]
+    }
   ]
 }

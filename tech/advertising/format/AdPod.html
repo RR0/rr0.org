@@ -1,0 +1,54 @@
+<!--#include virtual="/header-start.html" -->
+<title>Coupure publicitaire</title>
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Ad pod</i> : suite de publicités diffusées dans une même interruption de programme.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Vendre une coupure de télévision aux enchères, sans y montrer deux fois la même publicité ni deux concurrents à la suite.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Une coupure impose des contraintes qu'une <a href="/tech/advertising/Impression.html">impression</a> isolée n'a pas :</p>
+  <ul>
+    <li>une <b>durée totale</b> à remplir ;</li>
+    <li>une <b>position</b> : la première et la dernière place sont en général plus recherchées ;</li>
+    <li>l'<b>exclusivité</b> : séparer les <a href="/tech/advertising/Advertiser.html">annonceurs</a> concurrents ;</li>
+    <li>l'absence de <b>doublon</b>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Dans une demande <a href="/tech/advertising/RTB.html"><abbr title="Real-Time Bidding">RTB</abbr></a>, une coupure est <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span> :</p>
+  <ul>
+    <li><b>structurée</b> : le nombre de places et leur durée sont fixés d'avance ;</li>
+    <li><b>dynamique</b> : seuls la durée totale et un nombre maximal de publicités le sont ;</li>
+    <li><b>hybride</b> : une partie est structurée, l'autre dynamique.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>Une coupure dynamique de 60 secondes, de quatre publicités au plus <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span> :</p>
+  <pre>{
+  "imp": [{
+    "id": "1",
+    "video": {
+      "mimes": ["video/mp4"],
+      "podid": "coupure-1",
+      "poddur": 60,
+      "maxseq": 4,
+      "minduration": 10,
+      "maxduration": 30,
+      "mincpmpersec": 0.5
+    }
+  }]
+}</pre>
+  <p>Le prix plancher <code>mincpmpersec</code> est exprimé par seconde, afin de comparer des publicités de durées différentes.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Une coupure mal remplie laisse un écran d'attente ;</li>
+    <li>une même <a href="/tech/advertising/Creative.html">création</a>, proposée par plusieurs acheteurs sous des identifiants différents, échappe au contrôle des doublons.</li>
+  </ul>
+</section>
+<!--#include virtual="/footer.html" -->

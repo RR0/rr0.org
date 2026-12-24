@@ -1,0 +1,54 @@
+<!--#include virtual="/header-start.html" -->
+<title>Publicité et LLM</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Effets des grands modèles de langage (<i lang="en">Large Language Models</i>, <a href="/tech/info/soft/data/science/ml/nlp/llm/"><abbr title="Large Language Models">LLM</abbr></a>) sur la publicité en ligne.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Un assistant fondé sur l'<a href="/tech/info/soft/data/science/ml/IA.html">intelligence artificielle</a> répond lui-même à une question, là où un moteur de recherche renvoyait vers des sites. L'<a href="/tech/advertising/Advertiser.html">annonceur</a> doit donc être présent dans la réponse, et l'<a href="/tech/advertising/Publisher.html">éditeur</a> risque de perdre des visites.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Ces modèles interviennent à quatre titres :</p>
+  <ul>
+    <li>comme <b>support</b>, où acheter une publicité ;</li>
+    <li>comme <b>prescripteur</b>, qui cite ou non une marque sans être payé ;</li>
+    <li>comme <b>outil</b>, pour concevoir une <a href="/tech/advertising/Creative.html">création</a> ou acheter une <a href="/tech/advertising/Campaign.html">campagne</a> ;</li>
+    <li>comme <b>consommateur</b> des contenus des <a href="/tech/advertising/Publisher.html">éditeurs</a>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <pre class="mermaid">
+flowchart LR
+    E["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Éditeur"]:::external -->|contenus| M[Assistant]
+    A["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Annonceur"]:::external -->|publicité| M
+    A -->|contenus optimisés| M
+    I["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Internaute"]:::external -->|question| M
+    M -->|réponse, annonces| I
+    M -.->|visites| E
+  </pre>
+  <p>À chaque rôle correspond un sujet :</p>
+  <ul>
+    <li><a href="AssistantAds.html">publicité dans les assistants</a> ;</li>
+    <li><a href="GEO.html"><abbr title="Generative Engine Optimization">GEO</abbr> et <abbr title="Answer Engine Optimization">AEO</abbr></a>, pour être cité dans les réponses ;</li>
+    <li><a href="AgenticBuying.html">achat par agents</a> ;</li>
+    <li><a href="ContentLicensing.html">rémunération des contenus</a>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Un modèle peut se tromper sur une marque ou un produit, sans que l'<a href="/tech/advertising/Advertiser.html">annonceur</a> puisse corriger la réponse ;</li>
+    <li>une <a href="/tech/advertising/Creative.html">création</a> générée peut être inexacte, ou trop proche d'une œuvre existante ;</li>
+    <li>le domaine change vite : ces pages décrivent la situation de fin <time>2026</time>.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

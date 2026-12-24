@@ -1,0 +1,58 @@
+<!--#include virtual="/header-start.html" -->
+<title>Achat publicitaire par agents</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Agentic advertising</i> : préparation, achat et suivi de <a href="/tech/advertising/Campaign.html">campagnes</a> par des agents fondés sur des <a href="/tech/info/soft/data/science/ml/nlp/llm/"><abbr title="Large Language Models">LLM</abbr></a>.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Décrire un objectif en langage courant, et laisser des programmes interroger les vendeurs, négocier et ajuster.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Un <a href="/tech/info/soft/data/science/ml/nlp/llm/#agent"><b>agent</b></a> est un programme qui choisit lui-même les étapes et les outils nécessaires à un but. Il ne remplace pas l'enchère, qui se joue en millisecondes : il intervient avant, pour choisir l'<a href="/tech/advertising/Inventory.html">inventaire</a> et conclure l'accord, puis après, pour analyser les résultats.</p>
+  <p>Acheteurs et vendeurs ont chacun le leur, d'où le besoin d'un langage commun.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <pre class="mermaid">
+sequenceDiagram
+    actor H as Acheteur
+    participant A as Agent acheteur
+    participant V as Agent vendeur
+    actor S as Ad server éditeur
+    H->>A: objectif, budget
+    A->>V: recherche d'inventaire
+    V-->>A: offres
+    A->>H: proposition
+    H-->>A: accord
+    A->>V: achat, créations
+    V->>S: campagne
+    V-->>A: résultats
+  </pre>
+  <p>Deux ensembles de protocoles coexistent :</p>
+  <ul>
+    <li><b><i lang="en">Ad Context Protocol</i></b> (<abbr title="Ad Context Protocol">AdCP</abbr>), de l'association AgenticAdvertising.org. Il définit des opérations communes, transportées par <abbr title="Model Context Protocol">MCP</abbr> ou <abbr title="Agent2Agent">A2A</abbr> <span class="source">AgenticAdvertising.org: <a href="https://docs.adcontextprotocol.org/docs/intro">Introduction to AdCP</a></span> ;</li>
+    <li><b><i lang="en">Agentic Advertising Management Protocols</i></b> (<abbr title="Agentic Advertising Management Protocols">AAMP</abbr>), de l'<abbr title="Interactive Advertising Bureau">IAB</abbr> Tech Lab. Il étend des standards existants, comme OpenDirect, et tient un registre des agents <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards/aamp-agentic-advertising-management-protocols/">AAMP Agentic Advertising Management Protocols</a>, <time data-context="none">2026-12-17</time></span>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>Avec <abbr title="Ad Context Protocol">AdCP</abbr>, un agent acheteur appelle notamment <code>get_products</code> pour connaître l'<a href="/tech/advertising/Inventory.html">inventaire</a> proposé, puis <code>create_media_buy</code> pour l'acheter <span class="source">AgenticAdvertising.org: <a href="https://docs.adcontextprotocol.org/docs/intro">Introduction to AdCP</a></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Un agent peut mal comprendre un objectif et dépenser à tort, d'où un accord humain et un plafond de budget ;</li>
+    <li>il faut établir qui répond d'une erreur : l'<a href="/tech/advertising/Advertiser.html">annonceur</a>, son <a href="/tech/advertising/Agency.html">agence</a> ou l'auteur de l'agent ;</li>
+    <li>un texte malveillant, glissé dans la description d'un <a href="/tech/advertising/Inventory.html">inventaire</a>, peut détourner un agent de son but (<i lang="en">prompt injection</i>) ;</li>
+    <li>les protocoles sont jeunes et évoluent vite.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

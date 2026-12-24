@@ -1,62 +1,60 @@
 <!--#include virtual="/header-start.html" -->
 <title>Publicité sur télévision connectée</title>
+<link href="/diagram.css" rel="stylesheet">
 <!--#include virtual="/header-end.html" -->
-<p class="tag-advertising"><i lang="en">Connected TV</i> (<abbr title="Connected TV">CTV</abbr>) : publicité diffusée sur un téléviseur relié à Internet, directement ou par un boîtier ou une console.</p>
+<p class="tag-advertising"><i lang="en">Connected TV</i> (<abbr title="Connected TV">CTV</abbr>) : publicité diffusée sur un téléviseur relié à Internet, directement ou par un boîtier ou une console <span class="source">IAB Europe: <a href="https://iabeurope.eu/wp-content/uploads/IAB-Europe-CTV-Definitions-Framework-2025.pdf">Digital Video Framework and Glossary</a>, <time data-context="none">2025</time></span>.</p>
 <section class="tag-advertising">
   <h2>Motivation</h2>
   <p>Associer l'impact de l'écran de télévision au <a href="/tech/advertising/Targeting.html">ciblage</a> et à la mesure du numérique.</p>
 </section>
 <section class="tag-advertising">
   <h2>Analyse</h2>
-  <p>Ce support diffère du web :</p>
+  <p>Le terme désigne l'<b>appareil</b>, et non le service regardé ni le moyen de le recevoir. Ce support diffère du web :</p>
   <ul>
     <li>il n'y a <b>pas de cookie</b>, et le téléviseur sert à tout un foyer ;</li>
     <li>on n'y <b>clique</b> guère : le <abbr title="Click-Through Rate">CTR</abbr> n'a pas de sens, et la complétion est élevée ;</li>
-    <li>les publicités s'enchaînent en <b>coupures</b>, comme à la télévision.</li>
+    <li>les publicités s'enchaînent en <b><a href="/tech/advertising/format/AdPod.html">coupures</a></b>, comme à la télévision.</li>
   </ul>
+  <p>Une publicité y est placée dans une coupure, ou en dehors : sur l'image en pause, dans les menus, ou autour du programme.</p>
 </section>
 <section class="tag-advertising">
   <h2>Conception</h2>
-  <p>Une publicité s'insère dans le programme de trois façons <span class="source">AWS: <a href="https://aws.amazon.com/blogs/media/unlock-increased-monetization-and-lower-tco-with-server-guided-ad-insertion-for-vod">Unlock increased monetization and lower TCO with server-guided ad insertion for VOD</a></span> <span class="source">Google: <a href="https://developers.google.com/ads/blog/posts/2025/04/unlock-premium-ad-experiences-for">Unlock Premium Ad Experiences for livestreams with Server-Guided Ad Insertion (SGAI)</a>, Google Ads Developer Blog, <time data-context="none">2025-04</time></span> :</p>
-  <table>
-    <thead>
-    <tr>
-      <th>Insertion</th>
-      <th>Principe</th>
-      <th>Atouts</th>
-      <th>Défauts</th>
-    </tr>
-    </thead>
-    <tbody>
-    <tr>
-      <td>Côté client (<abbr title="Client-Side Ad Insertion">CSAI</abbr>)</td>
-      <td>Le lecteur demande et affiche la publicité</td>
-      <td>Interaction et mesure directes</td>
-      <td>Attente possible, blocage facile</td>
-    </tr>
-    <tr>
-      <td>Côté serveur (<abbr title="Server-Side Ad Insertion">SSAI</abbr>)</td>
-      <td>Le serveur l'intègre au flux vidéo</td>
-      <td>Continuité, blocage difficile</td>
-      <td>Interaction limitée, mesure souvent faite par le serveur</td>
-    </tr>
-    <tr>
-      <td>Guidée par le serveur (<abbr title="Server-Guided Ad Insertion">SGAI</abbr>)</td>
-      <td>Le serveur prépare la coupure, le lecteur l'insère</td>
-      <td>Formats variés, comme l'image réduite pendant la publicité</td>
-      <td>Tous les appareils ne la gèrent pas</td>
-    </tr>
-    </tbody>
-  </table>
+  <pre class="mermaid">
+flowchart LR
+    A["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Acheteur"]:::external --> D[DSP]
+    D --> S[SSP]
+    S --> V[Ad server vidéo]
+    V --> I[Insertion]
+    P["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Service de streaming"]:::external -->|programme| I
+    I --> T["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Téléviseur"]:::external
+  </pre>
+  <p>Ce support se comprend par :</p>
+  <ul>
+    <li>les <a href="/tech/advertising/format/StreamingServices.html">services de streaming</a>, qui fournissent l'<a href="/tech/advertising/Inventory.html">inventaire</a> ;</li>
+    <li>l'<a href="/tech/advertising/format/AdInsertion.html">insertion</a> de la publicité dans le programme ;</li>
+    <li>la composition des <a href="/tech/advertising/format/AdPod.html">coupures</a> ;</li>
+    <li>la <a href="/tech/advertising/metrics/TV.html">mesure</a>, par foyer ou par panel ;</li>
+    <li>la <a href="/tech/advertising/format/AddressableTV.html">télévision segmentée</a>, qui applique le <a href="/tech/advertising/Targeting.html">ciblage</a> aux chaînes classiques.</li>
+  </ul>
 </section>
 <section class="tag-advertising">
   <h2>Implémentation</h2>
-  <p>La publicité est en général décrite en <a href="/tech/advertising/format/VAST.html"><abbr title="Video Ad Serving Template">VAST</abbr></a>, et mesurée par <a href="/tech/advertising/metrics/OMID.html"><abbr title="Open Measurement Interface Definition">OMID</abbr></a> là où le téléviseur le permet.</p>
+  <p>La publicité est en général décrite en <a href="/tech/advertising/format/VAST.html"><abbr title="Video Ad Serving Template">VAST</abbr></a>, et mesurée par <a href="/tech/advertising/metrics/OMID.html"><abbr title="Open Measurement Interface Definition">OMID</abbr></a> là où le téléviseur le permet. L'appareil est reconnu par un identifiant publicitaire propre à sa marque, que l'utilisateur peut souvent réinitialiser.</p>
 </section>
 <section class="tag-advertising">
   <h2>Exemples</h2>
+  <p>L'<abbr title="Interactive Advertising Bureau">IAB</abbr> Tech Lab a normalisé six formats hors coupure en <time>2026-07</time> <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards/ctv-ad-portfolio/">CTV Ad Portfolio Guidance and Signaling</a>, <time data-context="none">2026-07-22</time></span> :</p>
   <ul>
-    <li><a href="/org/us/company/viant/">Viant</a>, dont la plateforme cible des foyers</li>
+    <li><b><i lang="en">pause ad</i></b> : sur l'image, quand le spectateur met en pause ;</li>
+    <li><b><i lang="en">screensaver ad</i></b> : dans l'économiseur d'écran ;</li>
+    <li><b><i lang="en">menu ad</i></b> : dans l'écran d'accueil ou les menus ;</li>
+    <li><b><i lang="en">overlay ad</i></b> : par-dessus une partie du programme ;</li>
+    <li><b><i lang="en">squeeze back ad</i></b> : à côté du programme, réduit pour lui faire place ;</li>
+    <li><b><i lang="en">in scene insertion ad</i></b> : incrustée dans la scène, sur un panneau d'affichage filmé.</li>
+  </ul>
+  <p>Des plateformes d'achat :</p>
+  <ul>
+    <li><a href="/org/us/company/viant/">Viant</a>, qui cible des foyers</li>
     <li><a href="/org/us/company/amazon/dsp/">Amazon DSP</a>, qui donne accès à Prime Video et à Netflix</li>
   </ul>
 </section>
@@ -64,8 +62,16 @@
   <h2>Limitations</h2>
   <ul>
     <li>Une publicité peut être comptée alors que le téléviseur est éteint et que seul le boîtier fonctionne ;</li>
-    <li>avec l'insertion côté serveur, les appels viennent d'un centre de données, ce qui ressemble à du <a href="/tech/advertising/fraud/">trafic invalide</a> et peut être imité ;</li>
-    <li>une même publicité revient souvent, car la répétition est mal contrôlée d'un service à l'autre.</li>
+    <li>le support attire la fraude : de faux appareils se font passer pour des téléviseurs. L'<abbr title="Interactive Advertising Bureau">IAB</abbr> Tech Lab recommande d'exiger app-ads.txt, <a href="/tech/advertising/fraud/AdsTxt.html">sellers.json</a> et une attestation du fabricant de l'appareil <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/as-ctv-fraud-continues-enforcing-existing-standards-should-be-a-buying-requirement/">As CTV fraud continues enforcing existing standards should be a buying requirement</a></span> ;</li>
+    <li>une même publicité revient souvent, car la répétition est mal contrôlée d'un service à l'autre ;</li>
+    <li>la mesure des formats hors coupure est récente : <i lang="en">Open Measurement</i> en couvre quatre depuis <time>2026-11</time> <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/press-releases/iab-tech-lab-announces-om-sdk-support-for-emerging-ctv-ad-formats/">IAB Tech Lab Announces OM SDK Support for Emerging CTV Ad Formats</a>, <time data-context="none">2026-11-10</time></span>.</li>
   </ul>
 </section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
 <!--#include virtual="/footer.html" -->

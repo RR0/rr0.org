@@ -1,0 +1,61 @@
+<!--#include virtual="/header-start.html" -->
+<title>Télévision segmentée</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Addressable TV</i> : publicités différentes selon les foyers qui regardent le même programme linéaire <span class="source">IAB Europe: <a href="https://iabeurope.eu/wp-content/uploads/IAB-Europe-CTV-Definitions-Framework-2025.pdf">Digital Video Framework and Glossary</a>, <time data-context="none">2025</time></span>.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Apporter à la télévision classique le <a href="/tech/advertising/Targeting.html">ciblage</a> du numérique, et l'ouvrir à des <a href="/tech/advertising/Advertiser.html">annonceurs</a> pour qui une <a href="/tech/advertising/Campaign.html">campagne</a> nationale est trop chère ou trop large.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Le programme reste commun. Seuls certains spots sont remplacés, pour les foyers qui correspondent aux critères : lieu, composition du foyer, centres d'intérêt... Elle diffère de la télévision <a href="/tech/advertising/Programmatic.html">programmatique</a>, qui automatise l'achat mais montre la même publicité à tous <span class="source">IAB Europe: <a href="https://iabeurope.eu/wp-content/uploads/IAB-Europe-CTV-Definitions-Framework-2025.pdf">Digital Video Framework and Glossary</a>, <time data-context="none">2025</time></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>La chaîne signale ses spots dans le flux, et un serveur choisit ceux qui les remplacent <span class="source">af2m: <a href="https://af2m.org/publicite-tv-segmentee/">Publicité TV segmentée</a></span> :</p>
+  <pre class="mermaid">
+sequenceDiagram
+    actor C as Chaîne
+    participant B as Box de l'opérateur
+    participant A as Ad server
+    actor F as Foyer
+    C->>B: programme, spots signalés
+    B->>A: demande, avec les critères du foyer
+    A-->>B: spot de remplacement
+    B->>F: programme et spot choisi
+    B->>A: diffusion constatée
+  </pre>
+</section>
+<section class="tag-advertising">
+  <h2>Déploiement</h2>
+  <p>En France, elle est autorisée par un décret du <time>2020-08-05</time> <span class="source">Dalloz actualité: <a href="https://www.dalloz-actualite.fr/flash/reforme-de-l-audiovisuel-premier-round">Réforme de l'audiovisuel : premier round</a>, <time data-context="none">2020</time></span>, sous conditions :</p>
+  <ul>
+    <li>une durée limitée à deux minutes par heure en moyenne, et six au plus dans une même tranche horaire <span class="source">af2m: <a href="https://af2m.org/publicite-tv-segmentee/">Publicité TV segmentée</a></span> ;</li>
+    <li>aucun remplacement dans les programmes pour enfants <span class="source">af2m: <a href="https://af2m.org/publicite-tv-segmentee/">Publicité TV segmentée</a></span> ;</li>
+    <li>pas d'adresse locale de l'<a href="/tech/advertising/Advertiser.html">annonceur</a>, sauf sur les chaînes tenues de diffuser des programmes locaux <span class="source">Observatoire européen de l'audiovisuel: <a href="https://merlin.obs.coe.int/article/8973">IRIS Merlin, publicité télévisée en France</a>, <time data-context="none">2020</time></span> ;</li>
+    <li>le <a href="/tech/advertising/privacy/Consent.html">consentement</a> du téléspectateur à l'usage de ses données <span class="source">Dalloz actualité: <a href="https://www.dalloz-actualite.fr/flash/reforme-de-l-audiovisuel-premier-round">Réforme de l'audiovisuel : premier round</a>, <time data-context="none">2020</time></span>.</li>
+  </ul>
+  <p>Fin <time>2024</time>, 11,2 millions de foyers français étaient éligibles <span class="source">Puremédias: <a href="https://www.ozap.com/actu/publicite-tv-segmentee-le-parc-de-foyers-eligibles-bondit-de-61-en-france-en-2024/648775">Publicité TV segmentée : le parc de foyers éligibles bondit de 61% en France en 2024</a>, <time data-context="none">2025-02-18</time></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Exemples</h2>
+  <ul>
+    <li>Opérateurs français participants : Bouygues Telecom, Free, Orange et <abbr title="Société Française du Radiotéléphone">SFR</abbr> <span class="source">af2m: <a href="https://af2m.org/publicite-tv-segmentee/">Publicité TV segmentée</a></span></li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Elle dépend de l'équipement du foyer et de son accord, donc ne touche qu'une partie de l'audience ;</li>
+    <li>son audience se compte en foyers, et s'additionne mal avec celle des spots nationaux.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

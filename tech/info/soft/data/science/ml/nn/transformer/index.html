@@ -1,0 +1,93 @@
+<!--#include virtual="/header-start.html" -->
+<title>Transformer</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p>Architecture de <a href="..">réseau de neurones</a> fondée sur l'<b>attention</b>, présentée en <time>2017</time> par des chercheurs de <a href="/org/us/company/alphabet/google">Google</a> <span class="source">Vaswani, A. et al.: <a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a>, arXiv, <time data-context="none">2017-06-12</time></span>.</p>
+<section>
+  <h2>Motivation</h2>
+  <p>Traiter une suite, comme les mots d'un texte, sans la parcourir élément par élément. Un <a href="../rnn/index.html"><abbr title="Recurrent Neural Network">RNN</abbr></a> le fait dans l'ordre, ce qui empêche de paralléliser le calcul et lui fait perdre de vue les éléments éloignés.</p>
+</section>
+<section>
+  <h2>Analyse</h2>
+  <p>L'<b>attention</b> permet à chaque élément de consulter directement les autres, et de décider lesquels comptent pour lui.</p>
+  <p>Elle existait déjà en complément des <abbr title="Recurrent Neural Networks">RNN</abbr>, pour la traduction <span class="source">Bahdanau, D., Cho, K. & Bengio, Y.: <a href="https://arxiv.org/abs/1409.0473">Neural Machine Translation by Jointly Learning to Align and Translate</a>, arXiv, <time data-context="none">2014-09-01</time></span>. Le Transformer ne garde qu'elle, et supprime la récurrence <span class="source">Vaswani, A. et al.: <a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a>, arXiv, <time data-context="none">2017-06-12</time></span>.</p>
+</section>
+<section>
+  <h2>Conception</h2>
+  <section>
+    <h3>Attention</h3>
+    <p>De chaque élément sont calculés trois vecteurs :</p>
+    <ul>
+      <li>une <b>requête</b> (<i lang="en">query</i>, `Q`) : ce qu'il recherche ;</li>
+      <li>une <b>clé</b> (<i lang="en">key</i>, `K`) : ce par quoi on le trouve ;</li>
+      <li>une <b>valeur</b> (<i lang="en">value</i>, `V`) : ce qu'il transmet.</li>
+    </ul>
+    <p>La requête de l'un est comparée aux clés de tous. Les scores obtenus, ramenés à un total de 1 par la fonction <i lang="en">softmax</i>, pondèrent les valeurs <span class="source">Vaswani, A. et al.: <a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a>, arXiv, <time data-context="none">2017-06-12</time></span> :</p>
+    <p>`"Attention"(Q,K,V) = "softmax"((Q K^T)/sqrt(d_k)) V`</p>
+    <p>où `d_k` est la taille des clés. Plusieurs attentions sont menées en parallèle, les <b>têtes</b> (<i lang="en">heads</i>), afin de saisir des relations de natures différentes.</p>
+  </section>
+  <section>
+    <h3>Couches</h3>
+    <p>Le modèle empile des blocs identiques :</p>
+    <pre class="mermaid">
+flowchart LR
+    T[Éléments] --> E[Vecteurs]
+    P[Positions] --> E
+    E --> A
+    subgraph Bloc répété
+      A[Attention] --> F[Réseau à propagation avant]
+    end
+    F --> S[Probabilités]
+    </pre>
+    <p>L'attention ignorant l'ordre, la position de chaque élément est ajoutée à son vecteur. Le <a href="../forward">réseau à propagation avant</a> traite ensuite chaque élément séparément.</p>
+  </section>
+  <section>
+    <h3>Variantes</h3>
+    <ul>
+      <li><b>encodeur</b> : chaque élément voit tous les autres, pour comprendre un texte ;</li>
+      <li><b>décodeur</b> : chaque élément ne voit que les précédents, pour en produire un ;</li>
+      <li><b>encodeur et décodeur</b> : la forme d'origine, conçue pour traduire.</li>
+    </ul>
+  </section>
+</section>
+<section>
+  <h2>Implémentation</h2>
+  <p>L'attention en <a href="/tech/info/soft/proj/impl/lang/python">Python</a>, avec NumPy :</p>
+  <pre>import numpy as np
+
+def softmax(x):
+    e = np.exp(x - x.max(axis=-1, keepdims=True))
+    return e / e.sum(axis=-1, keepdims=True)
+
+def attention(q, k, v):
+    scores = q @ k.T / np.sqrt(k.shape[-1])
+    return softmax(scores) @ v</pre>
+</section>
+<section>
+  <h2>Exemples</h2>
+  <p>Dans "le chat dort car il est fatigué", l'attention peut relier "il" à "chat".</p>
+  <p>Des modèles fondés sur cette architecture :</p>
+  <ul>
+    <li><a href="../../nlp/bert"><abbr title="Bidirectional Encoder Representations from Transformers">BERT</abbr></a> : encodeur <span class="source">Devlin, J. et al.: <a href="https://arxiv.org/abs/1810.04805">BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</a>, arXiv, <time data-context="none">2018-10-11</time></span></li>
+    <li>les <a href="../../nlp/llm"><abbr title="Large Language Models">LLM</abbr></a> comme <abbr title="Generative Pre-trained Transformer">GPT</abbr>-3 : décodeurs <span class="source">Brown, T. B. et al.: <a href="https://arxiv.org/abs/2005.14165">Language Models are Few-Shot Learners</a>, arXiv, <time data-context="none">2020-05-28</time></span></li>
+  </ul>
+</section>
+<section>
+  <h2>Limitations</h2>
+  <ul>
+    <li>Chaque élément étant comparé à tous les autres, le calcul croît comme le carré de la longueur du texte <span class="source">Vaswani, A. et al.: <a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a>, arXiv, <time data-context="none">2017-06-12</time></span> ;</li>
+    <li>les poids d'attention n'expliquent pas à eux seuls une réponse.</li>
+  </ul>
+</section>
+<style>.mjx-math * {
+  line-height: 0;
+}</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=AM_CHTML"></script>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

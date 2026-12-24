@@ -1,0 +1,60 @@
+<!--#include virtual="/header-start.html" -->
+<title>Publicité dans les assistants</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Annonces affichées dans les réponses d'un assistant ou d'un moteur utilisant l'<abbr title="Intelligence Artificielle">IA</abbr> générative.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Financer un service coûteux, en touchant l'internaute au moment où il exprime précisément son besoin.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>L'annonce est choisie d'après la <b>conversation</b>, et non d'après un mot-clé isolé. Deux principes la distinguent du reste de la réponse :</p>
+  <ul>
+    <li>la <b>séparation</b> : elle est signalée comme publicité ;</li>
+    <li>l'<b>indépendance</b> : payer ne doit pas modifier la réponse.</li>
+  </ul>
+  <p>Elle est facturée au <a href="/tech/advertising/metrics/"><abbr title="Coût Pour Mille">CPM</abbr></a> ou au clic, comme une annonce classique.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <pre class="mermaid">
+sequenceDiagram
+    actor I as Internaute
+    participant A as Assistant
+    participant P as Système publicitaire
+    actor N as Annonceur
+    N->>P: annonces, budget
+    I->>A: question
+    A->>A: réponse
+    A->>P: sujet de la conversation
+    P-->>A: annonce
+    A-->>I: réponse, puis annonce signalée
+    P-->>N: résultats agrégés
+  </pre>
+</section>
+<section class="tag-advertising">
+  <h2>Exemples</h2>
+  <ul>
+    <li><b><a href="/org/us/company/openai/gpt/">ChatGPT</a></b> : des annonces y sont testées depuis le <time>2026-02-09</time> aux États-Unis, pour les adultes utilisant les formules Free et Go. Elles sont exclues près des sujets sensibles, comme la santé ou la politique <span class="source">OpenAI: <a href="https://help.openai.com/en/articles/20001047-ads-in-chatgpt">Ads and privacy controls in ChatGPT</a></span>. Elles arrivent en Europe le <time>2026-08-24</time> <span class="source">AIGeoAudit: <a href="https://www.aigeoaudit.com/blog/chatgpt-ads-europe">ChatGPT Ads in Europe: What Actually Launched on 24 August 2026</a>, <time data-context="none">2026-08-31</time></span>, sans personnalisation dans l'Espace économique européen <span class="source">OpenAI: <a href="https://help.openai.com/en/articles/20001047-ads-in-chatgpt">Ads and privacy controls in ChatGPT</a></span> ;</li>
+    <li><b>Google</b> : les <a href="/tech/advertising/Campaign.html">campagnes</a> de recherche et Shopping existantes peuvent apparaître dans <i lang="en">AI Overviews</i> et <i lang="en">AI Mode</i>, en anglais et dans une douzaine de pays fin <time>2026</time> <span class="source">Google: <a href="https://support.google.com/google-ads/answer/16297775">About ads in AI-powered experiences in Google Search</a>, Google Ads Help</span> ;</li>
+    <li><b>Microsoft Copilot</b> : des annonces issues de Microsoft Advertising, dont un format conversationnel <span class="source">Search Engine Land: <a href="https://searchengineland.com/microsoft-copilot-showroom-ads-dynamic-filters-453019">Microsoft Copilot: showroom ads, dynamic filters</a></span> ;</li>
+    <li><b>Perplexity</b> : après un essai commencé en <time>2024</time>, la société y renonce, craignant de perdre la confiance de ses utilisateurs <span class="source">Search Engine Land: <a href="https://searchengineland.com/perplexity-stops-testing-advertising-469452">Perplexity stops testing advertising</a>, <time data-context="none">2026-02</time></span>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>L'indépendance des réponses est une promesse des sociétés, difficile à vérifier de l'extérieur ;</li>
+    <li>une conversation peut révéler des informations intimes, bien plus qu'une recherche ;</li>
+    <li>l'<a href="/tech/advertising/Advertiser.html">annonceur</a> ne voit pas à côté de quelle réponse il est apparu, ce qui complique la <a href="../metrics/Verification.html#brand-safety">protection de la marque</a>.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

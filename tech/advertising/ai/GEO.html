@@ -1,0 +1,98 @@
+<!--#include virtual="/header-start.html" -->
+<title>GEO et AEO</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Generative Engine Optimization</i> (<abbr title="Generative Engine Optimization">GEO</abbr>) et <i lang="en">Answer Engine Optimization</i> (<abbr title="Answer Engine Optimization">AEO</abbr>) : pratiques visant à être cité dans les réponses de moteurs et d'assistants.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Rester visible quand l'internaute lit une réponse au lieu d'une liste de liens. Selon une étude du Pew Research Center sur 900 Américains, en <time>2025-03</time>, ils cliquent sur un résultat dans 8 % des visites de Google présentant un résumé par <abbr title="Intelligence Artificielle">IA</abbr>, contre 15 % sans résumé <span class="source">Chapekis, A. & Lieb, A.: <a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/">Google users are less likely to click on links when an AI summary appears in the results</a>, Pew Research Center, <time data-context="none">2025-07-22</time></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Il s'agit de visibilité <b>non payée</b>, à la différence de la <a href="AssistantAds.html">publicité dans les assistants</a>. Trois termes se côtoient :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Terme</th>
+      <th>But</th>
+      <th>Résultat visé</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td><abbr title="Search Engine Optimization">SEO</abbr></td>
+      <td>Être bien classé par un moteur de recherche</td>
+      <td>Un clic</td>
+    </tr>
+    <tr>
+      <td><abbr title="Answer Engine Optimization">AEO</abbr></td>
+      <td>Fournir la réponse directe à une question</td>
+      <td>Être la réponse affichée ou lue</td>
+    </tr>
+    <tr>
+      <td><abbr title="Generative Engine Optimization">GEO</abbr></td>
+      <td>Être repris dans un texte rédigé par un modèle</td>
+      <td>Une citation ou une mention</td>
+    </tr>
+    </tbody>
+  </table>
+  <p>La limite entre les deux derniers n'est pas fixée, et beaucoup les emploient l'un pour l'autre. Pour Google, tous deux relèvent encore du <abbr title="Search Engine Optimization">SEO</abbr> <span class="source">Google: <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Optimizing your website for generative AI features on Google Search</a>, Google Search Central</span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Un <a href="/tech/info/soft/data/science/ml/nlp/llm/"><abbr title="Large Language Models">LLM</abbr></a> connaît une marque de deux façons : par les textes de son <b>entraînement</b>, ou par une <b>recherche</b> faite au moment de répondre (<i lang="en">Retrieval-Augmented Generation</i>, <a href="/tech/info/soft/data/science/ml/nlp/llm/#rag"><abbr title="Retrieval-Augmented Generation">RAG</abbr></a>). Seule la seconde réagit vite à une modification du site :</p>
+  <pre class="mermaid">
+sequenceDiagram
+    actor I as Internaute
+    participant A as Assistant
+    participant R as Index de recherche
+    actor S as Sites
+    S->>R: pages explorées
+    I->>A: question
+    A->>R: plusieurs recherches dérivées
+    R-->>A: extraits de pages
+    A->>A: rédaction
+    A-->>I: réponse, avec ses sources
+    I->>S: visite éventuelle
+  </pre>
+  <p>L'étude qui a introduit le terme <abbr title="Generative Engine Optimization">GEO</abbr> a comparé neuf façons de réécrire une page. Citer ses sources, ajouter des citations ou des statistiques améliore la visibilité de 30 à 40 % selon l'un de ses indicateurs. Répéter des mots-clés la réduit <span class="source">Aggarwal, P. et al.: <a href="https://arxiv.org/abs/2311.09735">GEO: Generative Engine Optimization</a>, KDD 2024, <time data-context="none">2024</time></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>La première condition est de laisser passer les robots de recherche. Ceux d'OpenAI se règlent séparément dans <code>robots.txt</code> <span class="source">OpenAI: <a href="https://developers.openai.com/api/docs/bots">Overview of OpenAI Crawlers</a></span> :</p>
+  <pre># Recherche de ChatGPT : autorisée
+User-agent: OAI-SearchBot
+Allow: /
+
+# Entraînement des modèles : refusé
+User-agent: GPTBot
+Disallow: /</pre>
+  <p>Le fichier <code>llms.txt</code>, proposé en <time>2024-09</time>, présente un site aux agents <span class="source">Howard, Jeremy: <a href="https://llmstxt.org/">The /llms.txt file</a>, <time data-context="none">2024-09-03</time></span>. La recherche de Google ne l'utilise pas. Elle n'exige pas non plus de données structurées particulières, ni de découper les textes <span class="source">Google: <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Optimizing your website for generative AI features on Google Search</a>, Google Search Central</span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Exemples</h2>
+  <p>Des indicateurs suivis :</p>
+  <ul>
+    <li>la part des réponses où la marque est mentionnée</li>
+    <li>la part de ces mentions face aux concurrents (<i lang="en">share of voice</i>)</li>
+    <li>le nombre de citations de ses pages</li>
+    <li>les visites venues des assistants</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Les réponses varient : selon une étude de <time>2026</time>, une même question donne moins d'une fois sur cent la même liste de marques. Un "classement" y a donc peu de sens <span class="source">Search Engine Land: <a href="https://searchengineland.com/ai-recommendation-lists-rarely-repeat-study-468076">AI recommendation lists repeat less than 1% of the time: Study</a>, <time data-context="none">2026</time></span> ;</li>
+    <li>l'étude fondatrice porte surtout sur un moteur simulé, et ses gains ne sont pas garantis ailleurs ;</li>
+    <li>être cité n'apporte pas forcément de visite : dans l'étude du Pew Research Center, un lien du résumé est cliqué dans 1 % des visites <span class="source">Chapekis, A. & Lieb, A.: <a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/">Google users are less likely to click on links when an AI summary appears in the results</a>, Pew Research Center, <time data-context="none">2025-07-22</time></span> ;</li>
+    <li>publier des pages en masse pour influencer ces réponses enfreint les règles de Google <span class="source">Google: <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Optimizing your website for generative AI features on Google Search</a>, Google Search Central</span>.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

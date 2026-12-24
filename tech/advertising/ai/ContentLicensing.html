@@ -1,0 +1,62 @@
+<!--#include virtual="/header-start.html" -->
+<title>Rémunération des contenus par l'IA</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Moyens pour un <a href="/tech/advertising/Publisher.html">éditeur</a> d'autoriser, de refuser ou de faire payer l'usage de ses contenus par des systèmes d'<abbr title="Intelligence Artificielle">IA</abbr>.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>La publicité finance un site par ses visites. Si un assistant en restitue le contenu sans y envoyer de lecteurs, ce revenu disparaît.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Un contenu est utilisé de trois manières, qu'un <a href="/tech/advertising/Publisher.html">éditeur</a> peut vouloir traiter différemment :</p>
+  <ul>
+    <li>l'<b>entraînement</b> d'un modèle ;</li>
+    <li>l'<b>indexation</b>, pour être cité dans des réponses ;</li>
+    <li>la <b>consultation</b> d'une page à la demande d'un utilisateur.</li>
+  </ul>
+  <p>Tout refuser protège le contenu, mais prive aussi l'<a href="/tech/advertising/Publisher.html">éditeur</a> de <a href="GEO.html">visibilité</a> dans les réponses.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Les solutions se situent à plusieurs niveaux :</p>
+  <ul>
+    <li><b>déclarer</b> ses conditions, dans <code>robots.txt</code> ou une licence lisible par une machine ;</li>
+    <li><b>bloquer</b> les robots, sur le serveur ou son réseau de diffusion ;</li>
+    <li><b>facturer</b>, à la page lue ou à l'usage ;</li>
+    <li><b>négocier</b> un contrat avec chaque société.</li>
+  </ul>
+  <pre class="mermaid">
+sequenceDiagram
+    actor R as Robot d'IA
+    participant S as Serveur de l'éditeur
+    R->>S: demande d'une page
+    S-->>R: 402 Payment Required, prix
+    R->>S: demande, avec accord de paiement
+    S-->>R: page
+  </pre>
+</section>
+<section class="tag-advertising">
+  <h2>Exemples</h2>
+  <ul>
+    <li><b><i lang="en">Really Simple Licensing</i></b> (<abbr title="Really Simple Licensing">RSL</abbr>) : un standard pour déclarer des conditions d'usage <span class="source">RSL Collective: <a href="https://rslstandard.org/">RSL: Really Simple Licensing</a></span></li>
+    <li><b><i lang="en">Content Monetization Protocols</i></b> (<abbr title="Content Monetization Protocols">CoMP</abbr>) : des interfaces de l'<abbr title="Interactive Advertising Bureau">IAB</abbr> Tech Lab par lesquelles un système sous licence demande un contenu, publiées en <time>2026-04</time> <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/comp/">CoMP (Content Monetization Protocols) Initiative Specification</a>, <time data-context="none">2026-04-28</time></span></li>
+    <li><b><i lang="en">Pay per crawl</i></b> : un essai de Cloudflare lancé en <time>2025-07</time>, fondé sur le code <a href="/tech/info/soft/net/protocole/7/HTTP.html">HTTP</a> 402 <span class="source">Cloudflare: <a href="https://blog.cloudflare.com/introducing-pay-per-crawl/">Introducing pay per crawl</a>, <time data-context="none">2025-07-01</time></span></li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Une déclaration n'empêche rien : elle suppose que le robot la respecte ;</li>
+    <li>un robot peut dissimuler son identité ;</li>
+    <li>OpenAI indique que <code>robots.txt</code> peut ne pas s'appliquer aux pages consultées à la demande d'un utilisateur <span class="source">OpenAI: <a href="https://developers.openai.com/api/docs/bots">Overview of OpenAI Crawlers</a></span>.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

@@ -1,0 +1,265 @@
+<!--#include virtual="/header-start.html" -->
+<title>Indicateurs publicitaires</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">CPM, CPC, CPCV, CTR, ROAS...</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <ul>
+    <li>Convenir de ce qui est <b>facturé</b> ;</li>
+    <li>comparer des <a href="/tech/advertising/Campaign.html">campagnes</a> et des <a href="/tech/advertising/Placement.html">emplacements</a>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Chaque indicateur se rapporte à une étape du parcours de l'internaute :</p>
+  <pre class="mermaid">
+flowchart LR
+    I[Impression] --> V[Impression visible]
+    V --> C[Vidéo vue en entier]
+    V --> K[Clic]
+    K --> A[Conversion]
+  </pre>
+  <p>Plus l'étape facturée est tardive, plus le risque passe de l'<a href="/tech/advertising/Advertiser.html">annonceur</a> à l'<a href="/tech/advertising/Publisher.html">éditeur</a>. Il faut distinguer :</p>
+  <ul>
+    <li>les <b>coûts</b>, qui servent à facturer ou à comparer ;</li>
+    <li>les <b>taux</b>, qui mesurent le passage d'une étape à l'autre ;</li>
+    <li>les <b>volumes</b> et le <b>rendement</b>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Les exemples portent sur une même <a href="/tech/advertising/Campaign.html">campagne</a> vidéo fictive : 1 000 € dépensés, 200 000 <a href="/tech/advertising/Impression.html">impressions</a>, dont 140 000 visibles et 80 000 vues en entier, 400 clics, 20 achats rapportant 2 000 €.</p>
+  <section id="billing">
+    <h3>Points de facturation</h3>
+    <p>Le <b>point de facturation</b> (<i lang="en">billing point</i>) est l'événement qui rend la publicité payable. Il est fixé par le contrat :</p>
+    <table>
+      <thead>
+      <tr>
+        <th>Événement</th>
+        <th>Prix exprimé en</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+        <td><a href="/tech/advertising/Impression.html">Impression</a> affichée</td>
+        <td>CPM</td>
+      </tr>
+      <tr>
+        <td><a href="/tech/advertising/Impression.html">Impression</a> visible</td>
+        <td>vCPM</td>
+      </tr>
+      <tr>
+        <td>Durée ou part de la vidéo regardée : 25 %, 50 %, 75 %...</td>
+        <td>CPV</td>
+      </tr>
+      <tr>
+        <td>Vidéo regardée en entier</td>
+        <td>CPCV</td>
+      </tr>
+      <tr>
+        <td>Clic, par exemple sur le bouton d'appel à l'action (<i lang="en">call to action</i>, <abbr title="Call To Action">CTA</abbr>)</td>
+        <td>CPC</td>
+      </tr>
+      <tr>
+        <td>Autre interaction : ouverture, balayage, lecture...</td>
+        <td><abbr title="Cost Per Engagement">CPE</abbr></td>
+      </tr>
+      <tr>
+        <td>Achat ou inscription</td>
+        <td>CPA</td>
+      </tr>
+      </tbody>
+    </table>
+    <p>Le contrat doit aussi préciser quel système compte cet événement. En <a href="/tech/advertising/RTB.html"><abbr title="Real-Time Bidding">RTB</abbr></a>, l'adresse <code>burl</code> permet de signaler à l'acheteur que l'<a href="/tech/advertising/Impression.html">impression</a> est devenue payable, selon la règle de la place de marché <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span>.</p>
+  </section>
+  <section>
+    <h3>Coûts</h3>
+    <table>
+    <thead>
+    <tr>
+      <th>Indicateur</th>
+      <th>Calcul</th>
+      <th>Ce qui est payé</th>
+      <th>Exemple</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td><b><abbr title="Coût Pour Mille">CPM</abbr></b></td>
+      <td>dépense ÷ <a href="/tech/advertising/Impression.html">impressions</a> × 1 000</td>
+      <td>Mille <a href="/tech/advertising/Impression.html">impressions</a>. Référence de la <a href="/tech/advertising/sale/">vente</a> d'espace <span class="source">Google: <a href="https://support.google.com/google-ads/answer/6310">Cost-per-thousand impressions (CPM): Definition</a>, Google Ads Help</span></td>
+      <td>5 €</td>
+    </tr>
+    <tr>
+      <td><b><abbr title="viewable CPM">vCPM</abbr></b></td>
+      <td>dépense ÷ <a href="/tech/advertising/Impression.html">impressions</a> visibles × 1 000</td>
+      <td>Mille <a href="/tech/advertising/Impression.html">impressions</a> visibles</td>
+      <td>7,14 €</td>
+    </tr>
+    <tr>
+      <td><b><abbr title="Coût Par Vue">CPV</abbr></b></td>
+      <td>dépense ÷ vues</td>
+      <td>Une vue, dont la définition dépend de la plateforme : 30 secondes ou une interaction pour certains formats de YouTube <span class="source">Google: <a href="https://support.google.com/google-ads/answer/2472735">About YouTube's cost-per-view (CPV) bidding</a>, Google Ads Help</span></td>
+      <td>Selon la définition</td>
+    </tr>
+    <tr>
+      <td><b><abbr title="Cost Per Completed View">CPCV</abbr></b></td>
+      <td>dépense ÷ vues complètes</td>
+      <td>Une vidéo vue en entier <span class="source">AppsFlyer: <a href="https://www.appsflyer.com/glossary/cpcv/">Cost per completed view (CPCV)</a></span></td>
+      <td>0,0125 €</td>
+    </tr>
+    <tr>
+      <td><b><abbr title="Coût Par Clic">CPC</abbr></b></td>
+      <td>dépense ÷ clics</td>
+      <td>Un clic <span class="source">Google: <a href="https://support.google.com/google-ads/answer/116495">Cost-per-click (CPC): Definition</a>, Google Ads Help</span></td>
+      <td>2,50 €</td>
+    </tr>
+    <tr>
+      <td><b><abbr title="Coût Par Acquisition">CPA</abbr></b></td>
+      <td>dépense ÷ conversions</td>
+      <td>Une conversion : achat, inscription...</td>
+      <td>50 €</td>
+    </tr>
+    </tbody>
+  </table>
+    <p>Le <b><abbr title="effective CPM">eCPM</abbr></b> ramène au coût pour mille une <a href="/tech/advertising/Campaign.html">campagne</a> facturée autrement : vendue 2,50 € le clic, celle-ci aurait un eCPM de 5 €. L'<a href="/tech/advertising/Publisher.html">éditeur</a> peut ainsi comparer ses sources de revenus.</p>
+  </section>
+  <section>
+    <h3>Taux</h3>
+    <table>
+    <thead>
+    <tr>
+      <th>Indicateur</th>
+      <th>Calcul</th>
+      <th>Signification</th>
+      <th>Exemple</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td><b>Visibilité</b> (<i lang="en">viewability</i>)</td>
+      <td><a href="/tech/advertising/Impression.html">impressions</a> visibles ÷ <a href="/tech/advertising/Impression.html">impressions</a> mesurables</td>
+      <td>Part réellement affichée à l'écran <span class="source">Google: <a href="https://support.google.com/google-ads/answer/7029393">Understanding viewability and Active View reporting metrics</a>, Google Ads Help</span></td>
+      <td>70 %</td>
+    </tr>
+    <tr>
+      <td><b><abbr title="Click-Through Rate">CTR</abbr></b></td>
+      <td>clics ÷ <a href="/tech/advertising/Impression.html">impressions</a></td>
+      <td>Taux de clic <span class="source">Google: <a href="https://support.google.com/google-ads/answer/2615875">Clickthrough rate (CTR): Definition</a>, Google Ads Help</span></td>
+      <td>0,2 %</td>
+    </tr>
+    <tr>
+      <td><b><abbr title="View-Through Rate">VTR</abbr></b></td>
+      <td>vues ÷ <a href="/tech/advertising/Impression.html">impressions</a></td>
+      <td>Taux de vue <span class="source">Google: <a href="https://support.google.com/google-ads/answer/2375431">About YouTube ads and view metrics</a>, Google Ads Help</span></td>
+      <td>Selon la définition</td>
+    </tr>
+    <tr>
+      <td><b><abbr title="Video Completion Rate">VCR</abbr></b></td>
+      <td>vues complètes ÷ vidéos démarrées</td>
+      <td>Taux de complétion</td>
+      <td>40 % si toutes démarrent</td>
+    </tr>
+    <tr>
+      <td><b><abbr title="Conversion Rate">CVR</abbr></b></td>
+      <td>conversions ÷ clics</td>
+      <td>Taux de conversion <span class="source">Google: <a href="https://support.google.com/google-ads/answer/2684489">Conversion rate: Definition</a>, Google Ads Help</span></td>
+      <td>5 %</td>
+    </tr>
+    <tr>
+      <td><b><i lang="en">Win rate</i></b></td>
+      <td>enchères gagnées ÷ offres</td>
+      <td>Compétitivité d'un acheteur</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td><b><i lang="en">Fill rate</i></b></td>
+      <td><a href="/tech/advertising/Impression.html">impressions</a> vendues ÷ demandes</td>
+      <td>Taux de remplissage d'un <a href="/tech/advertising/Publisher.html">éditeur</a></td>
+      <td>-</td>
+    </tr>
+    </tbody>
+  </table>
+  </section>
+  <section>
+    <h3>Volumes et rendement</h3>
+    <table>
+    <thead>
+    <tr>
+      <th>Indicateur</th>
+      <th>Calcul</th>
+      <th>Signification</th>
+      <th>Exemple</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td><b>Portée</b> (<i lang="en">reach</i>)</td>
+      <td>personnes différentes touchées</td>
+      <td>Étendue de la <a href="/tech/advertising/Campaign.html">campagne</a></td>
+      <td>50 000, par hypothèse</td>
+    </tr>
+    <tr>
+      <td><b>Répétition</b> (<i lang="en">frequency</i>)</td>
+      <td><a href="/tech/advertising/Impression.html">impressions</a> ÷ portée</td>
+      <td>Nombre moyen d'expositions par personne</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td><b><abbr title="Return On Ad Spend">ROAS</abbr></b></td>
+      <td>ventes attribuées ÷ dépense</td>
+      <td>Rendement publicitaire <span class="source">Google: <a href="https://support.google.com/google-ads/answer/6268637">About Target ROAS bidding</a>, Google Ads Help</span></td>
+      <td>200 %</td>
+    </tr>
+    </tbody>
+  </table>
+  </section>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>Une <a href="/tech/advertising/Impression.html">impression</a> n'est dite <b>visible</b> qu'à partir d'un seuil, fixé par le <i lang="en">Media Rating Council</i> (<abbr title="Media Rating Council">MRC</abbr>) américain <span class="source">Media Rating Council: <a href="https://mediaratingcouncil.org/sites/default/files/Standards/081815%20Viewable%20Ad%20Impression%20Guideline_v2.0_Final.pdf">MRC Viewable Ad Impression Measurement Guidelines</a>, <time data-context="none">2015-08-18</time></span> :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Format</th>
+      <th>Surface à l'écran</th>
+      <th>Durée continue</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>Bannière</td>
+      <td>50 %</td>
+      <td><time>P1S</time></td>
+    </tr>
+    <tr>
+      <td>Grande bannière (242 500 pixels ou plus)</td>
+      <td>30 %</td>
+      <td><time>P1S</time></td>
+    </tr>
+    <tr>
+      <td>Vidéo</td>
+      <td>50 %</td>
+      <td><time>P2S</time></td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>"Visible" ne signifie pas "vu" : le seuil porte sur l'écran, pas sur le regard ;</li>
+    <li>un même sigle peut recouvrir des calculs différents : "vue" et "vue complète" varient selon les plateformes, et VTR désigne parfois le taux de complétion ;</li>
+    <li>un CTR élevé peut venir de clics accidentels ou frauduleux ;</li>
+    <li>le ROAS dépend de la règle attribuant une vente à une publicité, et ne dit pas si la vente aurait eu lieu sans elle.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

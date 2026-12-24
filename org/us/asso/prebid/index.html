@@ -1,0 +1,32 @@
+<!--#include virtual="/header.html" -->
+<p class="tag-advertising">Organisation indépendante développant des logiciels libres de <i lang="en"><a href="/tech/advertising/HeaderBidding.html">header bidding</a></i>, et nom de ces logiciels.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Éviter à chaque <a href="/tech/advertising/Publisher.html">éditeur</a> de développer une intégration propre à chaque <a href="/tech/advertising/SSP.html"><abbr title="Supply-Side Platform">SSP</abbr></a>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>L'organisation est financée par les cotisations de ses membres, des sociétés de technologie publicitaire <span class="source">Prebid.org: <a href="https://prebid.org/about/">About</a></span>. Ses principaux logiciels sont <span class="source">Prebid.org: <a href="https://docs.prebid.org/overview/intro.html">Introduction to Prebid</a></span> :</p>
+  <ul>
+    <li><b>Prebid.js</b>, bibliothèque <a href="/tech/info/soft/proj/design/arch/web/js/index.html">JavaScript</a> pour navigateur ;</li>
+    <li><b>Prebid Server</b>, qui mène les enchères côté serveur ;</li>
+    <li><b>Prebid Mobile</b>, pour les applications iOS et Android.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Un noyau commun orchestre l'enchère, et un <b>adaptateur</b> par partenaire traduit la demande dans son protocole. L'<a href="/tech/advertising/Publisher.html">éditeur</a> ne choisit que les adaptateurs dont il a besoin.</p>
+  <p>Prebid Server s'interroge selon OpenRTB (<a href="/tech/advertising/RTB.html"><abbr title="Real-Time Bidding">RTB</abbr></a>). Il sert aussi là où JavaScript est absent, comme les applications ou la télévision connectée <span class="source">Prebid.org: <a href="https://docs.prebid.org/prebid-server/overview/prebid-server-overview.html">Prebid Server Overview</a></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Déploiement</h2>
+  <ul>
+    <li>Prebid.js se construit avec les seuls modules retenus, puis s'intègre à la page ;</li>
+    <li>Prebid Server s'héberge soi-même, ou s'utilise chez un prestataire.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Notes</h2>
+  <p>Prebid.js est lancé en <time>2015</time> par plusieurs sociétés du secteur. Le code est diffusé sous licence Apache <span class="source">Prebid.org: <a href="https://docs.prebid.org/overview/intro.html">Introduction to Prebid</a></span>.</p>
+</section>
+<!--#include virtual="/footer.html" -->

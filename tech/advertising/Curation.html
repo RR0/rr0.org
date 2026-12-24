@@ -1,0 +1,62 @@
+<!--#include virtual="/header-start.html" -->
+<title>Curation publicitaire</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Assemblage, côté vente, d'<a href="/tech/advertising/Inventory.html">inventaire</a> et de données en un lot prêt à acheter.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Trier l'offre surabondante de l'<a href="/tech/advertising/sale/OpenAuction.html">enchère ouverte</a>, et appliquer des données au plus près de l'<a href="/tech/advertising/Publisher.html">éditeur</a> plutôt que dans la <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Un <b>curateur</b> sélectionne des <a href="/tech/advertising/Impression.html">impressions</a> selon des critères (sites, contexte, audience, qualité), puis les propose sous un <i lang="en">deal ID</i> que l'acheteur active dans sa <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a> <span class="source">Rijo, Luis: <a href="https://ppc.land/curation/">Explaining curation</a>, PPC Land, <time data-context="none">2026-09-15</time></span>. Ce peut être :</p>
+  <ul>
+    <li>un fournisseur de données ou de technologie ;</li>
+    <li>une <a href="/tech/advertising/Agency.html">agence</a>, pour ses propres clients ;</li>
+    <li>un <a href="/tech/advertising/Publisher.html">éditeur</a> ou une <a href="/tech/advertising/SalesHouse.html">régie</a> ;</li>
+    <li>une <a href="/tech/advertising/SSP.html"><abbr title="Supply-Side Platform">SSP</abbr></a>.</li>
+  </ul>
+  <p>La différence avec une <a href="/tech/advertising/sale/PMP.html"><abbr title="Private MarketPlace">PMP</abbr></a> classique tient à l'initiative : l'accord n'est pas créé par un <a href="/tech/advertising/Publisher.html">éditeur</a> pour son seul <a href="/tech/advertising/Inventory.html">inventaire</a>, mais par un tiers, sur celui de nombreux <a href="/tech/advertising/Publisher.html">éditeurs</a>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <pre class="mermaid">
+flowchart LR
+    E1[Éditeur 1] --> S[SSP]
+    E2[Éditeur 2] --> S
+    E3[Éditeur 3] --> S
+    C[Curateur] -->|critères, données, marge| S
+    S -->|deal ID| D[DSP]
+    A[Acheteur] -->|cible le deal| D
+  </pre>
+  <p>À chaque <a href="/tech/advertising/Impression.html">impression</a>, la <a href="/tech/advertising/SSP.html"><abbr title="Supply-Side Platform">SSP</abbr></a> vérifie si elle répond aux critères du lot. Si oui, elle ajoute le <i lang="en">deal ID</i> à la requête envoyée à la <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a>.</p>
+  <p>Le curateur se rémunère en général sur le prix de l'<a href="/tech/advertising/Impression.html">impression</a> : un pourcentage, un montant fixe pour mille, ou un écart entre le prix d'achat et de revente.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>La <i lang="en">Deals API</i> de l'<abbr title="Interactive Advertising Bureau">IAB</abbr> Tech Lab, finalisée le <time>2026-02-06</time> <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards/">IAB Tech Lab Standards</a></span>, prévoit de nommer le curateur et de déclarer la nature de sa rémunération.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Exemples</h2>
+  <ul>
+    <li><a href="/org/eu/fr/company/equativ/maestro/">Maestro</a>, d'<a href="/org/eu/fr/company/equativ/">Equativ</a></li>
+    <li><a href="/org/us/company/ms/product/curate/">Microsoft Curate</a></li>
+    <li><a href="/org/us/company/alphabet/google/product/gam/">Google Ad Manager</a>, qui permet à un <a href="/tech/advertising/Publisher.html">éditeur</a> de partager des signaux avec des partenaires de curation <span class="source">Google: <a href="https://support.google.com/admanager/answer/15308224">Configure curation settings (Beta)</a>, Ad Manager Help</span></li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Les frais ne sont pas toujours visibles de l'acheteur ni de l'<a href="/tech/advertising/Publisher.html">éditeur</a>. Selon une étude citée par la presse spécialisée, la moitié environ des lots n'ajoutent pas de frais, et un tiers prélève un pourcentage, de 14 % en médiane <span class="source">Rijo, Luis: <a href="https://ppc.land/curation/">Explaining curation</a>, PPC Land, <time data-context="none">2026-09-15</time></span> ;</li>
+    <li>c'est un intermédiaire de plus dans une chaîne qui en compte déjà beaucoup ;</li>
+    <li>un lot peut ne contenir que de l'<a href="/tech/advertising/Inventory.html">inventaire</a> également disponible en <a href="/tech/advertising/sale/OpenAuction.html">enchère ouverte</a>.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

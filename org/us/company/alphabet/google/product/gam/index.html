@@ -1,0 +1,37 @@
+<!--#include virtual="/header-start.html" -->
+<title>Google Ad Manager</title>
+<meta content="https://admanager.google.com" name="url"/>
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Plateforme publicitaire de <a href="/org/us/company/alphabet/google">Google</a> pour les <a href="/tech/advertising/Publisher.html">éditeurs</a> (<abbr title="Google Ad Manager">GAM</abbr>).</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Gérer au même endroit les <a href="/tech/advertising/sale/Direct.html">ventes directes</a> et <a href="/tech/advertising/Programmatic.html">programmatiques</a> d'un <a href="/tech/advertising/Publisher.html">éditeur</a>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Le produit réunit <span class="source">Google: <a href="https://support.google.com/admanager/answer/6022000">Advertising with Ad Manager</a>, Ad Manager Help</span> :</p>
+  <ul>
+    <li>un <a href="/tech/advertising/AdServer.html"><i lang="en">ad server</i></a>, anciennement <i lang="en">DoubleClick for Publishers</i> (<abbr title="DoubleClick for Publishers">DFP</abbr>) ;</li>
+    <li>une place de marché, <i lang="en">Ad Exchange</i> (AdX), qui joue le rôle de <a href="/tech/advertising/SSP.html"><abbr title="Supply-Side Platform">SSP</abbr></a>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>L'<a href="/tech/advertising/Publisher.html">éditeur</a> déclare ses <a href="/tech/advertising/Placement.html">emplacements</a>, puis des commandes et leurs lignes. À chaque appel, le système compare les lignes éligibles, selon leur <a href="/tech/advertising/AdServer.html">priorité</a>, aux offres d'AdX et des partenaires d'<i lang="en">Open Bidding</i> <span class="source">Google: <a href="https://support.google.com/admanager/answer/152039">Auction model</a>, Ad Manager Help</span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>La page web appelle le service par la bibliothèque JavaScript <a href="https://developers.google.com/publisher-tag"><abbr title="Google Publisher Tag">GPT</abbr></a> :</p>
+  <pre>googletag.cmd.push(() => {
+  googletag.defineSlot("/1234567/article/pave", [300, 250], "pave-article")
+    .addService(googletag.pubads())
+  googletag.enableServices()
+  googletag.display("pave-article")
+})</pre>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <p>Google opère à la fois l'<a href="/tech/advertising/AdServer.html"><i lang="en">ad server</i></a>, la place de marché et une <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a> (Display & Video 360), ce qui lui vaut un procès aux États-Unis. Le <time>2025-04-17</time>, la justice y juge illégale sa domination des <i lang="en">ad servers</i> et places de marché du web ouvert <span class="source">U.S. Department of Justice: <a href="https://www.justice.gov/opa/pr/department-justice-prevails-landmark-antitrust-case-against-google">Department of Justice Prevails in Landmark Antitrust Case Against Google</a>, <time data-context="none">2025-04-17</time></span>.</p>
+  <p>En <time>2026-09</time>, elle refuse d'imposer la vente d'AdX, mais ordonne notamment de connecter AdX et l'<a href="/tech/advertising/AdServer.html"><i lang="en">ad server</i></a> à <a href="/org/us/asso/prebid/">Prebid</a>, et de traiter à égalité les serveurs concurrents <span class="source">Schiff, Allison: <a href="https://www.adexchanger.com/platforms/the-court-just-unsealed-judge-brinkemas-remedies-decision-in-the-google-ad-tech-antitrust-case-heres-your-tldr/">The Court Just Unsealed Judge Brinkema's Remedies Decision In The Google Ad Tech Antitrust Case</a>, AdExchanger, <time data-context="none">2026-09-16</time></span>. Google conteste sa condamnation.</p>
+</section>
+<!--#include virtual="/footer.html" -->

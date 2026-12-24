@@ -1,0 +1,143 @@
+<!--#include virtual="/header-start.html" -->
+<title>Header bidding</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Mise en concurrence des acheteurs avant l'appel à l'<a href="/tech/advertising/AdServer.html"><i lang="en">ad server</i></a> de l'<a href="/tech/advertising/Publisher.html">éditeur</a>.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Obtenir le meilleur prix d'une <a href="/tech/advertising/Impression.html">impression</a>, en faisant enchérir toutes les sources de demande en même temps.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Auparavant, l'<a href="/tech/advertising/Publisher.html">éditeur</a> interrogeait ses partenaires l'un après l'autre, dans l'ordre de leur prix moyen passé : c'est la <b>cascade</b> (<i lang="en">waterfall</i>). Le premier à accepter l'emportait, même si un suivant aurait payé davantage.</p>
+  <table>
+    <thead>
+    <tr>
+      <th></th>
+      <th>Cascade</th>
+      <th><i lang="en">Header bidding</i></th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>Appels</td>
+      <td>Successifs</td>
+      <td>Simultanés</td>
+    </tr>
+    <tr>
+      <td>Choix fondé sur</td>
+      <td>Une moyenne passée</td>
+      <td>Une offre réelle</td>
+    </tr>
+    <tr>
+      <td>Vision de l'<a href="/tech/advertising/Publisher.html">éditeur</a></td>
+      <td>Partielle</td>
+      <td>Toutes les offres</td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Le déroulement habituel est <span class="source">Prebid.org: <a href="https://docs.prebid.org/overview/intro-to-header-bidding.html">Introduction to Header Bidding</a></span> :</p>
+  <pre class="mermaid">
+sequenceDiagram
+    participant N as Page web
+    participant S1 as SSP 1
+    participant S2 as SSP 2
+    participant E as Ad server éditeur
+    par
+        N->>S1: demande d'offre
+    and
+        N->>S2: demande d'offre
+    end
+    S1-->>N: 3,27 €
+    S2-->>N: 4,12 €
+    N->>E: appel avec la meilleure offre (hb_pb=4.10)
+    E->>E: comparaison avec les autres lignes
+    E-->>N: gagnant
+    N->>N: affichage de la création
+  </pre>
+  <p>L'<a href="/tech/advertising/AdServer.html"><i lang="en">ad server</i></a> ne sait pas lire une offre. L'<a href="/tech/advertising/Publisher.html">éditeur</a> y crée donc à l'avance des <b>lignes</b> (<i lang="en">line items</i>), une par palier de prix, et l'offre est arrondie au palier inférieur pour désigner la ligne correspondante. L'arrondi ne change pas le prix payé. Le choix des paliers est un compromis <span class="source">Prebid.org: <a href="https://docs.prebid.org/adops/price-granularity.html">Price Granularity</a></span> :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Paliers</th>
+      <th>Plafond</th>
+      <th>Lignes à créer par enchérisseur</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>0,50</td>
+      <td>5</td>
+      <td>11</td>
+    </tr>
+    <tr>
+      <td>0,10</td>
+      <td>20</td>
+      <td>201</td>
+    </tr>
+    <tr>
+      <td>0,01</td>
+      <td>20</td>
+      <td>2 001</td>
+    </tr>
+    </tbody>
+  </table>
+  <p>Les enchères se déroulent :</p>
+  <ul>
+    <li><b>côté client</b> : le navigateur appelle chaque partenaire. Ceux-ci accèdent à leurs cookies, mais chaque appel alourdit la page ;</li>
+    <li><b>côté serveur</b> : le navigateur n'appelle qu'un serveur, qui interroge les partenaires. La page est plus légère, mais les partenaires reconnaissent moins souvent l'internaute.</li>
+  </ul>
+  <p>Les deux peuvent être combinés.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>La bibliothèque la plus répandue est <a href="/org/us/asso/prebid/">Prebid.js</a>. Exemple avec la balise <a href="https://developers.google.com/publisher-tag"><abbr title="Google Publisher Tag">GPT</abbr></a> de <a href="/org/us/company/alphabet/google/product/gam/">Google Ad Manager</a> <span class="source">Prebid.org: <a href="https://docs.prebid.org/dev-docs/examples/basic-example.html">Basic Prebid.js Example</a></span> :</p>
+  <pre>const adUnits = [{
+  code: "pave-article",
+  mediaTypes: { banner: { sizes: [[300, 250]] } },
+  bids: [
+    { bidder: "ssp1", params: { placementId: 123 } },
+    { bidder: "ssp2", params: { zone: "abc" } }
+  ]
+}]
+
+googletag.cmd.push(() => googletag.pubads().disableInitialLoad())
+
+pbjs.que.push(() => {
+  pbjs.addAdUnits(adUnits)
+  pbjs.requestBids({
+    timeout: 1000,
+    bidsBackHandler: () => googletag.cmd.push(() => {
+      pbjs.setTargetingForGPTAsync()
+      googletag.pubads().refresh()
+    })
+  })
+})</pre>
+  <p>L'appel à l'<a href="/tech/advertising/AdServer.html"><i lang="en">ad server</i></a> est retenu jusqu'à la réception des offres ou l'expiration du délai. En production, un second délai doit déclencher l'appel même si la bibliothèque ne se charge pas.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>L'attente des offres <b>retarde</b> la publicité. <a href="/org/us/asso/prebid/">Prebid</a> conseille un délai d'une seconde au plus et peu de partenaires côté client <span class="source">Prebid.org: <a href="https://docs.prebid.org/dev-docs/faq.html">Prebid.js FAQ</a></span> ;</li>
+    <li>la même <a href="/tech/advertising/Impression.html">impression</a> parvient plusieurs fois à une même <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a>, par des <a href="/tech/advertising/SSP.html"><abbr title="Supply-Side Platforms">SSP</abbr></a> différentes ;</li>
+    <li>la <a href="/tech/advertising/Creative.html">création</a> et l'entretien des lignes sont fastidieux.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Notes</h2>
+  <ul>
+    <li>Le nom vient de l'en-tête (<i lang="en">header</i>) de la page, où le code était placé. Il ne s'y limite plus ;</li>
+    <li>Google propose une alternative côté serveur, <i lang="en">Open Bidding</i>, où des places de marché tierces participent à l'enchère de <a href="/org/us/company/alphabet/google/product/gam/">Google Ad Manager</a> <span class="source">Google: <a href="https://support.google.com/admanager/answer/7128453">Introduction to Open Bidding</a>, Ad Manager Help</span>.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

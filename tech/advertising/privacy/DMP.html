@@ -41,11 +41,11 @@
   <h2>Conception</h2>
   <pre class="mermaid">
 flowchart LR
-    S[Sites et applications] --> M[DMP]
-    T[Données tierces] --> M
+    S["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Sites et applications"]:::external --> M[DMP]
+    T["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Données tierces"]:::external --> M
     M --> G[Segments]
-    G -->|synchronisation| D[DSP]
-    G --> P[Ad server éditeur]
+    G -->|synchronisation| D["&lt;span class='diagram-actor'&gt;&lt;/span&gt;DSP"]:::external
+    G --> P["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Ad server éditeur"]:::external
   </pre>
   <p>La transmission suppose que la <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a> reconnaisse les mêmes internautes, donc une <a href="Identity.html#cookie-sync">synchronisation</a>.</p>
 </section>

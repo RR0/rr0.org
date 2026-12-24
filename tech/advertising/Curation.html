@@ -22,12 +22,12 @@
   <h2>Conception</h2>
   <pre class="mermaid">
 flowchart LR
-    E1[Éditeur 1] --> S[SSP]
-    E2[Éditeur 2] --> S
-    E3[Éditeur 3] --> S
-    C[Curateur] -->|critères, données, marge| S
-    S -->|deal ID| D[DSP]
-    A[Acheteur] -->|cible le deal| D
+    E1["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Éditeur 1"]:::external --> S[SSP]
+    E2["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Éditeur 2"]:::external --> S
+    E3["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Éditeur 3"]:::external --> S
+    C["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Curateur"]:::external -->|critères, données, marge| S
+    S -->|deal ID| D["&lt;span class='diagram-actor'&gt;&lt;/span&gt;DSP"]:::external
+    A["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Acheteur"]:::external -->|cible le deal| D
   </pre>
   <p>À chaque <a href="/tech/advertising/Impression.html">impression</a>, la <a href="/tech/advertising/SSP.html"><abbr title="Supply-Side Platform">SSP</abbr></a> vérifie si elle répond aux critères du lot. Si oui, elle ajoute le <i lang="en">deal ID</i> à la requête envoyée à la <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a>.</p>
   <p>Le curateur se rémunère en général sur le prix de l'<a href="/tech/advertising/Impression.html">impression</a> : un pourcentage, un montant fixe pour mille, ou un écart entre le prix d'achat et de revente.</p>

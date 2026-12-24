@@ -59,7 +59,7 @@
     <p>Un cookie n'est lisible que par le domaine qui l'a déposé. Une <a href="/tech/advertising/SSP.html"><abbr title="Supply-Side Platform">SSP</abbr></a> et une <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a> connaissent donc le même internaute sous deux identifiants, qu'elles doivent faire correspondre (<i lang="en">cookie sync</i> ou <i lang="en">cookie matching</i>) :</p>
     <pre class="mermaid">
 sequenceDiagram
-    participant N as Navigateur
+    actor N as Navigateur
     participant S as SSP
     participant D as DSP
     N->>S: pixel (cookie SSP = A12)

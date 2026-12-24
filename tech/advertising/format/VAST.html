@@ -22,7 +22,7 @@
   <p>La réponse contient la publicité (<i lang="en">inline</i>), ou renvoie à celle d'un autre serveur (<i lang="en">wrapper</i>). Chaque intermédiaire peut ainsi ajouter ses <a href="/tech/advertising/metrics/Tracker.html">traceurs</a> :</p>
   <pre class="mermaid">
 sequenceDiagram
-    participant L as Lecteur vidéo
+    actor L as Lecteur vidéo
     participant S as SSP
     participant A as Ad server annonceur
     L->>S: demande

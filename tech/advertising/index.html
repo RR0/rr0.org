@@ -45,11 +45,11 @@
   <p>L'argent va de l'<a href="/tech/advertising/Advertiser.html">annonceur</a> vers l'<a href="/tech/advertising/Publisher.html">éditeur</a>, chaque intermédiaire prélevant sa part. Les données sur l'<a href="/tech/advertising/Placement.html">emplacement</a> et l'internaute vont dans l'autre sens :</p>
   <pre class="mermaid">
 flowchart LR
-    A[Annonceur] --> G[Agence]
+    A["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Annonceur"]:::external --> G["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Agence"]:::external
     G --> D[DSP]
     D --> S[SSP]
     S --> P[Ad server éditeur]
-    P --> E[Site ou application]
+    P --> E["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Site ou application"]:::external
     G -->|vente directe| P
     E -.->|données| S
     S -.->|données| D

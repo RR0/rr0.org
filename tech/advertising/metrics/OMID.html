@@ -19,9 +19,9 @@
   <h2>Conception</h2>
   <pre class="mermaid">
 flowchart LR
-    A[Application ou lecteur] --> K[OM SDK]
-    K -->|OMID : visibilité, événements| V1[Script du vérificateur 1]
-    K -->|OMID| V2[Script du vérificateur 2]
+    A["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Application ou lecteur"]:::external --> K[OM SDK]
+    K -->|OMID : visibilité, événements| V1["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Script du vérificateur 1"]:::external
+    K -->|OMID| V2["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Script du vérificateur 2"]:::external
   </pre>
   <p>La bibliothèque observe la position de la publicité et ce qui la recouvre. Elle ne juge pas de la visibilité : chaque vérificateur applique ses règles aux mêmes données.</p>
 </section>

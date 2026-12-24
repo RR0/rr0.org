@@ -23,10 +23,10 @@
   <p>Une <b>plateforme de gestion du consentement</b> (<i lang="en">Consent Management Platform</i>, <abbr title="Consent Management Platform">CMP</abbr>) affiche le bandeau, enregistre le choix et le communique :</p>
   <pre class="mermaid">
 sequenceDiagram
-    participant I as Internaute
+    actor I as Internaute
     participant C as CMP
-    participant P as Page
-    participant T as Partenaires
+    actor P as Page
+    actor T as Partenaires
     P->>C: chargement
     C->>I: bandeau
     I->>C: choix

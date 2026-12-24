@@ -1,0 +1,57 @@
+<!--#include virtual="/header.html" -->
+<p class="tag-advertising">Société britannique de publicité sur mobile, filiale de The Brandtech Group <span class="source">The Brandtech Group: <a href="https://thebrandtechgroup.com/">Group Companies</a></span>.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Proposer aux marques des publicités conçues pour l'écran d'un téléphone, plutôt que des bannières réduites à sa taille.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>La société réunit deux activités <span class="source">Mobkoi: <a href="https://www.mobkoi.com/advertising-platform-privacy-policy">Advertising Platform Privacy Policy</a>, <time data-context="none">2025-10</time></span> :</p>
+  <ul>
+    <li>l'<b>achat d'espace</b> sur des sites et des applications, pour le compte d'<a href="/tech/advertising/Advertiser.html">annonceurs</a>. Le groupe indique qu'elle achète directement aux <a href="/tech/advertising/Publisher.html">éditeurs</a> <span class="source">The Brandtech Group: <a href="https://thebrandtechgroup.com/">Group Companies</a></span> ;</li>
+    <li>la <b><a href="/tech/advertising/Creative.html">création</a></b> de publicités interactives, avec un studio interne <span class="source">Mobkoi: <a href="https://www.mobkoi.com/studio">Creative Studio</a></span>.</li>
+  </ul>
+  <p>Ses <a href="/tech/advertising/format">formats</a> occupent tout l'écran.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Mobkoi peut répondre aux enchères d'un <a href="/tech/advertising/Publisher.html">éditeur</a> par <i lang="en"><a href="/tech/advertising/HeaderBidding.html">header bidding</a></i>, grâce à un adaptateur pour <a href="/org/us/asso/prebid/">Prebid.js</a> et <a href="/org/us/asso/prebid/">Prebid Server</a> <span class="source">Prebid.org: <a href="https://docs.prebid.org/dev-docs/bidders/mobkoi.html">Mobkoi</a></span>.</p>
+  <p>Elle participe au <a href="/tech/advertising/privacy/TCF.html"><abbr title="Transparency & Consent Framework">TCF</abbr></a> sous le numéro 898. Elle y déclare quatre finalités, toutes fondées sur le <a href="/tech/advertising/privacy/Consent.html">consentement</a> : accès à l'appareil, choix d'une publicité à partir de données limitées, mesure des publicités et amélioration des services <span class="source">IAB Europe: <a href="https://vendor-list.consensu.org/v3/vendor-list.json">Global Vendor List</a>, <time data-context="none">2026-12-17</time></span>.</p>
+  <p>Elle cite parmi ses partenaires <a href="/org/us/company/doubleverify/">DoubleVerify</a>, <a href="/org/us/company/ias/">Integral Ad Science</a>, Lumen Research et <a href="/org/eu/fr/company/xplnai/">xpln.ai</a> pour la mesure, et <a href="/org/eu/fr/company/equativ/">Equativ</a> pour la diffusion <span class="source">Mobkoi: <a href="https://www.mobkoi.com/advertising-platform-privacy-policy">Advertising Platform Privacy Policy</a>, <time data-context="none">2025-10</time></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>L'<a href="/tech/advertising/Publisher.html">éditeur</a> déclare Mobkoi parmi ses enchérisseurs, avec l'identifiant d'<a href="/tech/advertising/Placement.html">emplacement</a> qu'elle lui a fourni <span class="source">Prebid.org: <a href="https://docs.prebid.org/dev-docs/bidders/mobkoi.html">Mobkoi</a></span> :</p>
+  <pre>pbjs.addAdUnits([{
+  code: "banner-ad",
+  mediaTypes: { banner: { sizes: [[300, 600]] } },
+  bids: [{
+    bidder: "mobkoi",
+    params: { placementId: "DF2FFFFF" }
+  }]
+}])</pre>
+</section>
+<section class="tag-advertising">
+  <h2>Exemples</h2>
+  <p>Des formats proposés :</p>
+  <ul>
+    <li><i lang="en">Interscroller</i> : publicité apparaissant au fil du défilement de la page <span class="source">PPC Land: <a href="https://ppc.land/mobkoi-and-xpln-ai-expand-mobile-attention-deal-now-1bn-impressions-deep/">Mobkoi and xpln.ai expand mobile attention deal, now 1bn impressions deep</a>, <time data-context="none">2026-06</time></span></li>
+    <li>One Screen : publicité dont on parcourt les panneaux d'un geste <span class="source">Mobkoi: <a href="https://www.mobkoi.com/">One Screen</a></span></li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>L'adaptateur ne prend en charge ni la vidéo, ni les <i lang="en">deals</i>, ni <a href="/tech/advertising/format/SafeFrame.html">SafeFrame</a> <span class="source">Prebid.org: <a href="https://docs.prebid.org/dev-docs/bidders/mobkoi.html">Mobkoi</a></span> ;</li>
+    <li>les résultats publiés viennent de la société et de ses partenaires. En <time>2026-06</time>, elle annonce par exemple pour son <i lang="en">interscroller</i> une <a href="/tech/advertising/metrics/Attention.html">attention</a> supérieure de 150 % à la référence de <a href="/org/eu/fr/company/xplnai/">xpln.ai</a> pour le <i lang="en">display</i> <span class="source">PPC Land: <a href="https://ppc.land/mobkoi-and-xpln-ai-expand-mobile-attention-deal-now-1bn-impressions-deep/">Mobkoi and xpln.ai expand mobile attention deal, now 1bn impressions deep</a>, <time data-context="none">2026-06</time></span>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Notes</h2>
+  <ul>
+    <li>La société est enregistrée à Londres le <time>2014-05-19</time> <span class="source">Companies House: <a href="https://find-and-update.company-information.service.gov.uk/company/09045201">MOBKOI LIMITED</a></span>, par les frères Quentin et Guillaume Le Pape. You & Mr Jones, aujourd'hui The Brandtech Group, en prend la majorité en <time>2017-06</time> <span class="source">Rooster PR: <a href="https://rooster.co.uk/newsroom/2017/06/16/you-mr-jones-expands-global-brandteach-portfolio-with-acquisition-of-mobile-marketing-company-mobkoi-bringing-london-based-company-to-the-u-s/">You & Mr Jones Expands Global Brandtech Portfolio with Acquisition of Mobile Marketing Company, MOBKOI</a>, <time data-context="none">2017-06-16</time></span> ;</li>
+    <li>Levent Günes en est le directeur général en <time>2026-06</time> <span class="source">PPC Land: <a href="https://ppc.land/mobkoi-and-xpln-ai-expand-mobile-attention-deal-now-1bn-impressions-deep/">Mobkoi and xpln.ai expand mobile attention deal, now 1bn impressions deep</a>, <time data-context="none">2026-06</time></span> ;</li>
+    <li>l'auteur de ce site travaille pour Mobkoi. Cette page ne s'appuie que sur des sources publiques.</li>
+  </ul>
+</section>
+<!--#include virtual="/footer.html" -->

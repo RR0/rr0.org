@@ -8,28 +8,15 @@
 </section>
 <section class="tag-advertising">
   <h2>Analyse</h2>
-  <section>
-    <h3>Affichage</h3>
-    <ul>
-      <li><b>Bannière</b> : un rectangle de <a href="../Placement.html">taille</a> fixe dans la page ;</li>
-      <li><b><i lang="en">in-article</i></b> : un <a href="/tech/advertising/Placement.html">emplacement</a> entre deux paragraphes ;</li>
-      <li><b><i lang="en">interscroller</i></b> : une <a href="/tech/advertising/Creative.html">création</a> en plein écran, révélée derrière le contenu pendant le défilement ;</li>
-      <li><b>interstitiel</b> : une publicité couvrant tout l'écran, qu'il faut fermer ;</li>
-      <li><b><i lang="en">sticky</i></b> : une bannière qui reste à l'écran pendant le défilement ;</li>
-      <li><b><i lang="en">native</i></b> : une publicité reprenant la présentation du site ;</li>
-      <li><b><i lang="en">rich media</i></b> : une <a href="/tech/advertising/Creative.html">création</a> interactive, qui s'étend, se balaie ou contient un petit site (<i lang="en">microsite</i>).</li>
-    </ul>
-  </section>
-  <section id="video">
-    <h3>Vidéo</h3>
-    <p>Une publicité <i lang="en">instream</i> accompagne une vidéo choisie par l'internaute. Elle est nommée selon sa place :</p>
-    <ul>
-      <li><b><i lang="en">pre-roll</i></b> : avant ;</li>
-      <li><b><i lang="en">mid-roll</i></b> : pendant, comme une coupure ;</li>
-      <li><b><i lang="en">post-roll</i></b> : après.</li>
-    </ul>
-    <p>Une suite de publicités dans une même coupure forme un <i lang="en">ad pod</i>. Une vidéo publicitaire affichée sans vidéo éditoriale est dite <i lang="en">outstream</i>.</p>
-  </section>
+  <p>Un format se définit par :</p>
+  <ul>
+    <li>sa <b>place</b>, dans une page, une application ou une vidéo ;</li>
+    <li>la <b>surface</b> occupée, d'une partie de l'écran à sa totalité ;</li>
+    <li>son <b>comportement</b> pendant la lecture : fixe, suivant le défilement ou interrompant l'internaute ;</li>
+    <li>son <b>interactivité</b> ;</li>
+    <li>son <b>intégration</b> visuelle au contenu, distincte ou semblable.</li>
+  </ul>
+  <p>Une publicité vidéo est <i lang="en">instream</i> si elle accompagne une vidéo choisie par l'internaute, <i lang="en">outstream</i> sinon.</p>
 </section>
 <section class="tag-advertising">
   <h2>Conception</h2>
@@ -69,6 +56,31 @@
 <section class="tag-advertising">
   <h2>Implémentation</h2>
   <p>Dans une demande <a href="/tech/advertising/RTB.html"><abbr title="Real-Time Bidding">RTB</abbr></a>, l'attribut <code>plcmt</code> précise le type d'<a href="/tech/advertising/Placement.html">emplacement</a> vidéo. L'<i lang="en">instream</i> (1) suppose que le son soit actif par défaut ou que l'internaute ait clairement voulu regarder la vidéo. Sinon, la vidéo ne fait qu'accompagner un contenu (2) <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/AdCOM/blob/main/AdCOM%20v1.0%20FINAL.md">AdCOM 1.0</a></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Exemples</h2>
+  <section>
+    <h3>Affichage</h3>
+    <ul>
+      <li><b>Bannière</b> : un rectangle de <a href="../Placement.html">taille</a> fixe dans la page ;</li>
+      <li><b><i lang="en">in-article</i></b> : un <a href="/tech/advertising/Placement.html">emplacement</a> entre deux paragraphes ;</li>
+      <li><b><i lang="en">interscroller</i></b> : une <a href="/tech/advertising/Creative.html">création</a> en plein écran, révélée derrière le contenu pendant le défilement ;</li>
+      <li><b>interstitiel</b> : une publicité couvrant tout l'écran, qu'il faut fermer ;</li>
+      <li><b><i lang="en">sticky</i></b> : une bannière qui reste à l'écran pendant le défilement ;</li>
+      <li><b><i lang="en">native</i></b> : une publicité reprenant la présentation du site ;</li>
+      <li><b><i lang="en">rich media</i></b> : une <a href="/tech/advertising/Creative.html">création</a> interactive, qui s'étend, se balaie ou contient un petit site (<i lang="en">microsite</i>).</li>
+    </ul>
+  </section>
+  <section id="video">
+    <h3>Vidéo</h3>
+    <p>Une publicité <i lang="en">instream</i> est nommée selon sa place dans la vidéo :</p>
+    <ul>
+      <li><b><i lang="en">pre-roll</i></b> : avant ;</li>
+      <li><b><i lang="en">mid-roll</i></b> : pendant, comme une coupure ;</li>
+      <li><b><i lang="en">post-roll</i></b> : après.</li>
+    </ul>
+    <p>Une suite de publicités dans une même coupure forme un <i lang="en">ad pod</i>.</p>
+  </section>
 </section>
 <section class="tag-advertising">
   <h2>Limitations</h2>

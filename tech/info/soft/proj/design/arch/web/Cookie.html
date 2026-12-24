@@ -17,7 +17,7 @@
   <p>Selon son origine, il est :</p>
   <ul>
     <li><b>interne</b> (<i lang="en">first-party</i>) : déposé par le site visité ;</li>
-    <li><b>tiers</b> (<i lang="en">third-party</i>) : déposé par un autre domaine dont la page charge un élément, une <a href="/tech/advertising/privacy/Identity.html">publicité</a> par exemple. Présent sur de nombreux sites, ce tiers peut suivre l'internaute de l'un à l'autre.</li>
+    <li><b>tiers</b> (<i lang="en">third-party</i>) : déposé par un autre domaine dont la page charge un élément. Présent sur de nombreux sites, ce tiers peut suivre l'internaute de l'un à l'autre.</li>
   </ul>
 </section>
 <section>
@@ -69,6 +69,13 @@ Set-Cookie: __Host-session=8f3a1c; Path=/; Secure; HttpOnly; SameSite=Lax; Max-A
 Host: www.example.com
 Cookie: __Host-session=8f3a1c</pre>
   <p>Le préfixe <code>__Host-</code> impose que le cookie soit sécurisé, et limité au serveur qui l'a déposé <span class="source">MDN: <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie">Set-Cookie header</a></span>.</p>
+</section>
+<section>
+  <h2>Exemples</h2>
+  <ul>
+    <li>Cookie interne : session ouverte, panier, langue choisie</li>
+    <li>Cookie tiers : <a href="/tech/advertising/privacy/Identity.html">publicité</a>, vidéo ou bouton de partage fourni par un autre site</li>
+  </ul>
 </section>
 <section>
   <h2>Limitations</h2>

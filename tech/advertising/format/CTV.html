@@ -1,0 +1,71 @@
+<!--#include virtual="/header-start.html" -->
+<title>Publicité sur télévision connectée</title>
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Connected TV</i> (<abbr title="Connected TV">CTV</abbr>) : publicité diffusée sur un téléviseur relié à Internet, directement ou par un boîtier ou une console.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Associer l'impact de l'écran de télévision au <a href="/tech/advertising/Targeting.html">ciblage</a> et à la mesure du numérique.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Ce support diffère du web :</p>
+  <ul>
+    <li>il n'y a <b>pas de cookie</b>, et le téléviseur sert à tout un foyer ;</li>
+    <li>on n'y <b>clique</b> guère : le <abbr title="Click-Through Rate">CTR</abbr> n'a pas de sens, et la complétion est élevée ;</li>
+    <li>les publicités s'enchaînent en <b>coupures</b>, comme à la télévision.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Une publicité s'insère dans le programme de trois façons <span class="source">AWS: <a href="https://aws.amazon.com/blogs/media/unlock-increased-monetization-and-lower-tco-with-server-guided-ad-insertion-for-vod">Unlock increased monetization and lower TCO with server-guided ad insertion for VOD</a></span> <span class="source">Google: <a href="https://developers.google.com/ads/blog/posts/2025/04/unlock-premium-ad-experiences-for">Unlock Premium Ad Experiences for livestreams with Server-Guided Ad Insertion (SGAI)</a>, Google Ads Developer Blog, <time data-context="none">2025-04</time></span> :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Insertion</th>
+      <th>Principe</th>
+      <th>Atouts</th>
+      <th>Défauts</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>Côté client (<abbr title="Client-Side Ad Insertion">CSAI</abbr>)</td>
+      <td>Le lecteur demande et affiche la publicité</td>
+      <td>Interaction et mesure directes</td>
+      <td>Attente possible, blocage facile</td>
+    </tr>
+    <tr>
+      <td>Côté serveur (<abbr title="Server-Side Ad Insertion">SSAI</abbr>)</td>
+      <td>Le serveur l'intègre au flux vidéo</td>
+      <td>Continuité, blocage difficile</td>
+      <td>Interaction limitée, mesure souvent faite par le serveur</td>
+    </tr>
+    <tr>
+      <td>Guidée par le serveur (<abbr title="Server-Guided Ad Insertion">SGAI</abbr>)</td>
+      <td>Le serveur prépare la coupure, le lecteur l'insère</td>
+      <td>Formats variés, comme l'image réduite pendant la publicité</td>
+      <td>Tous les appareils ne la gèrent pas</td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>La publicité est en général décrite en <a href="/tech/advertising/format/VAST.html"><abbr title="Video Ad Serving Template">VAST</abbr></a>, et mesurée par <a href="/tech/advertising/metrics/OMID.html"><abbr title="Open Measurement Interface Definition">OMID</abbr></a> là où le téléviseur le permet.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Exemples</h2>
+  <ul>
+    <li><a href="/org/us/company/viant/">Viant</a>, dont la plateforme cible des foyers</li>
+    <li><a href="/org/us/company/amazon/dsp/">Amazon DSP</a>, qui donne accès à Prime Video et à Netflix</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Une publicité peut être comptée alors que le téléviseur est éteint et que seul le boîtier fonctionne ;</li>
+    <li>avec l'insertion côté serveur, les appels viennent d'un centre de données, ce qui ressemble à du <a href="/tech/advertising/fraud/">trafic invalide</a> et peut être imité ;</li>
+    <li>une même publicité revient souvent, car la répétition est mal contrôlée d'un service à l'autre.</li>
+  </ul>
+</section>
+<!--#include virtual="/footer.html" -->

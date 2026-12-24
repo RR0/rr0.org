@@ -1,0 +1,44 @@
+<!--#include virtual="/header-start.html" -->
+<title>Traceur publicitaire</title>
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Tracker</i> : élément ajouté à une publicité ou à une page pour signaler un événement à un serveur.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Permettre à chaque partie de compter elle-même, sans dépendre du décompte de l'autre.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Selon qui le fournit, un traceur est :</p>
+  <ul>
+    <li><b><i lang="en">first-party</i></b> : placé par le propriétaire du site ;</li>
+    <li><b><i lang="en">third-party</i></b> (tiers) : placé pour une autre société, comme l'<a href="/tech/advertising/AdServer.html"><i lang="en">ad server</i></a> de l'<a href="/tech/advertising/Advertiser.html">annonceur</a> ou un vérificateur.</li>
+  </ul>
+  <p>Il signale une <a href="/tech/advertising/Impression.html">impression</a>, la visibilité, un clic ou une <b>conversion</b>, c'est-à-dire l'action attendue sur le site de l'<a href="/tech/advertising/Advertiser.html">annonceur</a>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <ul>
+    <li>le <b>pixel</b> : une image invisible, dont le seul chargement transmet l'information ;</li>
+    <li>le <b>script</b> : du code <a href="/tech/info/soft/proj/design/arch/web/js/index.html">JavaScript</a>, capable d'observer la visibilité ou les interactions ;</li>
+    <li>la <b>redirection</b> : le lien passe par un serveur qui compte le clic avant d'ouvrir la page de destination ;</li>
+    <li>l'appel de <b>serveur à serveur</b>, sans passer par le navigateur.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>Un pixel d'<a href="/tech/advertising/Impression.html">impression</a> s'écrit ainsi :</p>
+  <pre>&lt;img src="https://mesure.example/imp?campagne=42&amp;cb=839201" width="1" height="1" alt=""&gt;</pre>
+  <p>Le nombre aléatoire (<i lang="en">cache buster</i>) empêche le navigateur de réutiliser une réponse en cache, et donc de ne pas compter l'<a href="/tech/advertising/Impression.html">impression</a>.</p>
+  <p>Pour attribuer les visites, l'adresse de destination porte des paramètres <abbr title="Urchin Tracking Module">UTM</abbr>, lus par l'outil d'analyse de l'<a href="/tech/advertising/Advertiser.html">annonceur</a> <span class="source">Google: <a href="https://support.google.com/analytics/answer/10917952">URL builders: Collect campaign data with custom URLs</a>, Analytics Help</span> :</p>
+  <pre>https://annonceur.example/?utm_source=journal&amp;utm_medium=banniere&amp;utm_campaign=rentree</pre>
+  <p>Un gestionnaire de balises (<i lang="en">tag manager</i>), tel <a href="https://tagmanager.google.com/">Google Tag Manager</a>, permet d'ajouter des traceurs à un site sans en modifier le code.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Deux traceurs posés sur la même <a href="/tech/advertising/Impression.html">impression</a> donnent rarement le même total ;</li>
+    <li>chaque traceur ralentit la page, et peut être bloqué ;</li>
+    <li>il transmet au moins une adresse <abbr title="Internet Protocol">IP</abbr>, et souvent un <a href="/tech/info/soft/proj/design/arch/web/Cookie.html">cookie</a>, ce qui peut exiger le consentement de l'internaute.</li>
+  </ul>
+</section>
+<!--#include virtual="/footer.html" -->

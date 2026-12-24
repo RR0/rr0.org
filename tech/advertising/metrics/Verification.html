@@ -1,0 +1,79 @@
+<!--#include virtual="/header-start.html" -->
+<title>Vérification publicitaire</title>
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Ad verification</i> : contrôle, par un tiers, des conditions d'affichage d'une publicité.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Vendeur et acheteur ont chacun intérêt au résultat. Un tiers établit si la publicité a été vraiment affichée, à une personne, au bon endroit.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Le contrôle porte sur :</p>
+  <ul>
+    <li>la <b>visibilité</b>, selon les <a href="index.html">seuils</a> du <abbr title="Media Rating Council">MRC</abbr> ;</li>
+    <li>le <a href="/tech/advertising/fraud/">trafic invalide</a>, robots notamment ;</li>
+    <li>le <b>lieu</b> : pays et langue visés ;</li>
+    <li>le <b>contexte</b> : la page convient-elle à la marque ?</li>
+  </ul>
+  <section id="brand-safety">
+    <h3>Contexte et marque</h3>
+    <ul>
+      <li><i lang="en">Brand safety</i> : éviter les contenus que tout <a href="/tech/advertising/Advertiser.html">annonceur</a> refuse, comme la violence ou les contenus illicites ;</li>
+      <li><i lang="en">brand suitability</i> : éviter ceux qui ne conviennent pas à une marque donnée. Une compagnie aérienne écartera les articles sur un accident d'avion.</li>
+    </ul>
+  </section>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Le contrôle intervient à trois moments :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Moment</th>
+      <th>Moyen</th>
+      <th>Effet</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>Avant l'enchère (<i lang="en">pre-bid</i>)</td>
+      <td>Données du vérificateur dans la <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a></td>
+      <td>L'<a href="/tech/advertising/Impression.html">impression</a> n'est pas achetée</td>
+    </tr>
+    <tr>
+      <td>À l'affichage</td>
+      <td>Balise bloquante (<i lang="en">blocking tag</i>) entourant la <a href="/tech/advertising/Creative.html">création</a></td>
+      <td>La <a href="/tech/advertising/Creative.html">création</a> est remplacée, mais l'<a href="/tech/advertising/Impression.html">impression</a> est en général payée</td>
+    </tr>
+    <tr>
+      <td>Après l'affichage</td>
+      <td>Balise de mesure (<i lang="en">monitoring tag</i>)</td>
+      <td>Un bilan, qui peut fonder une réclamation</td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>La balise du vérificateur est un script ajouté à la <a href="/tech/advertising/Creative.html">création</a>. Dans une application, elle obtient ses données par <a href="/tech/advertising/metrics/OMID.html"><abbr title="Open Measurement Interface Definition">OMID</abbr></a>. En vidéo, elle est déclarée dans la réponse <a href="/tech/advertising/format/VAST.html"><abbr title="Video Ad Serving Template">VAST</abbr></a>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Exemples</h2>
+  <ul>
+    <li><a href="/org/us/company/doubleverify/">DoubleVerify</a></li>
+    <li><a href="/org/us/company/ias/">Integral Ad Science</a></li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Deux vérificateurs peuvent aboutir à des résultats différents ;</li>
+    <li>un filtrage par mots-clés trop large prive de publicité des articles d'information légitimes ;</li>
+    <li>le vérificateur est payé par l'une des parties, en général l'<a href="/tech/advertising/Advertiser.html">annonceur</a>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Notes</h2>
+  <p>Moat, autre vérificateur, a été acquis par Oracle en <time>2017</time>. Oracle a cessé son activité publicitaire en <time>2024-09</time> <span class="source">Digiday: <a href="https://digiday.com/marketing/the-rise-stall-and-fall-of-oracles-advertising-business">The rise, stall and fall of Oracle's advertising business</a></span>.</p>
+</section>
+<!--#include virtual="/footer.html" -->

@@ -1,0 +1,68 @@
+<!--#include virtual="/header-start.html" -->
+<title>Fraude publicitaire</title>
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Ad fraud</i> : production d'<a href="/tech/advertising/Impression.html">impressions</a>, de clics ou de conversions factices pour en tirer un revenu.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>La publicité se paie à l'événement, souvent entre des parties qui ne se connaissent pas : simuler l'événement suffit à être payé. Comprendre ces procédés permet de les détecter.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>La profession parle plus largement de <b>trafic invalide</b> (<i lang="en">Invalid Traffic</i>, <abbr title="Invalid Traffic">IVT</abbr>), qui n'est pas toujours malveillant. Le <abbr title="Media Rating Council">MRC</abbr> en distingue deux catégories <span class="source">Media Rating Council: <a href="https://mediaratingcouncil.org/sites/default/files/Standards/IVT%20Addendum%20Update%20062520.pdf">Invalid Traffic Detection and Filtration Standards Addendum</a>, <time data-context="none">2020-06</time></span> :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Catégorie</th>
+      <th>Détection</th>
+      <th>Exemples</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>Général (<abbr title="General Invalid Traffic">GIVT</abbr>)</td>
+      <td>Listes et contrôles courants</td>
+      <td>Robots d'indexation, trafic de centres de données, préchargement de pages</td>
+    </tr>
+    <tr>
+      <td>Sophistiqué (<abbr title="Sophisticated Invalid Traffic">SIVT</abbr>)</td>
+      <td>Analyses poussées, recoupements, intervention humaine</td>
+      <td>Appareils infectés, clics détournés, mesures falsifiées</td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Les procédés les plus connus sont :</p>
+  <ul>
+    <li><b>robots</b> (<i lang="en">bots</i>) : des programmes simulent des internautes, parfois depuis les ordinateurs de victimes ;</li>
+    <li><b>fermes à clics</b> : des personnes sont payées pour cliquer ;</li>
+    <li><b>usurpation de domaine</b> (<i lang="en">domain spoofing</i>) : un site sans valeur se présente dans l'enchère comme un <a href="/tech/advertising/Publisher.html">éditeur</a> réputé ;</li>
+    <li><b>empilement</b> (<i lang="en">ad stacking</i>) : plusieurs publicités sont superposées, seule la première étant visible ;</li>
+    <li><b>publicité d'un pixel</b> (<i lang="en">pixel stuffing</i>) : elle est affichée, mais trop petite pour être vue ;</li>
+    <li><b>détournement d'attribution</b> : un faux clic s'attribue une vente ou une installation qui aurait eu lieu de toute façon.</li>
+  </ul>
+  <p>Les défenses se complètent :</p>
+  <ul>
+    <li><a href="/tech/advertising/fraud/AdsTxt.html">ads.txt</a> et <a href="/tech/advertising/fraud/AdsTxt.html">sellers.json</a>, contre l'usurpation ;</li>
+    <li>la <a href="../metrics/Verification.html">vérification</a>, avant et après l'achat ;</li>
+    <li>la certification des intermédiaires, comme celle du <i lang="en">Trustworthy Accountability Group</i> (<abbr title="Trustworthy Accountability Group">TAG</abbr>), créée en <time>2016</time> <span class="source">Trustworthy Accountability Group: <a href="https://www.tagtoday.net/fraud">Eliminate Fraudulent Traffic</a></span> ;</li>
+    <li>le choix de peu d'intermédiaires, connus.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Exemples</h2>
+  <ul>
+    <li><b>Methbot</b>, révélé fin <time>2016</time>, simulait des internautes regardant des vidéos sur quelque 6 000 domaines usurpés <span class="source">Wikipedia: <a href="https://en.wikipedia.org/wiki/Methbot">Methbot</a></span>. Son organisateur, Aleksandr Zhukov, a été condamné aux États-Unis à dix ans de prison en <time>2021</time> <span class="source">U.S. Attorney's Office, Eastern District of New York: <a href="https://www.justice.gov/usao-edny/pr/russian-cybercriminal-sentenced-10-years-prison-digital-advertising-fraud-scheme">Russian Cybercriminal Sentenced to 10 Years in Prison for Digital Advertising Fraud Scheme</a></span> ;</li>
+    <li><b>3ve</b>, démantelé en <time>2018</time>, a infecté environ 1,7 million d'ordinateurs <span class="source">Wikipedia: <a href="https://en.wikipedia.org/wiki/3ve">3ve</a></span>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Ce qui n'est pas détecté n'est pas compté : un taux mesuré est un minimum ;</li>
+    <li>les estimations du coût mondial de la fraude varient beaucoup, et émanent souvent de sociétés qui vendent des protections ;</li>
+    <li>tout gaspillage n'est pas une fraude. Des sites conçus pour la publicité (<i lang="en">Made For Advertising</i>, <abbr title="Made For Advertising">MFA</abbr>) reçoivent de vrais visiteurs, mais les saturent d'annonces. En <time>2023</time>, une étude américaine leur attribuait 21 % des <a href="/tech/advertising/Impression.html">impressions</a> et 15 % des dépenses examinées <span class="source">ANA: <a href="https://ana.net/content/show/id/pr-2023-06-programmaticstudy">ANA Provides "First Look" at In-depth Programmatic Media Transparency Study</a>, <time data-context="none">2023-06</time></span>.</li>
+  </ul>
+</section>
+<!--#include virtual="/footer.html" -->

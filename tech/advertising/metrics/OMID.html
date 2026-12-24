@@ -1,0 +1,43 @@
+<!--#include virtual="/header-start.html" -->
+<title>Open Measurement</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Standard donnant aux vérificateurs un accès commun aux données d'affichage (<i lang="en">Open Measurement Interface Definition</i>, <abbr title="Open Measurement Interface Definition">OMID</abbr>).</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Éviter à une application d'intégrer le code de chaque société de <a href="/tech/advertising/metrics/Verification.html">vérification publicitaire</a>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>L'<abbr title="Interactive Advertising Bureau">IAB</abbr> Tech Lab distribue <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards/open-measurement-sdk/">Open Measurement SDK</a></span> :</p>
+  <ul>
+    <li>une <b>bibliothèque</b> (<abbr title="Open Measurement Software Development Kit">OM SDK</abbr>), intégrée une fois à l'application ou au lecteur vidéo ;</li>
+    <li>une <b>interface</b>, <abbr title="Open Measurement Interface Definition">OMID</abbr>, que lisent les scripts de mesure.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <pre class="mermaid">
+flowchart LR
+    A[Application ou lecteur] --> K[OM SDK]
+    K -->|OMID : visibilité, événements| V1[Script du vérificateur 1]
+    K -->|OMID| V2[Script du vérificateur 2]
+  </pre>
+  <p>La bibliothèque observe la position de la publicité et ce qui la recouvre. Elle ne juge pas de la visibilité : chaque vérificateur applique ses règles aux mêmes données.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Déploiement</h2>
+  <p>Elle existe pour les applications mobiles, la vidéo sur le web depuis <time>2020-12</time>, et des téléviseurs connectés <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards/open-measurement-sdk/">Open Measurement SDK</a></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <p>La mesure n'est possible que si l'application a intégré la bibliothèque, dans une version assez récente.</p>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

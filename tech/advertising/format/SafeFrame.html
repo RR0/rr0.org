@@ -1,0 +1,63 @@
+<!--#include virtual="/header-start.html" -->
+<title>SafeFrame</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Cadre isolant une publicité de la page qui l'accueille, tout en leur permettant de communiquer.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Une <a href="/tech/advertising/Creative.html">création</a> est du code écrit par un tiers. Placée directement dans la page, elle pourrait en lire le contenu ou le modifier. Isolée dans un cadre ordinaire (<code>iframe</code>), elle ne peut plus ni s'agrandir ni savoir si elle est visible.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>SafeFrame est un cadre géré, doté d'une interface de programmation <span class="source">IAB: <a href="https://www.iab.com/guidelines/safeframe/">SafeFrame Implementation Guidelines</a></span>. La <a href="/tech/advertising/Creative.html">création</a> peut :</p>
+  <ul>
+    <li>demander à s'<b>étendre</b> puis à se replier ;</li>
+    <li>connaître sa <b>position</b> et la part visible de sa surface ;</li>
+    <li>savoir ce que l'<a href="/tech/advertising/Publisher.html">éditeur</a> autorise.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Le cadre est servi depuis un <b>autre domaine</b> que la page : le navigateur interdit alors tout accès direct entre les deux. Un script de part et d'autre échange des messages, et l'<a href="/tech/advertising/Publisher.html">éditeur</a> garde le dernier mot.</p>
+  <pre class="mermaid">
+sequenceDiagram
+    participant C as Création (cadre)
+    participant P as Page de l'éditeur
+    C->>P: register (taille initiale)
+    P-->>C: géométrie, autorisations
+    C->>P: expand
+    P->>P: agrandit le cadre
+    P-->>C: expanded
+  </pre>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>Côté <a href="/tech/advertising/Creative.html">création</a> <span class="source">IAB: <a href="https://github.com/InteractiveAdvertisingBureau/safeframe">SafeFrame</a>, GitHub</span> :</p>
+  <pre>$sf.ext.register(300, 250, (status) =&gt; {
+  if (status === "expanded") afficherVersionLongue()
+})
+
+if ($sf.ext.inViewPercentage() &gt;= 50 &amp;&amp; $sf.ext.supports("exp-ovr")) {
+  $sf.ext.expand({ t: 0, l: 0, b: 250, r: 0, push: false })
+}</pre>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Le standard n'a guère évolué depuis <time>2014</time>. Son successeur prévu est <a href="/tech/advertising/format/SHARC.html"><abbr title="Secure HTML Ad Rich-media Container">SHARC</abbr></a> <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/foundational-standards/sharc-secure-html-ad-rich-media-container/">SHARC</a></span> ;</li>
+    <li>une <a href="/tech/advertising/Creative.html">création</a> qui n'utilise pas l'interface ne peut pas s'étendre ;</li>
+    <li>la page ne contrôle pas ce que la <a href="/tech/advertising/Creative.html">création</a> affiche.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Notes</h2>
+  <p>Google avait proposé un cadre plus strict, <code>&lt;fencedframe&gt;</code>, ne permettant presque aucune communication. Il est désormais obsolète et en cours de retrait <span class="source">MDN: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/fencedframe">&lt;fencedframe&gt;</a></span>.</p>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

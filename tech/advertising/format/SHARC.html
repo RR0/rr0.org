@@ -1,0 +1,38 @@
+<!--#include virtual="/header-start.html" -->
+<title>SHARC</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Secure HTML Ad Rich-media Container</i> : conteneur commun aux publicités du web et des applications.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Une <a href="/tech/advertising/Creative.html">création</a> interactive doit être adaptée à <a href="/tech/advertising/format/SafeFrame.html">SafeFrame</a> pour le web, et à <a href="/tech/advertising/format/MRAID.html"><abbr title="Mobile Rich Media Ad Interface Definitions">MRAID</abbr></a> pour les applications. Un seul standard éviterait ce double travail <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards/sharc/">SHARC is ready</a></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Il définit un <b>conteneur</b>, fourni par l'<a href="/tech/advertising/Publisher.html">éditeur</a>, et son dialogue avec la <a href="/tech/advertising/Creative.html">création</a>. L'isolation y est la règle, et les capacités supplémentaires sont demandées au conteneur.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <pre class="mermaid">
+flowchart TD
+    C[Création unique] --> S[SHARC]
+    S --> W[Conteneur web]
+    S --> M[Conteneur mobile]
+  </pre>
+</section>
+<section class="tag-advertising">
+  <h2>Déploiement</h2>
+  <p>L'<abbr title="Interactive Advertising Bureau">IAB</abbr> Tech Lab a soumis un premier projet à commentaires en <time>2022-04</time>, puis publié un projet final en <time>2022-12</time> <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/foundational-standards/sharc-secure-html-ad-rich-media-container/">SHARC</a></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <p>Un standard ne sert que s'il est adopté à la fois par les <a href="/tech/advertising/Publisher.html">éditeurs</a>, les places de marché et les créateurs. En attendant, <a href="/tech/advertising/format/SafeFrame.html">SafeFrame</a> et <a href="/tech/advertising/format/MRAID.html"><abbr title="Mobile Rich Media Ad Interface Definitions">MRAID</abbr></a> restent nécessaires.</p>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

@@ -1,0 +1,99 @@
+<!--#include virtual="/header-start.html" -->
+<title>ads.txt et sellers.json</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Fichiers publics déclarant qui a le droit de vendre un <a href="/tech/advertising/Inventory.html">inventaire</a>.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Empêcher un tiers de vendre de l'<a href="/tech/advertising/Inventory.html">inventaire</a> en se faisant passer pour un <a href="/tech/advertising/Publisher.html">éditeur</a>, et rendre visibles les intermédiaires.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <table>
+    <thead>
+    <tr>
+      <th>Élément</th>
+      <th>Publié par</th>
+      <th>Question</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td><b>ads.txt</b> (<i lang="en">Authorized Digital Sellers</i>)</td>
+      <td>L'<a href="/tech/advertising/Publisher.html">éditeur</a>, sur son site</td>
+      <td>Qui peut vendre mon <a href="/tech/advertising/Inventory.html">inventaire</a> ?</td>
+    </tr>
+    <tr>
+      <td><b>app-ads.txt</b></td>
+      <td>L'<a href="/tech/advertising/Publisher.html">éditeur</a> d'une application, sur son site</td>
+      <td>La même, pour une application</td>
+    </tr>
+    <tr>
+      <td><b>sellers.json</b></td>
+      <td>La <a href="/tech/advertising/SSP.html"><abbr title="Supply-Side Platform">SSP</abbr></a> ou place de marché</td>
+      <td>Qui sont mes vendeurs ?</td>
+    </tr>
+    <tr>
+      <td><b>SupplyChain</b> (<code>schain</code>)</td>
+      <td>Chaque intermédiaire, dans la demande d'enchère</td>
+      <td>Par qui cette <a href="/tech/advertising/Impression.html">impression</a> est-elle passée ?</td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>L'acheteur recoupe ces informations : le vendeur annoncé dans la demande <a href="/tech/advertising/RTB.html"><abbr title="Real-Time Bidding">RTB</abbr></a> doit figurer dans le fichier de l'<a href="/tech/advertising/Publisher.html">éditeur</a>, et dans celui de la place de marché.</p>
+  <pre class="mermaid">
+flowchart LR
+    B[Demande d'enchère + schain] --> D[DSP]
+    A[ads.txt de l'éditeur] --> D
+    J[sellers.json de la SSP] --> D
+    D --> Q{Vendeur autorisé ?}
+    Q -->|oui| O[Offre]
+    Q -->|non| N[Abstention]
+  </pre>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>Le fichier <code>/ads.txt</code> compte une ligne par vendeur : domaine du système de vente, identifiant du compte, relation, et identifiant facultatif de certification <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/Supply-Chain-Validation/blob/main/ads.txt%20v1.1.md">ads.txt 1.1</a></span> :</p>
+  <pre>ssp.example, 12345, DIRECT, 5jyxf8k54
+autre-ssp.example, 98765, RESELLER
+OWNERDOMAIN=journal.example</pre>
+  <p><code>DIRECT</code> désigne un compte géré par l'<a href="/tech/advertising/Publisher.html">éditeur</a>, <code>RESELLER</code> un revendeur. Pour une application, <code>app-ads.txt</code> a le même format. Il est publié sur le site indiqué dans la boutique d'applications <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/Supply-Chain-Validation/blob/main/app-ads.txt.md">app-ads.txt</a></span>.</p>
+  <p>Le fichier <code>/sellers.json</code> décrit chaque vendeur, qui est soit l'<a href="/tech/advertising/Publisher.html">éditeur</a>, soit un intermédiaire, soit les deux <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/Supply-Chain-Validation/blob/main/sellers-json.md">sellers.json</a></span> :</p>
+  <pre>{
+  "version": "1.0",
+  "sellers": [
+    { "seller_id": "12345", "seller_type": "PUBLISHER", "name": "Journal", "domain": "journal.example" }
+  ]
+}</pre>
+  <p>Enfin, l'objet <code>schain</code> énumère les intermédiaires. <code>complete</code> indique si la chaîne est connue jusqu'à l'<a href="/tech/advertising/Publisher.html">éditeur</a> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb/blob/main/supplychainobject.md">OpenRTB SupplyChain object</a></span> :</p>
+  <pre>"schain": {
+  "ver": "1.0",
+  "complete": 1,
+  "nodes": [
+    { "asi": "ssp.example", "sid": "12345", "hp": 1 }
+  ]
+}</pre>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Ces fichiers n'établissent que l'autorisation de vendre, pas la qualité du trafic ;</li>
+    <li>ils ne servent que si l'acheteur les contrôle ;</li>
+    <li>un vendeur peut y rester confidentiel, et un fichier mal tenu accumule des revendeurs oubliés.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Notes</h2>
+  <p>La première version d'ads.txt date de <time>2017-06</time> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/Supply-Chain-Validation/blob/main/ads.txt%20v1.1.md">ads.txt 1.1</a></span>, celle de sellers.json de <time>2019-07</time> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/Supply-Chain-Validation/blob/main/sellers-json.md">sellers.json</a></span>.</p>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

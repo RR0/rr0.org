@@ -1,0 +1,90 @@
+<!--#include virtual="/header-start.html" -->
+<title>VAST</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Video Ad Serving Template</i> : format décrivant une publicité vidéo à un lecteur.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Permettre à n'importe quel lecteur vidéo d'afficher les publicités de n'importe quel <a href="/tech/advertising/AdServer.html"><i lang="en">ad server</i></a>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>La réponse, en <a href="/tech/info/soft/data/doc/xml/index.html"><abbr title="eXtensible Markup Language">XML</abbr></a>, indique :</p>
+  <ul>
+    <li>les <b>fichiers vidéo</b>, en plusieurs qualités ;</li>
+    <li>la <b>durée</b> et la page de destination ;</li>
+    <li>les adresses à appeler à chaque <b>événement</b> ;</li>
+    <li>les scripts de <a href="../metrics/Verification.html">vérification</a>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>La réponse contient la publicité (<i lang="en">inline</i>), ou renvoie à celle d'un autre serveur (<i lang="en">wrapper</i>). Chaque intermédiaire peut ainsi ajouter ses <a href="/tech/advertising/metrics/Tracker.html">traceurs</a> :</p>
+  <pre class="mermaid">
+sequenceDiagram
+    participant L as Lecteur vidéo
+    participant S as SSP
+    participant A as Ad server annonceur
+    L->>S: demande
+    S-->>L: wrapper (traceurs de la SSP)
+    L->>A: demande
+    A-->>L: inline (vidéo, traceurs)
+    L->>L: lecture
+    L->>S: impression
+    L->>A: impression
+  </pre>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <pre>&lt;VAST version="4.2"&gt;
+  &lt;Ad id="42"&gt;
+    &lt;InLine&gt;
+      &lt;AdSystem&gt;Exemple&lt;/AdSystem&gt;
+      &lt;AdTitle&gt;Rentrée&lt;/AdTitle&gt;
+      &lt;Impression&gt;https://mesure.example/imp&lt;/Impression&gt;
+      &lt;Creatives&gt;
+        &lt;Creative&gt;
+          &lt;Linear&gt;
+            &lt;Duration&gt;00:00:15&lt;/Duration&gt;
+            &lt;TrackingEvents&gt;
+              &lt;Tracking event="midpoint"&gt;https://mesure.example/50&lt;/Tracking&gt;
+              &lt;Tracking event="complete"&gt;https://mesure.example/100&lt;/Tracking&gt;
+            &lt;/TrackingEvents&gt;
+            &lt;MediaFiles&gt;
+              &lt;MediaFile delivery="progressive" type="video/mp4" width="1280" height="720"&gt;https://cdn.example/rentree.mp4&lt;/MediaFile&gt;
+            &lt;/MediaFiles&gt;
+          &lt;/Linear&gt;
+        &lt;/Creative&gt;
+      &lt;/Creatives&gt;
+    &lt;/InLine&gt;
+  &lt;/Ad&gt;
+&lt;/VAST&gt;</pre>
+  <p>Cet extrait est simplifié. Les événements <code>start</code>, <code>firstQuartile</code>, <code>midpoint</code>, <code>thirdQuartile</code> et <code>complete</code> servent à calculer la complétion, donc certains <a href="../metrics/#billing">points de facturation</a>.</p>
+  <section id="interactive">
+    <h3>Vidéo interactive</h3>
+    <p>Le lecteur et une <a href="/tech/advertising/Creative.html">création</a> interactive communiquaient par <abbr title="Video Player-Ad Interface Definition">VPAID</abbr>, qui exécutait le code de la publicité dans le lecteur. Ce format obsolète est remplacé par deux standards <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards-old/video-player-ad-interface-definition-vpaid/">Video Player-Ad Interface Definition (VPAID)</a></span> :</p>
+    <ul>
+      <li><b><abbr title="Secure Interactive Media Interface Definition">SIMID</abbr></b>, pour l'interaction : la <a href="/tech/advertising/Creative.html">création</a> s'exécute dans un cadre isolé et ne peut qu'adresser des demandes au lecteur <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/simid">Secure Interactive Media Interface Definition (SIMID)</a></span> ;</li>
+      <li><b><a href="/tech/advertising/metrics/OMID.html"><abbr title="Open Measurement Interface Definition">OMID</abbr></a></b>, pour la mesure.</li>
+    </ul>
+  </section>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Chaque renvoi allonge l'attente et peut échouer. Au-delà du délai, la publicité est perdue ;</li>
+    <li>les lecteurs ne gèrent pas tous les versions récentes du format.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Notes</h2>
+  <p>La version 4.0, de <time>2016</time>, sépare la vidéo du code interactif et de la vérification <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards/vast/">Digital Video Ad Serving Template (VAST)</a></span>.</p>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

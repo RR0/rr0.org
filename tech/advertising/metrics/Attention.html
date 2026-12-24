@@ -1,0 +1,79 @@
+<!--#include virtual="/header-start.html" -->
+<title>Attention publicitaire</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Estimation de l'attention réellement portée à une publicité.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Aller plus loin que la <a href="index.html">visibilité</a>, qui établit seulement que la publicité pouvait être vue.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>L'<abbr title="Interactive Advertising Bureau">IAB</abbr> et le <abbr title="Media Rating Council">MRC</abbr> distinguent quatre approches <span class="source">IAB & MRC: <a href="https://www.iab.com/wp-content/uploads/2025/11/IAB_MRC_Attention_Measurement_Guidelines_November_2025.pdf">Attention Measurement Guidelines</a>, <time data-context="none">2025-11</time></span> :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Approche</th>
+      <th>Exemples</th>
+      <th>Échelle</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>Signaux techniques</td>
+      <td>Durée à l'écran, défilement, son, interactions</td>
+      <td>Toutes les <a href="/tech/advertising/Impression.html">impressions</a></td>
+    </tr>
+    <tr>
+      <td>Suivi visuel</td>
+      <td>Mouvement des yeux (<i lang="en">eye tracking</i>), expressions du visage</td>
+      <td>Un groupe de volontaires</td>
+    </tr>
+    <tr>
+      <td>Observation physiologique et neurologique</td>
+      <td>Rythme cardiaque, activité cérébrale</td>
+      <td>Un petit groupe, en laboratoire</td>
+    </tr>
+    <tr>
+      <td>Panels et enquêtes</td>
+      <td>Souvenir de la publicité</td>
+      <td>Un échantillon</td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Les approches se combinent souvent : un panel établit le lien entre regard et signaux techniques, puis un modèle statistique l'étend à toutes les <a href="/tech/advertising/Impression.html">impressions</a>.</p>
+  <pre class="mermaid">
+flowchart LR
+    P[Panel : regard mesuré] --> M[Modèle]
+    S1[Signaux du panel] --> M
+    M --> E[Attention estimée]
+    S2[Signaux de chaque impression] --> E
+  </pre>
+</section>
+<section class="tag-advertising">
+  <h2>Exemples</h2>
+  <ul>
+    <li><a href="/org/eu/fr/company/xplnai/">xpln.ai</a></li>
+    <li><a href="/org/us/company/doubleverify/">DoubleVerify</a></li>
+    <li><a href="/org/us/company/ias/">Integral Ad Science</a></li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Le résultat est une <b>estimation</b>, pas une observation de chaque personne ;</li>
+    <li>chaque fournisseur a son modèle et son échelle : leurs résultats ne se comparent pas directement ;</li>
+    <li>une publicité gênante attire l'attention sans servir l'<a href="/tech/advertising/Advertiser.html">annonceur</a>.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

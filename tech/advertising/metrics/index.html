@@ -32,7 +32,7 @@ flowchart LR
   <p>Les exemples portent sur une même <a href="/tech/advertising/Campaign.html">campagne</a> vidéo fictive : 1 000 € dépensés, 200 000 <a href="/tech/advertising/Impression.html">impressions</a>, dont 140 000 visibles et 80 000 vues en entier, 400 clics, 20 achats rapportant 2 000 €.</p>
   <section id="billing">
     <h3>Points de facturation</h3>
-    <p>Le <b>point de facturation</b> (<i lang="en">billing point</i>) est l'événement qui rend la publicité payable. Il est fixé par le contrat :</p>
+    <p>Le <dfn id="billing-point"><b>point de facturation</b> (<i lang="en">billing point</i>)</dfn> est l'événement qui rend la publicité payable. Il est fixé par le contrat :</p>
     <table>
       <thead>
       <tr>
@@ -86,50 +86,50 @@ flowchart LR
     </thead>
     <tbody>
     <tr>
-      <td><b id="CPM"><abbr title="Coût Pour Mille">CPM</abbr></b></td>
+      <td><dfn id="CPM"><b><abbr title="Coût Pour Mille">CPM</abbr></b></dfn></td>
       <td>dépense ÷ <a href="/tech/advertising/Impression.html">impressions</a> × 1 000</td>
       <td>Mille <a href="/tech/advertising/Impression.html">impressions</a>. Référence de la <a href="/tech/advertising/sale/">vente</a> d'espace <span class="source">Google: <a href="https://support.google.com/google-ads/answer/6310">Cost-per-thousand impressions (CPM): Definition</a>, Google Ads Help</span></td>
       <td>5 €</td>
     </tr>
     <tr>
-      <td><b id="vCPM"><abbr title="viewable CPM">vCPM</abbr></b></td>
+      <td><dfn id="vCPM"><b><abbr title="viewable CPM">vCPM</abbr></b></dfn></td>
       <td>dépense ÷ <a href="/tech/advertising/Impression.html">impressions</a> visibles × 1 000</td>
       <td>Mille <a href="/tech/advertising/Impression.html">impressions</a> visibles</td>
       <td>7,14 €</td>
     </tr>
     <tr>
-      <td><b id="CPV"><abbr title="Coût Par Vue">CPV</abbr></b></td>
+      <td><dfn id="CPV"><b><abbr title="Coût Par Vue">CPV</abbr></b></dfn></td>
       <td>dépense ÷ vues</td>
       <td>Une vue, dont la définition dépend de la plateforme : 30 secondes ou une interaction pour certains formats de YouTube <span class="source">Google: <a href="https://support.google.com/google-ads/answer/2472735">About YouTube's cost-per-view (CPV) bidding</a>, Google Ads Help</span></td>
       <td>Selon la définition</td>
     </tr>
     <tr>
-      <td><b id="CPCV"><abbr title="Cost Per Completed View">CPCV</abbr></b></td>
+      <td><dfn id="CPCV" title="Cost Per Completed View, coût par vue complète"><b><abbr title="Cost Per Completed View">CPCV</abbr></b></dfn></td>
       <td>dépense ÷ vues complètes</td>
       <td>Une vidéo vue en entier <span class="source">AppsFlyer: <a href="https://www.appsflyer.com/glossary/cpcv/">Cost per completed view (CPCV)</a></span></td>
       <td>0,0125 €</td>
     </tr>
     <tr>
-      <td><b id="CPC"><abbr title="Coût Par Clic">CPC</abbr></b></td>
+      <td><dfn id="CPC"><b><abbr title="Coût Par Clic">CPC</abbr></b></dfn></td>
       <td>dépense ÷ clics</td>
       <td>Un clic <span class="source">Google: <a href="https://support.google.com/google-ads/answer/116495">Cost-per-click (CPC): Definition</a>, Google Ads Help</span></td>
       <td>2,50 €</td>
     </tr>
     <tr>
-      <td><b id="CPE"><abbr title="Cost Per Engagement">CPE</abbr></b></td>
+      <td><dfn id="CPE" title="Cost Per Engagement, coût par interaction"><b><abbr title="Cost Per Engagement">CPE</abbr></b></dfn></td>
       <td>dépense ÷ interactions</td>
       <td>Une interaction avec la publicité, dont le contrat donne la liste</td>
       <td>Selon la définition</td>
     </tr>
     <tr>
-      <td><b id="CPA"><abbr title="Coût Par Acquisition">CPA</abbr></b></td>
+      <td><dfn id="CPA"><b><abbr title="Coût Par Acquisition">CPA</abbr></b></dfn></td>
       <td>dépense ÷ conversions</td>
       <td>Une conversion : achat, inscription...</td>
       <td>50 €</td>
     </tr>
     </tbody>
   </table>
-    <p>Le <b id="eCPM"><abbr title="effective CPM">eCPM</abbr></b> ramène au coût pour mille une <a href="/tech/advertising/Campaign.html">campagne</a> facturée autrement : vendue 2,50 € le clic, celle-ci aurait un eCPM de 5 €. L'<a href="/tech/advertising/Publisher.html">éditeur</a> peut ainsi comparer ses sources de revenus.</p>
+    <p>Le <dfn id="eCPM"><b><abbr title="effective CPM">eCPM</abbr></b></dfn> ramène au coût pour mille une <a href="/tech/advertising/Campaign.html">campagne</a> facturée autrement : vendue 2,50 € le clic, celle-ci aurait un eCPM de 5 €. L'<a href="/tech/advertising/Publisher.html">éditeur</a> peut ainsi comparer ses sources de revenus.</p>
   </section>
   <section>
     <h3>Taux</h3>
@@ -144,43 +144,43 @@ flowchart LR
     </thead>
     <tbody>
     <tr>
-      <td><b id="viewability">Visibilité</b> (<i lang="en">viewability</i>)</td>
+      <td><dfn id="viewability"><b>Visibilité</b> (<i lang="en">viewability</i>)</dfn></td>
       <td><a href="/tech/advertising/Impression.html">impressions</a> visibles ÷ <a href="/tech/advertising/Impression.html">impressions</a> mesurables</td>
       <td>Part réellement affichée à l'écran <span class="source">Google: <a href="https://support.google.com/google-ads/answer/7029393">Understanding viewability and Active View reporting metrics</a>, Google Ads Help</span></td>
       <td>70 %</td>
     </tr>
     <tr>
-      <td><b id="CTR"><abbr title="Click-Through Rate">CTR</abbr></b></td>
+      <td><dfn id="CTR" title="Click-Through Rate, taux de clic"><b><abbr title="Click-Through Rate">CTR</abbr></b></dfn></td>
       <td>clics ÷ <a href="/tech/advertising/Impression.html">impressions</a></td>
       <td>Taux de clic <span class="source">Google: <a href="https://support.google.com/google-ads/answer/2615875">Clickthrough rate (CTR): Definition</a>, Google Ads Help</span></td>
       <td>0,2 %</td>
     </tr>
     <tr>
-      <td><b id="VTR"><abbr title="View-Through Rate">VTR</abbr></b></td>
+      <td><dfn id="VTR" title="View-Through Rate, taux de vue"><b><abbr title="View-Through Rate">VTR</abbr></b></dfn></td>
       <td>vues ÷ <a href="/tech/advertising/Impression.html">impressions</a></td>
       <td>Taux de vue <span class="source">Google: <a href="https://support.google.com/google-ads/answer/2375431">About YouTube ads and view metrics</a>, Google Ads Help</span></td>
       <td>Selon la définition</td>
     </tr>
     <tr>
-      <td><b id="VCR"><abbr title="Video Completion Rate">VCR</abbr></b></td>
+      <td><dfn id="VCR" title="Video Completion Rate, taux de complétion"><b><abbr title="Video Completion Rate">VCR</abbr></b></dfn></td>
       <td>vues complètes ÷ vidéos démarrées</td>
       <td>Taux de complétion</td>
       <td>40 % si toutes démarrent</td>
     </tr>
     <tr>
-      <td><b id="CVR"><abbr title="Conversion Rate">CVR</abbr></b></td>
+      <td><dfn id="CVR" title="Conversion Rate, taux de conversion"><b><abbr title="Conversion Rate">CVR</abbr></b></dfn></td>
       <td>conversions ÷ clics</td>
       <td>Taux de conversion <span class="source">Google: <a href="https://support.google.com/google-ads/answer/2684489">Conversion rate: Definition</a>, Google Ads Help</span></td>
       <td>5 %</td>
     </tr>
     <tr>
-      <td><b><i lang="en">Win rate</i></b></td>
+      <td><dfn id="win-rate" title="taux d'enchères gagnées"><b><i lang="en">Win rate</i></b></dfn></td>
       <td>enchères gagnées ÷ offres</td>
       <td>Compétitivité d'un acheteur</td>
       <td>-</td>
     </tr>
     <tr>
-      <td><b><i lang="en">Fill rate</i></b></td>
+      <td><dfn id="fill-rate" title="taux de remplissage"><b><i lang="en">Fill rate</i></b></dfn></td>
       <td><a href="/tech/advertising/Impression.html">impressions</a> vendues ÷ demandes</td>
       <td>Taux de remplissage d'un <a href="/tech/advertising/Publisher.html">éditeur</a></td>
       <td>-</td>
@@ -201,19 +201,19 @@ flowchart LR
     </thead>
     <tbody>
     <tr>
-      <td><b>Portée</b> (<i lang="en">reach</i>)</td>
+      <td><dfn id="reach"><b>Portée</b> (<i lang="en">reach</i>)</dfn></td>
       <td>personnes différentes touchées</td>
       <td>Étendue de la <a href="/tech/advertising/Campaign.html">campagne</a></td>
       <td>50 000, par hypothèse</td>
     </tr>
     <tr>
-      <td><b>Répétition</b> (<i lang="en">frequency</i>)</td>
+      <td><dfn id="frequency"><b>Répétition</b> (<i lang="en">frequency</i>)</dfn></td>
       <td><a href="/tech/advertising/Impression.html">impressions</a> ÷ portée</td>
       <td>Nombre moyen d'expositions par personne</td>
       <td>4</td>
     </tr>
     <tr>
-      <td><b id="ROAS"><abbr title="Return On Ad Spend">ROAS</abbr></b></td>
+      <td><dfn id="ROAS" title="Return On Ad Spend, rendement publicitaire"><b><abbr title="Return On Ad Spend">ROAS</abbr></b></dfn></td>
       <td>ventes attribuées ÷ dépense</td>
       <td>Rendement publicitaire <span class="source">Google: <a href="https://support.google.com/google-ads/answer/6268637">About Target ROAS bidding</a>, Google Ads Help</span></td>
       <td>200 %</td>
@@ -261,7 +261,10 @@ flowchart LR
     <li>le <a href="#ROAS"><abbr title="Return On Ad Spend">ROAS</abbr></a> dépend de la règle attribuant une vente à une publicité, et ne dit pas si la vente aurait eu lieu sans elle.</li>
   </ul>
 </section>
-<style>td [id] {
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
   scroll-margin-top: 110px;
 }</style>
 <script type="module">

@@ -1,0 +1,115 @@
+<!--#include virtual="/header-start.html" -->
+<title>Identification publicitaire</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Moyens de reconnaître un même internaute d'une page, d'un site ou d'un appareil à l'autre.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Limiter la répétition d'une publicité, recibler un visiteur et attribuer une vente.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <table>
+    <thead>
+    <tr>
+      <th>Moyen</th>
+      <th>Portée</th>
+      <th>Principal obstacle</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td><a href="/tech/info/soft/proj/design/arch/web/Cookie.html">cookie</a> <i lang="en">first-party</i></td>
+      <td>Un site</td>
+      <td>Durée parfois limitée par le navigateur</td>
+    </tr>
+    <tr>
+      <td><a href="/tech/info/soft/proj/design/arch/web/Cookie.html">cookie</a> <i lang="en">third-party</i></td>
+      <td>Tous les sites où le tiers est présent</td>
+      <td>Bloqué ou cloisonné par Safari et Firefox</td>
+    </tr>
+    <tr>
+      <td>Identifiant mobile</td>
+      <td>Toutes les applications d'un appareil</td>
+      <td>Autorisation exigée par Apple</td>
+    </tr>
+    <tr>
+      <td>Adresse électronique hachée</td>
+      <td>Tous les sites où l'internaute s'est identifié</td>
+      <td>Peu d'internautes s'identifient</td>
+    </tr>
+    <tr>
+      <td>Adresse <abbr title="Internet Protocol">IP</abbr></td>
+      <td>Un foyer ou une entreprise</td>
+      <td>Changeante et partagée</td>
+    </tr>
+    <tr>
+      <td>Empreinte (<i lang="en">fingerprinting</i>)</td>
+      <td>Un navigateur, d'après ses caractéristiques</td>
+      <td>Incertaine, difficile à refuser, interdite par Apple dans les applications</td>
+    </tr>
+    </tbody>
+  </table>
+  <p>Une identification est <b>déterministe</b> si elle repose sur une donnée certaine, comme une adresse électronique, et <b>probabiliste</b> si elle est déduite d'indices.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <section id="cookie-sync">
+    <h3>Synchronisation de cookies</h3>
+    <p>Un cookie n'est lisible que par le domaine qui l'a déposé. Une <a href="/tech/advertising/SSP.html"><abbr title="Supply-Side Platform">SSP</abbr></a> et une <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a> connaissent donc le même internaute sous deux identifiants, qu'elles doivent faire correspondre (<i lang="en">cookie sync</i> ou <i lang="en">cookie matching</i>) :</p>
+    <pre class="mermaid">
+sequenceDiagram
+    participant N as Navigateur
+    participant S as SSP
+    participant D as DSP
+    N->>S: pixel (cookie SSP = A12)
+    S-->>N: redirection vers la DSP
+    N->>D: pixel (cookie DSP = Z98)
+    D-->>N: redirection vers la SSP, avec Z98
+    N->>S: pixel (A12, Z98)
+    S->>S: enregistre A12 = Z98
+  </pre>
+    <p>Lors d'une enchère, la <a href="/tech/advertising/SSP.html"><abbr title="Supply-Side Platform">SSP</abbr></a> peut alors transmettre à chaque acheteur son propre identifiant, dans <code>user.buyeruid</code> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span>. <a href="/org/us/asso/prebid/">Prebid Server</a> conserve ces correspondances dans un cookie de son domaine <span class="source">Prebid.org: <a href="https://docs.prebid.org/prebid-server/developers/pbs-cookie-sync.html">Prebid Server User ID Sync</a></span>.</p>
+  </section>
+  <section>
+    <h3>Identifiants partagés</h3>
+    <p>Un identifiant commun évite cette synchronisation. Il est souvent dérivé d'une adresse électronique, comme Unified ID 2.0, promu par <a href="/org/us/company/thetradedesk/">The Trade Desk</a> <span class="source">Unified ID 2.0: <a href="https://unifiedid.com/docs/intro">UID2 overview</a></span>. Le <b>hachage</b> transforme l'adresse en un code dont on ne peut la déduire directement. Mais la même adresse donne toujours le même code : c'est une pseudonymisation, pas une anonymisation.</p>
+  </section>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p><a href="/org/us/asso/prebid/">Prebid.js</a> réunit les identifiants disponibles et les transmet aux enchérisseurs. Il ne conserve rien sans le <a href="/tech/advertising/privacy/Consent.html">consentement</a> requis <span class="source">Prebid.org: <a href="https://docs.prebid.org/dev-docs/modules/userId.html">User ID Module</a></span> :</p>
+  <pre>pbjs.setConfig({
+  userSync: {
+    userIds: [{
+      name: "sharedId",
+      storage: { type: "cookie", name: "_sharedID", expires: 30 }
+    }]
+  }
+})</pre>
+</section>
+<section class="tag-advertising">
+  <h2>Déploiement</h2>
+  <ul>
+    <li><b>Safari</b> bloque tous les cookies tiers depuis <time>2020-03</time> <span class="source">Wilander, John: <a href="https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/">Full Third-Party Cookie Blocking and More</a>, WebKit, <time data-context="none">2020-03-24</time></span> ;</li>
+    <li><b>Firefox</b> les cloisonne par site, par défaut, depuis <time>2022-06</time> <span class="source">Mozilla: <a href="https://blog.mozilla.org/en/mozilla/firefox-rolls-out-total-cookie-protection-by-default-to-all-users-worldwide/">Firefox rolls out Total Cookie Protection by default to more users worldwide</a>, <time data-context="none">2022-06-14</time></span> ;</li>
+    <li><b>Chrome</b> devait les supprimer. Google y renonce en <time>2025-04</time> <span class="source">Google: <a href="https://privacysandbox.google.com/blog/privacy-sandbox-next-steps">Next steps for Privacy Sandbox and tracking protections in Chrome</a>, <time data-context="none">2025-04-22</time></span>, puis abandonne la plupart des techniques de remplacement de sa <i lang="en">Privacy Sandbox</i> en <time>2025-10</time> <span class="source">Google: <a href="https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies">Update on Plans for Privacy Sandbox Technologies</a>, <time data-context="none">2025-10-17</time></span> ;</li>
+    <li><b>iOS</b> exige depuis sa version 14.5 l'accord de l'utilisateur pour qu'une application le suive (<i lang="en">App Tracking Transparency</i>, <abbr title="App Tracking Transparency">ATT</abbr>) ou lise l'identifiant publicitaire (<abbr title="IDentifier For Advertisers">IDFA</abbr>) <span class="source">Apple: <a href="https://developer.apple.com/app-store/user-privacy-and-data-use/">User privacy and data use</a></span>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Contourner le blocage des cookies par une autre technique ne dispense pas du <a href="/tech/advertising/privacy/Consent.html">consentement</a> ;</li>
+    <li>la correspondance n'est jamais complète : une part des internautes reste inconnue de l'acheteur ;</li>
+    <li>ces protections peuvent aussi servir ceux qui les imposent. En <time>2025-03</time>, l'Autorité de la concurrence française sanctionne Apple de 150 millions d'euros pour la mise en œuvre d'<abbr title="App Tracking Transparency">ATT</abbr>, jugée disproportionnée <span class="source">Autorité de la concurrence: <a href="https://www.autoritedelaconcurrence.fr/fr/article/ciblage-publicitaire-lautorite-de-la-concurrence-prononce-une-sanction-de-150-000-000-euros">Ciblage publicitaire : l'Autorité de la concurrence prononce une sanction de 150 000 000 euros à l'encontre d'Apple</a>, <time data-context="none">2025-03-31</time></span>.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

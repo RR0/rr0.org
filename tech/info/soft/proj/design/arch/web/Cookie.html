@@ -1,65 +1,87 @@
 <!--#include virtual="/header-start.html" -->
 <title>Cookie</title>
-<meta content="https://www.w3.org/Protocols/rfc2109/rfc2109" name="url"/>
+<meta content="https://www.rfc-editor.org/rfc/rfc6265" name="url"/>
 <!--#include virtual="/header-end.html" -->
+<p>Petite donnée qu'un site confie au navigateur, et que celui-ci lui renvoie à chaque requête.</p>
 <section>
   <h2>Motivation</h2>
+  <p>Conserver un état entre deux requêtes <a href="/tech/info/soft/net/protocole/7/HTTP.html">HTTP</a>, protocole qui n'en garde aucun : session ouverte, panier, langue choisie...</p>
+</section>
+<section>
+  <h2>Analyse</h2>
+  <p>Selon sa durée, un cookie est <span class="source">MDN: <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies">Using HTTP cookies</a></span> :</p>
   <ul>
-    <li>Gérer un état <a href="/tech/info/soft/net/protocole/7/HTTP.html">HTTP</a> ;</li>
+    <li><b>de session</b> : supprimé à la fin de la session du navigateur ;</li>
+    <li><b>persistant</b> : conservé jusqu'à une date ou pendant une durée données.</li>
+  </ul>
+  <p>Selon son origine, il est :</p>
+  <ul>
+    <li><b>interne</b> (<i lang="en">first-party</i>) : déposé par le site visité ;</li>
+    <li><b>tiers</b> (<i lang="en">third-party</i>) : déposé par un autre domaine dont la page charge un élément, une <a href="/tech/advertising/privacy/Identity.html">publicité</a> par exemple. Présent sur de nombreux sites, ce tiers peut suivre l'internaute de l'un à l'autre.</li>
   </ul>
 </section>
 <section>
-  <h2>Structure</h2>
-  <p>La gestion des cookies est prise en charge par le protocole <a href="/tech/info/soft/net/protocole/7/HTTP.html">HTTP</a>.
-  </p>
-  <p>Un cookie contient :</p>
-  <ul>
-    <li>Un en-tête (<i lang="en">header</i>) constitué de :
-      <ul>
-        <li>Une commande :
-          <ul>
-            <li>GET </li>
-            <li>POST</li>
-            <li>PUT</li>
-            <li>DELETE</li>
-            <li>HEAD</li>
-          </ul>
-        </li>
-        <li>Une <a href="/tech/info/soft/net/internet/URI.html">URI</a> de ressource à obtenir (monChemin/maResource)
-          ;</li>
-        <li>Des champs d'en-tête (<code>Content-type</code>, <code>Content-length</code>, etc.)</li>
-      </ul>
-    </li>
-    <li>Des éventuelles données (POST, upload)</li>
-  </ul>
+  <h2>Conception</h2>
+  <p>Un cookie est un couple nom-valeur, accompagné d'attributs <span class="source">MDN: <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie">Set-Cookie header</a></span> :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Attribut</th>
+      <th>Rôle</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td><code>Domain</code>, <code>Path</code></td>
+      <td>Adresses auxquelles le renvoyer</td>
+    </tr>
+    <tr>
+      <td><code>Max-Age</code>, <code>Expires</code></td>
+      <td>Durée en secondes, ou date d'expiration</td>
+    </tr>
+    <tr>
+      <td><code>Secure</code></td>
+      <td>Envoi en HTTPS seulement</td>
+    </tr>
+    <tr>
+      <td><code>HttpOnly</code></td>
+      <td>Lecture interdite à <a href="/tech/info/soft/proj/design/arch/web/js/index.html">JavaScript</a></td>
+    </tr>
+    <tr>
+      <td><code>SameSite</code></td>
+      <td>Envoi depuis un autre site : jamais (<code>Strict</code>), en suivant un lien (<code>Lax</code>) ou toujours (<code>None</code>, avec <code>Secure</code>)</td>
+    </tr>
+    <tr>
+      <td><code>Partitioned</code></td>
+      <td>Cookie tiers cloisonné : un exemplaire distinct par site visité</td>
+    </tr>
+    </tbody>
+  </table>
 </section>
 <section>
-  <h2>Exemples</h2>
-  <p>Un exemple de réponse <a href="/tech/info/soft/net/protocole/7/HTTP.html">HTTP</a> envoyant un cookie est :</p>
-  <code><pre> HTTP/1.1 200 OK<br> Content-type: text/html
-Content-length: 148
-Set-cookie: Customer="WILE_E_COYOTE"; Version="1"; Path="/acme"</pre>
-  </code>
-  <p>Un exemple de requête HTTP retournant un cookie :</p>
-  <code><pre>GET javarome/SecondRequest.html
-Content-length: 148
-Cookie: $Version="1"; Customer="WILE_E_COYOTE"; $Path="/acme"</pre>
-  </code>
-</section>
-<section>
-  <h2>Caractéristiques</h2>
-  <ul>
-    <li>Créés par <a href="/org/us/company/netscape/index.html">Netscape</a> ;</li>
-    <li>Standardisés par la RFC 2109 ;</li>
-    <li>Stockés dans <code>C:\Documents and Settings\</code>login<code>\Cookies</code> par <a
-      href="/org/us/company/ms/MSIE.html">MSIE</a>/Windows ;</li>
-  </ul>
+  <h2>Implémentation</h2>
+  <p>Le serveur dépose le cookie dans sa réponse :</p>
+  <pre>HTTP/1.1 200 OK
+Content-Type: text/html
+Set-Cookie: __Host-session=8f3a1c; Path=/; Secure; HttpOnly; SameSite=Lax; Max-Age=3600</pre>
+  <p>Le navigateur le renvoie dans ses requêtes suivantes, sans les attributs :</p>
+  <pre>GET /compte HTTP/1.1
+Host: www.example.com
+Cookie: __Host-session=8f3a1c</pre>
+  <p>Le préfixe <code>__Host-</code> impose que le cookie soit sécurisé, et limité au serveur qui l'a déposé <span class="source">MDN: <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie">Set-Cookie header</a></span>.</p>
 </section>
 <section>
   <h2>Limitations</h2>
   <ul>
-    <li>4096 octets maximum ;</li>
-    <li>Leur support peut être désactivé sur certains navigateurs ; </li>
+    <li>Un cookie est limité à environ 4 096 octets. Étant renvoyé à chaque requête, il doit rester petit ;</li>
+    <li>volé, un cookie de session permet d'usurper l'identité de l'utilisateur ;</li>
+    <li>l'utilisateur peut le supprimer ou le refuser ;</li>
+    <li>Safari bloque les cookies tiers, et supprime après sept jours sans interaction avec le site ceux créés par JavaScript <span class="source">WebKit: <a href="https://webkit.org/tracking-prevention/">Tracking Prevention in WebKit</a></span>. Firefox cloisonne les cookies tiers <span class="source">Mozilla: <a href="https://blog.mozilla.org/en/mozilla/firefox-rolls-out-total-cookie-protection-by-default-to-all-users-worldwide/">Firefox rolls out Total Cookie Protection by default to more users worldwide</a>, <time data-context="none">2022-06-14</time></span>. Chrome a renoncé à les supprimer <span class="source">Google: <a href="https://privacysandbox.google.com/blog/privacy-sandbox-next-steps">Next steps for Privacy Sandbox and tracking protections in Chrome</a>, <time data-context="none">2025-04-22</time></span> ;</li>
+    <li>en Europe, un cookie qui n'est pas strictement nécessaire exige le consentement de l'internaute, en application de la directive <a href="/droit/privacy/ePrivacy.html">ePrivacy</a>.</li>
   </ul>
+</section>
+<section>
+  <h2>Notes</h2>
+  <p>Les cookies sont imaginés en <time>1994-06</time> par Lou Montulli, chez <a href="/org/us/company/netscape/index.html">Netscape</a>. Ils sont standardisés en <time>1997</time> (<abbr title="Request For Comments">RFC</abbr> 2109), puis en <time>2000</time> (<abbr title="Request For Comments">RFC</abbr> 2965) et en <time>2011</time> (<abbr title="Request For Comments">RFC</abbr> 6265) <span class="source">Wikipedia: <a href="https://en.wikipedia.org/wiki/HTTP_cookie">HTTP cookie</a></span>. Une nouvelle version est en cours de publication fin <time>2026</time> <span class="source">IETF: <a href="https://datatracker.ietf.org/doc/draft-ietf-httpbis-rfc6265bis/">Cookies: HTTP State Management Mechanism (draft-ietf-httpbis-rfc6265bis)</a></span>.</p>
 </section>
 <!--#include virtual="/footer.html" -->

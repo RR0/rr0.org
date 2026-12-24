@@ -1,0 +1,67 @@
+<!--#include virtual="/header-start.html" -->
+<title>Consentement publicitaire</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Recueil de l'accord de l'internaute au dépôt de <a href="/tech/advertising/metrics/Tracker.html">traceurs</a> et à l'usage de ses données.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Respecter la directive <a href="/droit/privacy/ePrivacy.html">ePrivacy</a> et le <a href="/droit/privacy/GDPR.html"><abbr title="Règlement Général sur la Protection des Données">RGPD</abbr></a>, et pouvoir le prouver.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Le consentement doit être libre, spécifique, éclairé et univoque. En pratique, la <abbr title="Commission Nationale de l'Informatique et des Libertés">CNIL</abbr> demande notamment :</p>
+  <ul>
+    <li>de ne déposer <b>aucun <a href="/tech/advertising/metrics/Tracker.html">traceur</a></b> non exempté avant le choix <span class="source">CNIL: <a href="https://www.cnil.fr/fr/cookies-et-autres-traceurs/que-dit-la-loi">Cookies et traceurs : que dit la loi ?</a>, <time data-context="none">2020-09-29</time></span> ;</li>
+    <li>de permettre de <b>refuser aussi simplement</b> que d'accepter, par exemple par deux boutons de même niveau <span class="source">CNIL: <a href="https://cnil.fr/sites/default/files/2026-01/recommandation_cookies_consolidee.pdf">Recommandation "cookies et autres traceurs" consolidée</a>, <time data-context="none">2026-01</time></span> ;</li>
+    <li>de présenter les <b>finalités</b> et les destinataires ;</li>
+    <li>de pouvoir <b>changer d'avis</b> à tout moment.</li>
+  </ul>
+  <p>Elle considère comme une bonne pratique de conserver le choix, accord ou refus, pendant six mois <span class="source">CNIL: <a href="https://cnil.fr/sites/default/files/2026-01/recommandation_cookies_consolidee.pdf">Recommandation "cookies et autres traceurs" consolidée</a>, <time data-context="none">2026-01</time></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Une <b>plateforme de gestion du consentement</b> (<i lang="en">Consent Management Platform</i>, <abbr title="Consent Management Platform">CMP</abbr>) affiche le bandeau, enregistre le choix et le communique :</p>
+  <pre class="mermaid">
+sequenceDiagram
+    participant I as Internaute
+    participant C as CMP
+    participant P as Page
+    participant T as Partenaires
+    P->>C: chargement
+    C->>I: bandeau
+    I->>C: choix
+    C->>C: enregistrement
+    C-->>P: choix disponible
+    P->>T: appels, avec le choix
+  </pre>
+  <p>Le choix est transmis aux partenaires publicitaires dans un format commun, le <a href="/tech/advertising/privacy/TCF.html"><abbr title="Transparency & Consent Framework">TCF</abbr></a>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Déploiement</h2>
+  <p>Pour diffuser des publicités personnalisées dans l'Espace économique européen et au Royaume-Uni, Google exige depuis le <time>2024-01-16</time> une plateforme qu'il a certifiée et qui utilise le <abbr title="Transparency & Consent Framework">TCF</abbr> <span class="source">Google: <a href="https://support.google.com/admanager/answer/13554116">Google consent management requirements for serving ads in the EEA, the UK, and Switzerland</a>, Ad Manager Help</span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Exemples</h2>
+  <p>Des amendes de la <abbr title="Commission Nationale de l'Informatique et des Libertés">CNIL</abbr> concernant les cookies :</p>
+  <ul>
+    <li>Google, 325 millions d'euros en <time>2025-09</time>, en partie pour des publicités insérées entre les courriels de Gmail <span class="source">CNIL: <a href="https://www.cnil.fr/fr/node/167505">Régulation des cookies : la CNIL poursuit le plan d'action initié en 2019 et prononce deux amendes à l'encontre de GOOGLE et SHEIN</a>, <time data-context="none">2025-09-03</time></span> ;</li>
+    <li>Shein, 150 millions d'euros en <time>2025-09</time> <span class="source">CNIL: <a href="https://www.cnil.fr/fr/node/167505">Régulation des cookies : la CNIL poursuit le plan d'action initié en 2019 et prononce deux amendes à l'encontre de GOOGLE et SHEIN</a>, <time data-context="none">2025-09-03</time></span> ;</li>
+    <li>Fnac Darty, 7 millions d'euros en <time>2026-10</time> <span class="source">CNIL: <a href="https://www.cnil.fr/fr/sanction-cookies-app-fnac">Cookies et application mobile : sanctions de 7 millions d'euros à l'encontre des sociétés FNAC DARTY PARTICIPATIONS ET SERVICES et FNAC DIRECT</a>, <time data-context="none">2026-10-29</time></span>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Un bandeau peut influencer le choix par sa présentation (<i lang="en">dark patterns</i>) ;</li>
+    <li>le "consentir ou payer" est discuté : selon le Comité européen de la protection des données, les grandes plateformes ne devraient pas s'en tenir à ces deux seules options <span class="source">European Data Protection Board: <a href="https://www.edpb.europa.eu/system/files/2024-04/edpb_opinion_202408_consentorpay_en.pdf">Opinion 08/2024 on Valid Consent in the Context of Consent or Pay Models Implemented by Large Online Platforms</a>, <time data-context="none">2024-04-17</time></span> ;</li>
+    <li>le consentement vaut aussi hors du web. En <time>2026-04</time>, la <abbr title="Commission Nationale de l'Informatique et des Libertés">CNIL</abbr> a précisé quand il est requis pour les pixels de suivi dans les courriels <span class="source">CNIL: <a href="https://www.cnil.fr/fr/recommandation-pixel-suivi-courriels">Pixels de suivi dans les courriers électroniques</a>, <time data-context="none">2026-04-14</time></span>.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

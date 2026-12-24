@@ -1,0 +1,67 @@
+<!--#include virtual="/header-start.html" -->
+<title>DMP</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Data Management Platform</i> : plateforme réunissant des données pour en former des audiences <span class="source">Wikipedia: <a href="https://en.wikipedia.org/wiki/Data_management_platform">Data management platform</a></span>.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Exploiter dans la publicité des données dispersées entre plusieurs outils.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Elle collecte des données, les classe en <b>segments</b>, tels que "intéressé par le jardinage", puis les transmet aux systèmes d'achat. Elle ne doit pas être confondue avec d'autres outils :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Outil</th>
+      <th>Données</th>
+      <th>Usage</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td><abbr title="Data Management Platform">DMP</abbr></td>
+      <td>Surtout pseudonymes et de courte durée, souvent issues de tiers</td>
+      <td>Publicité</td>
+    </tr>
+    <tr>
+      <td><abbr title="Customer Data Platform">CDP</abbr></td>
+      <td>Clients et visiteurs identifiés de l'entreprise</td>
+      <td>Toute la relation client</td>
+    </tr>
+    <tr>
+      <td><abbr title="Customer Relationship Management">CRM</abbr></td>
+      <td>Clients et prospects, contacts et contrats</td>
+      <td>Vente et service</td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <pre class="mermaid">
+flowchart LR
+    S[Sites et applications] --> M[DMP]
+    T[Données tierces] --> M
+    M --> G[Segments]
+    G -->|synchronisation| D[DSP]
+    G --> P[Ad server éditeur]
+  </pre>
+  <p>La transmission suppose que la <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a> reconnaisse les mêmes internautes, donc une <a href="Identity.html#cookie-sync">synchronisation</a>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Reposant beaucoup sur les cookies tiers, elle perd de son intérêt là où ils sont bloqués ;</li>
+    <li>la qualité des données achetées est difficile à vérifier ;</li>
+    <li>la société qui l'emploie doit s'assurer que les données ont été recueillies légalement.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

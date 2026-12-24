@@ -1,0 +1,85 @@
+<!--#include virtual="/header-start.html" -->
+<title>TCF</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Transparency & Consent Framework</i> : standard européen de transmission du <a href="/tech/advertising/privacy/Consent.html">consentement</a> publicitaire.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Faire connaître le choix de l'internaute à toute la chaîne publicitaire, dans un format que chacun sait lire.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Géré par <abbr title="Interactive Advertising Bureau">IAB</abbr> Europe, il définit :</p>
+  <ul>
+    <li>une <b>liste de sociétés</b> participantes (<i lang="en">Global Vendor List</i>, <abbr title="Global Vendor List">GVL</abbr>), au nombre de 1 040 en <time>2026-12</time> <span class="source">IAB Europe: <a href="https://vendor-list.consensu.org/v3/vendor-list.json">Global Vendor List</a>, <time data-context="none">2026-12-17</time></span> ;</li>
+    <li>des <b>finalités</b> aux libellés imposés ;</li>
+    <li>une <b>chaîne</b> codant le choix (<i lang="en">TC String</i>).</li>
+  </ul>
+  <p>Les onze finalités sont <span class="source">IAB Europe: <a href="https://vendor-list.consensu.org/v3/vendor-list.json">Global Vendor List</a>, <time data-context="none">2026-12-17</time></span> :</p>
+  <ol>
+    <li>stocker ou lire des informations sur un appareil ;</li>
+    <li>choisir une publicité à partir de données limitées ;</li>
+    <li>créer un profil publicitaire ;</li>
+    <li>utiliser ce profil ;</li>
+    <li>créer un profil de contenu ;</li>
+    <li>utiliser ce profil ;</li>
+    <li>mesurer la performance des publicités ;</li>
+    <li>mesurer celle des contenus ;</li>
+    <li>étudier les publics par des statistiques ;</li>
+    <li>développer et améliorer les services ;</li>
+    <li>choisir un contenu à partir de données limitées.</li>
+  </ol>
+  <p>S'y ajoutent deux fonctions soumises à un accord particulier : la géolocalisation précise, et l'identification active de l'appareil.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <pre class="mermaid">
+flowchart LR
+    I[Internaute] -->|choix| C[CMP]
+    C -->|TC String| S[SSP]
+    S -->|TC String| D[DSP]
+    G[Liste des sociétés] --> C
+    G --> S
+    G --> D
+  </pre>
+  <p>La chaîne comporte des parties séparées par un point : le choix lui-même, la liste des sociétés présentées à l'internaute, et éventuellement les choix propres à l'<a href="/tech/advertising/Publisher.html">éditeur</a> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/GDPR-Transparency-and-Consent-Framework/blob/master/TCFv2/IAB%20Tech%20Lab%20-%20Consent%20string%20and%20vendor%20list%20formats%20v2.md">Consent string and vendor list formats v2</a></span>. Seule une <a href="/tech/advertising/privacy/Consent.html"><abbr title="Consent Management Platform">CMP</abbr></a> enregistrée peut la créer.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>La page interroge la plateforme par une fonction commune <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/GDPR-Transparency-and-Consent-Framework/blob/master/TCFv2/IAB%20Tech%20Lab%20-%20CMP%20API%20v2.md">CMP API v2</a></span> :</p>
+  <pre>__tcfapi("addEventListener", 2, (tcData, success) =&gt; {
+  if (!success) return
+  const choisi = ["tcloaded", "useractioncomplete"].includes(tcData.eventStatus)
+  if (choisi &amp;&amp; (tcData.gdprApplies === false || tcData.purpose.consents[1])) {
+    chargerPublicites(tcData.tcString)
+  }
+})</pre>
+  <p>Dans une demande <a href="/tech/advertising/RTB.html"><abbr title="Real-Time Bidding">RTB</abbr></a>, la chaîne figure dans <code>user.consent</code> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span> :</p>
+  <pre>{
+  "regs": { "gdpr": 1 },
+  "user": { "consent": "CQ..." }
+}</pre>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Il transmet un choix, mais n'empêche pas techniquement une société de passer outre ;</li>
+    <li>l'internaute ne peut raisonnablement examiner une liste de centaines de sociétés ;</li>
+    <li>le respecter ne garantit pas la conformité au <a href="/droit/privacy/GDPR.html"><abbr title="Règlement Général sur la Protection des Données">RGPD</abbr></a>. En <time>2025-05</time>, la justice belge confirme une amende de 250 000 € contre <abbr title="Interactive Advertising Bureau">IAB</abbr> Europe, et juge que la chaîne est elle-même une <a href="/tech/advertising/privacy/index.html">donnée personnelle</a> <span class="source">Autorité de protection des données: <a href="https://www.dataprotectionauthority.be/the-market-court-rules-in-the-iab-europe-case">The Market Court rules in the IAB Europe case</a>, <time data-context="none">2025-05-14</time></span>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Notes</h2>
+  <ul>
+    <li>La première version date de <time>2018-04</time>. La 2.3, obligatoire depuis le <time>2026-02-28</time>, impose d'indiquer les sociétés présentées à l'internaute <span class="source">IAB Europe: <a href="https://iabeurope.eu/transparency-consent-framework/">Transparency & Consent Framework</a></span>. La 2.4 est inscrite à la spécification en <time>2026-05</time> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/GDPR-Transparency-and-Consent-Framework/blob/master/TCFv2/IAB%20Tech%20Lab%20-%20Consent%20string%20and%20vendor%20list%20formats%20v2.md">Consent string and vendor list formats v2</a></span> ;</li>
+    <li>le <i lang="en">Global Privacy Protocol</i> (<abbr title="Global Privacy Protocol">GPP</abbr>) regroupe dans un même message ce choix et ceux d'autres régions, dont le Canada et des États américains <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/gpp/">Global Privacy Protocol</a></span>.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

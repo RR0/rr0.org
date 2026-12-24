@@ -1,0 +1,66 @@
+<!--#include virtual="/header-start.html" -->
+<title>Publicité et vie privée</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Usage de données personnelles par la publicité en ligne, et règles qui l'encadrent.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Concilier deux intérêts : celui de l'<a href="/tech/advertising/Advertiser.html">annonceur</a>, qui veut toucher certaines personnes et mesurer l'effet obtenu, et celui de chacun à ne pas être suivi à son insu.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>La publicité utilise des données pour :</p>
+  <ul>
+    <li><b>cibler</b>, d'après un profil ;</li>
+    <li><b>limiter la répétition</b> d'une annonce ;</li>
+    <li><b>mesurer</b> et attribuer une vente ;</li>
+    <li><b>détecter la fraude</b>.</li>
+  </ul>
+  <p>Même sans nom, ces données sont en général personnelles, dès lors qu'elles se rapportent à un identifiant propre à un navigateur ou à un appareil.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>En Europe, deux questions se posent successivement :</p>
+  <pre class="mermaid">
+flowchart TD
+    A[Lire ou écrire sur le terminal] --> B{Strictement nécessaire ?}
+    B -->|oui| D[Pas de consentement]
+    B -->|non| C[Consentement : ePrivacy]
+    C --> E[Utiliser les données]
+    D --> E
+    E --> F{Données personnelles ?}
+    F -->|oui| G[Base légale : RGPD]
+    F -->|non| H[Libre]
+  </pre>
+  <p>Les éléments en jeu sont :</p>
+  <ul>
+    <li><b>Droit</b> : <a href="/droit/privacy/ePrivacy.html">ePrivacy</a> et <a href="/droit/privacy/GDPR.html"><abbr title="Règlement Général sur la Protection des Données">RGPD</abbr></a> ;</li>
+    <li><b>Recueil du choix</b> : <a href="Consent.html">plateforme de consentement</a> ;</li>
+    <li><b>Transmission du choix</b> : <a href="/tech/advertising/privacy/TCF.html"><abbr title="Transparency & Consent Framework">TCF</abbr></a> ;</li>
+    <li><b>Reconnaissance</b> d'un internaute : <a href="Identity.html">identification</a> ;</li>
+    <li><b>Constitution d'audiences</b> : <a href="/tech/advertising/privacy/DMP.html"><abbr title="Data Management Platform">DMP</abbr></a>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>Certaines formes de publicité se passent de profil :</p>
+  <ul>
+    <li>le <a href="/tech/advertising/Targeting.html">ciblage</a> <b>contextuel</b>, d'après le sujet de la page ;</li>
+    <li>les <i lang="en">clean rooms</i>, où deux sociétés croisent leurs données sans se les communiquer, et n'obtiennent que des résultats agrégés. Elles traitent toutefois des données personnelles en entrée.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Une demande <a href="/tech/advertising/RTB.html"><abbr title="Real-Time Bidding">RTB</abbr></a> est reçue par de nombreuses sociétés, sans que l'<a href="/tech/advertising/Publisher.html">éditeur</a> puisse vérifier ce qu'elles en font ;</li>
+    <li>même une publicité non personnalisée peut exiger un <a href="/tech/advertising/privacy/Consent.html">consentement</a>, si elle dépose un <a href="/tech/advertising/metrics/Tracker.html">traceur</a> pour compter ou limiter les affichages.</li>
+  </ul>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

@@ -6,7 +6,6 @@ import {
   BaseReplaceCommand,
   CLI,
   CMSGenerator,
-  CodeReplacerFactory,
   DescriptionReplaceCommand,
   IndexedReplacerFactory,
   PlaceReplacerFactory,
@@ -28,6 +27,8 @@ import {
 } from "ssg-api"
 import { getRR0Options } from "./RR0Options"
 import { UpdatesSection } from "./UpdatesSection"
+import { CodePresentationFactory } from "./CodePresentationFactory"
+import { buildCodePresentation } from "./code/build"
 
 interface CMSGeneratorArgs {
   /**
@@ -179,6 +180,7 @@ const directoryPages = [
   "people/index.html", "people/witness/index.html", "people/militaires.html", "people/scientifiques.html", "people/astronomes.html", "people/politicians.html", "people/dirigeants.html", "people/pilotes.html", "people/contactes.html", "people/ufologues.html", "tech/info/Personnes.html", "people/Contributeurs.html"
 ]
 getRR0Options().then(async ({mail, dataOptions, siteBaseUrl, sourceRegistryFileName, directoryOptions}) => {
+  await buildCodePresentation(outDir)
   // The home page's first section: the pages changed on the last days.
   const updatesFragment = "updates.html"
   if (args.updates === "false") {
@@ -209,7 +211,7 @@ getRR0Options().then(async ({mail, dataOptions, siteBaseUrl, sourceRegistryFileN
     new DescriptionReplaceCommand("UFO data for french-reading people", "abstract")
   ]
   const contentsReplacers = [
-    new DomReplaceCommand("code", new CodeReplacerFactory()),
+    new DomReplaceCommand("code", new CodePresentationFactory()),
     new ClassDomReplaceCommand(new PlaceReplacerFactory(), "place"),
     new ClassDomReplaceCommand(new WitnessReplacerFactory(), "temoin", "temoin1", "temoin2", "temoin3"),
     new ClassDomReplaceCommand(new IndexedReplacerFactory(), "indexed"),

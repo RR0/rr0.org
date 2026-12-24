@@ -33,13 +33,13 @@ sequenceDiagram
 <section class="tag-advertising">
   <h2>Implémentation</h2>
   <p>Côté <a href="/tech/advertising/Creative.html">création</a> <span class="source">IAB: <a href="https://github.com/InteractiveAdvertisingBureau/safeframe">SafeFrame</a>, GitHub</span> :</p>
-  <pre>$sf.ext.register(300, 250, (status) =&gt; {
+  <pre><code class="language-js">$sf.ext.register(300, 250, (status) =&gt; {
   if (status === "expanded") afficherVersionLongue()
 })
 
 if ($sf.ext.inViewPercentage() &gt;= 50 &amp;&amp; $sf.ext.supports("exp-ovr")) {
   $sf.ext.expand({ t: 0, l: 0, b: 250, r: 0, push: false })
-}</pre>
+}</code></pre>
 </section>
 <section class="tag-advertising">
   <h2>Limitations</h2>

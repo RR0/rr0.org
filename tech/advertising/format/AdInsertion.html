@@ -66,14 +66,14 @@ sequenceDiagram
 <section class="tag-advertising">
   <h2>Implémentation</h2>
   <p>En <abbr title="HTTP Live Streaming">HLS</abbr>, le flux est une liste de segments. L'insertion côté serveur y place ceux de la publicité, encadrés de ruptures :</p>
-  <pre>#EXTINF:6.0,
+  <pre><code class="language-text">#EXTINF:6.0,
 programme-041.ts
 #EXT-X-DISCONTINUITY
 #EXTINF:6.0,
 publicite-01.ts
 #EXT-X-DISCONTINUITY
 #EXTINF:6.0,
-programme-042.ts</pre>
+programme-042.ts</code></pre>
 </section>
 <section class="tag-advertising">
   <h2>Limitations</h2>

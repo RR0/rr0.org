@@ -87,7 +87,9 @@ During the content step, special tags are transformed:
 - **`<a class="source" href="https://...">label</a>`** — external source citation.
 - **`<a class="source" href="/internal/page.html"></a>`** — internal source (empty link body; rendered automatically
   from the target page metadata).
-- **`<code>`** — syntax highlighted code blocks.
+- **`<pre><code class="language-js">…</code></pre>`** — CodeMirror blocks, read-only by default, with syntax
+  highlighting and copying. Escape HTML in examples. `data-editable="true"` on `<code>` or `<pre>` enables local
+  editing. Inline `<code>` stays inline. The build adds local editor assets only to pages containing blocks.
 - **`<span class="temoin*">`** — witness rendering.
 - **`<span class="indexed">`** — indexed item rendering.
 - Units — SI unit expressions.

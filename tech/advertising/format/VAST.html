@@ -36,7 +36,7 @@ sequenceDiagram
 </section>
 <section class="tag-advertising">
   <h2>Implémentation</h2>
-  <pre>&lt;VAST version="4.2"&gt;
+  <pre><code class="language-xml">&lt;VAST version="4.2"&gt;
   &lt;Ad id="42"&gt;
     &lt;InLine&gt;
       &lt;AdSystem&gt;Exemple&lt;/AdSystem&gt;
@@ -58,7 +58,7 @@ sequenceDiagram
       &lt;/Creatives&gt;
     &lt;/InLine&gt;
   &lt;/Ad&gt;
-&lt;/VAST&gt;</pre>
+&lt;/VAST&gt;</code></pre>
   <p>Cet extrait est simplifié. Les événements <code>start</code>, <code>firstQuartile</code>, <code>midpoint</code>, <code>thirdQuartile</code> et <code>complete</code> servent à calculer la complétion, donc certains <a href="../metrics/#billing">points de facturation</a>.</p>
   <section id="interactive">
     <h3>Vidéo interactive</h3>

@@ -47,18 +47,18 @@ flowchart LR
 <section class="tag-advertising">
   <h2>Implémentation</h2>
   <p>La page interroge la plateforme par une fonction commune <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/GDPR-Transparency-and-Consent-Framework/blob/master/TCFv2/IAB%20Tech%20Lab%20-%20CMP%20API%20v2.md">CMP API v2</a></span> :</p>
-  <pre>__tcfapi("addEventListener", 2, (tcData, success) =&gt; {
+  <pre><code class="language-js">__tcfapi("addEventListener", 2, (tcData, success) =&gt; {
   if (!success) return
   const choisi = ["tcloaded", "useractioncomplete"].includes(tcData.eventStatus)
   if (choisi &amp;&amp; (tcData.gdprApplies === false || tcData.purpose.consents[1])) {
     chargerPublicites(tcData.tcString)
   }
-})</pre>
+})</code></pre>
   <p>Dans une demande <a href="/tech/advertising/RTB.html"><abbr title="Real-Time Bidding">RTB</abbr></a>, la chaîne figure dans <code>user.consent</code> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span> :</p>
-  <pre>{
+  <pre><code class="language-json">{
   "regs": { "gdpr": 1 },
   "user": { "consent": "CQ..." }
-}</pre>
+}</code></pre>
 </section>
 <section class="tag-advertising">
   <h2>Limitations</h2>

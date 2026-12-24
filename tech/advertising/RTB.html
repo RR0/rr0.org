@@ -74,7 +74,7 @@ sequenceDiagram
 <section class="tag-advertising">
   <h2>Implémentation</h2>
   <p>Les messages OpenRTB sont en général du <abbr title="JavaScript Object Notation">JSON</abbr> échangé en <a href="/tech/info/soft/net/protocole/7/HTTP.html">HTTP</a>. Voici une requête (<i lang="en">bid request</i>) simplifiée :</p>
-  <pre>{
+  <pre><code class="language-json">{
   "id": "a1b2c3",
   "at": 1,
   "tmax": 120,
@@ -88,9 +88,9 @@ sequenceDiagram
   ],
   "site": { "domain": "example.com" },
   "device": { "ua": "Mozilla/5.0 ..." }
-}</pre>
+}</code></pre>
   <p>Et une réponse (<i lang="en">bid response</i>) :</p>
-  <pre>{
+  <pre><code class="language-json">{
   "id": "a1b2c3",
   "cur": "EUR",
   "seatbid": [
@@ -109,7 +109,7 @@ sequenceDiagram
       ]
     }
   ]
-}</pre>
+}</code></pre>
   <p>Les principaux attributs sont <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span> :</p>
   <table>
     <thead>

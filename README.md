@@ -153,6 +153,25 @@ In case the last name contain multiple words, just write it in camel case, like 
 
 `<span class="people">Werner VonBraun</time>`
 
+#### code
+
+Use semantic block markup with an optional language:
+
+```html
+<pre><code class="language-js">const message = "Bonjour"</code></pre>
+```
+
+Escape HTML examples (`&lt;`, `&gt;`, `&amp;`). Inline `<code>` remains inline. Blocks are enhanced with
+[CodeMirror 6](https://codemirror.net/), syntax highlighting, line numbers and a copy button, in read-only mode by
+default. Set `data-editable="true"` on `<code>` or `<pre>` to allow local editing; examples are never executed.
+Language names and aliases such as `html`, `css`, `js`, `ts`, `json`, `python`, `java`, `sql`, and `sh` are supported
+through CodeMirror's language catalogue. Without a recognised language, the block is displayed as plain text.
+The editor follows the reader's light/dark theme. The original source remains readable without JavaScript.
+
+`CodePresentationFactory.ts` preserves the legacy CMS escaping and the code attributes, and adds the script and
+stylesheet only to pages with code blocks. `npm run build` bundles the editor and separate language modules into
+`out/code/`, served from RR0 itself. `npm run build:code` rebuilds just those assets without generating pages.
+
 #### section
 
 ##### Contextual effects

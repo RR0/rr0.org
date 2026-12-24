@@ -95,7 +95,7 @@ sequenceDiagram
 <section class="tag-advertising">
   <h2>Implémentation</h2>
   <p>La bibliothèque la plus répandue est <a href="/org/us/asso/prebid/">Prebid.js</a>. Exemple avec la balise <a href="https://developers.google.com/publisher-tag"><abbr title="Google Publisher Tag">GPT</abbr></a> de <a href="/org/us/company/alphabet/google/product/gam/">Google Ad Manager</a> <span class="source">Prebid.org: <a href="https://docs.prebid.org/dev-docs/examples/basic-example.html">Basic Prebid.js Example</a></span> :</p>
-  <pre>const adUnits = [{
+  <pre><code class="language-js">const adUnits = [{
   code: "pave-article",
   mediaTypes: { banner: { sizes: [[300, 250]] } },
   bids: [
@@ -115,7 +115,7 @@ pbjs.que.push(() => {
       googletag.pubads().refresh()
     })
   })
-})</pre>
+})</code></pre>
   <p>L'appel à l'<a href="/tech/advertising/AdvertisingServer.html"><i lang="en">ad server</i></a> est retenu jusqu'à la réception des offres ou l'expiration du délai. En production, un second délai doit déclencher l'appel même si la bibliothèque ne se charge pas.</p>
 </section>
 <section class="tag-advertising">

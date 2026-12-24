@@ -57,25 +57,25 @@ flowchart LR
 <section class="tag-advertising">
   <h2>Implémentation</h2>
   <p>Le fichier <code>/ads.txt</code> compte une ligne par vendeur : domaine du système de vente, identifiant du compte, relation, et identifiant facultatif de certification <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/Supply-Chain-Validation/blob/main/ads.txt%20v1.1.md">ads.txt 1.1</a></span> :</p>
-  <pre>ssp.example, 12345, DIRECT, 5jyxf8k54
+  <pre><code class="language-text">ssp.example, 12345, DIRECT, 5jyxf8k54
 autre-ssp.example, 98765, RESELLER
-OWNERDOMAIN=journal.example</pre>
+OWNERDOMAIN=journal.example</code></pre>
   <p><code>DIRECT</code> désigne un compte géré par l'<a href="/tech/advertising/Publisher.html">éditeur</a>, <code>RESELLER</code> un revendeur. Pour une application, <code>app-ads.txt</code> a le même format. Il est publié sur le site indiqué dans la boutique d'applications <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/Supply-Chain-Validation/blob/main/app-ads.txt.md">app-ads.txt</a></span>.</p>
   <p>Le fichier <code>/sellers.json</code> décrit chaque vendeur, qui est soit l'<a href="/tech/advertising/Publisher.html">éditeur</a>, soit un intermédiaire, soit les deux <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/Supply-Chain-Validation/blob/main/sellers-json.md">sellers.json</a></span> :</p>
-  <pre>{
+  <pre><code class="language-json">{
   "version": "1.0",
   "sellers": [
     { "seller_id": "12345", "seller_type": "PUBLISHER", "name": "Journal", "domain": "journal.example" }
   ]
-}</pre>
+}</code></pre>
   <p>Enfin, l'objet <code>schain</code> énumère les intermédiaires. <code>complete</code> indique si la chaîne est connue jusqu'à l'<a href="/tech/advertising/Publisher.html">éditeur</a> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb/blob/main/supplychainobject.md">OpenRTB SupplyChain object</a></span> :</p>
-  <pre>"schain": {
+  <pre><code class="language-json">"schain": {
   "ver": "1.0",
   "complete": 1,
   "nodes": [
     { "asi": "ssp.example", "sid": "12345", "hp": 1 }
   ]
-}</pre>
+}</code></pre>
 </section>
 <section class="tag-advertising">
   <h2>Limitations</h2>

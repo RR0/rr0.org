@@ -60,13 +60,13 @@ sequenceDiagram
 <section class="tag-advertising">
   <h2>Implémentation</h2>
   <p>La première condition est de laisser passer les robots de recherche. Ceux d'OpenAI se règlent séparément dans <code>robots.txt</code> <span class="source">OpenAI: <a href="https://developers.openai.com/api/docs/bots">Overview of OpenAI Crawlers</a></span> :</p>
-  <pre># Recherche de ChatGPT : autorisée
+  <pre><code class="language-text"># Recherche de ChatGPT : autorisée
 User-agent: OAI-SearchBot
 Allow: /
 
 # Entraînement des modèles : refusé
 User-agent: GPTBot
-Disallow: /</pre>
+Disallow: /</code></pre>
   <p>Le fichier <dfn id="llms-txt" title="présentation d'un site aux agents"><code>llms.txt</code></dfn>, proposé en <time>2024-09</time>, présente un site aux agents <span class="source">Howard, Jeremy: <a href="https://llmstxt.org/">The /llms.txt file</a>, <time data-context="none">2024-09-03</time></span>. La recherche de Google ne l'utilise pas. Elle n'exige pas non plus de données structurées particulières, ni de découper les textes <span class="source">Google: <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Optimizing your website for generative AI features on Google Search</a>, Google Search Central</span>.</p>
 </section>
 <section class="tag-advertising">

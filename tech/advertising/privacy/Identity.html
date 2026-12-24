@@ -79,14 +79,14 @@ sequenceDiagram
 <section class="tag-advertising">
   <h2>Implémentation</h2>
   <p><a href="/org/us/asso/prebid/">Prebid.js</a> réunit les identifiants disponibles et les transmet aux enchérisseurs. Il ne conserve rien sans le <a href="/tech/advertising/privacy/Consent.html">consentement</a> requis <span class="source">Prebid.org: <a href="https://docs.prebid.org/dev-docs/modules/userId.html">User ID Module</a></span> :</p>
-  <pre>pbjs.setConfig({
+  <pre><code class="language-js">pbjs.setConfig({
   userSync: {
     userIds: [{
       name: "sharedId",
       storage: { type: "cookie", name: "_sharedID", expires: 30 }
     }]
   }
-})</pre>
+})</code></pre>
 </section>
 <section class="tag-advertising">
   <h2>Déploiement</h2>

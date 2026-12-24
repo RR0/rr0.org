@@ -1,0 +1,56 @@
+<!--#include virtual="/header-start.html" -->
+<title>Programmatique garanti et preferred deal</title>
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Ventes <a href="/tech/publicite/Programmatique.html">programmatiques</a> à prix fixe, négociées entre un vendeur et un acheteur.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Conserver les conditions négociées d'une <a href="/tech/publicite/vente/Direct.html">vente directe</a> en automatisant son exécution.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Les deux formes diffèrent par l'engagement <span class="source">Google: <a href="https://support.google.com/admanager/answer/7637485">Programmatic Guaranteed vs. Preferred Deals</a>, Ad Manager Help</span> :</p>
+  <ul>
+    <li><b>programmatique garanti</b> (<i lang="en">programmatic guaranteed</i>, <abbr title="Programmatic Guaranteed">PG</abbr>) : le volume est réservé à l'acheteur, et les deux parties s'engagent ;</li>
+    <li><b><i lang="en">preferred deal</i></b> : l'acheteur voit l'<a href="/tech/publicite/Impression.html">impression</a> en premier au prix convenu, mais reste libre de ne pas l'acheter.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>L'accord est repéré par un identifiant, le <b><i lang="en">deal ID</i></b>, que l'acheteur cible dans sa <a href="/tech/publicite/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a>.</p>
+  <p>Si l'acheteur d'un <i lang="en">preferred deal</i> décline l'<a href="/tech/publicite/Impression.html">impression</a>, elle peut être proposée en <a href="/tech/publicite/vente/PMP.html"><abbr title="Private MarketPlace">PMP</abbr></a> puis en <a href="/tech/publicite/vente/EnchereOuverte.html">enchère ouverte</a> <span class="source">Google: <a href="https://support.google.com/admanager/answer/7630763">Preferred Deals overview</a>, Ad Manager Help</span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>Dans une requête OpenRTB, l'accord est un objet <code>Deal</code> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span> :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Attribut</th>
+      <th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td><code>id</code></td>
+      <td><i lang="en">Deal ID</i></td>
+    </tr>
+    <tr>
+      <td><code>bidfloor</code></td>
+      <td>Prix, exprimé au <a href="/tech/publicite/mesure/"><abbr title="Coût Pour Mille">CPM</abbr></a></td>
+    </tr>
+    <tr>
+      <td><code>at</code></td>
+      <td>Type d'enchère. La valeur 3 indique que <code>bidfloor</code> est le prix convenu</td>
+    </tr>
+    <tr>
+      <td><code>guar</code></td>
+      <td>1 si l'accord est garanti : l'acheteur doit alors enchérir</td>
+    </tr>
+    <tr>
+      <td><code>wseat</code></td>
+      <td>Acheteurs autorisés</td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+<!--#include virtual="/footer.html" -->

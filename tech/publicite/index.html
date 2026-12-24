@@ -1,0 +1,85 @@
+<!--#include virtual="/header-start.html" -->
+<title>Publicité en ligne</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Diffusion de messages commerciaux sur des sites web, applications et autres écrans connectés.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <ul>
+    <li>Pour un <b><a href="/tech/publicite/Annonceur.html">annonceur</a></b> (<i lang="en">advertiser</i>) : faire connaître ou vendre un produit auprès d'un public choisi ;</li>
+    <li>pour un <b><a href="/tech/publicite/Editeur.html">éditeur</a></b> (<i lang="en">publisher</i>) : financer un contenu en vendant une part de son espace, l'<b><a href="/tech/publicite/Inventaire.html">inventaire</a></b> (<i lang="en">inventory</i>).</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>L'unité vendue est en général l'<b><a href="/tech/publicite/Impression.html">impression</a></b>, soit un affichage de la publicité, mais le contrat peut fixer un autre <a href="mesure/#facturation">point de facturation</a> : part d'une vidéo regardée, clic... <a href="/tech/publicite/Annonceur.html">Annonceur</a> et <a href="/tech/publicite/Editeur.html">éditeur</a> ne se connaissent en général pas, d'où des intermédiaires de part et d'autre :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Côté achat (<i lang="en">buy side</i>)</th>
+      <th>Côté vente (<i lang="en">sell side</i>)</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td><a href="/tech/publicite/Annonceur.html">Annonceur</a></td>
+      <td><a href="/tech/publicite/Editeur.html">Éditeur</a></td>
+    </tr>
+    <tr>
+      <td><a href="/tech/publicite/Agence.html">Agence</a>, qui conseille et achète pour l'<a href="/tech/publicite/Annonceur.html">annonceur</a></td>
+      <td><a href="/tech/publicite/Regie.html">Régie</a>, qui vend pour l'<a href="/tech/publicite/Editeur.html">éditeur</a></td>
+    </tr>
+    <tr>
+      <td><a href="/tech/publicite/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a>, qui automatise l'achat</td>
+      <td><a href="/tech/publicite/SSP.html"><abbr title="Supply-Side Platform">SSP</abbr></a>, qui automatise la vente</td>
+    </tr>
+    <tr>
+      <td><a href="/tech/publicite/AdServer.html"><i lang="en">Ad server</i></a> de l'<a href="/tech/publicite/Annonceur.html">annonceur</a>, qui héberge et compte les <a href="/tech/publicite/Creation.html">créations</a></td>
+      <td><a href="/tech/publicite/AdServer.html"><i lang="en">Ad server</i></a> de l'<a href="/tech/publicite/Editeur.html">éditeur</a>, qui choisit la publicité à afficher</td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>L'argent va de l'<a href="/tech/publicite/Annonceur.html">annonceur</a> vers l'<a href="/tech/publicite/Editeur.html">éditeur</a>, chaque intermédiaire prélevant sa part. Les données sur l'<a href="/tech/publicite/Emplacement.html">emplacement</a> et l'internaute vont dans l'autre sens :</p>
+  <pre class="mermaid">
+flowchart LR
+    A[Annonceur] --> G[Agence]
+    G --> D[DSP]
+    D --> S[SSP]
+    S --> P[Ad server éditeur]
+    P --> E[Site ou application]
+    G -->|vente directe| P
+    E -.->|données| S
+    S -.->|données| D
+  </pre>
+  <p>Le sujet se décline en :</p>
+  <ul>
+    <li><b>Acteurs</b> : <a href="/tech/publicite/Annonceur.html">annonceur</a>, <a href="/tech/publicite/Agence.html">agence</a>, <a href="/tech/publicite/Editeur.html">éditeur</a>, <a href="/tech/publicite/Regie.html">régie</a></li>
+    <li><b>Objets</b> : <a href="/tech/publicite/Inventaire.html">inventaire</a>, <a href="/tech/publicite/Emplacement.html">emplacement</a>, <a href="/tech/publicite/Impression.html">impression</a>, <a href="/tech/publicite/Creation.html">création</a>, <a href="/tech/publicite/Campagne.html">campagne</a>, <a href="/tech/publicite/Ciblage.html">ciblage</a></li>
+    <li><b>Vente</b> : <a href="vente">modes de vente</a>, <a href="/tech/publicite/vente/Direct.html">vente directe</a>, <a href="/tech/publicite/Programmatique.html">programmatique</a>, <a href="/tech/publicite/vente/Garanti.html">programmatique garanti</a> et <a href="/tech/publicite/vente/Garanti.html"><i lang="en">preferred deal</i></a>, <a href="/tech/publicite/vente/PMP.html"><abbr title="Private MarketPlace">PMP</abbr></a>, <a href="/tech/publicite/vente/EnchereOuverte.html">enchère ouverte</a></li>
+    <li><b>Systèmes</b> : <a href="/tech/publicite/AdServer.html"><i lang="en">ad server</i></a>, <a href="/tech/publicite/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a>, <a href="/tech/publicite/SSP.html"><abbr title="Supply-Side Platform">SSP</abbr></a></li>
+    <li><b>Protocoles</b> : <a href="/tech/publicite/RTB.html"><abbr title="Real-Time Bidding">RTB</abbr></a></li>
+    <li><b>Mesure</b> : <a href="mesure">indicateurs</a> (<a href="/tech/publicite/mesure/"><abbr title="Coût Pour Mille">CPM</abbr></a>, <abbr title="Click-Through Rate">CTR</abbr>, <abbr title="Cost Per Completed View">CPCV</abbr>...)</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Le <a href="/tech/publicite/Ciblage.html">ciblage</a> repose souvent sur des données personnelles : selon la <abbr title="Commission Nationale de l'Informatique et des Libertés">CNIL</abbr>, plus d'une centaine de sociétés peuvent collecter des données lors d'une journée de navigation ordinaire <span class="source">CNIL: <a href="https://www.cnil.fr/fr/publicite-ciblee-en-ligne-quels-enjeux-pour-la-protection-des-donnees-personnelles">Publicité ciblée en ligne : quels enjeux pour la protection des données personnelles ?</a>, <time data-context="none">2020-01-14</time></span>.</li>
+    <li>Les intermédiaires absorbent une part importante de la <a href="Programmatique.html">dépense programmatique</a>.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Notes</h2>
+  <p>Le magazine en ligne <i lang="en">HotWired</i>, lancé le <time>1994-10-27</time>, affiche parmi les premières bannières publicitaires, dont celle d'<abbr title="American Telephone & Telegraph">AT&T</abbr> <span class="source">Wikipedia: <a href="https://en.wikipedia.org/wiki/HotWired">HotWired</a></span>.</p>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

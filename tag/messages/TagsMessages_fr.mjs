@@ -38,6 +38,7 @@ export const tagsMessages_fr = {
     cryptozoology: "Cryptozoologie",
     conspiracy: "Complotisme",
     mathematics: "Mathématiques",
-    philosophy: "Philosophie"
+    philosophy: "Philosophie",
+    advertising: "Publicité"
   }
 }

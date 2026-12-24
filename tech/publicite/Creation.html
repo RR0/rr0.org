@@ -1,0 +1,41 @@
+<!--#include virtual="/header-start.html" -->
+<title>Création publicitaire</title>
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Creative</i> : le contenu affiché, par opposition à l'espace qui l'accueille.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Porter le message de l'<a href="/tech/publicite/Annonceur.html">annonceur</a> sous une forme adaptée à chaque <a href="/tech/publicite/Emplacement.html">emplacement</a>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Les principaux types sont :</p>
+  <ul>
+    <li><b>image</b> fixe ou animée ;</li>
+    <li><b><abbr title="HyperText Markup Language">HTML</abbr></b>, éventuellement interactive (<i lang="en">rich media</i>) ;</li>
+    <li><b>vidéo</b> ou <b>audio</b> ;</li>
+    <li><b><i lang="en">native</i></b> : des éléments séparés (titre, image, texte) que l'<a href="/tech/publicite/Editeur.html">éditeur</a> met en forme selon son site.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Outre son contenu, une création comporte :</p>
+  <ul>
+    <li>une <b>taille</b> ou une durée ;</li>
+    <li>une <b>page de destination</b> (<i lang="en">landing page</i>) ;</li>
+    <li>des <b>traceurs</b> d'<a href="/tech/publicite/Impression.html">impression</a> et de clic.</li>
+  </ul>
+  <p>Elle est hébergée par l'<a href="/tech/publicite/Editeur.html">éditeur</a>, ou par l'<a href="/tech/publicite/AdServer.html"><i lang="en">ad server</i></a> de l'<a href="/tech/publicite/Annonceur.html">annonceur</a>, qui fournit alors une balise.</p>
+  <p>Une création <b>dynamique</b> (<abbr title="Dynamic Creative Optimization">DCO</abbr>) est assemblée au moment de l'affichage, selon le contexte ou l'internaute.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>Dans OpenRTB, la réponse de l'acheteur la transmet dans l'attribut <code>adm</code>, l'identifie par <code>crid</code> et indique son type par <code>mtype</code> : 1 pour une bannière, 2 pour une vidéo, 3 pour un son et 4 pour du <i lang="en">native</i> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Une création lourde ralentit la page et peut s'afficher trop tard pour être vue ;</li>
+    <li>son code venant d'un tiers, il doit être isolé de la page et contrôlé, sous peine de publicité malveillante (<i lang="en">malvertising</i>).</li>
+  </ul>
+</section>
+<!--#include virtual="/footer.html" -->

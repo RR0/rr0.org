@@ -1,0 +1,133 @@
+<!--#include virtual="/header-start.html" -->
+<title>RTB</title>
+<meta content="https://iabtechlab.com/standards/openrtb/" name="url"/>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Real-Time Bidding</i> : enchères en temps réel.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Vendre chaque <a href="/tech/publicite/Impression.html">impression</a> séparément, pendant le chargement de la page.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>L'enchère doit être imperceptible : elle se joue en une fraction de seconde. Vendeurs et acheteurs étant nombreux, ils ont besoin d'un langage commun, <b>OpenRTB</b>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <pre class="mermaid">
+sequenceDiagram
+    participant N as Navigateur
+    participant S as SSP
+    participant D1 as DSP 1
+    participant D2 as DSP 2
+    N->>S: demande de publicité
+    par
+        S->>D1: bid request
+    and
+        S->>D2: bid request
+    end
+    D1-->>S: bid response (3 €)
+    D2-->>S: bid response (5 €)
+    S->>S: enchère
+    S-->>N: création de DSP 2
+    S->>D2: win notice (nurl)
+    N->>S: impression
+    S->>D2: billing notice (burl)
+  </pre>
+  <p>Gagner l'enchère ne signifie pas que la publicité est affichée, d'où deux notifications distinctes : celle du gain et celle de la facturation.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>Les messages OpenRTB sont en général du <abbr title="JavaScript Object Notation">JSON</abbr> échangé en <a href="/tech/info/soft/net/protocole/7/HTTP.html">HTTP</a>. Voici une requête (<i lang="en">bid request</i>) simplifiée :</p>
+  <pre>{
+  "id": "a1b2c3",
+  "at": 1,
+  "tmax": 120,
+  "imp": [
+    {
+      "id": "1",
+      "bidfloor": 2.0,
+      "bidfloorcur": "EUR",
+      "banner": { "format": [{ "w": 300, "h": 250 }] }
+    }
+  ],
+  "site": { "domain": "example.com" },
+  "device": { "ua": "Mozilla/5.0 ..." }
+}</pre>
+  <p>Et une réponse (<i lang="en">bid response</i>) :</p>
+  <pre>{
+  "id": "a1b2c3",
+  "cur": "EUR",
+  "seatbid": [
+    {
+      "seat": "agence-a",
+      "bid": [
+        {
+          "id": "42",
+          "impid": "1",
+          "price": 5.0,
+          "adomain": ["annonceur.example"],
+          "nurl": "https://dsp.example/win?p=${AUCTION_PRICE}",
+          "burl": "https://dsp.example/bill?p=${AUCTION_PRICE}",
+          "adm": "..."
+        }
+      ]
+    }
+  ]
+}</pre>
+  <p>Les principaux attributs sont <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span> :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Attribut</th>
+      <th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td><code>at</code></td>
+      <td>Type d'<a href="vente/EnchereOuverte.html">enchère</a> : 1 au premier prix, 2 au second (par défaut)</td>
+    </tr>
+    <tr>
+      <td><code>tmax</code></td>
+      <td>Délai de réponse maximal en millisecondes, réseau compris</td>
+    </tr>
+    <tr>
+      <td><code>imp</code></td>
+      <td><a href="/tech/publicite/Impression.html">Impressions</a> proposées : bannière, vidéo, audio ou <i lang="en">native</i></td>
+    </tr>
+    <tr>
+      <td><code>price</code></td>
+      <td>Offre, exprimée au <a href="/tech/publicite/mesure/"><abbr title="Coût Pour Mille">CPM</abbr></a> bien qu'elle porte sur une seule <a href="/tech/publicite/Impression.html">impression</a></td>
+    </tr>
+    <tr>
+      <td><code>nurl</code>, <code>burl</code>, <code>lurl</code></td>
+      <td>Adresses à appeler en cas de gain, de facturation et de perte</td>
+    </tr>
+    <tr>
+      <td><code>adm</code></td>
+      <td>Code de la <a href="/tech/publicite/Creation.html">création</a></td>
+    </tr>
+    </tbody>
+  </table>
+  <p>Les <b>macros</b> comme <code>${AUCTION_PRICE}</code> sont remplacées par la place de marché avant l'appel. Un acheteur qui s'abstient répond par un code <a href="/tech/info/soft/net/protocole/7/HTTP.html">HTTP</a> 204, sans contenu.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Une requête peut contenir des données personnelles, reçues par tous les acheteurs consultés, y compris les perdants ;</li>
+    <li>les acheteurs ne répondent qu'à une partie des demandes, dont le traitement a pourtant un coût.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Notes</h2>
+  <p>Le projet OpenRTB est lancé en <time>2010-11</time> par des acteurs de l'achat et de la vente. L'<abbr title="Interactive Advertising Bureau">IAB</abbr> Tech Lab maintient aujourd'hui la branche 2.x, aux côtés d'une version 3.0 distincte <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards/openrtb/">OpenRTB (Real-Time Bidding)</a></span>.</p>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

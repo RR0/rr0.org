@@ -1,0 +1,37 @@
+<!--#include virtual="/header-start.html" -->
+<title>Impression publicitaire</title>
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Affichage d'une publicité, une fois, dans un <a href="/tech/publicite/Emplacement.html">emplacement</a>.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Disposer d'une unité commune pour vendre et comparer, et le plus souvent facturer.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Le terme recouvre des étapes différentes, dont les comptes diminuent à chaque fois :</p>
+  <ol>
+    <li><b>demande</b> (<i lang="en">ad request</i>) : l'<a href="/tech/publicite/Emplacement.html">emplacement</a> réclame une publicité ;</li>
+    <li><b>diffusion</b> (<i lang="en">served impression</i>) : un serveur répond par une <a href="/tech/publicite/Creation.html">création</a> ;</li>
+    <li><b>affichage</b> (<i lang="en">rendered impression</i>) : la <a href="/tech/publicite/Creation.html">création</a> commence à s'afficher ;</li>
+    <li><b>visibilité</b> (<i lang="en">viewable impression</i>) : une part suffisante est à l'écran, assez longtemps (voir les <a href="mesure">seuils</a>).</li>
+  </ol>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Depuis <time>2017-10</time>, les règles de mesure américaines demandent de ne compter une impression qu'à partir du <b>début de l'affichage</b> (<i lang="en">begin to render</i>), et non dès l'envoi de la publicité <span class="source">IAB Tech Lab, MMA & MRC: <a href="https://www.iab.com/wp-content/uploads/2017/11/Desktop-Display-Impression-Measurement-Guidelines-US-MMTF-Final-v1.1.pdf">Desktop Display Impression Measurement Guidelines</a>, <time data-context="none">2017-10</time></span>.</p>
+  <p>Google Ad Manager annonce l'appliquer aux bannières à partir du <time>2027-02-17</time>, au lieu d'un comptage au téléchargement <span class="source">Google: <a href="https://support.google.com/admanager/answer/16896667">Begin-to-render impression counting for display ads</a>, Ad Manager Help</span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>L'impression est en général signalée par l'appel d'une image invisible d'un pixel ou d'un script. En <abbr title="Video Ad Serving Template">VAST</abbr>, pour la vidéo, c'est un événement prévu par le format.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Deux systèmes qui comptent à des étapes différentes n'obtiennent pas le même total ;</li>
+    <li>une impression peut être générée par un robot ;</li>
+    <li>elle n'est pas toujours ce qui est payé : le contrat peut retenir un autre <a href="mesure/#facturation">point de facturation</a> ;</li>
+    <li>une impression n'est pas une personne : dix impressions peuvent toucher dix personnes, ou une seule dix fois.</li>
+  </ul>
+</section>
+<!--#include virtual="/footer.html" -->

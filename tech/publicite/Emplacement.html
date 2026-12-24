@@ -1,0 +1,62 @@
+<!--#include virtual="/header-start.html" -->
+<title>Emplacement publicitaire</title>
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising"><i lang="en">Ad slot</i>, <i lang="en">ad unit</i> ou <i lang="en">placement</i> : zone d'une page ou d'une application réservée à la publicité.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Séparer la place réservée à la publicité de la publicité elle-même, qui change à chaque affichage.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Un emplacement se caractérise par :</p>
+  <ul>
+    <li>les <b>tailles</b> ou formats acceptés ;</li>
+    <li>sa <b>position</b>, visible ou non sans faire défiler la page (<i lang="en">above the fold</i>, <i lang="en">below the fold</i>) ;</li>
+    <li>son <b>contexte</b> : page, rubrique, appareil.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>L'emplacement est déclaré dans l'<a href="/tech/publicite/AdServer.html"><i lang="en">ad server</i></a> de l'<a href="/tech/publicite/Editeur.html">éditeur</a> sous forme d'<i lang="en">ad unit</i>, que ciblent les lignes de <a href="/tech/publicite/Campagne.html">campagne</a> <span class="source">Google: <a href="https://support.google.com/admanager/answer/9405477">Line items</a>, Ad Manager Help</span>. Une balise dans la page l'y associe.</p>
+  <p>Les tailles usuelles, en pixels, sont :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Taille</th>
+      <th>Nom courant</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>300 × 250</td>
+      <td>Pavé (<i lang="en">medium rectangle</i>)</td>
+    </tr>
+    <tr>
+      <td>728 × 90</td>
+      <td>Bannière (<i lang="en">leaderboard</i>)</td>
+    </tr>
+    <tr>
+      <td>970 × 250</td>
+      <td><i lang="en">Billboard</i></td>
+    </tr>
+    <tr>
+      <td>300 × 600</td>
+      <td>Grand angle (<i lang="en">half page</i>)</td>
+    </tr>
+    <tr>
+      <td>320 × 50</td>
+      <td>Bannière mobile</td>
+    </tr>
+    </tbody>
+  </table>
+  <p>L'<abbr title="Interactive Advertising Bureau">IAB</abbr> recommande depuis <time>2017</time> des formats définis par leurs proportions plutôt que par une taille fixe <span class="source">IAB: <a href="https://iab.com/guidelines/iab-new-ad-portfolio">IAB New Ad Portfolio</a></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>Dans une requête OpenRTB, chaque emplacement proposé donne un objet <code>Imp</code>. Son attribut <code>tagid</code> peut identifier l'emplacement, et ses tailles sont listées dans <code>banner.format</code> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <p>Si la place n'est pas réservée avant l'arrivée de la publicité, le contenu se décale pendant la lecture.</p>
+</section>
+<!--#include virtual="/footer.html" -->

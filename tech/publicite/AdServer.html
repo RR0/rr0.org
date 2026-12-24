@@ -1,0 +1,96 @@
+<!--#include virtual="/header-start.html" -->
+<title>Ad server</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Serveur de publicité.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <p>Changer de publicité sans modifier la page qui l'affiche, et compter les diffusions.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>Le même terme désigne deux systèmes :</p>
+  <ul>
+    <li>celui de l'<b><a href="/tech/publicite/Editeur.html">éditeur</a></b> (<i lang="en">publisher ad server</i>) <b>choisit</b> quelle <a href="/tech/publicite/Campagne.html">campagne</a> afficher dans un <a href="/tech/publicite/Emplacement.html">emplacement</a> ;</li>
+    <li>celui de l'<b><a href="/tech/publicite/Annonceur.html">annonceur</a></b> (<i lang="en">third-party ad server</i>, <abbr title="Third-Party Ad Serving">3PAS</abbr>) <b>héberge</b> les <a href="/tech/publicite/Creation.html">créations</a> et compte leur diffusion de la même façon chez tous les <a href="/tech/publicite/Editeur.html">éditeurs</a>.</li>
+  </ul>
+  <p>"<i lang="en">Third party</i>" signifie ici tiers par rapport à l'<a href="/tech/publicite/Editeur.html">éditeur</a>, sans rapport direct avec les données ou les <a href="/tech/info/soft/proj/design/arch/web/Cookie.html">cookies</a> tiers.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <p>Côté <a href="/tech/publicite/Editeur.html">éditeur</a>, une <b>commande</b> (<i lang="en">order</i>) contient des <b>lignes</b> (<i lang="en">line items</i>) définissant dates, volume, <a href="/tech/publicite/Ciblage.html">ciblage</a> et priorité, auxquelles sont associées des <b><a href="/tech/publicite/Creation.html">créations</a></b>. À chaque appel, le serveur :</p>
+  <ol>
+    <li>retient les lignes dont le <a href="/tech/publicite/Ciblage.html">ciblage</a> correspond ;</li>
+    <li>écarte celles qui ont atteint leur plafond de répétition (<i lang="en">frequency cap</i>) ;</li>
+    <li>choisit selon la priorité, le retard de diffusion et le prix ;</li>
+    <li>renvoie la <a href="/tech/publicite/Creation.html">création</a>, ou une redirection vers l'<i lang="en">ad server</i> de l'<a href="/tech/publicite/Annonceur.html">annonceur</a>.</li>
+  </ol>
+  <pre class="mermaid">
+sequenceDiagram
+    participant N as Navigateur
+    participant E as Ad server éditeur
+    participant A as Ad server annonceur
+    N->>E: appel de l'emplacement
+    E->>E: choix de la ligne
+    E-->>N: balise de l'annonceur
+    N->>A: appel de la création
+    A-->>N: création
+    N->>E: impression
+    N->>A: impression
+  </pre>
+</section>
+<section class="tag-advertising">
+  <h2>Exemples</h2>
+  <ul>
+    <li><a href="/tech/publicite/Editeur.html">Éditeur</a> : Google Ad Manager, qui gère à la fois les ventes directes et la concurrence de réseaux et places de marché <span class="source">Google: <a href="https://support.google.com/admanager/answer/6022000">Advertising with Ad Manager</a>, Ad Manager Help</span></li>
+    <li><a href="/tech/publicite/Annonceur.html">Annonceur</a> : Google Campaign Manager 360</li>
+  </ul>
+  <p>Google Ad Manager classe les lignes par priorité, le plus petit nombre l'emportant <span class="source">Google: <a href="https://support.google.com/admanager/answer/177279">Line item types and priorities</a>, Ad Manager Help</span> :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Priorité</th>
+      <th>Type</th>
+      <th>Garanti</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>4</td>
+      <td><i lang="en">Sponsorship</i></td>
+      <td>Oui</td>
+    </tr>
+    <tr>
+      <td>6, 8, 10</td>
+      <td><i lang="en">Standard</i></td>
+      <td>Oui</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td><i lang="en">Network</i>, <i lang="en">Bulk</i>, <i lang="en">Price priority</i>, Ad Exchange</td>
+      <td>Non</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td><i lang="en">House</i> (autopromotion)</td>
+      <td>Non</td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <p>Les deux serveurs ne comptent pas au même moment : leurs chiffres diffèrent toujours un peu, et le contrat doit préciser lequel fait foi.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Notes</h2>
+  <p>FocaLink lance le premier serveur centralisé le <time>1995-07-17</time>, suivi en <time>1996-01</time> du premier serveur installé chez l'<a href="/tech/publicite/Editeur.html">éditeur</a>, celui de NetGravity. Ce dernier est racheté en <time>1999</time> par DoubleClick, que <a href="/org/us/company/alphabet/google">Google</a> acquiert en <time>2008-03</time> <span class="source">Wikipedia: <a href="https://en.wikipedia.org/wiki/Advertising_network">Advertising network</a></span>.</p>
+</section>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
+
+  mermaid.initialize({
+    securityLevel: "loose"
+  })
+</script>
+<!--#include virtual="/footer.html" -->

@@ -165,12 +165,38 @@ nav > ul {
   overflow: hidden
 }
 
+/* A bar of one line, whose links scroll sideways if too many, so that its height is known by what sticks below it. */
+@media (max-width: 59.99em) {
+
+  #main-nav, #main-nav > ul {
+    height: var(--nav-height);
+  }
+
+  #main-nav > ul {
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+  }
+
+  #main-nav > ul > li {
+    flex: none;
+    white-space: nowrap;
+  }
+
+  #main-nav .outline {
+    top: 100%;
+    white-space: normal;
+  }
+}
+
 @media (min-width: 60em) {
 
   #main-nav {
     position: fixed;
     width: var(--nav-width);
-    top: calc(var(--head-height) - 0.3rem);
+    top: calc(var(--title-height) - 0.3rem);
     margin: 0;
     left: 0;
   }

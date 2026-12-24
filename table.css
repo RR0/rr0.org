@@ -2,8 +2,6 @@
 }
 
 table {
-  --head-height: 41px;
-
   caption {
     font-size: 0.8em;
     color: dimgray;
@@ -13,9 +11,6 @@ table {
     vertical-align: middle;
     width: 0;
     min-width: 100%;
-    position: sticky;
-    top: var(--head-height);
-    z-index: 10;
   }
 }
 
@@ -32,16 +27,10 @@ th {
 
 thead {
   th {
-    --th-height: var(--head-height);
-
     position: sticky;
-    top: var(--th-height);
+    top: var(--sticky-top);
     z-index: 10;
   }
-}
-
-caption + thead th {
-  --th-height: calc(var(--head-height) + 1.2em);
 }
 
 table {
@@ -101,12 +90,6 @@ td, th {
 
 .image-container td, .left td, .left .side td, .right td, .right .side td {
   height: 100%
-}
-
-@media (min-width: 60em) {
-  table {
-    --head-height: 99px;
-  }
 }
 
 @media (prefers-color-scheme: dark) {

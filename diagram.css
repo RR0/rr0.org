@@ -23,3 +23,9 @@ pre.mermaid {
   fill: none !important;
   stroke: none !important;
 }
+
+@media (prefers-color-scheme: dark) {
+  .diagram-actor {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 44' fill='none' stroke='%23ccc' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='16' cy='8' r='6'/%3E%3Cpath d='M16 14v14M4 19h24M16 28L6 42M16 28l10 14'/%3E%3C/svg%3E");
+  }
+}

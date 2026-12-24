@@ -107,7 +107,7 @@ const copies = copiesArg ? copiesArg : [
   // answers for a page never opened, copied as is (it is not a templated page).
   "sw.js", "offline.html",
   "favicon.ico", "manifest.json", "opensearch.xml", "apple-touch-icon.png", "apple-touch-icon_400x400.png", "screenshot1.jpg",
-  "rr0.css", "map.css", "diagram.css", "print.css", "figure.css", "section.css", "table.css", "nav.css", "math.css",
+  "rr0.css", "map.css", "diagram.css", "diagram.js", "print.css", "figure.css", "section.css", "table.css", "nav.css", "math.css",
   // Images must be copied independently of their HTML processing: ImageCommand only
   // registers images whose dimensions it computes itself, so images with explicit
   // dimensions would otherwise be absent from the generated site.

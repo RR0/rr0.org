@@ -31,10 +31,45 @@ sequenceDiagram
     S->>S: enchère
     S-->>N: création de DSP 2
     S->>D2: win notice (nurl)
-    N->>S: impression
-    S->>D2: billing notice (burl)
+    opt la publicité s'affiche
+        N->>S: impression
+        S->>D2: billing notice (burl)
+    end
   </pre>
-  <p>Gagner l'enchère ne signifie pas que la publicité est affichée, d'où deux notifications distinctes : celle du gain et celle de la facturation.</p>
+  <p>Gagner l'enchère ne garantit pas que la publicité sera affichée : l'internaute peut quitter la page avant, le chargement échouer, ou une application garder la publicité en réserve pour plus tard. Or l'acheteur ne veut payer que ce qui est affiché. Le gain et la facturation sont donc notifiés séparément <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span> :</p>
+  <table>
+    <thead>
+    <tr>
+      <th>Cas</th>
+      <th>Notification</th>
+      <th>Conséquence pour l'acheteur</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>Enchère gagnée</td>
+      <td>Gain (<code>nurl</code>)</td>
+      <td>Il apprend le prix obtenu, et en tient compte pour ses prochaines offres. Rien n'est encore dépensé.</td>
+    </tr>
+    <tr>
+      <td>Gagnée, puis affichée</td>
+      <td>Facturation (<code>burl</code>)</td>
+      <td>L'<a href="/tech/advertising/Impression.html">impression</a> est due. Il la déduit du budget, et met à jour la répétition et le <a href="/tech/advertising/Campaign.html#pacing">rythme</a> de dépense.</td>
+    </tr>
+    <tr>
+      <td>Gagnée, mais jamais affichée</td>
+      <td>Aucune après le gain</td>
+      <td>En général, il ne paie pas. L'<a href="/tech/advertising/Publisher.html">éditeur</a> n'est donc pas rémunéré, alors que l'<a href="/tech/advertising/Placement.html">emplacement</a> a été attribué.</td>
+    </tr>
+    <tr>
+      <td>Enchère perdue</td>
+      <td>Perte (<code>lurl</code>), facultative</td>
+      <td>Il en apprend la raison, par exemple une offre trop basse, et peut ajuster la suivante.</td>
+    </tr>
+    </tbody>
+  </table>
+  <p>Ce qui déclenche la facturation n'est pas imposé par OpenRTB : chaque place de marché le fixe. La plupart retiennent la livraison ou l'affichage, plutôt que le gain seul <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/implementation.md">OpenRTB 2.x Implementation Guidance</a></span>.</p>
+  <p>Entre le gain et la facturation, l'acheteur a engagé une somme sans savoir s'il la devra. Si l'attente se prolonge, il suit mal son budget et la répétition, et risque de les dépasser. La demande et l'offre peuvent donc indiquer un délai, dans l'attribut <code>exp</code> : environ une minute pour une page web, trente ou plus pour un <a href="/tech/advertising/format/index.html#interstitial">interstitiel</a> vidéo préparé d'avance dans une application <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/implementation.md">OpenRTB 2.x Implementation Guidance</a></span>.</p>
 </section>
 <section class="tag-advertising">
   <h2>Implémentation</h2>
@@ -116,7 +151,8 @@ sequenceDiagram
   <h2>Limitations</h2>
   <ul>
     <li>Une requête peut contenir des <a href="/tech/advertising/privacy/index.html">données personnelles</a>, reçues par tous les acheteurs consultés, y compris les perdants ;</li>
-    <li>les acheteurs ne répondent qu'à une partie des demandes, dont le traitement a pourtant un coût.</li>
+    <li>les acheteurs ne répondent qu'à une partie des demandes, dont le traitement a pourtant un coût ;</li>
+    <li>vendeur et acheteur comptent chacun de leur côté. Une notification perdue ou tardive crée un écart entre leurs factures.</li>
   </ul>
 </section>
 <section class="tag-advertising">
@@ -129,11 +165,5 @@ sequenceDiagram
 dfn[id] {
   scroll-margin-top: 110px;
 }</style>
-<script type="module">
-  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
-
-  mermaid.initialize({
-    securityLevel: "loose"
-  })
-</script>
+<script src="/diagram.js" type="module"></script>
 <!--#include virtual="/footer.html" -->

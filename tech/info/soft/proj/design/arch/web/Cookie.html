@@ -61,13 +61,13 @@
 <section>
   <h2>Implémentation</h2>
   <p>Le serveur dépose le cookie dans sa réponse :</p>
-  <pre>HTTP/1.1 200 OK
+  <pre><code class="language-http">HTTP/1.1 200 OK
 Content-Type: text/html
-Set-Cookie: __Host-session=8f3a1c; Path=/; Secure; HttpOnly; SameSite=Lax; Max-Age=3600</pre>
+Set-Cookie: __Host-session=8f3a1c; Path=/; Secure; HttpOnly; SameSite=Lax; Max-Age=3600</code></pre>
   <p>Le navigateur le renvoie dans ses requêtes suivantes, sans les attributs :</p>
-  <pre>GET /compte HTTP/1.1
+  <pre><code class="language-http">GET /compte HTTP/1.1
 Host: www.example.com
-Cookie: __Host-session=8f3a1c</pre>
+Cookie: __Host-session=8f3a1c</code></pre>
   <p>Le préfixe <code>__Host-</code> impose que le cookie soit sécurisé, et limité au serveur qui l'a déposé <span class="source">MDN: <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie">Set-Cookie header</a></span>.</p>
 </section>
 <section>

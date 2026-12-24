@@ -2,7 +2,7 @@
 <title>Header bidding</title>
 <link href="/diagram.css" rel="stylesheet">
 <!--#include virtual="/header-end.html" -->
-<p class="tag-advertising">Mise en concurrence des acheteurs avant l'appel à l'<a href="/tech/advertising/AdServer.html"><i lang="en">ad server</i></a> de l'<a href="/tech/advertising/Publisher.html">éditeur</a>.</p>
+<p class="tag-advertising">Mise en concurrence des acheteurs avant l'appel à l'<a href="/tech/advertising/AdvertisingServer.html"><i lang="en">ad server</i></a> de l'<a href="/tech/advertising/Publisher.html">éditeur</a>.</p>
 <section class="tag-advertising">
   <h2>Motivation</h2>
   <p>Obtenir le meilleur prix d'une <a href="/tech/advertising/Impression.html">impression</a>, en faisant enchérir toutes les sources de demande en même temps.</p>
@@ -58,7 +58,7 @@ sequenceDiagram
     E-->>N: gagnant
     N->>N: affichage de la création
   </pre>
-  <p>L'<a href="/tech/advertising/AdServer.html"><i lang="en">ad server</i></a> ne sait pas lire une offre. L'<a href="/tech/advertising/Publisher.html">éditeur</a> y crée donc à l'avance des <b>lignes</b> (<i lang="en">line items</i>), une par palier de prix, et l'offre est arrondie au palier inférieur pour désigner la ligne correspondante. L'arrondi ne change pas le prix payé. Le choix des paliers est un compromis <span class="source">Prebid.org: <a href="https://docs.prebid.org/adops/price-granularity.html">Price Granularity</a></span> :</p>
+  <p>L'<a href="/tech/advertising/AdvertisingServer.html"><i lang="en">ad server</i></a> ne sait pas lire une offre. L'<a href="/tech/advertising/Publisher.html">éditeur</a> y crée donc à l'avance des <b>lignes</b> (<i lang="en">line items</i>), une par palier de prix, et l'offre est arrondie au palier inférieur pour désigner la ligne correspondante. L'arrondi ne change pas le prix payé. Le choix des paliers est un compromis <span class="source">Prebid.org: <a href="https://docs.prebid.org/adops/price-granularity.html">Price Granularity</a></span> :</p>
   <table>
     <thead>
     <tr>
@@ -116,7 +116,7 @@ pbjs.que.push(() => {
     })
   })
 })</pre>
-  <p>L'appel à l'<a href="/tech/advertising/AdServer.html"><i lang="en">ad server</i></a> est retenu jusqu'à la réception des offres ou l'expiration du délai. En production, un second délai doit déclencher l'appel même si la bibliothèque ne se charge pas.</p>
+  <p>L'appel à l'<a href="/tech/advertising/AdvertisingServer.html"><i lang="en">ad server</i></a> est retenu jusqu'à la réception des offres ou l'expiration du délai. En production, un second délai doit déclencher l'appel même si la bibliothèque ne se charge pas.</p>
 </section>
 <section class="tag-advertising">
   <h2>Limitations</h2>

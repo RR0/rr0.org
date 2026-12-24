@@ -10,19 +10,19 @@
   <h2>Analyse</h2>
   <p>Les deux formes diffèrent par l'engagement <span class="source">Google: <a href="https://support.google.com/admanager/answer/7637485">Programmatic Guaranteed vs. Preferred Deals</a>, Ad Manager Help</span> :</p>
   <ul>
-    <li><b>programmatique garanti</b> (<i lang="en">programmatic guaranteed</i>, <abbr title="Programmatic Guaranteed">PG</abbr>) : le volume est réservé à l'acheteur, et les deux parties s'engagent ;</li>
-    <li><b><i lang="en">preferred deal</i></b> : l'acheteur voit l'<a href="/tech/advertising/Impression.html">impression</a> en premier au prix convenu, mais reste libre de ne pas l'acheter.</li>
+    <li><dfn id="programmatic-guaranteed" title="programmatic guaranteed, PG"><b>programmatique garanti</b></dfn> (<i lang="en">programmatic guaranteed</i>, <abbr title="Programmatic Guaranteed">PG</abbr>) : le volume est réservé à l'acheteur, et les deux parties s'engagent ;</li>
+    <li><dfn id="preferred-deal" title="accord préférentiel"><b><i lang="en">preferred deal</i></b></dfn> : l'acheteur voit l'<a href="/tech/advertising/Impression.html">impression</a> en premier au prix convenu, mais reste libre de ne pas l'acheter.</li>
   </ul>
 </section>
 <section class="tag-advertising">
   <h2>Conception</h2>
-  <p>L'accord est repéré par un identifiant, le <b><i lang="en">deal ID</i></b>, que l'acheteur cible dans sa <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a>.</p>
+  <p>L'accord est repéré par un identifiant, le <dfn id="deal-id" title="identifiant d'accord"><b><i lang="en">deal ID</i></b></dfn>, que l'acheteur cible dans sa <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a>.</p>
   <p>L'accord doit être saisi à l'identique des deux côtés. La <i lang="en">Deals API</i> de l'<abbr title="Interactive Advertising Bureau">IAB</abbr> Tech Lab, finalisée le <time>2026-02-06</time>, permet au vendeur de le transmettre automatiquement à la <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a> <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards/">IAB Tech Lab Standards</a></span>.</p>
   <p>Si l'acheteur d'un <i lang="en">preferred deal</i> décline l'<a href="/tech/advertising/Impression.html">impression</a>, elle peut être proposée en <a href="/tech/advertising/sale/PMP.html"><abbr title="Private MarketPlace">PMP</abbr></a> puis en <a href="/tech/advertising/sale/OpenAuction.html">enchère ouverte</a> <span class="source">Google: <a href="https://support.google.com/admanager/answer/7630763">Preferred Deals overview</a>, Ad Manager Help</span>.</p>
 </section>
 <section class="tag-advertising">
   <h2>Implémentation</h2>
-  <p>Dans une requête OpenRTB, l'accord est un objet <code>Deal</code> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span> :</p>
+  <p>Dans une requête <a href="/tech/advertising/RTB.html#OpenRTB">OpenRTB</a>, l'accord est un objet <code>Deal</code> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span> :</p>
   <table>
     <thead>
     <tr>
@@ -54,4 +54,10 @@
     </tbody>
   </table>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <!--#include virtual="/footer.html" -->

@@ -62,9 +62,9 @@ sequenceDiagram
   <p>Cet extrait est simplifié. Les événements <code>start</code>, <code>firstQuartile</code>, <code>midpoint</code>, <code>thirdQuartile</code> et <code>complete</code> servent à calculer la complétion, donc certains <a href="../metrics/#billing">points de facturation</a>.</p>
   <section id="interactive">
     <h3>Vidéo interactive</h3>
-    <p>Le lecteur et une <a href="/tech/advertising/Creative.html">création</a> interactive communiquaient par <abbr title="Video Player-Ad Interface Definition">VPAID</abbr>, qui exécutait le code de la publicité dans le lecteur. Ce format obsolète est remplacé par deux standards <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards-old/video-player-ad-interface-definition-vpaid/">Video Player-Ad Interface Definition (VPAID)</a></span> :</p>
+    <p>Le lecteur et une <a href="/tech/advertising/Creative.html">création</a> interactive communiquaient par <dfn id="VPAID" title="Video Player-Ad Interface Definition"><abbr title="Video Player-Ad Interface Definition">VPAID</abbr></dfn>, qui exécutait le code de la publicité dans le lecteur. Ce format obsolète est remplacé par deux standards <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards-old/video-player-ad-interface-definition-vpaid/">Video Player-Ad Interface Definition (VPAID)</a></span> :</p>
     <ul>
-      <li><b><abbr title="Secure Interactive Media Interface Definition">SIMID</abbr></b>, pour l'interaction : la <a href="/tech/advertising/Creative.html">création</a> s'exécute dans un cadre isolé et ne peut qu'adresser des demandes au lecteur <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/simid">Secure Interactive Media Interface Definition (SIMID)</a></span> ;</li>
+      <li><dfn id="SIMID" title="Secure Interactive Media Interface Definition"><b><abbr title="Secure Interactive Media Interface Definition">SIMID</abbr></b></dfn>, pour l'interaction : la <a href="/tech/advertising/Creative.html">création</a> s'exécute dans un cadre isolé et ne peut qu'adresser des demandes au lecteur <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/simid">Secure Interactive Media Interface Definition (SIMID)</a></span> ;</li>
       <li><b><a href="/tech/advertising/metrics/OMID.html"><abbr title="Open Measurement Interface Definition">OMID</abbr></a></b>, pour la mesure.</li>
     </ul>
   </section>
@@ -80,6 +80,12 @@ sequenceDiagram
   <h2>Notes</h2>
   <p>La version 4.0, de <time>2016</time>, sépare la vidéo du code interactif et de la vérification <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards/vast/">Digital Video Ad Serving Template (VAST)</a></span>.</p>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

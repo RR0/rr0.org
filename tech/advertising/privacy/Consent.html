@@ -20,7 +20,7 @@
 </section>
 <section class="tag-advertising">
   <h2>Conception</h2>
-  <p>Une <b>plateforme de gestion du consentement</b> (<i lang="en">Consent Management Platform</i>, <abbr title="Consent Management Platform">CMP</abbr>) affiche le bandeau, enregistre le choix et le communique :</p>
+  <p>Une <dfn id="CMP" title="Consent Management Platform, CMP"><b>plateforme de gestion du consentement</b></dfn> (<i lang="en">Consent Management Platform</i>, <abbr title="Consent Management Platform">CMP</abbr>) affiche le bandeau, enregistre le choix et le communique :</p>
   <pre class="mermaid">
 sequenceDiagram
     actor I as Internaute
@@ -60,6 +60,12 @@ sequenceDiagram
     <li>le consentement vaut aussi hors du web. En <time>2026-04</time>, la <abbr title="Commission Nationale de l'Informatique et des Libertés">CNIL</abbr> a précisé quand il est requis pour les pixels de suivi dans les courriels <span class="source">CNIL: <a href="https://www.cnil.fr/fr/recommandation-pixel-suivi-courriels">Pixels de suivi dans les courriers électroniques</a>, <time data-context="none">2026-04-14</time></span>.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

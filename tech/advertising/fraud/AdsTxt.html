@@ -19,22 +19,22 @@
     </thead>
     <tbody>
     <tr>
-      <td><b>ads.txt</b> (<i lang="en">Authorized Digital Sellers</i>)</td>
+      <td><dfn id="ads-txt" title="Authorized Digital Sellers"><b>ads.txt</b></dfn> (<i lang="en">Authorized Digital Sellers</i>)</td>
       <td>L'<a href="/tech/advertising/Publisher.html">éditeur</a>, sur son site</td>
       <td>Qui peut vendre mon <a href="/tech/advertising/Inventory.html">inventaire</a> ?</td>
     </tr>
     <tr>
-      <td><b>app-ads.txt</b></td>
+      <td><dfn id="app-ads-txt" title="vendeurs autorisés d'une application"><b>app-ads.txt</b></dfn></td>
       <td>L'<a href="/tech/advertising/Publisher.html">éditeur</a> d'une application, sur son site</td>
       <td>La même, pour une application</td>
     </tr>
     <tr>
-      <td><b>sellers.json</b></td>
+      <td><dfn id="sellers-json" title="vendeurs d'une plateforme"><b>sellers.json</b></dfn></td>
       <td>La <a href="/tech/advertising/SSP.html"><abbr title="Supply-Side Platform">SSP</abbr></a> ou place de marché</td>
       <td>Qui sont mes vendeurs ?</td>
     </tr>
     <tr>
-      <td><b>SupplyChain</b> (<code>schain</code>)</td>
+      <td><dfn id="SupplyChain" title="schain, chaîne de vente"><b>SupplyChain</b></dfn> (<code>schain</code>)</td>
       <td>Chaque intermédiaire, dans la demande d'enchère</td>
       <td>Par qui cette <a href="/tech/advertising/Impression.html">impression</a> est-elle passée ?</td>
     </tr>
@@ -89,6 +89,12 @@ OWNERDOMAIN=journal.example</pre>
   <h2>Notes</h2>
   <p>La première version d'ads.txt date de <time>2017-06</time> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/Supply-Chain-Validation/blob/main/ads.txt%20v1.1.md">ads.txt 1.1</a></span>, celle de sellers.json de <time>2019-07</time> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/Supply-Chain-Validation/blob/main/sellers-json.md">sellers.json</a></span>.</p>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

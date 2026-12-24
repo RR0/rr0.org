@@ -45,12 +45,12 @@ flowchart LR
   <h2>Exemples</h2>
   <p>L'<abbr title="Interactive Advertising Bureau">IAB</abbr> Tech Lab a normalisé six formats hors coupure en <time>2026-07</time> <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards/ctv-ad-portfolio/">CTV Ad Portfolio Guidance and Signaling</a>, <time data-context="none">2026-07-22</time></span> :</p>
   <ul>
-    <li><b><i lang="en">pause ad</i></b> : sur l'image, quand le spectateur met en pause ;</li>
-    <li><b><i lang="en">screensaver ad</i></b> : dans l'économiseur d'écran ;</li>
-    <li><b><i lang="en">menu ad</i></b> : dans l'écran d'accueil ou les menus ;</li>
-    <li><b><i lang="en">overlay ad</i></b> : par-dessus une partie du programme ;</li>
-    <li><b><i lang="en">squeeze back ad</i></b> : à côté du programme, réduit pour lui faire place ;</li>
-    <li><b><i lang="en">in scene insertion ad</i></b> : incrustée dans la scène, sur un panneau d'affichage filmé.</li>
+    <li><dfn id="pause-ad" title="publicité sur pause"><b><i lang="en">pause ad</i></b></dfn> : sur l'image, quand le spectateur met en pause ;</li>
+    <li><dfn id="screensaver-ad" title="publicité dans l'économiseur d'écran"><b><i lang="en">screensaver ad</i></b></dfn> : dans l'économiseur d'écran ;</li>
+    <li><dfn id="menu-ad" title="publicité dans les menus"><b><i lang="en">menu ad</i></b></dfn> : dans l'écran d'accueil ou les menus ;</li>
+    <li><dfn id="overlay-ad" title="publicité en superposition"><b><i lang="en">overlay ad</i></b></dfn> : par-dessus une partie du programme ;</li>
+    <li><dfn id="squeeze-back-ad" title="publicité à côté du programme réduit"><b><i lang="en">squeeze back ad</i></b></dfn> : à côté du programme, réduit pour lui faire place ;</li>
+    <li><dfn id="in-scene-ad" title="publicité incrustée dans la scène"><b><i lang="en">in scene insertion ad</i></b></dfn> : incrustée dans la scène, sur un panneau d'affichage filmé.</li>
   </ul>
   <p>Des plateformes d'achat :</p>
   <ul>
@@ -67,6 +67,12 @@ flowchart LR
     <li>la mesure des formats hors coupure est récente : <i lang="en">Open Measurement</i> en couvre quatre depuis <time>2026-11</time> <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/press-releases/iab-tech-lab-announces-om-sdk-support-for-emerging-ctv-ad-formats/">IAB Tech Lab Announces OM SDK Support for Emerging CTV Ad Formats</a>, <time data-context="none">2026-11-10</time></span>.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

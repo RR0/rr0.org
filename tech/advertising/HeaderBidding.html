@@ -9,7 +9,7 @@
 </section>
 <section class="tag-advertising">
   <h2>Analyse</h2>
-  <p>Auparavant, l'<a href="/tech/advertising/Publisher.html">éditeur</a> interrogeait ses partenaires l'un après l'autre, dans l'ordre de leur prix moyen passé : c'est la <b>cascade</b> (<i lang="en">waterfall</i>). Le premier à accepter l'emportait, même si un suivant aurait payé davantage.</p>
+  <p>Auparavant, l'<a href="/tech/advertising/Publisher.html">éditeur</a> interrogeait ses partenaires l'un après l'autre, dans l'ordre de leur prix moyen passé : c'est la <dfn id="waterfall" title="waterfall"><b>cascade</b></dfn> (<i lang="en">waterfall</i>). Le premier à accepter l'emportait, même si un suivant aurait payé davantage.</p>
   <table>
     <thead>
     <tr>
@@ -133,6 +133,12 @@ pbjs.que.push(() => {
     <li>Google propose une alternative côté serveur, <i lang="en">Open Bidding</i>, où des places de marché tierces participent à l'enchère de <a href="/org/us/company/alphabet/google/product/gam/">Google Ad Manager</a> <span class="source">Google: <a href="https://support.google.com/admanager/answer/7128453">Introduction to Open Bidding</a>, Ad Manager Help</span>.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

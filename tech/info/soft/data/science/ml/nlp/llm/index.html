@@ -9,7 +9,7 @@
 </section>
 <section>
   <h2>Analyse</h2>
-  <p>Le modèle ne fait qu'une chose : donner la probabilité de chaque suite possible d'un texte. Répondre, traduire ou résumer revient à poursuivre un texte bien choisi, l'<b>invite</b> (<i lang="en">prompt</i>).</p>
+  <p>Le modèle ne fait qu'une chose : donner la probabilité de chaque suite possible d'un texte. Répondre, traduire ou résumer revient à poursuivre un texte bien choisi, l'<dfn id="prompt" title="prompt, texte fourni à un LLM"><b>invite</b></dfn> (<i lang="en">prompt</i>).</p>
   <p>Quelques exemples dans l'invite suffisent souvent à indiquer la tâche, sans nouvel entraînement. Cette aptitude augmente avec la taille du modèle <span class="source">Brown, T. B. et al.: <a href="https://arxiv.org/abs/2005.14165">Language Models are Few-Shot Learners</a>, arXiv, <time data-context="none">2020-05-28</time></span>.</p>
   <p>Ce qu'il sait vient de deux endroits :</p>
   <ul>
@@ -21,24 +21,24 @@
   <h2>Conception</h2>
   <p>La plupart sont des <a href="../../nn/transformer">Transformers</a> de type décodeur.</p>
   <section>
-    <h3 id="token">Tokens</h3>
-    <p>Le texte est découpé en <i lang="en">tokens</i>, des mots ou morceaux de mots, chacun représenté par un vecteur (<i lang="en">embedding</i>). La <b>fenêtre de contexte</b> est le nombre maximal de <i lang="en">tokens</i> pris en compte à la fois.</p>
+    <h3><dfn id="token" title="unités de texte d'un LLM">Tokens</dfn></h3>
+    <p>Le texte est découpé en <i lang="en">tokens</i>, des mots ou morceaux de mots, chacun représenté par un vecteur (<i lang="en">embedding</i>). La <dfn id="context-window" title="context window"><b>fenêtre de contexte</b></dfn> est le nombre maximal de <i lang="en">tokens</i> pris en compte à la fois.</p>
   </section>
   <section>
     <h3 id="training">Entraînement</h3>
     <ol>
-      <li><b>Préentraînement</b> : prédire le <i lang="en">token</i> suivant dans une très grande quantité de textes ;</li>
-      <li><b>ajustement</b> (<i lang="en">fine-tuning</i>) : imiter des réponses rédigées par des humains ;</li>
-      <li><b>renforcement</b> : favoriser les réponses que des humains ont préférées (<i lang="en">Reinforcement Learning from Human Feedback</i>, <abbr title="Reinforcement Learning from Human Feedback">RLHF</abbr>) <span class="source">Ouyang, L. et al.: <a href="https://arxiv.org/abs/2203.02155">Training language models to follow instructions with human feedback</a>, arXiv, <time data-context="none">2022-03-04</time></span>.</li>
+      <li><dfn id="pretraining" title="pretraining"><b>Préentraînement</b></dfn> : prédire le <i lang="en">token</i> suivant dans une très grande quantité de textes ;</li>
+      <li><b>ajustement</b> (<dfn id="fine-tuning" title="ajustement d'un modèle"><i lang="en">fine-tuning</i></dfn>) : imiter des réponses rédigées par des humains ;</li>
+      <li><b>renforcement</b> : favoriser les réponses que des humains ont préférées (<i lang="en">Reinforcement Learning from Human Feedback</i>, <dfn id="RLHF" title="Reinforcement Learning from Human Feedback"><abbr title="Reinforcement Learning from Human Feedback">RLHF</abbr></dfn>) <span class="source">Ouyang, L. et al.: <a href="https://arxiv.org/abs/2203.02155">Training language models to follow instructions with human feedback</a>, arXiv, <time data-context="none">2022-03-04</time></span>.</li>
     </ol>
     <p>Les deux dernières étapes font d'un modèle qui poursuit un texte un assistant qui suit une consigne.</p>
   </section>
   <section>
     <h3 id="generation">Génération</h3>
-    <p>La réponse est produite un <i lang="en">token</i> à la fois, chacun étant ajouté au texte avant de prédire le suivant. Le choix comporte en général une part de hasard, réglée par la <b>température</b>. Une même question peut donc recevoir des réponses différentes.</p>
+    <p>La réponse est produite un <i lang="en">token</i> à la fois, chacun étant ajouté au texte avant de prédire le suivant. Le choix comporte en général une part de hasard, réglée par la <dfn id="temperature" title="part de hasard d'un LLM"><b>température</b></dfn>. Une même question peut donc recevoir des réponses différentes.</p>
   </section>
   <section>
-    <h3 id="rag">Recherche documentaire (RAG)</h3>
+    <h3>Recherche documentaire (<dfn id="rag" title="Retrieval-Augmented Generation, recherche documentaire">RAG</dfn>)</h3>
     <p>La <i lang="en">Retrieval-Augmented Generation</i> (<abbr title="Retrieval-Augmented Generation">RAG</abbr>) ajoute au contexte des documents trouvés pour la question <span class="source">Lewis, P. et al.: <a href="https://arxiv.org/abs/2005.11401">Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks</a>, arXiv, <time data-context="none">2020-05-22</time></span>. Le modèle peut ainsi utiliser des informations récentes ou privées, et citer ses sources :</p>
     <pre class="mermaid">
 sequenceDiagram
@@ -55,7 +55,7 @@ sequenceDiagram
     </pre>
   </section>
   <section>
-    <h3 id="agent">Agents</h3>
+    <h3><dfn id="agent" title="agents fondés sur un LLM">Agents</dfn></h3>
     <p>Un <b>agent</b> utilise le modèle en boucle : celui-ci choisit une action, un programme l'exécute, et le résultat rejoint le contexte pour décider de la suite <span class="source">Yao, S. et al.: <a href="https://arxiv.org/abs/2210.03629">ReAct: Synergizing Reasoning and Acting in Language Models</a>, arXiv, <time data-context="none">2022-10-06</time></span> :</p>
     <pre class="mermaid">
 sequenceDiagram
@@ -85,13 +85,19 @@ sequenceDiagram
 <section>
   <h2>Limitations</h2>
   <ul>
-    <li><b>Hallucinations</b> : le modèle peut affirmer une chose fausse mais plausible. Selon une étude cosignée par <a href="/org/us/company/openai">OpenAI</a>, entraînement et évaluations l'encouragent à deviner plutôt qu'à avouer son ignorance <span class="source">Kalai, A. T. et al.: <a href="https://arxiv.org/abs/2509.04664">Why Language Models Hallucinate</a>, arXiv, <time data-context="none">2025-09-04</time></span> ;</li>
+    <li><dfn id="hallucination" title="erreurs plausibles d'un LLM"><b>Hallucinations</b></dfn> : le modèle peut affirmer une chose fausse mais plausible. Selon une étude cosignée par <a href="/org/us/company/openai">OpenAI</a>, entraînement et évaluations l'encouragent à deviner plutôt qu'à avouer son ignorance <span class="source">Kalai, A. T. et al.: <a href="https://arxiv.org/abs/2509.04664">Why Language Models Hallucinate</a>, arXiv, <time data-context="none">2025-09-04</time></span> ;</li>
     <li><b>contexte</b> : une information placée au milieu d'un long texte est moins bien utilisée qu'au début ou à la fin, selon une étude de <time>2023</time> <span class="source">Liu, N. F. et al.: <a href="https://arxiv.org/abs/2307.03172">Lost in the Middle: How Language Models Use Long Contexts</a>, arXiv, <time data-context="none">2023-07-06</time></span> ;</li>
     <li><b>biais</b> : il reproduit ceux des textes appris ;</li>
-    <li><b>détournement</b> (<i lang="en">prompt injection</i>) : il distingue mal une consigne d'un texte à traiter, qui peut donc contenir des ordres malveillants ;</li>
+    <li><b>détournement</b> (<dfn id="prompt-injection" title="détournement d'un LLM"><i lang="en">prompt injection</i></dfn>) : il distingue mal une consigne d'un texte à traiter, qui peut donc contenir des ordres malveillants ;</li>
     <li><b>coût</b> : l'entraînement et l'usage demandent beaucoup de calcul et d'énergie.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

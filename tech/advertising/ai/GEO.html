@@ -20,17 +20,17 @@
     </thead>
     <tbody>
     <tr>
-      <td><abbr title="Search Engine Optimization">SEO</abbr></td>
+      <td><dfn id="SEO" title="Search Engine Optimization, référencement naturel"><abbr title="Search Engine Optimization">SEO</abbr></dfn></td>
       <td>Être bien classé par un moteur de recherche</td>
       <td>Un clic</td>
     </tr>
     <tr>
-      <td><abbr title="Answer Engine Optimization">AEO</abbr></td>
+      <td><dfn id="AEO" title="Answer Engine Optimization"><abbr title="Answer Engine Optimization">AEO</abbr></dfn></td>
       <td>Fournir la réponse directe à une question</td>
       <td>Être la réponse affichée ou lue</td>
     </tr>
     <tr>
-      <td><abbr title="Generative Engine Optimization">GEO</abbr></td>
+      <td><dfn id="GEO" title="Generative Engine Optimization"><abbr title="Generative Engine Optimization">GEO</abbr></dfn></td>
       <td>Être repris dans un texte rédigé par un modèle</td>
       <td>Une citation ou une mention</td>
     </tr>
@@ -67,7 +67,7 @@ Allow: /
 # Entraînement des modèles : refusé
 User-agent: GPTBot
 Disallow: /</pre>
-  <p>Le fichier <code>llms.txt</code>, proposé en <time>2024-09</time>, présente un site aux agents <span class="source">Howard, Jeremy: <a href="https://llmstxt.org/">The /llms.txt file</a>, <time data-context="none">2024-09-03</time></span>. La recherche de Google ne l'utilise pas. Elle n'exige pas non plus de données structurées particulières, ni de découper les textes <span class="source">Google: <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Optimizing your website for generative AI features on Google Search</a>, Google Search Central</span>.</p>
+  <p>Le fichier <dfn id="llms-txt" title="présentation d'un site aux agents"><code>llms.txt</code></dfn>, proposé en <time>2024-09</time>, présente un site aux agents <span class="source">Howard, Jeremy: <a href="https://llmstxt.org/">The /llms.txt file</a>, <time data-context="none">2024-09-03</time></span>. La recherche de Google ne l'utilise pas. Elle n'exige pas non plus de données structurées particulières, ni de découper les textes <span class="source">Google: <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Optimizing your website for generative AI features on Google Search</a>, Google Search Central</span>.</p>
 </section>
 <section class="tag-advertising">
   <h2>Exemples</h2>
@@ -88,6 +88,12 @@ Disallow: /</pre>
     <li>publier des pages en masse pour influencer ces réponses enfreint les règles de Google <span class="source">Google: <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Optimizing your website for generative AI features on Google Search</a>, Google Search Central</span>.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

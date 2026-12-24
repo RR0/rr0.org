@@ -10,15 +10,15 @@
   <h2>Analyse</h2>
   <p>Selon qui le fournit, un traceur est :</p>
   <ul>
-    <li><b><i lang="en">first-party</i></b> : placé par le propriétaire du site ;</li>
-    <li><b><i lang="en">third-party</i></b> (tiers) : placé pour une autre société.</li>
+    <li><dfn id="first-party" title="propriétaire du site"><b><i lang="en">first-party</i></b></dfn> : placé par le propriétaire du site ;</li>
+    <li><dfn id="third-party" title="tiers"><b><i lang="en">third-party</i></b></dfn> (tiers) : placé pour une autre société.</li>
   </ul>
-  <p>Il signale une <a href="/tech/advertising/Impression.html">impression</a>, la visibilité, un clic ou une <b>conversion</b>, c'est-à-dire l'action attendue sur le site de l'<a href="/tech/advertising/Advertiser.html">annonceur</a>.</p>
+  <p>Il signale une <a href="/tech/advertising/Impression.html">impression</a>, la visibilité, un clic ou une <dfn id="conversion" title="action attendue"><b>conversion</b></dfn>, c'est-à-dire l'action attendue sur le site de l'<a href="/tech/advertising/Advertiser.html">annonceur</a>.</p>
 </section>
 <section class="tag-advertising">
   <h2>Conception</h2>
   <ul>
-    <li>le <b>pixel</b> : une image invisible, dont le seul chargement transmet l'information ;</li>
+    <li>le <dfn id="pixel" title="traceur"><b>pixel</b></dfn> : une image invisible, dont le seul chargement transmet l'information ;</li>
     <li>le <b>script</b> : du code <a href="/tech/info/soft/proj/design/arch/web/js/index.html">JavaScript</a>, capable d'observer la visibilité ou les interactions ;</li>
     <li>la <b>redirection</b> : le lien passe par un serveur qui compte le clic avant d'ouvrir la page de destination ;</li>
     <li>l'appel de <b>serveur à serveur</b>, sans passer par le navigateur.</li>
@@ -48,4 +48,10 @@
     <li>il transmet au moins une adresse <abbr title="Internet Protocol">IP</abbr>, et souvent un <a href="/tech/info/soft/proj/design/arch/web/Cookie.html">cookie</a>, ce qui peut exiger le <a href="/tech/advertising/privacy/Consent.html">consentement</a> de l'internaute.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <!--#include virtual="/footer.html" -->

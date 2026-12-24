@@ -8,14 +8,14 @@
 </section>
 <section class="tag-advertising">
   <h2>Analyse</h2>
-  <p>Tout acheteur accepté par la place de marché peut enchérir. L'<a href="/tech/advertising/Publisher.html">éditeur</a> garde la main par un prix plancher et des listes d'exclusion d'<a href="/tech/advertising/Advertiser.html">annonceurs</a> ou de catégories.</p>
+  <p>Tout acheteur accepté par la place de marché peut enchérir. L'<a href="/tech/advertising/Publisher.html">éditeur</a> garde la main par un <a href="/tech/advertising/sale/PMP.html#floor-price">prix plancher</a> et des listes d'exclusion d'<a href="/tech/advertising/Advertiser.html">annonceurs</a> ou de catégories.</p>
 </section>
 <section class="tag-advertising">
   <h2>Conception</h2>
   <p>Deux règles déterminent le prix payé par le gagnant :</p>
   <ul>
-    <li><b>premier prix</b> (<i lang="en">first price</i>) : il paie ce qu'il a offert ;</li>
-    <li><b>second prix</b> (<i lang="en">second price</i>) : il paie l'offre suivante, parfois majorée d'un centime.</li>
+    <li><dfn id="first-price" title="enchère au premier prix, first price"><b>premier prix</b></dfn> (<i lang="en">first price</i>) : il paie ce qu'il a offert ;</li>
+    <li><dfn id="second-price" title="enchère au second prix, second price"><b>second prix</b></dfn> (<i lang="en">second price</i>) : il paie l'offre suivante, parfois majorée d'un centime.</li>
   </ul>
   <p>Avec des offres à 5 €, 3 € et 2 €, le gagnant paie donc 5 € au premier prix, et environ 3 € au second.</p>
   <p>Au second prix, chacun a intérêt à offrir ce que l'<a href="/tech/advertising/Impression.html">impression</a> vaut pour lui. Au premier prix, il risque de payer trop, d'où des algorithmes de réduction des offres (<i lang="en">bid shading</i>) dans les <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platforms">DSP</abbr></a>.</p>
@@ -28,4 +28,10 @@
   <h2>Notes</h2>
   <p><a href="/org/us/company/alphabet/google">Google</a> généralise le premier prix dans Ad Manager à partir de <time>2019-09</time> <span class="source">Google: <a href="https://blog.google/products/ads-commerce/rolling-out-first-price-auctions-google-ad-manager-partners/">Rolling out first price auctions to Google Ad Manager partners</a>, The Keyword, <time data-context="none">2019-09</time></span>.</p>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <!--#include virtual="/footer.html" -->

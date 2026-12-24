@@ -9,12 +9,12 @@
 </section>
 <section>
   <h2>Analyse</h2>
-  <p>Il s'applique au <b>traitement</b> (collecte, conservation, consultation, transmission...) de <b>données personnelles</b>, c'est-à-dire de toute information se rapportant à une personne identifiée ou identifiable, directement ou non <span class="source">CNIL: <a href="https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1">RGPD, chapitre I : dispositions générales</a></span>.</p>
+  <p>Il s'applique au <b>traitement</b> (collecte, conservation, consultation, transmission...) de <dfn id="personal-data" title="personal data, RGPD"><b>données personnelles</b></dfn>, c'est-à-dire de toute information se rapportant à une personne identifiée ou identifiable, directement ou non <span class="source">CNIL: <a href="https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1">RGPD, chapitre I : dispositions générales</a></span>.</p>
   <p>Les rôles sont <span class="source">CNIL: <a href="https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1">RGPD, chapitre I : dispositions générales</a></span> :</p>
   <ul>
     <li>la <b>personne concernée</b> ;</li>
-    <li>le <b>responsable de traitement</b>, qui en décide les finalités et les moyens, seul ou avec d'autres ;</li>
-    <li>le <b>sous-traitant</b>, qui agit pour son compte.</li>
+    <li>le <dfn id="controller" title="data controller, RGPD"><b>responsable de traitement</b></dfn>, qui en décide les finalités et les moyens, seul ou avec d'autres ;</li>
+    <li>le <dfn id="processor" title="data processor, RGPD"><b>sous-traitant</b></dfn>, qui agit pour son compte.</li>
   </ul>
 </section>
 <section>
@@ -30,7 +30,7 @@
   </ol>
   <p>Le consentement doit être libre, spécifique, éclairé et univoque <span class="source">CNIL: <a href="https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1">RGPD, chapitre I : dispositions générales</a></span>. Le responsable doit pouvoir le prouver, et le retirer doit être aussi simple que le donner <span class="source">CNIL: <a href="https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2">RGPD, chapitre II : principes</a></span>.</p>
   <p>La personne peut notamment accéder à ses données, les faire rectifier ou effacer, et s'opposer à leur traitement.</p>
-  <p>Remplacer un nom par un code est une <b>pseudonymisation</b> : la personne reste identifiable par qui détient la correspondance. Une donnée <b>anonyme</b>, elle, ne permet plus de retrouver quiconque et sort du champ du règlement.</p>
+  <p>Remplacer un nom par un code est une <dfn id="pseudonymisation" title="RGPD"><b>pseudonymisation</b></dfn> : la personne reste identifiable par qui détient la correspondance. Une donnée <b>anonyme</b>, elle, ne permet plus de retrouver quiconque et sort du champ du règlement.</p>
 </section>
 <section>
   <h2>Déploiement</h2>
@@ -53,4 +53,10 @@
     <li>la frontière entre donnée pseudonyme et donnée personnelle est discutée. En <time>2025-09</time>, la justice européenne juge qu'une donnée pseudonymisée n'est pas forcément personnelle pour celui qui la reçoit, selon les moyens dont il dispose pour identifier la personne <span class="source">Hunton: <a href="https://www.hunton.com/privacy-and-cybersecurity-law-blog/eu-court-of-justice-clarifies-definition-of-personal-data-in-the-context-of-pseudonymization">EU Court of Justice Clarifies Definition of Personal Data in the Context of Pseudonymization</a>, <time data-context="none">2025-09</time></span>.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <!--#include virtual="/footer.html" -->

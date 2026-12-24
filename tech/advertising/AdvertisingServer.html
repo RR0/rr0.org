@@ -18,7 +18,7 @@
 </section>
 <section class="tag-advertising">
   <h2>Conception</h2>
-  <p>Côté <a href="/tech/advertising/Publisher.html">éditeur</a>, une <b>commande</b> (<i lang="en">order</i>) contient des <b>lignes</b> (<i lang="en">line items</i>) définissant dates, volume, <a href="/tech/advertising/Targeting.html">ciblage</a> et priorité, auxquelles sont associées des <b><a href="/tech/advertising/Creative.html">créations</a></b>. À chaque appel, le serveur :</p>
+  <p>Côté <a href="/tech/advertising/Publisher.html">éditeur</a>, une <b>commande</b> (<i lang="en">order</i>) contient des <dfn id="line-item" title="line items, lignes de campagne"><b>lignes</b></dfn> (<i lang="en">line items</i>) définissant dates, volume, <a href="/tech/advertising/Targeting.html">ciblage</a> et priorité, auxquelles sont associées des <b><a href="/tech/advertising/Creative.html">créations</a></b>. À chaque appel, le serveur :</p>
   <ol>
     <li>retient les lignes dont le <a href="/tech/advertising/Targeting.html">ciblage</a> correspond ;</li>
     <li>écarte celles qui ont atteint leur plafond de répétition (<i lang="en">frequency cap</i>) ;</li>
@@ -86,6 +86,12 @@ sequenceDiagram
   <h2>Notes</h2>
   <p>FocaLink lance le premier serveur centralisé le <time>1995-07-17</time>, suivi en <time>1996-01</time> du premier serveur installé chez l'<a href="/tech/advertising/Publisher.html">éditeur</a>, celui de NetGravity. Ce dernier est racheté en <time>1999</time> par DoubleClick, que <a href="/org/us/company/alphabet/google">Google</a> acquiert en <time>2008-03</time> <span class="source">Wikipedia: <a href="https://en.wikipedia.org/wiki/Advertising_network">Advertising network</a></span>.</p>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

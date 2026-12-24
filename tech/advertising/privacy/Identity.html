@@ -54,8 +54,8 @@
 </section>
 <section class="tag-advertising">
   <h2>Conception</h2>
-  <section id="cookie-sync">
-    <h3>Synchronisation de cookies</h3>
+  <section>
+    <h3><dfn id="cookie-sync" title="cookie sync">Synchronisation de cookies</dfn></h3>
     <p>Un cookie n'est lisible que par le domaine qui l'a déposé. Une <a href="/tech/advertising/SSP.html"><abbr title="Supply-Side Platform">SSP</abbr></a> et une <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a> connaissent donc le même internaute sous deux identifiants, qu'elles doivent faire correspondre (<i lang="en">cookie sync</i> ou <i lang="en">cookie matching</i>) :</p>
     <pre class="mermaid">
 sequenceDiagram
@@ -112,6 +112,12 @@ sequenceDiagram
     <li>ces protections peuvent aussi servir ceux qui les imposent. En <time>2025-03</time>, l'Autorité de la concurrence française sanctionne Apple de 150 millions d'euros pour la mise en œuvre d'<abbr title="App Tracking Transparency">ATT</abbr>, jugée disproportionnée <span class="source">Autorité de la concurrence: <a href="https://www.autoritedelaconcurrence.fr/fr/article/ciblage-publicitaire-lautorite-de-la-concurrence-prononce-une-sanction-de-150-000-000-euros">Ciblage publicitaire : l'Autorité de la concurrence prononce une sanction de 150 000 000 euros à l'encontre d'Apple</a>, <time data-context="none">2025-03-31</time></span>.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

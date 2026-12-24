@@ -46,7 +46,7 @@ flowchart TD
   <p>Certaines formes de publicité se passent de profil :</p>
   <ul>
     <li>le <a href="/tech/advertising/Targeting.html">ciblage</a> <b>contextuel</b>, d'après le sujet de la page ;</li>
-    <li>les <i lang="en">clean rooms</i>, où deux sociétés croisent leurs données sans se les communiquer, et n'obtiennent que des résultats agrégés. Elles traitent toutefois des données personnelles en entrée.</li>
+    <li>les <dfn id="clean-room" title="croisement de données entre sociétés"><i lang="en">clean rooms</i></dfn>, où deux sociétés croisent leurs données sans se les communiquer, et n'obtiennent que des résultats agrégés. Elles traitent toutefois des données personnelles en entrée.</li>
   </ul>
 </section>
 <section class="tag-advertising">
@@ -56,6 +56,12 @@ flowchart TD
     <li>même une publicité non personnalisée peut exiger un <a href="/tech/advertising/privacy/Consent.html">consentement</a>, si elle dépose un <a href="/tech/advertising/metrics/Tracker.html">traceur</a> pour compter ou limiter les affichages.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

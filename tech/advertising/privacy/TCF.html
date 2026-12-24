@@ -11,9 +11,9 @@
   <h2>Analyse</h2>
   <p>Géré par <abbr title="Interactive Advertising Bureau">IAB</abbr> Europe, il définit :</p>
   <ul>
-    <li>une <b>liste de sociétés</b> participantes (<i lang="en">Global Vendor List</i>, <abbr title="Global Vendor List">GVL</abbr>), au nombre de 1 040 en <time>2026-12</time> <span class="source">IAB Europe: <a href="https://vendor-list.consensu.org/v3/vendor-list.json">Global Vendor List</a>, <time data-context="none">2026-12-17</time></span> ;</li>
+    <li>une <b>liste de sociétés</b> participantes (<dfn id="GVL" title="GVL, sociétés participant au TCF"><i lang="en">Global Vendor List</i></dfn>, <abbr title="Global Vendor List">GVL</abbr>), au nombre de 1 040 en <time>2026-12</time> <span class="source">IAB Europe: <a href="https://vendor-list.consensu.org/v3/vendor-list.json">Global Vendor List</a>, <time data-context="none">2026-12-17</time></span> ;</li>
     <li>des <b>finalités</b> aux libellés imposés ;</li>
-    <li>une <b>chaîne</b> codant le choix (<i lang="en">TC String</i>).</li>
+    <li>une <b>chaîne</b> codant le choix (<dfn id="TC-String" title="chaîne de consentement du TCF"><i lang="en">TC String</i></dfn>).</li>
   </ul>
   <p>Les onze finalités sont <span class="source">IAB Europe: <a href="https://vendor-list.consensu.org/v3/vendor-list.json">Global Vendor List</a>, <time data-context="none">2026-12-17</time></span> :</p>
   <ol>
@@ -75,6 +75,12 @@ flowchart LR
     <li>le <i lang="en">Global Privacy Protocol</i> (<abbr title="Global Privacy Protocol">GPP</abbr>) regroupe dans un même message ce choix et ceux d'autres régions, dont le Canada et des États américains <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/gpp/">Global Privacy Protocol</a></span>.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

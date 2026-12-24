@@ -15,7 +15,7 @@
 <section>
   <h2>Conception</h2>
   <section>
-    <h3>Attention</h3>
+    <h3><dfn id="attention" title="mécanisme des Transformers">Attention</dfn></h3>
     <p>De chaque élément sont calculés trois vecteurs :</p>
     <ul>
       <li>une <b>requête</b> (<i lang="en">query</i>, `Q`) : ce qu'il recherche ;</li>
@@ -83,6 +83,12 @@ def attention(q, k, v):
   line-height: 0;
 }</style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=AM_CHTML"></script>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

@@ -8,7 +8,7 @@
 </section>
 <section class="tag-advertising">
   <h2>Analyse</h2>
-  <p>La profession parle plus largement de <b>trafic invalide</b> (<i lang="en">Invalid Traffic</i>, <abbr title="Invalid Traffic">IVT</abbr>), qui n'est pas toujours malveillant. Le <abbr title="Media Rating Council">MRC</abbr> en distingue deux catégories <span class="source">Media Rating Council: <a href="https://mediaratingcouncil.org/sites/default/files/Standards/IVT%20Addendum%20Update%20062520.pdf">Invalid Traffic Detection and Filtration Standards Addendum</a>, <time data-context="none">2020-06</time></span> :</p>
+  <p>La profession parle plus largement de <dfn id="IVT" title="Invalid Traffic, IVT"><b>trafic invalide</b></dfn> (<i lang="en">Invalid Traffic</i>, <abbr title="Invalid Traffic">IVT</abbr>), qui n'est pas toujours malveillant. Le <abbr title="Media Rating Council">MRC</abbr> en distingue deux catégories <span class="source">Media Rating Council: <a href="https://mediaratingcouncil.org/sites/default/files/Standards/IVT%20Addendum%20Update%20062520.pdf">Invalid Traffic Detection and Filtration Standards Addendum</a>, <time data-context="none">2020-06</time></span> :</p>
   <table>
     <thead>
     <tr>
@@ -33,11 +33,11 @@
   <p>Les procédés les plus connus sont :</p>
   <ul>
     <li><b>robots</b> (<i lang="en">bots</i>) : des programmes simulent des internautes, parfois depuis les ordinateurs de victimes ;</li>
-    <li><b>fermes à clics</b> : des personnes sont payées pour cliquer ;</li>
-    <li><b>usurpation de domaine</b> (<i lang="en">domain spoofing</i>) : un site sans valeur se présente dans l'enchère comme un <a href="/tech/advertising/Publisher.html">éditeur</a> réputé ;</li>
-    <li><b>empilement</b> (<i lang="en">ad stacking</i>) : plusieurs publicités sont superposées, seule la première étant visible ;</li>
-    <li><b>publicité d'un pixel</b> (<i lang="en">pixel stuffing</i>) : elle est affichée, mais trop petite pour être vue ;</li>
-    <li><b>détournement d'attribution</b> : un faux clic s'attribue une vente ou une installation qui aurait eu lieu de toute façon.</li>
+    <li><dfn id="click-farm" title="click farms"><b>fermes à clics</b></dfn> : des personnes sont payées pour cliquer ;</li>
+    <li><dfn id="domain-spoofing" title="domain spoofing"><b>usurpation de domaine</b></dfn> (<i lang="en">domain spoofing</i>) : un site sans valeur se présente dans l'enchère comme un <a href="/tech/advertising/Publisher.html">éditeur</a> réputé ;</li>
+    <li><dfn id="ad-stacking" title="ad stacking"><b>empilement</b></dfn> (<i lang="en">ad stacking</i>) : plusieurs publicités sont superposées, seule la première étant visible ;</li>
+    <li><dfn id="pixel-stuffing" title="pixel stuffing"><b>publicité d'un pixel</b></dfn> (<i lang="en">pixel stuffing</i>) : elle est affichée, mais trop petite pour être vue ;</li>
+    <li><dfn id="attribution-fraud" title="fraude publicitaire"><b>détournement d'attribution</b></dfn> : un faux clic s'attribue une vente ou une installation qui aurait eu lieu de toute façon.</li>
   </ul>
   <p>Les défenses se complètent :</p>
   <ul>
@@ -66,4 +66,10 @@
     <li>tout gaspillage n'est pas une fraude. Des sites conçus pour la publicité (<i lang="en">Made For Advertising</i>, <abbr title="Made For Advertising">MFA</abbr>) reçoivent de vrais visiteurs, mais les saturent d'annonces. En <time>2023</time>, une étude américaine leur attribuait 21 % des <a href="/tech/advertising/Impression.html">impressions</a> et 15 % des dépenses examinées <span class="source">ANA: <a href="https://ana.net/content/show/id/pr-2023-06-programmaticstudy">ANA Provides "First Look" at In-depth Programmatic Media Transparency Study</a>, <time data-context="none">2023-06</time></span>.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <!--#include virtual="/footer.html" -->

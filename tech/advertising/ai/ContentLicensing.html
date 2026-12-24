@@ -39,9 +39,9 @@ sequenceDiagram
 <section class="tag-advertising">
   <h2>Exemples</h2>
   <ul>
-    <li><b><i lang="en">Really Simple Licensing</i></b> (<abbr title="Really Simple Licensing">RSL</abbr>) : un standard pour déclarer des conditions d'usage <span class="source">RSL Collective: <a href="https://rslstandard.org/">RSL: Really Simple Licensing</a></span></li>
-    <li><b><i lang="en">Content Monetization Protocols</i></b> (<abbr title="Content Monetization Protocols">CoMP</abbr>) : des interfaces de l'<abbr title="Interactive Advertising Bureau">IAB</abbr> Tech Lab par lesquelles un système sous licence demande un contenu, publiées en <time>2026-04</time> <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/comp/">CoMP (Content Monetization Protocols) Initiative Specification</a>, <time data-context="none">2026-04-28</time></span></li>
-    <li><b><i lang="en">Pay per crawl</i></b> : un essai de Cloudflare lancé en <time>2025-07</time>, fondé sur le code <a href="/tech/info/soft/net/protocole/7/HTTP.html">HTTP</a> 402 <span class="source">Cloudflare: <a href="https://blog.cloudflare.com/introducing-pay-per-crawl/">Introducing pay per crawl</a>, <time data-context="none">2025-07-01</time></span></li>
+    <li><b><i lang="en">Really Simple Licensing</i></b> (<dfn id="RSL" title="Really Simple Licensing"><abbr title="Really Simple Licensing">RSL</abbr></dfn>) : un standard pour déclarer des conditions d'usage <span class="source">RSL Collective: <a href="https://rslstandard.org/">RSL: Really Simple Licensing</a></span></li>
+    <li><b><i lang="en">Content Monetization Protocols</i></b> (<dfn id="CoMP" title="Content Monetization Protocols"><abbr title="Content Monetization Protocols">CoMP</abbr></dfn>) : des interfaces de l'<abbr title="Interactive Advertising Bureau">IAB</abbr> Tech Lab par lesquelles un système sous licence demande un contenu, publiées en <time>2026-04</time> <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/comp/">CoMP (Content Monetization Protocols) Initiative Specification</a>, <time data-context="none">2026-04-28</time></span></li>
+    <li><dfn id="pay-per-crawl" title="paiement à la page lue"><b><i lang="en">Pay per crawl</i></b></dfn> : un essai de Cloudflare lancé en <time>2025-07</time>, fondé sur le code <a href="/tech/info/soft/net/protocole/7/HTTP.html">HTTP</a> 402 <span class="source">Cloudflare: <a href="https://blog.cloudflare.com/introducing-pay-per-crawl/">Introducing pay per crawl</a>, <time data-context="none">2025-07-01</time></span></li>
   </ul>
 </section>
 <section class="tag-advertising">
@@ -52,6 +52,12 @@ sequenceDiagram
     <li>OpenAI indique que <code>robots.txt</code> peut ne pas s'appliquer aux pages consultées à la demande d'un utilisateur <span class="source">OpenAI: <a href="https://developers.openai.com/api/docs/bots">Overview of OpenAI Crawlers</a></span>.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

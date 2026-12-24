@@ -18,7 +18,7 @@
 </section>
 <section class="tag-advertising">
   <h2>Conception</h2>
-  <p>Elle se subdivise en lignes (<i lang="en">line items</i>), pour varier <a href="/tech/advertising/Targeting.html">ciblage</a>, prix et <a href="/tech/advertising/Creative.html">créations</a>. <a href="/org/us/company/alphabet/google/product/dv360/">Display & Video 360</a> intercale ainsi un ordre d'insertion entre la campagne et ses lignes <span class="source">Google: <a href="https://support.google.com/displayvideo/answer/2696705">Create an insertion order</a>, Display & Video 360 Help</span> :</p>
+  <p>Elle se subdivise en lignes (<i lang="en">line items</i>), pour varier <a href="/tech/advertising/Targeting.html">ciblage</a>, prix et <a href="/tech/advertising/Creative.html">créations</a>. <a href="/org/us/company/alphabet/google/product/dv360/">Display & Video 360</a> intercale ainsi un <a href="/tech/advertising/sale/Direct.html#insertion-order">ordre d'insertion</a> entre la campagne et ses lignes <span class="source">Google: <a href="https://support.google.com/displayvideo/answer/2696705">Create an insertion order</a>, Display & Video 360 Help</span> :</p>
   <pre class="mermaid">
 flowchart TD
     A["&lt;span class='diagram-actor'&gt;&lt;/span&gt;Annonceur"]:::external --> C[Campagne]
@@ -33,15 +33,21 @@ flowchart TD
   </pre>
   <p>Pendant la diffusion, on surveille :</p>
   <ul>
-    <li>le <b>rythme</b> de dépense (<i lang="en">pacing</i>), qui doit épuiser le budget à la date prévue, ni avant ni après ;</li>
+    <li>le <dfn id="pacing" title="pacing, rythme de dépense"><b>rythme</b></dfn> de dépense (<i lang="en">pacing</i>), qui doit épuiser le budget à la date prévue, ni avant ni après ;</li>
     <li>la <b>répétition</b> (<i lang="en">frequency</i>), plafonnée pour ne pas lasser ;</li>
     <li>l'indicateur visé, en reportant le budget sur les lignes qui l'atteignent le mieux.</li>
   </ul>
 </section>
 <section class="tag-advertising">
   <h2>Limitations</h2>
-  <p>Le vocabulaire varie : la même "campagne" peut correspondre à un ordre d'insertion ou à une ligne dans un autre outil.</p>
+  <p>Le vocabulaire varie : la même "campagne" peut correspondre à un <a href="/tech/advertising/sale/Direct.html#insertion-order">ordre d'insertion</a> ou à une ligne dans un autre outil.</p>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

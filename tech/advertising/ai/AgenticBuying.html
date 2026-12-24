@@ -31,8 +31,8 @@ sequenceDiagram
   </pre>
   <p>Deux ensembles de protocoles coexistent :</p>
   <ul>
-    <li><b><i lang="en">Ad Context Protocol</i></b> (<abbr title="Ad Context Protocol">AdCP</abbr>), de l'association AgenticAdvertising.org. Il définit des opérations communes, transportées par <abbr title="Model Context Protocol">MCP</abbr> ou <abbr title="Agent2Agent">A2A</abbr> <span class="source">AgenticAdvertising.org: <a href="https://docs.adcontextprotocol.org/docs/intro">Introduction to AdCP</a></span> ;</li>
-    <li><b><i lang="en">Agentic Advertising Management Protocols</i></b> (<abbr title="Agentic Advertising Management Protocols">AAMP</abbr>), de l'<abbr title="Interactive Advertising Bureau">IAB</abbr> Tech Lab. Il étend des standards existants, comme OpenDirect, et tient un registre des agents <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards/aamp-agentic-advertising-management-protocols/">AAMP Agentic Advertising Management Protocols</a>, <time data-context="none">2026-12-17</time></span>.</li>
+    <li><b><i lang="en">Ad Context Protocol</i></b> (<dfn id="AdCP" title="Ad Context Protocol"><abbr title="Ad Context Protocol">AdCP</abbr></dfn>), de l'association AgenticAdvertising.org. Il définit des opérations communes, transportées par <abbr title="Model Context Protocol">MCP</abbr> ou <abbr title="Agent2Agent">A2A</abbr> <span class="source">AgenticAdvertising.org: <a href="https://docs.adcontextprotocol.org/docs/intro">Introduction to AdCP</a></span> ;</li>
+    <li><b><i lang="en">Agentic Advertising Management Protocols</i></b> (<dfn id="AAMP" title="Agentic Advertising Management Protocols"><abbr title="Agentic Advertising Management Protocols">AAMP</abbr></dfn>), de l'<abbr title="Interactive Advertising Bureau">IAB</abbr> Tech Lab. Il étend des standards existants, comme OpenDirect, et tient un registre des agents <span class="source">IAB Tech Lab: <a href="https://iabtechlab.com/standards/aamp-agentic-advertising-management-protocols/">AAMP Agentic Advertising Management Protocols</a>, <time data-context="none">2026-12-17</time></span>.</li>
   </ul>
 </section>
 <section class="tag-advertising">
@@ -48,6 +48,12 @@ sequenceDiagram
     <li>les protocoles sont jeunes et évoluent vite.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

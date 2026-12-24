@@ -8,15 +8,15 @@
 </section>
 <section class="tag-advertising">
   <h2>Analyse</h2>
-  <p>L'<a href="/tech/advertising/Publisher.html">éditeur</a> invite des acheteurs et fixe un <b>prix plancher</b> (<i lang="en">floor price</i>), en général supérieur à celui de l'<a href="/tech/advertising/sale/OpenAuction.html">enchère ouverte</a>. En contrepartie, il propose un <a href="/tech/advertising/Placement.html">emplacement</a>, un contexte ou des données qui n'y sont pas accessibles. Aucun volume n'est garanti.</p>
+  <p>L'<a href="/tech/advertising/Publisher.html">éditeur</a> invite des acheteurs et fixe un <dfn id="floor-price" title="floor price"><b>prix plancher</b></dfn> (<i lang="en">floor price</i>), en général supérieur à celui de l'<a href="/tech/advertising/sale/OpenAuction.html">enchère ouverte</a>. En contrepartie, il propose un <a href="/tech/advertising/Placement.html">emplacement</a>, un contexte ou des données qui n'y sont pas accessibles. Aucun volume n'est garanti.</p>
 </section>
 <section class="tag-advertising">
   <h2>Conception</h2>
-  <p>Comme pour un <a href="/tech/advertising/sale/Guaranteed.html"><i lang="en">preferred deal</i></a>, l'accord est repéré par un <i lang="en">deal ID</i>, mais plusieurs acheteurs peuvent enchérir dessus.</p>
+  <p>Comme pour un <a href="/tech/advertising/sale/Guaranteed.html"><i lang="en">preferred deal</i></a>, l'accord est repéré par un <i lang="en"><a href="/tech/advertising/sale/Guaranteed.html#deal-id">deal ID</a></i>, mais plusieurs acheteurs peuvent enchérir dessus.</p>
 </section>
 <section class="tag-advertising">
   <h2>Implémentation</h2>
-  <p>OpenRTB regroupe les accords dans un objet <code>Pmp</code> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span>. Son attribut <code>private_auction</code> vaut :</p>
+  <p><a href="/tech/advertising/RTB.html#OpenRTB">OpenRTB</a> regroupe les accords dans un objet <code>Pmp</code> <span class="source">IAB Tech Lab: <a href="https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md">OpenRTB 2.6</a></span>. Son attribut <code>private_auction</code> vaut :</p>
   <ul>
     <li><code>1</code> si seules les offres portant sur ces accords sont admises ;</li>
     <li><code>0</code> si toutes les offres le sont.</li>
@@ -42,4 +42,10 @@
     <li>chaque accord doit être déclaré à l'identique dans la <a href="/tech/advertising/SSP.html"><abbr title="Supply-Side Platform">SSP</abbr></a> et la <a href="/tech/advertising/DSP.html"><abbr title="Demand-Side Platform">DSP</abbr></a>.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <!--#include virtual="/footer.html" -->

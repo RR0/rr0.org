@@ -30,19 +30,19 @@
     </thead>
     <tbody>
     <tr>
-      <td>Côté client (<abbr title="Client-Side Ad Insertion">CSAI</abbr>)</td>
+      <td>Côté client (<dfn id="CSAI" title="Client-Side Ad Insertion, insertion côté client"><abbr title="Client-Side Ad Insertion">CSAI</abbr></dfn>)</td>
       <td>Le lecteur demande et affiche la publicité</td>
       <td>Interaction et mesure directes</td>
       <td>Attente possible, blocage facile</td>
     </tr>
     <tr>
-      <td>Côté serveur (<abbr title="Server-Side Ad Insertion">SSAI</abbr>)</td>
+      <td>Côté serveur (<dfn id="SSAI" title="Server-Side Ad Insertion, insertion côté serveur"><abbr title="Server-Side Ad Insertion">SSAI</abbr></dfn>)</td>
       <td>Le serveur l'intègre au flux vidéo</td>
       <td>Continuité, blocage difficile</td>
       <td>Interaction limitée, mesure souvent faite par le serveur</td>
     </tr>
     <tr>
-      <td>Guidée par le serveur (<abbr title="Server-Guided Ad Insertion">SGAI</abbr>)</td>
+      <td>Guidée par le serveur (<dfn id="SGAI" title="Server-Guided Ad Insertion, insertion guidée par le serveur"><abbr title="Server-Guided Ad Insertion">SGAI</abbr></dfn>)</td>
       <td>Le serveur prépare la coupure, le lecteur l'insère</td>
       <td>Formats variés, comme l'image réduite pendant la publicité</td>
       <td>Tous les appareils ne la gèrent pas</td>
@@ -82,6 +82,12 @@ programme-042.ts</pre>
     <li>pour un direct très suivi, toutes les publicités sont à choisir au même instant.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.0/+esm"
 

@@ -62,22 +62,22 @@
   <section>
     <h3>Affichage</h3>
     <ul>
-      <li><b>Bannière</b> : un rectangle de <a href="../Placement.html">taille</a> fixe dans la page ;</li>
-      <li><b><i lang="en">in-article</i></b> : un <a href="/tech/advertising/Placement.html">emplacement</a> entre deux paragraphes ;</li>
-      <li><b><i lang="en">interscroller</i></b> : une <a href="/tech/advertising/Creative.html">création</a> en plein écran, révélée derrière le contenu pendant le défilement ;</li>
-      <li><b>interstitiel</b> : une publicité couvrant tout l'écran, qu'il faut fermer ;</li>
-      <li><b><i lang="en">sticky</i></b> : une bannière qui reste à l'écran pendant le défilement ;</li>
-      <li><b><i lang="en">native</i></b> : une publicité reprenant la présentation du site ;</li>
-      <li><b><i lang="en">rich media</i></b> : une <a href="/tech/advertising/Creative.html">création</a> interactive, qui s'étend, se balaie ou contient un petit site (<i lang="en">microsite</i>).</li>
+      <li><dfn id="banner" title="banner"><b>Bannière</b></dfn> : un rectangle de <a href="../Placement.html">taille</a> fixe dans la page ;</li>
+      <li><dfn id="in-article" title="format publicitaire"><b><i lang="en">in-article</i></b></dfn> : un <a href="/tech/advertising/Placement.html">emplacement</a> entre deux paragraphes ;</li>
+      <li><dfn id="interscroller" title="format publicitaire"><b><i lang="en">interscroller</i></b></dfn> : une <a href="/tech/advertising/Creative.html">création</a> en plein écran, révélée derrière le contenu pendant le défilement ;</li>
+      <li><dfn id="interstitial" title="interstitial"><b>interstitiel</b></dfn> : une publicité couvrant tout l'écran, qu'il faut fermer ;</li>
+      <li><dfn id="sticky" title="bannière fixe"><b><i lang="en">sticky</i></b></dfn> : une bannière qui reste à l'écran pendant le défilement ;</li>
+      <li><dfn id="native" title="publicité native"><b><i lang="en">native</i></b></dfn> : une publicité reprenant la présentation du site ;</li>
+      <li><dfn id="rich-media" title="création interactive"><b><i lang="en">rich media</i></b></dfn> : une <a href="/tech/advertising/Creative.html">création</a> interactive, qui s'étend, se balaie ou contient un petit site (<i lang="en">microsite</i>).</li>
     </ul>
   </section>
   <section id="video">
     <h3>Vidéo</h3>
     <p>Une publicité <i lang="en">instream</i> est nommée selon sa place dans la vidéo :</p>
     <ul>
-      <li><b><i lang="en">pre-roll</i></b> : avant ;</li>
-      <li><b><i lang="en">mid-roll</i></b> : pendant, comme une coupure ;</li>
-      <li><b><i lang="en">post-roll</i></b> : après.</li>
+      <li><dfn id="pre-roll" title="publicité avant une vidéo"><b><i lang="en">pre-roll</i></b></dfn> : avant ;</li>
+      <li><dfn id="mid-roll" title="publicité pendant une vidéo"><b><i lang="en">mid-roll</i></b></dfn> : pendant, comme une coupure ;</li>
+      <li><dfn id="post-roll" title="publicité après une vidéo"><b><i lang="en">post-roll</i></b></dfn> : après.</li>
     </ul>
     <p>Une suite de publicités dans une même <a href="AdPod.html">coupure</a> forme un <i lang="en">ad pod</i>.</p>
   </section>
@@ -94,4 +94,10 @@
     <li>les grandes bannières fixes.</li>
   </ul>
 </section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
 <!--#include virtual="/footer.html" -->

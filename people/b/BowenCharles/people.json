@@ -1,8 +1,22 @@
 {
-  "birthTime": "1918",
-  "deathTime": "1987",
   "occupations": ["ufologist"],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1918"
+    },
+    {
+      "type": "death",
+      "time": "1987",
+      "sources": [
+        {
+          "title": "Bowen, Charles (1918-1987)",
+          "url": "https://www.ufo.se/index.php/fakta/lexikon/818-bowen-charles-dod-1987"
+        }
+      ]
+    }
   ]
 }

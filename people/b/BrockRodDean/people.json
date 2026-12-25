@@ -1,8 +1,27 @@
 {
-  "birthTime": "1962-09-14",
-  "deathTime": "2017-05-29",
+  "surname": "RD B",
   "occupations": ["ufologist"],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1962-09-14"
+    },
+    {
+      "type": "death",
+      "time": "2017-05-29",
+      "sources": [
+        {
+          "title": "Rodney Dean Brock Obituary",
+          "url": "https://www.legacy.com/obituaries/bellinghamherald/obituary.aspx?page=lifestory&pid=185705788",
+          "publication": {
+            "publisher": "The Bellingham Herald",
+            "time": "2017-06-04"
+          }
+        }
+      ]
+    }
   ]
 }

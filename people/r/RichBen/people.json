@@ -1,10 +1,20 @@
 {
-  "birthTime": "1925-06-18",
-  "deathTime": "1995-01-05",
+  "surname": "Ben",
   "occupations": [
     "engineer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1925-06-18",
+      "place": "Manille (Philippines)"
+    },
+    {
+      "type": "death",
+      "time": "1995-01-05"
+    }
   ]
 }

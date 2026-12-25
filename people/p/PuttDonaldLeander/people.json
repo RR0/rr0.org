@@ -1,10 +1,19 @@
 {
-  "birthTime": "1905-05-14",
-  "deathTime": "1988-11-24",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1905-05-14",
+      "place": "Buger Creek (Ohio)"
+    },
+    {
+      "type": "death",
+      "time": "1988-11-24"
+    }
   ]
 }

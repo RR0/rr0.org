@@ -1,11 +1,29 @@
 {
-  "birthTime": "1933-06-01",
-  "deathTime": "2007-09-16",
   "occupations": [
     "military",
     "engineer"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1933-06-01",
+      "place": "Tours (Indre-et-Loire)",
+      "sources": [
+        {
+          "title": "Biographie Jean Gruau",
+          "url": "https://www.whoswho.fr/decede/biographie-jean-gruau_4328",
+          "publication": {
+            "publisher": "Who's who"
+          }
+        }
+      ]
+    },
+    {
+      "type": "death",
+      "time": "2007-09-16"
+    }
   ]
 }

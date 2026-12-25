@@ -1,10 +1,19 @@
 {
-  "birthTime": "1897-05-08",
-  "deathTime": "1982-06-18",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1897-05-08",
+      "place": "Saint-Louis (Missouri)"
+    },
+    {
+      "type": "death",
+      "time": "1982-06-18"
+    }
   ]
 }

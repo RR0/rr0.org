@@ -1,10 +1,19 @@
 {
-  "birthTime": "1950-05-06",
   "occupations": [
     "ufologist",
     "ufoWitness2"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1950-05-06",
+      "place": "Sandia (Nouveau-Mexique)",
+      "notes": [
+        "à la base, non loin de la <a href=\"/org/us/dod/af/base/KirtlandAFB.html\">base USAF de Kirtland</a>"
+      ]
+    }
   ]
 }

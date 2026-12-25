@@ -1,9 +1,15 @@
 {
-  "birthTime": "1949-05-21",
   "occupations": [
     "ufologist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1949-05-21",
+      "place": "Chicago (Illinois, USA)"
+    }
   ]
 }

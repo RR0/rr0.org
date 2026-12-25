@@ -1,9 +1,14 @@
 {
-  "birthTime": "1935-06-28",
   "occupations": [
     "military"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1935-06-28"
+    }
   ]
 }

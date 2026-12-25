@@ -1,12 +1,23 @@
 {
   "lastName": "Miguères",
-  "birthTime": "1940",
-  "deathTime": "1992",
   "occupations": [
     "writer",
     "contactee"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1940"
+    },
+    {
+      "type": "death",
+      "time": "1992",
+      "notes": [
+        "avant l'arrivée d'extraterrestres en masse, prédite pour 1996"
+      ]
+    }
   ]
 }

@@ -1,12 +1,24 @@
 {
   "title": "Baraúna, Almiro",
-  "birthTime": "1916",
-  "deathTime": "2000-08",
   "occupations": [
     "photographer",
     "ufoWitness"
   ],
   "countries": [
     "br"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1916",
+      "place": "Salvador, dans Bahia"
+    },
+    {
+      "type": "death",
+      "time": "2000-08",
+      "notes": [
+        "peu après avoir fêté ses 50 ans de photographie professionnelle"
+      ]
+    }
   ]
 }

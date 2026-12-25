@@ -1,6 +1,15 @@
 {
-  "birthTime": "1924-10-30",
-  "deathTime": "2005-02-05",
   "occupations": ["physicist"],
-  "countries": ["fr"]
+  "countries": ["fr"],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1924-10-30",
+      "place": "Cornimont (France)"
+    },
+    {
+      "type": "death",
+      "time": "2005-02-05"
+    }
+  ]
 }

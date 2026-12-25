@@ -1,9 +1,16 @@
 {
-  "birthTime": "1970-10-26",
+  "surname": "Joe",
   "occupations": [
     "producer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1970-10-26",
+      "place": "Salt Lake City (Utah)"
+    }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "birthTime": "1947-05-01",
   "occupations": [
     "ufologist",
     "astronomer",
@@ -7,5 +6,12 @@
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1947-05-01",
+      "place": "Ilford (Essex)"
+    }
   ]
 }

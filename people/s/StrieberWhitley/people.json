@@ -1,5 +1,4 @@
 {
-  "birthTime": "1945-06-13",
   "occupations": [
     "ufologist",
     "ufoWitness",
@@ -7,5 +6,12 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1945-06-13",
+      "place": "San Antonio (Texas)"
+    }
   ]
 }

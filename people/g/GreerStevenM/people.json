@@ -1,9 +1,15 @@
 {
-  "birthTime": "1955-06-28",
   "occupations": [
     "physician"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1955-06-28",
+      "place": "Charlotte (Caroline du Nord)"
+    }
   ]
 }

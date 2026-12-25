@@ -1,6 +1,5 @@
 {
-  "birthTime": "1913",
-  "deathTime": "1985-09-21",
+  "surname": "Bill Hogg",
   "occupations": [
     "astronomer",
     "ufoWitness"
@@ -8,5 +7,17 @@
   "countries": [
     "pl",
     "au"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1913",
+      "place": "Rogoźno (Pologne)"
+    },
+    {
+      "type": "death",
+      "time": "1985-09-21",
+      "place": "Queanbeyan (New South Wales, Australie)"
+    }
   ]
 }

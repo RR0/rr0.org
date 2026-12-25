@@ -1,11 +1,24 @@
 {
-  "birthTime": "1915-02-08",
-  "deathTime": "2004-05-16",
+  "lastName": "Hill-Norton",
+  "firstNames": [
+    "Peter",
+    "John"
+  ],
   "occupations": [
     "military",
     "politician"
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1915-02-08"
+    },
+    {
+      "type": "death",
+      "time": "2004-05-16"
+    }
   ]
 }

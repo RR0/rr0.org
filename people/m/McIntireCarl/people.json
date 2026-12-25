@@ -1,13 +1,23 @@
 {
   "lastName": "McIntire",
   "firstNames": ["Carl"],
-  "birthTime": "1906-05-17",
-  "deathTime": "2002-03-19",
   "occupations": [
     "politician",
     "ufologist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1906-05-17",
+      "place": "Ypsilanti (Michigan)"
+    },
+    {
+      "type": "death",
+      "time": "2002-03-19",
+      "place": "Collingswood (comté de Camden, New Jersey)"
+    }
   ]
 }

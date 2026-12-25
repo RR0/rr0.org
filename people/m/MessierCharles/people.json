@@ -1,10 +1,20 @@
 {
-  "birthTime": "1730-06-26",
-  "deathTime": "1817-04-12",
   "occupations": [
     "astronomer"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1730-06-26",
+      "place": "Badonviller (Meurthe-et-Moselle)"
+    },
+    {
+      "type": "death",
+      "time": "1817-04-12",
+      "place": "Paris"
+    }
   ]
 }

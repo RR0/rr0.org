@@ -1,6 +1,4 @@
 {
-  "birthTime": "1930-05-01",
-  "deathTime": "2002-05-26",
   "occupations": [
     "ufologist",
     "artist",
@@ -12,5 +10,19 @@
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1930-05-01",
+      "place": "Alger (Algérie)",
+      "notes": [
+        "sous le nom de Lucien Roger Mary"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "2002-05-26"
+    }
   ]
 }

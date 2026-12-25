@@ -1,9 +1,15 @@
 {
-  "birthTime": "1954-11-08",
+  "surname": "Bill",
   "occupations": [
     "softwareEngineer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1954-11-08"
+    }
   ]
 }

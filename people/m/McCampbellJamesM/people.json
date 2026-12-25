@@ -2,7 +2,6 @@
   "lastName": "McCampbell",
   "firstNames": ["James", "M."],
   "birthTime": "1924-05-10",
-  "deathTime": "2008-12-07",
   "occupations": [
     "ufologist",
     "physicist",
@@ -10,5 +9,21 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "death",
+      "time": "2008-12-07",
+      "place": "Belmont (Californie)",
+      "sources": [
+        {
+          "title": "James McCampbell Passes",
+          "url": "https://www.dailygrail.com/news/james-mccampbell-passes-awayᬀİ"
+        }
+      ],
+      "notes": [
+        "après une relativement courte maladie"
+      ]
+    }
   ]
 }

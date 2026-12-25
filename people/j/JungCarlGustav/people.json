@@ -1,11 +1,24 @@
 {
-  "birthTime": "1875-07-26",
-  "deathTime": "1961-06-06",
   "occupations": [
     "psychiatrist",
     "philosopher"
   ],
   "countries": [
     "ch"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1875-07-26",
+      "place": "Kesswil (Suisse)",
+      "notes": [
+        "au bord du lac de Constance"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1961-06-06",
+      "place": "Kusnacht"
+    }
   ]
 }

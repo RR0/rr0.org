@@ -1,9 +1,14 @@
 {
-  "birthTime": "1948-03-18",
   "occupations": [
     "ufologist"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1948-03-18"
+    }
   ]
 }

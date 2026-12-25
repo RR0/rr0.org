@@ -1,11 +1,21 @@
 {
-  "birthTime": "1944-09-29",
-  "deathTime": "2014-08-28",
   "occupations": [
     "pilot",
     "ufoWitness"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1944-09-29",
+      "place": "Ugny-sur-Meuse (Meuse)"
+    },
+    {
+      "type": "death",
+      "time": "2014-08-28",
+      "place": "Maubeuge (Nord)"
+    }
   ]
 }

@@ -1,9 +1,15 @@
 {
-  "birthTime": "1940",
+  "surname": "Bill",
   "occupations": [
     "physicist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1940"
+    }
   ]
 }

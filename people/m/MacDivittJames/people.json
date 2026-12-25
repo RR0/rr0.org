@@ -1,12 +1,18 @@
 {
-  "lastName": "MacDivitt",
+  "lastName": "McDivitt",
   "firstNames": ["James"],
-  "birthTime": "1942-12-04",
   "occupations": [
     "pilot",
     "astronaut"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1929-06-10",
+      "place": "Chicago (Illinois)"
+    }
   ]
 }

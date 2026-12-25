@@ -1,7 +1,5 @@
 {
   "title": "Von Neumann, John",
-  "birthTime": "1903-12-28",
-  "deathTime": "1957-02-08",
   "occupations": [
     "chemist",
     "engineer",
@@ -12,5 +10,23 @@
     "hu",
     "de",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1903-12-28",
+      "place": "Budapest (Hongrie)",
+      "notes": [
+        "sous le nom de Johan Louis von Neumann"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1957-02-08",
+      "place": "Bethesda",
+      "notes": [
+        "d'un cancer, au Walter Reed Army Medical Center"
+      ]
+    }
   ]
 }

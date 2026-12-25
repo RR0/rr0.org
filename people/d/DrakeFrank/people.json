@@ -1,8 +1,18 @@
 {
-  "birthTime": "1930-05-28",
-  "deathTime": "2022-09-02",
   "occupations": ["astronomer"],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1930-05-28",
+      "place": "Chicago (Illinois)"
+    },
+    {
+      "type": "death",
+      "time": "2022-09-02",
+      "place": "Aptos (Californie)"
+    }
   ]
 }

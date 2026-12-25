@@ -1,8 +1,19 @@
 {
-  "birthTime": "1931-06-15",
-  "deathTime": "2011-08-21",
   "occupations": ["ufologist", "writer", "artist"],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1931-06-15"
+    },
+    {
+      "type": "death",
+      "time": "2011-08-21",
+      "notes": [
+        "atteint d'un cancer du foie et d'une pneumonie"
+      ]
+    }
   ]
 }

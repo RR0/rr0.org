@@ -1,5 +1,5 @@
 {
-  "birthTime": "1936-06-20",
+  "surname": "Bill",
   "deathTime": "1912-07-17",
   "occupations": [
     "physicist",
@@ -8,5 +8,11 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1926-08-29"
+    }
   ]
 }

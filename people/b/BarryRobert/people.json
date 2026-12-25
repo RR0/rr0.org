@@ -1,11 +1,25 @@
 {
-  "birthTime": "1922",
-  "deathTime": "1993-06-01",
+  "surname": "Bob",
   "occupations": [
     "ufologist",
     "journalist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1922",
+      "place": "Danville (comté de Vermilion, Illinois, USA)"
+    },
+    {
+      "type": "death",
+      "time": "1993-06-01",
+      "place": "York (Pennsylvanie, USA)",
+      "notes": [
+        "à l'hôpital"
+      ]
+    }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "birthTime": "1917-05-29",
+  "surname": "Jack",
   "deathTime": "1963-11-22",
   "occupations": [
     "politician",
@@ -7,5 +7,12 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1917-05-29",
+      "place": "Brookline (Massachusetts)"
+    }
   ]
 }

@@ -1,6 +1,4 @@
 {
-  "birthTime": "1897",
-  "deathTime": "1957-11-03",
   "occupations": [
     "psychiatrist",
     "neuropsychiatrist"
@@ -8,5 +6,20 @@
   "countries": [
     "at",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1897",
+      "place": "Dobrzcynica (Autriche)"
+    },
+    {
+      "type": "death",
+      "time": "1957-11-03",
+      "place": "Lewisburg",
+      "notes": [
+        "en prison, d'une embolie pulmonaire"
+      ]
+    }
   ]
 }

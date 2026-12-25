@@ -1,10 +1,16 @@
 {
   "birthTime": "1847-02-11",
-  "deathTime": "1931-10-18",
   "occupations": [
     "engineer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "death",
+      "time": "1931-10-18",
+      "place": "West Orange (New Jersey)"
+    }
   ]
 }

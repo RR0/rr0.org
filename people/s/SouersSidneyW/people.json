@@ -1,10 +1,20 @@
 {
-  "birthTime": "1892-03-30",
-  "deathTime": "1973-01-14",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1892-03-30",
+      "place": "Dayton (Ohio)"
+    },
+    {
+      "type": "death",
+      "time": "1973-01-14",
+      "place": "Saint-Louis (Missouri)"
+    }
   ]
 }

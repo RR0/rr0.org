@@ -1,8 +1,18 @@
 {
-  "birthTime": "1930-12-25",
-  "deathTime": "2009-07-17",
+  "surname": "Dick",
   "occupations": ["ufologist"],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1930-12-25",
+      "place": "Hartford (Connecticut)"
+    },
+    {
+      "type": "death",
+      "time": "2009-07-17"
+    }
   ]
 }

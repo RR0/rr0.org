@@ -1,9 +1,21 @@
 {
-  "birthTime": "1913-03-30",
-  "deathTime": "2002-10-22",
-  "occupations": [
-  ],
+  "occupations": [],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1913-03-30",
+      "place": "Saint David (Pennsylvanie)"
+    },
+    {
+      "type": "death",
+      "time": "2002-10-22",
+      "place": "Washington (D.C.)",
+      "notes": [
+        "chez lui, de myélome multiple (cancer des os)"
+      ]
+    }
   ]
 }

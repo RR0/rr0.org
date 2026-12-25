@@ -1,10 +1,16 @@
 {
-  "birthTime": "1932-03-16",
   "occupations": [
     "pilot",
     "astronaut"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1932-03-16",
+      "place": "Creston (Iowa)"
+    }
   ]
 }

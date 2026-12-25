@@ -1,6 +1,4 @@
 {
-  "birthTime": "1929-02-10",
-  "deathTime": "1998-12-29",
   "occupations": [
     "ufoWitness",
     "nurse"
@@ -8,5 +6,17 @@
   "countries": [
     "us"
   ],
-  "gender": "female"
+  "gender": "female",
+  "events": [
+    {
+      "type": "birth",
+      "time": "1929-02-10",
+      "place": "Birmingham (Alabama)"
+    },
+    {
+      "type": "death",
+      "time": "1998-12-29",
+      "place": "Anniston (comté de Calhoun, Alabama)"
+    }
+  ]
 }

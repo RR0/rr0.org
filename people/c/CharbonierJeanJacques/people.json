@@ -1,9 +1,15 @@
 {
-  "birthTime": "1956-05-16",
   "occupations": [
     "physician"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1956-05-16",
+      "place": "Saint-Gaudens (Haute-Garonne)"
+    }
   ]
 }

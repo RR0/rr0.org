@@ -1,7 +1,14 @@
 {
-  "birthTime": "1960",
+  "lastName": "Hassall",
+  "firstNames": ["Peter"],
   "occupations": ["ufologist", "cryptozoologist", "producer", "director", "stuntman"],
   "countries": [
     "nz"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1960"
+    }
   ]
 }

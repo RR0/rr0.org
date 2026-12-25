@@ -1,6 +1,4 @@
 {
-  "birthTime": "1897-08-13",
-  "deathTime": "1975-11-17",
   "occupations": [
     "physicist",
     "pilot",
@@ -9,5 +7,16 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1897-08-13",
+      "place": "New York"
+    },
+    {
+      "type": "death",
+      "time": "1975-11-17"
+    }
   ]
 }

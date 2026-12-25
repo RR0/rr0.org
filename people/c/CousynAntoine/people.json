@@ -1,10 +1,19 @@
 {
-  "birthTime": "1970",
   "occupations": [
     "ufologist",
     "engineer"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1970",
+      "place": "Paris (Ile-de-France)",
+      "notes": [
+        "a.k.a. \"elevenaugust\", en souvenir de l'Eclipse du <time>1999-08-11</time>"
+      ]
+    }
   ]
 }

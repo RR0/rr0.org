@@ -1,6 +1,4 @@
 {
-  "birthTime": "1905-02-01",
-  "deathTime": "1967-06-04",
   "occupations": [
     "physicist",
     "geophysicist",
@@ -8,5 +6,16 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1905-02-01",
+      "place": "Milwaukee (Wisconsin)"
+    },
+    {
+      "type": "death",
+      "time": "1967-06-04"
+    }
   ]
 }

@@ -1,10 +1,29 @@
 {
-  "birthTime": "1917-06-10",
-  "deathTime": "2010-03-07",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1917-06-10",
+      "place": "Detroit (Michigan)"
+    },
+    {
+      "type": "death",
+      "time": "2010-03-07",
+      "sources": [
+        {
+          "title": "Obituary",
+          "url": "https://www.legacy.com/obituaries/sanantonio/obituary.aspx?pid=140557222",
+          "publication": {
+            "publisher": "San Antonio's Express News",
+            "time": "2010-03-10"
+          }
+        }
+      ]
+    }
   ]
 }

@@ -1,11 +1,25 @@
 {
-  "birthTime": "1918-08-03",
-  "deathTime": "1999-03-07",
   "occupations": [
     "chemist",
     "biochemist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1918-08-03",
+      "notes": [
+        "dans le <span class=\"place\">Bronx (New York)</span>"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1999-03-07",
+      "notes": [
+        "dans le <span class=\"place\">comté de Washington</span>"
+      ]
+    }
   ]
 }

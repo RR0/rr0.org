@@ -1,9 +1,14 @@
 {
-  "deathTime": "1978",
   "occupations": [
     "pilot"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "death",
+      "time": "1978"
+    }
   ]
 }

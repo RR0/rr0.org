@@ -1,11 +1,23 @@
 {
-  "birthTime": "1732-02-22",
-  "deathTime": "1799-12-14",
   "occupations": [
     "politician",
     "leader"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1732-02-22",
+      "notes": [
+        "dans le <span class=\"place\">comté de Westmoreland (Virginie)</span>"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1799-12-14",
+      "place": "Mount Vernon, Virginie"
+    }
   ]
 }

@@ -1,10 +1,22 @@
 {
-  "birthTime": "1920-10-27",
-  "deathTime": "1981-01-15",
   "occupations": [
     "astronomer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1920-10-27",
+      "place": "Brooklyn (New York)"
+    },
+    {
+      "type": "death",
+      "time": "1981-01-15",
+      "notes": [
+        "d'un cancer, alors qu'il analyse les données envoyées sur Terre par <em>Viking 2</em>"
+      ]
+    }
   ]
 }

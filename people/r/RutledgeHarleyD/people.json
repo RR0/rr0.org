@@ -1,11 +1,21 @@
 {
-  "birthTime": "1926-01-10",
-  "deathTime": "2006-06-05",
   "occupations": [
     "ufologist",
     "physicist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1926-01-10",
+      "place": "Omaha (Nebraska)"
+    },
+    {
+      "type": "death",
+      "time": "2006-06-05",
+      "place": "Cape Girardeau (Missouri)"
+    }
   ]
 }

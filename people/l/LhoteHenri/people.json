@@ -1,10 +1,18 @@
 {
-  "birthTime": "1903",
-  "deathTime": "1991",
   "occupations": [
     "ethnologist"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1903"
+    },
+    {
+      "type": "death",
+      "time": "1991"
+    }
   ]
 }

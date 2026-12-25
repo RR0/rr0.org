@@ -1,6 +1,4 @@
 {
-  "birthTime": "1907-12-10",
-  "deathTime": "1994-07-09",
   "occupations": [
     "physicist",
     "astronomer",
@@ -8,5 +6,26 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1907-12-10",
+      "place": "Rose Hill (comté de Jasper, Illinois)"
+    },
+    {
+      "type": "death",
+      "time": "1994-07-09",
+      "place": "Altamont (comté de Effingham, Illinois)",
+      "sources": [
+        {
+          "title": "Carl A. Mitchell",
+          "url": "https://fr.findagrave.com/memorial/84905457/carl-a_-mitchell",
+          "publication": {
+            "publisher": "Find a Grave"
+          }
+        }
+      ]
+    }
   ]
 }

@@ -1,9 +1,14 @@
 {
-  "birthTime": "1955",
   "occupations": [
     "engineer"
   ],
   "countries": [
     "no"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1955"
+    }
   ]
 }

@@ -1,10 +1,15 @@
 {
-  "birthTime": "1942",
   "occupations": [
     "ufologist",
     "writer"
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1942"
+    }
   ]
 }

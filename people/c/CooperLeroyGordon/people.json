@@ -1,11 +1,24 @@
 {
-  "birthTime": "1927-03-06",
-  "deathTime": "2004-10-04",
   "occupations": [
     "pilot",
     "astronaut"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1927-03-06",
+      "place": "Shawnee (Oklahoma)"
+    },
+    {
+      "type": "death",
+      "time": "2004-10-04",
+      "place": "Ventura (Californie)",
+      "notes": [
+        "à son domicile"
+      ]
+    }
   ]
 }

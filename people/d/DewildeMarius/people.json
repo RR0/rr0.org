@@ -1,10 +1,15 @@
 {
-  "birthTime": "1921",
   "deathTime": "1996",
   "occupations": [
     "ufoWitness"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1921"
+    }
   ]
 }

@@ -1,10 +1,16 @@
 {
-  "birthTime": "1895-01-01",
   "deathTime": "1972-05-02",
   "occupations": [
     "policeman"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1895-01-01",
+      "place": "Washington (D.C.)"
+    }
   ]
 }

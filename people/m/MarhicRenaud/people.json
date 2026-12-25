@@ -1,10 +1,16 @@
 {
-  "birthTime": "1965",
   "occupations": [
     "ufologist",
     "journalist"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1965",
+      "place": "Brest (Finistère)"
+    }
   ]
 }

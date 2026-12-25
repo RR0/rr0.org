@@ -1,11 +1,21 @@
 {
-  "birthTime": "1897-08-12",
-  "deathTime": "1963-04-06",
   "occupations": [
     "astronomer"
   ],
   "countries": [
     "ru",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1897-08-12",
+      "place": "Kharkiv (Ukraine)"
+    },
+    {
+      "type": "death",
+      "time": "1963-04-06",
+      "place": "Berkeley (Californie)"
+    }
   ]
 }

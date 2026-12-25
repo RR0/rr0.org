@@ -1,9 +1,15 @@
 {
-  "birthTime": "1946-03-04",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1946-03-04",
+      "place": "Columbus (Ohio)"
+    }
   ]
 }

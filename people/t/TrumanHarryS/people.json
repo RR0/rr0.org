@@ -1,11 +1,24 @@
 {
-  "birthTime": "1884-05-08",
-  "deathTime": "1972-12-26",
   "occupations": [
     "politician",
     "leader"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1884-05-08",
+      "place": "Lamar (Missouri)"
+    },
+    {
+      "type": "death",
+      "time": "1972-12-26",
+      "place": "Kansas City (Missouri)",
+      "notes": [
+        "au <i lang=\"en\">Research Medical Center</i>"
+      ]
+    }
   ]
 }

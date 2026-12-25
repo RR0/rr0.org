@@ -1,6 +1,4 @@
 {
-  "birthTime": "1897-06-20",
-  "deathTime": "1988-11-29",
   "occupations": [
     "military",
     "ufologist",
@@ -9,5 +7,20 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1897-06-20",
+      "place": "Ottumwa (Iowa)",
+      "notes": [
+        "à l'aube de la conquête de l'air"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1988-11-29",
+      "place": "New Market (Virginie, USA)"
+    }
   ]
 }

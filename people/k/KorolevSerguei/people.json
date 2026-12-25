@@ -1,10 +1,19 @@
 {
-  "birthTime": "1907-01-12",
-  "deathTime": "1966-01-14",
   "occupations": [
     "engineer"
   ],
   "countries": [
     "ru"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1907-01-12",
+      "place": "Zhitomir"
+    },
+    {
+      "type": "death",
+      "time": "1966-01-14"
+    }
   ]
 }

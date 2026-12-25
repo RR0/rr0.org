@@ -1,5 +1,4 @@
 {
-  "birthTime": "1958",
   "occupations": [
     "ufologist",
     "physicist",
@@ -7,5 +6,11 @@
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1958"
+    }
   ]
 }

@@ -1,10 +1,18 @@
 {
-  "birthTime": "1900-04-23",
-  "deathTime": "1955-02-16",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1900-04-23"
+    },
+    {
+      "type": "death",
+      "time": "1955-02-16"
+    }
   ]
 }

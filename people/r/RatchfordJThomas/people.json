@@ -1,11 +1,28 @@
 {
-  "birthTime": "1935-09-30",
-  "deathTime": "2016-06-16",
   "occupations": [
     "mathematician",
     "physicist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1935-09-30"
+    },
+    {
+      "type": "death",
+      "time": "2016-06-16",
+      "sources": [
+        {
+          "title": "Dr. Joseph Thomas Ratchford 1935 - 2016",
+          "url": "https://www.legacy.com/us/obituaries/charlotte/name/joseph-ratchford-obituary?id=7439998#sthash.XNr5r6lI.dpuf",
+          "publication": {
+            "publisher": "The Charlotte Observer"
+          }
+        }
+      ]
+    }
   ]
 }

@@ -1,10 +1,16 @@
 {
-  "birthTime": "1948-10-07",
   "occupations": [
     "mechanic",
     "ufoWitness"
   ],
   "countries": [
     "ca"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1948-10-07",
+      "place": "Duncan (Colombie-Britannique)"
+    }
   ]
 }

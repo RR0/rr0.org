@@ -1,11 +1,19 @@
 {
-  "birthTime": "1851",
-  "deathTime": "1928",
   "occupations": [
     "astronomer",
     "ufoWitness"
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1851"
+    },
+    {
+      "type": "death",
+      "time": "1928"
+    }
   ]
 }

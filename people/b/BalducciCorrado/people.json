@@ -1,8 +1,18 @@
 {
-  "birthTime": "1923-05-11",
-  "deathTime": "2008-09-20",
   "occupations": ["ufologist"],
   "countries": [
     "it"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1923-05-11",
+      "place": "Milan (Italie)"
+    },
+    {
+      "type": "death",
+      "time": "2008-09-20",
+      "place": "Rome (Italie)"
+    }
   ]
 }

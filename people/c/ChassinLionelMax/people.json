@@ -17,7 +17,21 @@
     },
     {
       "type": "death",
-      "time": "1970-08-16"
+      "time": "1970-08-16",
+      "place": "Marseille",
+      "sources": [
+        {
+          "title": "Le général Lionel Chassin est mort",
+          "url": "https://www.lemonde.fr/archives/article/1970/08/19/le-general-lionel-chassin-est-mort_2646249_1819218.html",
+          "publication": {
+            "publisher": "Le Monde",
+            "time": "1970-08-19"
+          }
+        }
+      ],
+      "notes": [
+        "à l'hôpital militaire Laveran"
+      ]
     }
   ]
 }

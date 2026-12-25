@@ -1,10 +1,22 @@
 {
-  "birthTime": "-460",
-  "deathTime": "-370",
   "occupations": [
     "writer"
   ],
   "countries": [
     "gr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "~-460",
+      "place": "Milet (Grèce antique)",
+      "notes": [
+        "Turquie aujourd'hui"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "-370"
+    }
   ]
 }

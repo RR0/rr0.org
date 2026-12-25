@@ -1,9 +1,14 @@
 {
-  "birthTime": "1957-07-08",
   "occupations": [
     "softwareEngineer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1957-07-08"
+    }
   ]
 }

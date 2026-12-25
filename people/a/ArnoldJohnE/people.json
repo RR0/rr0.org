@@ -1,11 +1,23 @@
 {
-  "birthTime": "1913-03-14",
-  "deathTime": "1963-09-28",
   "occupations": [
     "psychologist",
     "engineer"
   ],
   "countries": [
     "gr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1913-03-14",
+      "place": "Minneapolis (Minnesota)"
+    },
+    {
+      "type": "death",
+      "time": "1963-09-28",
+      "notes": [
+        "d'une crise cardiaque, lors d'un voyage sabbatique en Italie"
+      ]
+    }
   ]
 }

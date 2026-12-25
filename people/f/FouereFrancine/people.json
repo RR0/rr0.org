@@ -19,7 +19,34 @@
     {
       "type": "death",
       "time": "2018-05-26",
-      "place": "Hopital Bellan"
+      "place": "Hopital Bellan",
+      "sources": [
+        {
+          "authors": [
+            "Gilles Thomas"
+          ],
+          "title": "post",
+          "url": "https://www.facebook.com/photo.php?fbid=10215729404366365&set=a.2479966396769.139489.1180818185&type=3&theater",
+          "publication": {
+            "publisher": "Facebook",
+            "time": "2018-05-27"
+          }
+        },
+        {
+          "authors": [
+            "Gilles Durand"
+          ],
+          "title": "post",
+          "url": "https://www.facebook.com/sceauarchivovni/posts/1589136614542437",
+          "publication": {
+            "publisher": "Facebook",
+            "time": "2018-05-28"
+          }
+        }
+      ],
+      "notes": [
+        "un soir"
+      ]
     }
   ]
 }

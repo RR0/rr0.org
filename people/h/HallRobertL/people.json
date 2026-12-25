@@ -1,6 +1,4 @@
 {
-  "birthTime": "1924-02-25",
-  "deathTime": "2013-09-19",
   "occupations": [
     "pilot",
     "sociologist",
@@ -8,5 +6,16 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1924-02-25",
+      "place": "Atlanta (Georgie)"
+    },
+    {
+      "type": "death",
+      "time": "2013-09-19"
+    }
   ]
 }

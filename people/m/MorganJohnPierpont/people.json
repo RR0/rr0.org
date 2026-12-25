@@ -1,10 +1,24 @@
 {
-  "birthTime": "1837-04-17",
+  "surname": "J. P.",
   "occupations": [
     "banker"
   ],
   "countries": [
     "us"
   ],
-  "deathTime": "1913-03-31"
+  "events": [
+    {
+      "type": "birth",
+      "time": "1837-04-17",
+      "place": "Hartford (Connecticut, USA)"
+    },
+    {
+      "type": "death",
+      "time": "1913-03-31",
+      "place": "Rome (Italie)",
+      "notes": [
+        "dans son sommeil, au <i>Grand Hôtel</i>, lors d'un voyage en Europe"
+      ]
+    }
+  ]
 }

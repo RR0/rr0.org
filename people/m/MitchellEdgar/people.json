@@ -1,6 +1,4 @@
 {
-  "birthTime": "1930-09-17",
-  "deathTime": "2016-02-04",
   "occupations": [
     "pilot",
     "ufologist",
@@ -9,5 +7,19 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1930-09-17",
+      "place": "Hereford (Texas)"
+    },
+    {
+      "type": "death",
+      "time": "2016-02-04",
+      "notes": [
+        "en Floride, la veille du 45ᵉ anniversaire de son allunissage"
+      ]
+    }
   ]
 }

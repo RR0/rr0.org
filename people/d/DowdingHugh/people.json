@@ -1,10 +1,22 @@
 {
-  "birthTime": "1882-04-24",
-  "deathTime": "1970-02-15",
   "occupations": [
     "military"
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1882-04-24",
+      "place": "Moffat"
+    },
+    {
+      "type": "death",
+      "time": "1970-02-15",
+      "notes": [
+        "dans le Kent"
+      ]
+    }
   ]
 }

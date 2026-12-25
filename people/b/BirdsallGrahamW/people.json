@@ -1,8 +1,20 @@
 {
-  "birthTime": "1954-04-07",
-  "deathTime": "2003-09-19",
+  "surname": "GWB",
   "occupations": ["ufologist"],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1954-04-07"
+    },
+    {
+      "type": "death",
+      "time": "2003-09-19",
+      "notes": [
+        "à 5 h"
+      ]
+    }
   ]
 }

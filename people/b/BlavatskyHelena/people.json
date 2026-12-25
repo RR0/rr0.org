@@ -1,11 +1,28 @@
 {
-  "birthTime": "1831-07-31",
-  "deathTime": "1891-04-26",
+  "surname": "Helena",
   "occupations": [
     "priest"
   ],
   "countries": [
     "ua",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1831-07-31",
+      "place": "Ekaterinoslav",
+      "notes": [
+        "aujourd'hui <span class=\"place\">Dniepropetrovsk en Ukraine</span>"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1891-05-08",
+      "place": "Londres",
+      "notes": [
+        "<time>1891-04-26</time> dans le calendrier julien"
+      ]
+    }
   ]
 }

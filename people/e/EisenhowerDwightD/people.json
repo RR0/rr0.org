@@ -1,6 +1,4 @@
 {
-  "birthTime": "1890-10-14",
-  "deathTime": "1969-03-28",
   "occupations": [
     "military",
     "politician",
@@ -8,5 +6,19 @@
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1890-10-14",
+      "place": "Denison (Texas)"
+    },
+    {
+      "type": "death",
+      "time": "1969-03-28",
+      "notes": [
+        "d'une longue maladie"
+      ]
+    }
   ]
 }

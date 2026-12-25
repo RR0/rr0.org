@@ -1,12 +1,21 @@
 {
   "title": "Von Braun, Wernher",
-  "birthTime": "1912-03-23",
-  "deathTime": "1977-06-16",
   "occupations": [
     "engineer"
   ],
   "countries": [
     "de",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1912-03-23"
+    },
+    {
+      "type": "death",
+      "time": "1977-06-16",
+      "place": "Alexandria (Virginie)"
+    }
   ]
 }

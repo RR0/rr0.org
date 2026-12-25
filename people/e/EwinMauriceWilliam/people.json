@@ -1,6 +1,9 @@
 {
-  "birthTime": "1906-05-12",
-  "deathTime": "1974-05-04",
+  "lastName": "Ewing",
+  "firstNames": [
+    "Maurice",
+    "William"
+  ],
   "occupations": [
     "geophysicist",
     "geologist",
@@ -8,5 +11,16 @@
   ],
   "countries": [
     "se"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1906-05-12",
+      "place": "Lockney (Texas)"
+    },
+    {
+      "type": "death",
+      "time": "1974-05-04"
+    }
   ]
 }

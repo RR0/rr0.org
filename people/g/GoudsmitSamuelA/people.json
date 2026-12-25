@@ -1,11 +1,20 @@
 {
-  "birthTime": "1902-07-11",
-  "deathTime": "1978-12-04",
   "occupations": [
     "physicist"
   ],
   "countries": [
     "nl",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1902-07-11",
+      "place": "La Hague (Pays-Bas)"
+    },
+    {
+      "type": "death",
+      "time": "1978-12-04"
+    }
   ]
 }

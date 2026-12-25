@@ -1,11 +1,26 @@
 {
-  "birthTime": "1929",
-  "deathTime": "2000",
   "occupations": [
     "pilot",
     "contactee"
   ],
   "countries": [
     "jp"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1929",
+      "notes": [
+        "松村雄亮, au <span class=\"place\">Japon</span>"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "2000",
+      "place": "Kyoto",
+      "notes": [
+        "alors qu'il séjourne avec un groupe chrétien"
+      ]
+    }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "birthTime": "1925",
-  "deathTime": "1995-07-01",
   "occupations": [
     "ufoWitness",
     "engineer"
@@ -8,5 +7,11 @@
   "countries": [
     "us"
   ],
-  "discredited": true
+  "discredited": true,
+  "events": [
+    {
+      "type": "death",
+      "time": "1995-07-01"
+    }
+  ]
 }

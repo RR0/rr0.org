@@ -1,11 +1,25 @@
 {
-  "birthTime": "1854-04-29",
-  "deathTime": "1912-07-17",
+  "lastName": "Poincaré",
+  "firstNames": [
+    "Henri"
+  ],
   "occupations": [
     "physicist",
     "mathematician"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1854-04-29",
+      "place": "Nancy"
+    },
+    {
+      "type": "death",
+      "time": "1912-07-17",
+      "place": "Paris"
+    }
   ]
 }

@@ -1,9 +1,17 @@
 {
-  "birthTime": "1959-08",
   "occupations": [
     "ufologist"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1959-08",
+      "notes": [
+        "en <span class=\"place\">Grèce</span>"
+      ]
+    }
   ]
 }

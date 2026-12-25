@@ -1,5 +1,4 @@
 {
-  "birthTime": "~1930",
   "occupations": [
     "pilot",
     "contactee"
@@ -12,5 +11,14 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "~1930",
+      "notes": [
+        "dans les années 1930s"
+      ]
+    }
   ]
 }

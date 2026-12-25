@@ -1,10 +1,20 @@
 {
-  "birthTime": "1880-12-31",
-  "deathTime": "1959-10-16",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1880-12-31",
+      "place": "Uniontown (Pennsylvanie)"
+    },
+    {
+      "type": "death",
+      "time": "1959-10-16",
+      "place": "Washington"
+    }
   ]
 }

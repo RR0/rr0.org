@@ -4,12 +4,18 @@
     "John",
     "Stewart"
   ],
-  "birthTime": "1906",
   "deathTime": "1996-07-04",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1906",
+      "place": "Appleton (Wisconsin)"
+    }
   ]
 }

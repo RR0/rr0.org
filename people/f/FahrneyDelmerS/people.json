@@ -1,10 +1,19 @@
 {
-  "birthTime": "1898-10-23",
-  "deathTime": "1984-09-12",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1898-10-23",
+      "place": "Grove (Oklahoma)"
+    },
+    {
+      "type": "death",
+      "time": "1984-09-12"
+    }
   ]
 }

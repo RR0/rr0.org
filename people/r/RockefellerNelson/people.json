@@ -1,10 +1,20 @@
 {
-  "birthTime": "1908-07-08",
-  "deathTime": "1979-01-26",
   "occupations": [
     "politician"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1908-07-08",
+      "place": "Bar Harbor"
+    },
+    {
+      "type": "death",
+      "time": "1979-01-26",
+      "place": "New York"
+    }
   ]
 }

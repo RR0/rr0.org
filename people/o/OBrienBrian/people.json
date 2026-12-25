@@ -1,6 +1,8 @@
 {
-  "birthTime": "1898",
-  "deathTime": "1992-07-01",
+  "lastName": "O'Brien",
+  "firstNames": [
+    "Brian"
+  ],
   "occupations": [
     "engineer"
   ],
@@ -8,5 +10,20 @@
     "ro",
     "de",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1898-01-02",
+      "place": "Denver (Colorado)"
+    },
+    {
+      "type": "death",
+      "time": "1992-07-01",
+      "place": "Woodstock (Connecticut)",
+      "notes": [
+        "chez lui, dans son sommeil"
+      ]
+    }
   ]
 }

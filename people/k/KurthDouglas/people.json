@@ -1,5 +1,5 @@
 {
-  "birthTime": "1964-07-19",
+  "surname": "Cheeks",
   "occupations": [
     "military",
     "engineer",
@@ -7,5 +7,11 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1964-07-19"
+    }
   ]
 }

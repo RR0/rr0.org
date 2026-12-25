@@ -1,11 +1,26 @@
 {
-  "birthTime": "1919-10-18",
-  "deathTime": "1983-05-01",
+  "lastName": "Moreira da Silva",
+  "firstNames": [
+    "Paulo",
+    "de",
+    "Castro"
+  ],
   "occupations": [
     "military",
     "ufoWitness"
   ],
   "countries": [
     "br"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1919-10-18",
+      "place": "Rio de Janeiro (Brésil)"
+    },
+    {
+      "type": "death",
+      "time": "1983-05-01"
+    }
   ]
 }

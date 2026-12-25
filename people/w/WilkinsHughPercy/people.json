@@ -1,11 +1,21 @@
 {
-  "birthTime": "1896-12-04",
-  "deathTime": "1960-01-23",
   "occupations": [
     "astronomer",
     "ufoWitness"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1896-12-04",
+      "place": "Carmarthen (Royaume-Uni)"
+    },
+    {
+      "type": "death",
+      "time": "1960-01-23",
+      "place": "Bexleyheath (Royaume-Uni)"
+    }
   ]
 }

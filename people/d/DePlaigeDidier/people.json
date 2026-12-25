@@ -1,13 +1,24 @@
 {
   "lastName": "Garanger",
   "firstNames": ["Didier"],
+  "surname": "De Plaige",
   "pseudonyms": ["Didier De Plaige"],
-  "birthTime": "1948-05-02",
-  "deathTime": "2022-12-26",
   "occupations": [
     "writer"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1948-05-02",
+      "place": "Paris"
+    },
+    {
+      "type": "death",
+      "time": "2022-12-26",
+      "place": "Chalon-sur-Saône"
+    }
   ]
 }

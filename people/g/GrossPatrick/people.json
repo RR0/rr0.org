@@ -1,7 +1,12 @@
 {
-  "birthTime": "1963-03-07",
   "occupations": ["ufologist", "teacher", "softwareEngineer"],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1963-03-07"
+    }
   ]
 }

@@ -1,10 +1,18 @@
 {
-  "birthTime": "1905",
-  "deathTime": "1993",
   "occupations": [
     "astronomer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1905"
+    },
+    {
+      "type": "death",
+      "time": "1993"
+    }
   ]
 }

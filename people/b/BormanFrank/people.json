@@ -1,5 +1,4 @@
 {
-  "birthTime": "1928-03-14",
   "occupations": [
     "pilot",
     "astronaut",
@@ -7,5 +6,12 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1928-03-14",
+      "place": "Gary (Indiana)"
+    }
   ]
 }

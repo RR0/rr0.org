@@ -1,5 +1,4 @@
 {
-  "birthTime": "1968-07-24",
   "occupations": [
     "physicist",
     "ufologist",
@@ -7,5 +6,12 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1968-07-24",
+      "place": "Decatur (Alabama)"
+    }
   ]
 }

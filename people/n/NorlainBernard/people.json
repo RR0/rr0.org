@@ -1,9 +1,15 @@
 {
-  "birthTime": "1939-11-22",
   "occupations": [
     "military"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1939-11-22",
+      "place": "Vannes"
+    }
   ]
 }

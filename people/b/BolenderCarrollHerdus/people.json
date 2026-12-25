@@ -1,10 +1,18 @@
 {
-  "birthTime": "1919-11-02",
-  "deathTime": "1988-08-03",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1919-11-02"
+    },
+    {
+      "type": "death",
+      "time": "1988-08-03"
+    }
   ]
 }

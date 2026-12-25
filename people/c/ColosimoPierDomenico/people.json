@@ -1,8 +1,19 @@
 {
-  "birthTime": "1922",
-  "deathTime": "1984",
+  "surname": "Peter Kolosimo",
   "occupations": ["ufologist"],
   "countries": [
     "it"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1922",
+      "place": "Modena (Italie)"
+    },
+    {
+      "type": "death",
+      "time": "1984",
+      "place": "Milan"
+    }
   ]
 }

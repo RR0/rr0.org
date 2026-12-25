@@ -1,10 +1,16 @@
 {
-  "birthTime": "1968-12-05",
   "occupations": [
     "ufologist",
     "writer"
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1968-12-05",
+      "place": "Londres (Grande Bretagne)"
+    }
   ]
 }

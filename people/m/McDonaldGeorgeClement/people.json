@@ -1,12 +1,29 @@
 {
   "lastName": "MacDonald",
   "firstNames": ["George", "Clement"],
-  "birthTime": "1892-04-27",
-  "deathTime": "1969-04-24",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1892-04-27",
+      "sources": [
+        {
+          "title": "McDonald, George Clement",
+          "url": "https://generals.dk/general/McDonald/George_Clement/USA.html",
+          "publication": {
+            "publisher": "Generals.dk"
+          }
+        }
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1969-04-24"
+    }
   ]
 }

@@ -1,10 +1,20 @@
 {
-  "birthTime": "1926-01-13",
-  "deathTime": "2006-11-14",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1926-01-13",
+      "place": "Nashua (New Hampshire, USA)"
+    },
+    {
+      "type": "death",
+      "time": "2006-11-14",
+      "place": "McLean (Virginie)"
+    }
   ]
 }

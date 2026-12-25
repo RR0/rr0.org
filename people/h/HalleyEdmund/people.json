@@ -1,11 +1,20 @@
 {
-  "birthTime": "1656-10-29",
-  "deathTime": "1742-01-14",
   "occupations": [
     "astronomer",
     "ufoWitness"
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1656-10-29",
+      "place": "Haggerston"
+    },
+    {
+      "type": "death",
+      "time": "1742-01-14"
+    }
   ]
 }

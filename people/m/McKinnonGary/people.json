@@ -1,12 +1,19 @@
 {
   "lastName": "McKinnon",
   "firstNames": ["Gary"],
-  "birthTime": "1966",
+  "surname": "Solo",
   "occupations": [
     "softwareEngineer",
     "ufologist"
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1966",
+      "place": "Glasgow (UK)"
+    }
   ]
 }

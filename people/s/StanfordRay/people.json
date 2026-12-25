@@ -1,9 +1,18 @@
 {
-  "birthTime": "1938",
+  "surname": "Ray",
   "occupations": [
     "ufologist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1938",
+      "notes": [
+        "au <span class=\"place\">Texas (USA)</span>"
+      ]
+    }
   ]
 }

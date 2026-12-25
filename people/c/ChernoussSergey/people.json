@@ -1,7 +1,15 @@
 {
-  "deathTime": "2019-03",
   "occupations": ["physicist"],
   "countries": [
     "ru"
+  ],
+  "events": [
+    {
+      "type": "death",
+      "time": "2019-03",
+      "notes": [
+        "d'une crise cardiaque"
+      ]
+    }
   ]
 }

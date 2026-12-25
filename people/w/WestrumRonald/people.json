@@ -1,5 +1,5 @@
 {
-  "birthTime": "1945-11-23",
+  "surname": "Ron",
   "occupations": [
     "sociologist",
     "philosopher"
@@ -7,5 +7,12 @@
   "countries": [
     "de",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1945-11-23",
+      "place": "Chicago (Illinois)"
+    }
   ]
 }

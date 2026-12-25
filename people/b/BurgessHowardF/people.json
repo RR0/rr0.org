@@ -1,10 +1,32 @@
 {
-  "birthTime": "1914",
-  "deathTime": "2001-05-18",
   "occupations": [
     "engineer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1914",
+      "notes": [
+        "dans le <span class=\"place\">Missouri (USA)</span>"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "2001-05-18",
+      "place": "Albuquerque (Nouveau-Mexique)",
+      "sources": [
+        {
+          "title": "Retiree deaths",
+          "url": "https://www.sandia.gov/LabNews/LN07-27-01/labnews07-27-01.pdf",
+          "publication": {
+            "publisher": "Sandia Lab News, vol. 53, n° 15",
+            "time": "2001-07-27"
+          }
+        }
+      ]
+    }
   ]
 }

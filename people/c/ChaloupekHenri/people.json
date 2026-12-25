@@ -1,8 +1,17 @@
 {
-  "birthTime": "1923-05-07",
-  "deathTime": "2011-01-12",
   "occupations": ["ufologist"],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1923-05-07",
+      "place": "Paris (7ᵉ arrondissement)"
+    },
+    {
+      "type": "death",
+      "time": "2011-01-12"
+    }
   ]
 }

@@ -1,8 +1,23 @@
 {
-  "birthTime": "1959-01-11",
-  "deathTime": "2014-03-14",
   "occupations": ["ufologist"],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1959-01-11",
+      "place": "Allentown"
+    },
+    {
+      "type": "death",
+      "time": "2014-03-14",
+      "sources": [
+        {
+          "title": "E. Joel Carpenter: Obituary",
+          "url": "https://www.legacy.com/obituaries/mcall/obituary.aspx?n=e-joel-carpenter&pid=170236861&fhid=9609#sthash.O6TVOIj1.dpuf"
+        }
+      ]
+    }
   ]
 }

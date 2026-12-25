@@ -1,11 +1,17 @@
 {
   "birthTime": "1880-01-02",
-  "deathTime": "1955-05-04",
   "occupations": [
     "engineer",
     "pilot"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "death",
+      "time": "1955-05-04",
+      "place": "Saint-Germain-en-Laye"
+    }
   ]
 }

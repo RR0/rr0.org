@@ -1,11 +1,23 @@
 {
-  "birthTime": "1923",
-  "deathTime": "2004",
+  "surname": "Lex",
   "occupations": [
     "ufologist",
     "chemist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1923",
+      "notes": [
+        "ou \"Alex\""
+      ]
+    },
+    {
+      "type": "death",
+      "time": "2004"
+    }
   ]
 }

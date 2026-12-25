@@ -1,10 +1,29 @@
 {
-  "birthTime": "1959-01-26",
+  "surname": "Bob",
   "occupations": [
     "engineer",
     "ufoWitness"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1959-01-26",
+      "place": "Coral Gables (Floride)",
+      "sources": [
+        {
+          "authors": [
+            "Good, Timothy"
+          ],
+          "title": "Alien Contact: The final evidence",
+          "publication": {
+            "publisher": "Century",
+            "time": "1991"
+          }
+        }
+      ]
+    }
   ]
 }

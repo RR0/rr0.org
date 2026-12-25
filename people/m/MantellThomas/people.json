@@ -1,6 +1,6 @@
 {
   "title": "Mantell, Thomas Francis",
-  "birthTime": "1922-06-30",
+  "surname": "Tommy",
   "deathTime": "1948-01-07",
   "occupations": [
     "pilot",
@@ -8,5 +8,12 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1922-06-30",
+      "place": "Franklin (Kentucky)"
+    }
   ]
 }

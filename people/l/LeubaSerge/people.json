@@ -1,8 +1,20 @@
 {
-  "birthTime": "1959-10-02",
-  "deathTime": "1982-03-25",
   "occupations": ["ufologist"],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1959-10-02",
+      "place": "Neuchâtel"
+    },
+    {
+      "type": "death",
+      "time": "1982-03-25",
+      "notes": [
+        "par suicide"
+      ]
+    }
   ]
 }

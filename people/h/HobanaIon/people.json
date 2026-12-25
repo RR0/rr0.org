@@ -1,6 +1,4 @@
 {
-  "birthTime": "1931-01-25",
-  "deathTime": "2011-02-22",
   "occupations": [
     "writer",
     "ufologist"
@@ -10,5 +8,35 @@
   ],
   "pseudonyms": [
     "Aurelian Manta Roşie"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1931-01-25",
+      "notes": [
+        "sous le nom de Roşie, en <span class=\"place\">Roumanie</span>"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "2011-02-22",
+      "place": "Bucarest (Roumanie)",
+      "sources": [
+        {
+          "authors": [
+            "Associated Press"
+          ],
+          "title": "Romanian SF writer Ion Hobana dies at 80",
+          "url": "https://www.lasvegassun.com/news/2011/feb/23/eu-romania-obit-hobana/",
+          "publication": {
+            "publisher": "Las Vegas Sun",
+            "time": "2011-02-23"
+          }
+        }
+      ],
+      "notes": [
+        "dans la soirée"
+      ]
+    }
   ]
 }

@@ -1,11 +1,23 @@
 {
-  "birthTime": "1929-10-04",
-  "deathTime": "2004-09-27",
   "occupations": [
     "psychiatrist",
     "ufologist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1929-10-04"
+    },
+    {
+      "type": "death",
+      "time": "2004-09-27",
+      "place": "Londres",
+      "notes": [
+        "renversé par une voiture en sortant d'un dîner"
+      ]
+    }
   ]
 }

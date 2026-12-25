@@ -1,8 +1,16 @@
 {
-  "birthTime": "1904",
-  "deathTime": "1984",
   "occupations": ["ufologist"],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1904"
+    },
+    {
+      "type": "death",
+      "time": "1984"
+    }
   ]
 }

@@ -1,9 +1,17 @@
 {
-  "birthTime": "1906-10-07",
-  "deathTime": "1992-03-27",
-  "occupations": [
-  ],
+  "occupations": [],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1906-10-07",
+      "place": "Tally Ho (North Carolina)"
+    },
+    {
+      "type": "death",
+      "time": "1992-03-27"
+    }
   ]
 }

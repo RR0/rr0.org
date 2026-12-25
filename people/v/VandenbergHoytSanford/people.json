@@ -1,10 +1,20 @@
 {
-  "birthTime": "1899-01-24",
-  "deathTime": "1954-04-02",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1899-01-24",
+      "place": "Milwaukee (Wisconsin)"
+    },
+    {
+      "type": "death",
+      "time": "1954-04-02",
+      "place": "Washington"
+    }
   ]
 }

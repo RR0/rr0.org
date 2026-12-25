@@ -1,8 +1,19 @@
 {
-  "birthTime": "1969",
-  "deathTime": "2004-12-17",
   "occupations": ["ufologist"],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1969"
+    },
+    {
+      "type": "death",
+      "time": "2004-12-17",
+      "notes": [
+        "après de longues semaines de lutte et d'espoir"
+      ]
+    }
   ]
 }

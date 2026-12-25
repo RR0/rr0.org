@@ -1,7 +1,25 @@
 {
-  "deathTime": "2008-08-03",
   "occupations": ["ufologist"],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "death",
+      "time": "2008-08-03",
+      "sources": [
+        {
+          "authors": [
+            "Marler, David"
+          ],
+          "title": "Larry Hatch, UFO Database Creator, Remembered",
+          "url": "https://www.openminds.tv/larry-hatch-ufo-database-creator-remembered/42142",
+          "publication": {
+            "publisher": "OpenMinds",
+            "time": "2019-01-03"
+          }
+        }
+      ]
+    }
   ]
 }

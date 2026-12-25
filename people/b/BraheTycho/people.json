@@ -1,10 +1,27 @@
 {
-  "birthTime": "1546-12-14",
-  "deathTime": "1601-10-24",
+  "lastName": "Brahé",
+  "firstNames": [
+    "Tycho"
+  ],
   "occupations": [
     "astronomer"
   ],
   "countries": [
     "dk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1546-12-14",
+      "place": "Knudstrup (Danemark)"
+    },
+    {
+      "type": "death",
+      "time": "1601-10-24",
+      "place": "Prague (Bohémie)",
+      "notes": [
+        "aujourd'hui République tchèque"
+      ]
+    }
   ]
 }

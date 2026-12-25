@@ -1,6 +1,4 @@
 {
-  "birthTime": "1894-06-25",
-  "deathTime": "1989",
   "occupations": [
     "engineer"
   ],
@@ -8,5 +6,20 @@
     "ro",
     "de",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1894-06-25",
+      "place": "Hermannstadt (Roumanie)",
+      "notes": [
+        "ville transylvanienne"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1989",
+      "place": "Nuremberg"
+    }
   ]
 }

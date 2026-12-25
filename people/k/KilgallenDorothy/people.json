@@ -1,5 +1,4 @@
 {
-  "birthTime": "1913",
   "deathTime": "1965-11-08",
   "occupations": [
     "journalist",
@@ -7,5 +6,11 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1913"
+    }
   ]
 }

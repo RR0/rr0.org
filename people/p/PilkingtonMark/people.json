@@ -1,10 +1,16 @@
 {
-  "birthTime": "1973-02-26",
   "occupations": [
     "ufologist",
     "writer"
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1973-02-26",
+      "place": "Londres (Grande-Bretagne)"
+    }
   ]
 }

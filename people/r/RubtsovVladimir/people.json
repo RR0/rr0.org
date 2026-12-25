@@ -20,8 +20,17 @@
       "place": "Kharkov (URSS, aujourd'hui Ukraine)"
     },
     {
-      "type": "birth",
-      "time": "2013-05-06"
+      "type": "death",
+      "time": "2013-05-06",
+      "sources": [
+        {
+          "title": "En mémoire de Vladimir Rubtsov",
+          "url": "https://ufology-news.com/novosti/pamyati-vladimira-vasilevicha-rubcova.html",
+          "publication": {
+            "time": "2013-05-07"
+          }
+        }
+      ]
     }
   ]
 }

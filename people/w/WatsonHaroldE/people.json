@@ -1,10 +1,19 @@
 {
-  "birthTime": "1911-11-19",
-  "deathTime": "1994-01-05",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1911-11-19",
+      "place": "Farmington (Connecticut)"
+    },
+    {
+      "type": "death",
+      "time": "1994-01-05"
+    }
   ]
 }

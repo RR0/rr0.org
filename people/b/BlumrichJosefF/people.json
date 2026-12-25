@@ -1,10 +1,19 @@
 {
-  "birthTime": "1913-03-17",
-  "deathTime": "2002-02-10",
   "occupations": [
     "engineer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1913-03-17",
+      "place": "Steyr (Autriche)"
+    },
+    {
+      "type": "death",
+      "time": "2002-02-10"
+    }
   ]
 }

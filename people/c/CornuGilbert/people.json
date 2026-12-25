@@ -1,5 +1,4 @@
 {
-  "deathTime": "2004-09-12",
   "occupations": [
     "ufologist"
   ],
@@ -8,5 +7,11 @@
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "death",
+      "time": "2004-09-12"
+    }
   ]
 }

@@ -1,10 +1,18 @@
 {
-  "birthTime": "1883-05-16",
-  "deathTime": "1964-07-24",
   "occupations": [
     "writer"
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1883-05-16"
+    },
+    {
+      "type": "death",
+      "time": "1964-07-24"
+    }
   ]
 }

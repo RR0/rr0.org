@@ -1,5 +1,10 @@
 {
-  "birthTime": "1903-02-25",
+  "lastName": "GeBauer",
+  "firstNames": [
+    "Leo",
+    "A."
+  ],
+  "surname": "Leo",
   "occupations": [
     "engineer",
     "ufoWitness"
@@ -7,5 +12,11 @@
   "countries": [
     "us"
   ],
-  "discredited": true
+  "discredited": true,
+  "events": [
+    {
+      "type": "birth",
+      "time": "1903-02-25"
+    }
+  ]
 }

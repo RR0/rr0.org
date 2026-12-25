@@ -1,10 +1,19 @@
 {
-  "birthTime": "1907-09-06",
-  "deathTime": "1986",
   "occupations": [
     "physicist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1907-09-06",
+      "place": "Baltimore"
+    },
+    {
+      "type": "death",
+      "time": "1986"
+    }
   ]
 }

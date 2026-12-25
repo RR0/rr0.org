@@ -1,10 +1,16 @@
 {
-  "birthTime": "1944",
   "occupations": [
     "pilot",
     "ufoWitness"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1944",
+      "place": "Comé"
+    }
   ]
 }

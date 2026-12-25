@@ -1,6 +1,4 @@
 {
-  "birthTime": "1924-01-13",
-  "deathTime": "1994-02-11",
   "occupations": [
     "philosopher",
     "writer",
@@ -10,5 +8,20 @@
     "de",
     "uk",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1924-01-13",
+      "place": "Vienne (Autriche)"
+    },
+    {
+      "type": "death",
+      "time": "1994-02-11",
+      "place": "Zurich",
+      "notes": [
+        "d'une tumeur au cerveau"
+      ]
+    }
   ]
 }

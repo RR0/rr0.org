@@ -1,5 +1,4 @@
 {
-  "birthTime": "1614",
   "deathTime": "1668-11",
   "occupations": [
     "astronomer",
@@ -7,5 +6,15 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1614",
+      "place": "Fawsley",
+      "notes": [
+        "à 4 km au sud de Daventry, dans le <span class=\"place\">Northamptonshire (Angleterre)</span>"
+      ]
+    }
   ]
 }

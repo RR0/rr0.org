@@ -1,5 +1,8 @@
 {
-  "birthTime": "1924-01-10",
+  "lastName": "Price-Williams",
+  "firstNames": [
+    "Douglass"
+  ],
   "deathTime": "2014-10-10",
   "occupations": [
     "psychiatrist"
@@ -7,5 +10,11 @@
   "countries": [
     "uk",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1924-01-10"
+    }
   ]
 }

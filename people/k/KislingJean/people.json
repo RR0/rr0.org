@@ -1,11 +1,19 @@
 {
-  "birthTime": "1929",
-  "deathTime": "2017-09-17",
   "occupations": [
     "pilot",
     "ufoWitness"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1929"
+    },
+    {
+      "type": "death",
+      "time": "2017-09-17"
+    }
   ]
 }

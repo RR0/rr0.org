@@ -1,11 +1,17 @@
 {
   "birthTime": "1883-04-19",
-  "deathTime": "1967-04-10",
   "occupations": [
     "astronomer",
     "ufoWitness"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "death",
+      "time": "1967-04-10",
+      "place": "Duluth (comté de St. Louis, Minnesota)"
+    }
   ]
 }

@@ -1,11 +1,23 @@
 {
-  "birthTime": "1911-08-26",
-  "deathTime": "1974-10-14",
   "occupations": [
     "ufologist",
     "writer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1911-08-26",
+      "place": "Bessemer (Michigan)"
+    },
+    {
+      "type": "death",
+      "time": "1974-10-14",
+      "notes": [
+        "aux USA"
+      ]
+    }
   ]
 }

@@ -1,8 +1,31 @@
 {
-  "birthTime": "1927-10-04",
-  "deathTime": "2018-02-16",
   "occupations": ["ufologist", "physician"],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1927-10-04",
+      "place": "Bizerte"
+    },
+    {
+      "type": "death",
+      "time": "2018-02-16",
+      "sources": [
+        {
+          "authors": [
+            "Lavat, Claude"
+          ],
+          "title": "Communiqué de de l'Académie d'Ufologie",
+          "publication": {
+            "time": "2018-02-23"
+          }
+        }
+      ],
+      "notes": [
+        "le matin"
+      ]
+    }
   ]
 }

@@ -1,6 +1,5 @@
 {
-  "birthTime": "1910-08-01",
-  "deathTime": "1977-08-15",
+  "surname": "RaP",
   "occupations": [
     "ufologist",
     "journalist",
@@ -8,5 +7,17 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1910-08-01",
+      "place": "Milwaukee"
+    },
+    {
+      "type": "death",
+      "time": "1977-08-15",
+      "place": "Portage (Wisconsin, USA)"
+    }
   ]
 }

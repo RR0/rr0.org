@@ -1,10 +1,22 @@
 {
-  "birthTime": "1916",
-  "deathTime": "1985",
   "occupations": [
     "radioastronomer"
   ],
   "countries": [
     "ru"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1916",
+      "notes": [
+        "en <span class=\"place\">Ukraine</span> (alors en Russie)",
+        "ou Joseph Samuelovitch Shklovsky"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1985"
+    }
   ]
 }

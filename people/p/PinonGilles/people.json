@@ -1,11 +1,19 @@
 {
-  "birthTime": "1942-05-22",
-  "deathTime": "2009-06-11",
   "occupations": [
     "ufologist",
     "military"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1942-05-22"
+    },
+    {
+      "type": "death",
+      "time": "2009-06-11"
+    }
   ]
 }

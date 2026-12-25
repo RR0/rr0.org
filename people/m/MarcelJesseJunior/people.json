@@ -1,11 +1,24 @@
 {
-  "birthTime": "1936-08-30",
-  "deathTime": "2013-08-23",
   "occupations": [
     "military",
     "ufoWitness2"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1936-08-30",
+      "place": "Houston (Texas, USA)"
+    },
+    {
+      "type": "death",
+      "time": "2013-08-23",
+      "place": "Helena (Montana)",
+      "notes": [
+        "chez lui"
+      ]
+    }
   ]
 }

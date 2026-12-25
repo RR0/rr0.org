@@ -1,8 +1,6 @@
 {
   "lastName": "De Gaulle",
   "firstNames": ["Charles"],
-  "birthTime": "1890-11-22",
-  "deathTime": "1970-11-09",
   "occupations": [
     "military",
     "politician",
@@ -10,5 +8,17 @@
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1890-11-22",
+      "place": "Lille (Nord)"
+    },
+    {
+      "type": "death",
+      "time": "1970-11-09",
+      "place": "Colombey-les-Deux-Églises (Haute-Marne)"
+    }
   ]
 }

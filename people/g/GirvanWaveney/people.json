@@ -1,9 +1,17 @@
 {
-  "deathTime": "1964-10-22",
   "occupations": [
     "writer"
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "death",
+      "time": "1964-10-22",
+      "notes": [
+        "en peu de temps, d'un cancer galopant"
+      ]
+    }
   ]
 }

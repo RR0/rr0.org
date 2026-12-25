@@ -1,5 +1,5 @@
 {
-  "birthTime": "1939-06-06",
+  "surname": "Bill",
   "occupations": [
     "ufologist",
     "astronomer",
@@ -7,5 +7,12 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1939-06-06",
+      "place": "New Kensington (Pennsylvanie)"
+    }
   ]
 }

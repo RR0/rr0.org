@@ -1,5 +1,4 @@
 {
-  "deathTime": "2022-12-09",
   "occupations": [
     "ufologist",
     "chemist",
@@ -7,5 +6,25 @@
   ],
   "countries": [
     "br"
+  ],
+  "events": [
+    {
+      "type": "death",
+      "time": "2022-12-09",
+      "place": "Curitiba (Brésil)",
+      "sources": [
+        {
+          "title": "Morre ufólogo A.J. Gervaerd, aos 60, no Paraná",
+          "url": "https://correiodoestado.com.br/cidades/morre-ufologo-aj-gervaerd-aos-60-no-parana/408435/",
+          "publication": {
+            "publisher": "Correio do Estado",
+            "time": "2022-12-09"
+          }
+        }
+      ],
+      "notes": [
+        "à 6 h 15"
+      ]
+    }
   ]
 }

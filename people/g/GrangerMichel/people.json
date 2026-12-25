@@ -1,5 +1,4 @@
 {
-  "birthTime": "1943",
   "occupations": [
     "physicist",
     "chemist",
@@ -7,5 +6,11 @@
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1943"
+    }
   ]
 }

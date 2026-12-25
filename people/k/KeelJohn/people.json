@@ -1,6 +1,4 @@
 {
-  "birthTime": "1930-03-25",
-  "deathTime": "2009-07-03",
   "occupations": [
     "ufologist",
     "journalist",
@@ -8,5 +6,19 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1930-03-25",
+      "place": "Perry (New York)",
+      "notes": [
+        "sous le nom d'Alva John Kiehle"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "2009-07-03"
+    }
   ]
 }

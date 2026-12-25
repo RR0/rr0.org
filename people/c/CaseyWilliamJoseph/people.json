@@ -1,10 +1,16 @@
 {
-  "birthTime": "1913-03-13",
   "deathTime": "1987-05-06",
   "occupations": [
     "politician"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1913-03-13",
+      "place": "Elmhurst"
+    }
   ]
 }

@@ -1,9 +1,15 @@
 {
-  "birthTime": "1939-09-02",
   "occupations": [
     "softwareEngineer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1939-09-02",
+      "place": "Ystad (Suède)"
+    }
   ]
 }

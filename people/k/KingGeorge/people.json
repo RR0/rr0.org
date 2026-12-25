@@ -1,11 +1,20 @@
 {
-  "birthTime": "1919-01-23",
-  "deathTime": "1997-07-12",
   "occupations": [
     "contactee",
     "taxiDriver"
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1919-01-23",
+      "place": "Wellington (Shropshire)"
+    },
+    {
+      "type": "death",
+      "time": "1997-07-12"
+    }
   ]
 }

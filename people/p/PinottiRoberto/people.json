@@ -1,10 +1,16 @@
 {
-  "birthTime": "1944-09-12",
   "occupations": [
     "military",
     "ufologist"
   ],
   "countries": [
     "it"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1944-09-12",
+      "place": "Venise (Italie)"
+    }
   ]
 }

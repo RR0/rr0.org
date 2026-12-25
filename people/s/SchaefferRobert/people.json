@@ -1,9 +1,14 @@
 {
-  "birthTime": "1949",
   "occupations": [
     "ufologist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1949"
+    }
   ]
 }

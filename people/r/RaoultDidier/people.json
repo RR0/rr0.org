@@ -1,9 +1,15 @@
 {
-  "birthTime": "1952-03-13",
   "occupations": [
     "biologist"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1952-03-13",
+      "place": "Dakar (Sénégal)"
+    }
   ]
 }

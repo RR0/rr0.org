@@ -1,5 +1,4 @@
 {
-  "birthTime": "1948",
   "occupations": [
     "contactee",
     "writer"
@@ -10,5 +9,11 @@
   "countries": [
     "us"
   ],
-  "gender": "female"
+  "gender": "female",
+  "events": [
+    {
+      "type": "birth",
+      "time": "1948"
+    }
+  ]
 }

@@ -1,11 +1,21 @@
 {
-  "birthTime": "1920-07-11",
-  "deathTime": "2010-10-09",
   "occupations": [
     "writer"
   ],
   "countries": [
     "ru",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1920-07-11",
+      "place": "Bakou (URSS)"
+    },
+    {
+      "type": "death",
+      "time": "2010-10-09",
+      "place": "New York"
+    }
   ]
 }

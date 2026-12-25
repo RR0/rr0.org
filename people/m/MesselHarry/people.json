@@ -1,10 +1,21 @@
 {
-  "birthTime": "1922-03-03",
-  "deathTime": "2015-07-08",
   "occupations": [
     "physicist"
   ],
   "countries": [
     "au"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1922-03-03",
+      "notes": [
+        "au <span class=\"place\">Canada</span>"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "2015-07-08"
+    }
   ]
 }

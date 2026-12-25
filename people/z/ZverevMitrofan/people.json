@@ -1,10 +1,20 @@
 {
-  "birthTime": "1903-04-03",
-  "deathTime": "1991-11-17",
   "occupations": [
     "astronomer"
   ],
   "countries": [
     "ru"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1903-04-03",
+      "place": "Voronezh (Russie)"
+    },
+    {
+      "type": "death",
+      "time": "1991-11-17",
+      "place": "Saint Petersbourg (Russie)"
+    }
   ]
 }

@@ -1,11 +1,21 @@
 {
-  "birthTime": "1905-07-12",
-  "deathTime": "1973-12-23",
   "occupations": [
     "astronomer"
   ],
   "countries": [
     "nl",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1905-07-12",
+      "place": "Harenkarspel (Hollande)"
+    },
+    {
+      "type": "death",
+      "time": "1973-12-23",
+      "place": "Mexico"
+    }
   ]
 }

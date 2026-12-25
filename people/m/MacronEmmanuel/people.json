@@ -1,10 +1,19 @@
 {
-  "birthTime": "1977-12-21",
   "occupations": [
     "leader",
     "politician"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1977-12-21",
+      "place": "Amiens (Somme)",
+      "notes": [
+        "Emmanuel Jean-Michel Frédéric Macron"
+      ]
+    }
   ]
 }

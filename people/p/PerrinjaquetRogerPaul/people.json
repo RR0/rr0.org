@@ -1,6 +1,5 @@
 {
-  "birthTime": "1917",
-  "deathTime": "1995-09-19",
+  "surname": "R. Jack Perrin",
   "occupations": [
     "ufologist",
     "writer"
@@ -10,5 +9,15 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1917"
+    },
+    {
+      "type": "death",
+      "time": "1995-09-19"
+    }
   ]
 }

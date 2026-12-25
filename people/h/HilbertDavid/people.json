@@ -1,10 +1,20 @@
 {
-  "birthTime": "1862-01-23",
-  "deathTime": "1943-02-14",
   "occupations": [
     "mathematician"
   ],
   "countries": [
     "de"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1862-01-23",
+      "place": "Königsberg (Allemagne)"
+    },
+    {
+      "type": "death",
+      "time": "1943-02-14",
+      "place": "Göttingen (Allemagne)"
+    }
   ]
 }

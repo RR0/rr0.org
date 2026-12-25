@@ -1,8 +1,16 @@
 {
-  "birthTime": "1935-01-19",
-  "deathTime": "2007-09-04",
   "occupations": ["ufologist"],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1935-01-19"
+    },
+    {
+      "type": "death",
+      "time": "2007-09-04"
+    }
   ]
 }

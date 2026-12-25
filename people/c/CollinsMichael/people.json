@@ -1,11 +1,33 @@
 {
-  "birthTime": "1930-10-31",
-  "deathTime": "2021-04-28",
   "occupations": [
     "pilot",
     "astronaut"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1930-10-31",
+      "place": "Rome (Italie)"
+    },
+    {
+      "type": "death",
+      "time": "2021-04-28",
+      "sources": [
+        {
+          "title": "Family Statement on Passing of Astronaut Michael Collins",
+          "url": "https://twitter.com/AstroMCollins/status/1387438495040348168",
+          "publication": {
+            "publisher": "Michael Collins official account, Twitter",
+            "time": "2021-04-28"
+          }
+        }
+      ],
+      "notes": [
+        "d'un cancer"
+      ]
+    }
   ]
 }

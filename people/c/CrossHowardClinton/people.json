@@ -1,8 +1,16 @@
 {
-  "birthTime": "1904",
-  "deathTime": "1992-03-30",
   "occupations": ["physicist"],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1904"
+    },
+    {
+      "type": "death",
+      "time": "1992-03-30"
+    }
   ]
 }

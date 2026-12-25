@@ -1,10 +1,18 @@
 {
-  "birthTime": "1885-02-24",
-  "deathTime": "1966-02-20",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1885-02-24"
+    },
+    {
+      "type": "death",
+      "time": "1966-02-20"
+    }
   ]
 }

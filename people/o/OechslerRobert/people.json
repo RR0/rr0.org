@@ -1,6 +1,5 @@
 {
   "birthTime": "1949",
-  "deathTime": "2020",
   "occupations": [
     "ufologist",
     "writer",
@@ -8,5 +7,17 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "death",
+      "time": "2020",
+      "sources": [
+        {
+          "title": "Robert Oechsler",
+          "url": "https://www.legacy.com/us/obituaries/capitalgazette/name/robert-oechsler-obituary?id=13392602"
+        }
+      ]
+    }
   ]
 }

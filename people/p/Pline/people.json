@@ -1,10 +1,24 @@
 {
-  "birthTime": "23",
-  "deathTime": "79",
+  "surname": "Pline the Elder",
   "occupations": [
     "writer"
   ],
   "countries": [
     "it"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "23",
+      "place": "Novum Comum (Italie)"
+    },
+    {
+      "type": "death",
+      "time": "79",
+      "place": "Stabies, près de Pompéi (Italie)",
+      "notes": [
+        "lors de l'éruption du <span class=\"place\">Vésuve</span>"
+      ]
+    }
   ]
 }

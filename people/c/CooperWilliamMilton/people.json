@@ -1,5 +1,5 @@
 {
-  "birthTime": "1943-05-06",
+  "surname": "Bill",
   "deathTime": "2001-11-06",
   "occupations": [
     "military",
@@ -7,5 +7,12 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1943-05-06",
+      "place": "Saint Johns (Arizona)"
+    }
   ]
 }

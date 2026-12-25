@@ -1,12 +1,25 @@
 {
   "lastName": "MacArthur",
   "firstNames": ["Douglas"],
-  "birthTime": "1880-01-26",
-  "deathTime": "1964-04-05",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1880-01-26",
+      "place": "Little Rock (Arkansas)"
+    },
+    {
+      "type": "death",
+      "time": "1964-04-05",
+      "place": "Washington (D.C.)",
+      "notes": [
+        "au Water Reed Hospital"
+      ]
+    }
   ]
 }

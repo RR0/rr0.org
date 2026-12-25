@@ -1,9 +1,16 @@
 {
-  "birthTime": "1953-03-16",
+  "surname": "RMS",
   "occupations": [
     "softwareEngineer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1953-03-16",
+      "place": "Manhattan (New York)"
+    }
   ]
 }

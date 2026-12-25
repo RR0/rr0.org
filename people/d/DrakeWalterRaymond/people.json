@@ -1,8 +1,30 @@
 {
-  "birthTime": "1913-01-02",
-  "deathTime": "1989-04-01",
   "occupations": ["ufologist"],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1913-01-02"
+    },
+    {
+      "type": "death",
+      "time": "1989-04-01",
+      "place": "Roker",
+      "sources": [
+        {
+          "title": "Obituary",
+          "publication": {
+            "publisher": "UFO Times",
+            "time": "1989-07"
+          },
+          "index": "p. 17-18"
+        }
+      ],
+      "notes": [
+        "lors d'un match, non loin de chez lui"
+      ]
+    }
   ]
 }

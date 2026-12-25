@@ -1,10 +1,16 @@
 {
-  "birthTime": "1934-06-29",
   "occupations": [
     "engineer",
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1934-06-29",
+      "place": "Claymont (Delaware)"
+    }
   ]
 }

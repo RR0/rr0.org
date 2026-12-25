@@ -1,10 +1,27 @@
 {
-  "birthTime": "1923-05-07",
-  "deathTime": "1998-05-18",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1923-05-07",
+      "notes": [
+        "près de <span class=\"place\">Monterrey (Nuevo León, Mexique)</span>"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1998-05-18",
+      "place": "San Antonio (comté de Bexar, Texas)",
+      "sources": [
+        {
+          "url": "https://fr.findagrave.com/memorial/1099948/hector-quintanilla"
+        }
+      ]
+    }
   ]
 }

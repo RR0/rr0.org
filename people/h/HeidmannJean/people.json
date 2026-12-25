@@ -1,11 +1,21 @@
 {
-  "birthTime": "1923-05-18",
-  "deathTime": "2000-07-03",
   "occupations": [
     "physicist",
     "radioastronomer"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1923-05-18",
+      "place": "Jeumont"
+    },
+    {
+      "type": "death",
+      "time": "2000-07-03",
+      "place": "Paris"
+    }
   ]
 }

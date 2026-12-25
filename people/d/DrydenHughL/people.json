@@ -1,8 +1,26 @@
 {
-  "birthTime": "1898",
-  "deathTime": "1965",
   "occupations": ["engineer", "philosopher"],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1898-07-02",
+      "place": "Pocomoke City (Maryland)"
+    },
+    {
+      "type": "death",
+      "time": "1965",
+      "sources": [
+        {
+          "authors": [
+            "Hunsaker, Jerome Clarke",
+            "Seamans, Robert C., Jr"
+          ],
+          "title": "Hugh L. Dryden - 1898-1965"
+        }
+      ]
+    }
   ]
 }

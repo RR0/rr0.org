@@ -1,6 +1,4 @@
 {
-  "birthTime": "1911",
-  "deathTime": "1982",
   "occupations": [
     "contactee",
     "writer"
@@ -8,5 +6,16 @@
   "countries": [
     "it",
     "mx"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1911",
+      "place": "Turin (Italie)"
+    },
+    {
+      "type": "death",
+      "time": "1982"
+    }
   ]
 }

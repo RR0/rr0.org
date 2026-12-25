@@ -1,9 +1,15 @@
 {
-  "birthTime": "1947-03-18",
   "occupations": [
     "politician"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1947-03-18",
+      "place": "Chicago (Illinois)"
+    }
   ]
 }

@@ -1,10 +1,19 @@
 {
-  "birthTime": "1936-01-05",
-  "deathTime": "2023-04-12",
   "occupations": [
     "engineer"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1936-01-05",
+      "place": "Coutances (France)"
+    },
+    {
+      "type": "death",
+      "time": "2023-04-12"
+    }
   ]
 }

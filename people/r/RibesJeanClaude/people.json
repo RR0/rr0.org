@@ -1,11 +1,21 @@
 {
-  "birthTime": "1940-08-11",
-  "deathTime": "2021-08-18",
   "occupations": [
     "ufologist",
     "astronomer"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1940-08-11",
+      "place": "Lyon (6ᵉ arrondissement)"
+    },
+    {
+      "type": "death",
+      "time": "2021-08-18",
+      "place": "Clermain (Navour-sur-Grosne)"
+    }
   ]
 }

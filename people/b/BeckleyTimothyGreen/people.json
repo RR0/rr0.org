@@ -1,8 +1,25 @@
 {
-  "birthTime": "1947-03-04",
-  "deathTime": "2021-05-31",
+  "surname": "Tim",
   "occupations": ["ufologist"],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1947-03-04",
+      "place": "New Brunswick (New Jersey)",
+      "notes": ["sous le nom de Jeremy Stone"]
+    },
+    {
+      "type": "death",
+      "time": "2021-05-31",
+      "sources": [
+        {
+          "url": "https://boylanfh.com/tribute/details/977/Timothy-Beckley/obituary.html"
+        }
+      ],
+      "notes": ["chez lui"]
+    }
   ]
 }

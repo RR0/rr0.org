@@ -1,5 +1,4 @@
 {
-  "birthTime": "1946-12-20",
   "occupations": [
     "illusionist",
     "ufoWitness"
@@ -7,5 +6,12 @@
   "countries": [
     "il"
   ],
-  "discredited": true
+  "discredited": true,
+  "events": [
+    {
+      "type": "birth",
+      "time": "1946-12-20",
+      "place": "Tel Aviv (Israël)"
+    }
+  ]
 }

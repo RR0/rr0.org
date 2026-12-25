@@ -1,9 +1,14 @@
 {
-  "birthTime": "1939",
   "occupations": [
     "ufoWitness"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1939"
+    }
   ]
 }

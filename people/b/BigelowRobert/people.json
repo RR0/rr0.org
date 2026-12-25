@@ -1,9 +1,15 @@
 {
-  "birthTime": "1945-05-12",
+  "surname": "Bobby",
   "occupations": [
     "businessman"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1945-05-12"
+    }
   ]
 }

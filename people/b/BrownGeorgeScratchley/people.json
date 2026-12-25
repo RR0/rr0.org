@@ -1,10 +1,23 @@
 {
-  "birthTime": "1918-08-17",
-  "deathTime": "1978-12-05",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1918-08-17",
+      "place": "Montclair (New Jersey)"
+    },
+    {
+      "type": "death",
+      "time": "1978-12-05",
+      "place": "Andrews (Maryland)",
+      "notes": [
+        "à la base de l'USAF"
+      ]
+    }
   ]
 }

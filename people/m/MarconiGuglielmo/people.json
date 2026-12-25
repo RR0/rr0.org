@@ -1,10 +1,20 @@
 {
-  "birthTime": "1874-04-25",
-  "deathTime": "1937-07-20",
   "occupations": [
     "physicist"
   ],
   "countries": [
     "it"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1874-04-25",
+      "place": "Bologne (Italie)"
+    },
+    {
+      "type": "death",
+      "time": "1937-07-20",
+      "place": "Rome (Italie)"
+    }
   ]
 }

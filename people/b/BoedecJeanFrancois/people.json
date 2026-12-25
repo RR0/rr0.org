@@ -1,8 +1,6 @@
 {
-  "lastName": "Boedec",
-  "firstName": [
-    "Jean-François"
-  ],
+  "lastName": "Boëdec",
+  "firstNames": ["Jean-François"],
   "occupations": ["ufologist"],
   "countries": [
     "fr"
@@ -10,7 +8,18 @@
   "events": [
     {
       "type": "birth",
-      "time": "1957"
+      "time": "1957",
+      "place": "Leuhan (Finistère)",
+      "sources": [
+        {
+          "title": "Voyage avec J.-F. Boedec dans « L'histoire secrète des Montagne Noires »",
+          "url": "https://www.letelegramme.fr/ar/viewarticle1024.php?aaaammjj=20000811&article=1509186&type=ar",
+          "publication": {
+            "publisher": "Le Télégramme",
+            "time": "2000-08-11"
+          }
+        }
+      ]
     }
   ]
 }

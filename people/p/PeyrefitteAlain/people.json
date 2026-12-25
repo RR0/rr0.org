@@ -1,11 +1,21 @@
 {
-  "birthTime": "1925-08-26",
-  "deathTime": "1999-11-27",
   "occupations": [
     "politician",
     "anthropologist"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1925-08-26",
+      "place": "Najac (Aveyron)"
+    },
+    {
+      "type": "death",
+      "time": "1999-11-27",
+      "place": "Paris"
+    }
   ]
 }

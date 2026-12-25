@@ -1,10 +1,19 @@
 {
-  "birthTime": "1911-04-08",
-  "deathTime": "1997-01-08",
   "occupations": [
     "chemist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1911-04-08",
+      "place": "Saint Paul (Minnesota)"
+    },
+    {
+      "type": "death",
+      "time": "1997-01-08"
+    }
   ]
 }

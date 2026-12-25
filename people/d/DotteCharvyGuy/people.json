@@ -1,10 +1,33 @@
 {
-  "birthTime": "1936-06-01",
+  "lastName": "Dotte-Charvy",
+  "firstNames": [
+    "Guy"
+  ],
   "occupations": [
     "military"
   ],
   "countries": [
     "fr"
   ],
-  "deathTime": "2008-12-11"
+  "events": [
+    {
+      "type": "birth",
+      "time": "1936-06-01",
+      "place": "Paris (18ᵉ arrondissement)"
+    },
+    {
+      "type": "death",
+      "time": "2008-12-11",
+      "place": "Tours",
+      "sources": [
+        {
+          "title": "GUY MARC DOTTE-CHARVY BASE DE DONNÉES DES DÉCÈS DE L'INSEE",
+          "url": "https://geneafrance.com/france/deces/?deces=28304960",
+          "publication": {
+            "publisher": "GÉNÉAFRANCE"
+          }
+        }
+      ]
+    }
+  ]
 }

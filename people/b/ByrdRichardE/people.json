@@ -1,10 +1,19 @@
 {
-  "birthTime": "1888-10-25",
-  "deathTime": "1957-03-11",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1888-10-25",
+      "place": "Winchester (Virginie)"
+    },
+    {
+      "type": "death",
+      "time": "1957-03-11"
+    }
   ]
 }

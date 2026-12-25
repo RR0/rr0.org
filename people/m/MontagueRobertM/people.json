@@ -1,10 +1,20 @@
 {
-  "birthTime": "1899-08-07",
-  "deathTime": "1958-02-20",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1899-08-07",
+      "place": "Portland (Oregon)"
+    },
+    {
+      "type": "death",
+      "time": "1958-02-20",
+      "place": "Balboa (Panama)"
+    }
   ]
 }

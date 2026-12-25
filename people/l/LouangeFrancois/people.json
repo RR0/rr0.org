@@ -1,7 +1,13 @@
 {
-  "birthTime": "1945-01-21",
   "occupations": ["ufologist", "engineer"],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1945-01-21",
+      "place": "Versailles (Yvelines)"
+    }
   ]
 }

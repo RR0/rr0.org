@@ -1,11 +1,24 @@
 {
-  "birthTime": "1913-08-13",
-  "deathTime": "1996-01-02",
   "occupations": [
     "astrophysicist",
     "astronomer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1913-08-13",
+      "place": "New Haven (Connecticut)"
+    },
+    {
+      "type": "death",
+      "time": "1996-01-02",
+      "place": "Nassau Bay (Houston)",
+      "notes": [
+        "chez lui"
+      ]
+    }
   ]
 }

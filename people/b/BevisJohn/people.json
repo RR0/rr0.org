@@ -1,6 +1,4 @@
 {
-  "birthTime": "1695-11-10",
-  "deathTime": "1771-11-06",
   "occupations": [
     "astronomer",
     "physician",
@@ -8,5 +6,22 @@
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1695-11-10",
+      "place": "Salisbury (Wiltshire)",
+      "notes": [
+        "Old Sarum ?"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1771-11-06",
+      "notes": [
+        "après être tombé de son télescope"
+      ]
+    }
   ]
 }

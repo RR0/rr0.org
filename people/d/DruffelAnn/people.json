@@ -1,11 +1,25 @@
 {
-  "birthTime": "1926-08-12",
-  "deathTime": "2020-06-12",
   "occupations": [
     "ufologist"
   ],
   "countries": [
     "us"
   ],
-  "gender": "female"
+  "gender": "female",
+  "events": [
+    {
+      "type": "birth",
+      "time": "1926-08-12"
+    },
+    {
+      "type": "death",
+      "time": "2020-06-12",
+      "sources": [
+        {
+          "title": "Ann Druffel",
+          "url": "https://www.cabotandsons.com/obituaries/Ann-Druffel?obId=15461647"
+        }
+      ]
+    }
+  ]
 }

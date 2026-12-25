@@ -1,10 +1,22 @@
 {
-  "birthTime": "1945",
-  "deathTime": "1996-12-05",
   "occupations": [
     "writer"
   ],
   "countries": [
     "ca"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1945",
+      "notes": [
+        "au <span class=\"place\">Canada</span>"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1996-12-05",
+      "place": "Montréal (Canada)"
+    }
   ]
 }

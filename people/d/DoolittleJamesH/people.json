@@ -1,10 +1,20 @@
 {
-  "birthTime": "1896-12-14",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
   ],
-  "deathTime": "1993-09-27"
+  "events": [
+    {
+      "type": "birth",
+      "time": "1896-12-14",
+      "place": "Alameda (Californie, USA)"
+    },
+    {
+      "type": "death",
+      "time": "1993-09-27",
+      "place": "Pebble Beach (Del Monte Forest, Californie, Californie, USA)"
+    }
+  ]
 }

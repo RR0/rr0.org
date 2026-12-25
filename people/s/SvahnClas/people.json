@@ -1,10 +1,16 @@
 {
-  "birthTime": "1958-04-12",
   "occupations": [
     "ufologist",
     "writer"
   ],
   "countries": [
     "se"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1958-04-12",
+      "place": "Mariestad (Suède)"
+    }
   ]
 }

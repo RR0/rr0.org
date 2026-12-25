@@ -1,5 +1,4 @@
 {
-  "birthTime": "1959-06",
   "occupations": [
     "writer",
     "illusionist"
@@ -7,5 +6,15 @@
   "countries": [
     "cy",
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1959-06",
+      "place": "Chypre",
+      "notes": [
+        "<span lang=\"gr\">Σπύρος Μελαρης</span>"
+      ]
+    }
   ]
 }

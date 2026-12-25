@@ -1,10 +1,16 @@
 {
-  "birthTime": "1965",
   "occupations": [
     "engineer",
     "softwareEngineer"
   ],
   "countries": [
     "de"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1965",
+      "place": "Ankara (Turquie)"
+    }
   ]
 }

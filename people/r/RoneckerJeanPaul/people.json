@@ -1,11 +1,21 @@
 {
-  "birthTime": "1961-09-09",
-  "deathTime": "2017-10-10",
   "occupations": [
     "writer",
     "ufologist"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1961-09-09",
+      "place": "Nancy"
+    },
+    {
+      "type": "death",
+      "time": "2017-10-10",
+      "place": "Nancy"
+    }
   ]
 }

@@ -1,8 +1,26 @@
 {
-  "birthTime": "1929-03-02",
-  "deathTime": "2018-10-11",
   "occupations": ["ufologist", "military"],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1929-03-02"
+    },
+    {
+      "type": "death",
+      "time": "2018-10-11",
+      "sources": [
+        {
+          "title": "Noted UFO Investigator Robert Dean has Died",
+          "url": "https://www.unknowncountry.com/news/noted-ufo-investigator-robert-dean-has-died",
+          "publication": {
+            "publisher": "Unknown Country",
+            "time": "2018-10-17"
+          }
+        }
+      ]
+    }
   ]
 }

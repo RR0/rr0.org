@@ -1,8 +1,18 @@
 {
-  "birthTime": "1922-10-18",
-  "deathTime": "2007-01-01",
   "occupations": ["ufologist", "chemist"],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1922-10-18",
+      "place": "New York"
+    },
+    {
+      "type": "death",
+      "time": "2007-01-01",
+      "place": "White Plains (New York)"
+    }
   ]
 }

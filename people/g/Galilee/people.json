@@ -1,6 +1,4 @@
 {
-  "birthTime": "1564-02-15",
-  "deathTime": "1642-01-08",
   "occupations": [
     "astronomer",
     "physicist",
@@ -8,5 +6,19 @@
   ],
   "countries": [
     "it"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1564-02-15",
+      "place": "Pise (Italie)",
+      "notes": [
+        "sous le nom de Galileo Galilei"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1642-01-08"
+    }
   ]
 }

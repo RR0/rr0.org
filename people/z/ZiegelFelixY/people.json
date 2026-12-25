@@ -1,11 +1,23 @@
 {
-  "birthTime": "1920-03",
-  "deathTime": "1988-11",
+  "surname": "Felix",
   "occupations": [
     "mathematician",
     "ufologist"
   ],
   "countries": [
     "ru"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1920-03",
+      "notes": [
+        "ou \"Yuri\" Zigel"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1988-11"
+    }
   ]
 }

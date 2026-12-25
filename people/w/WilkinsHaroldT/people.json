@@ -1,6 +1,4 @@
 {
-  "birthTime": "1891-06",
-  "deathTime": "1960",
   "occupations": [
     "ufologist",
     "journalist",
@@ -8,5 +6,15 @@
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1891-06"
+    },
+    {
+      "type": "death",
+      "time": "1960"
+    }
   ]
 }

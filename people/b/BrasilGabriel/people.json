@@ -1,9 +1,14 @@
 {
-  "birthTime": "1937",
   "occupations": [
     "military"
   ],
   "countries": [
     "br"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1937"
+    }
   ]
 }

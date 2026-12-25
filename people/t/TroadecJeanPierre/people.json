@@ -1,10 +1,16 @@
 {
-  "birthTime": "1957",
   "occupations": [
     "ufologist",
     "writer"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1957",
+      "place": "Toulon (Var)"
+    }
   ]
 }

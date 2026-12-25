@@ -1,8 +1,19 @@
 {
   "birthTime": "1936-04-16",
-  "deathTime": "2006-10-23",
   "occupations": ["ufologist", "writer"],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "death",
+      "time": "2006-10-23",
+      "place": "Montargis (45)",
+      "sources": [
+        {
+          "title": "Acte de décès n° 1036"
+        }
+      ]
+    }
   ]
 }

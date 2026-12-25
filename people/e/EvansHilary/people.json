@@ -1,8 +1,18 @@
 {
-  "birthTime": "1929",
-  "deathTime": "2011-07-27",
   "occupations": ["ufologist"],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1929",
+      "notes": ["en <span class=\"place\">Grande-Bretagne</span>"]
+    },
+    {
+      "type": "death",
+      "time": "2011-07-27",
+      "notes": ["le matin"]
+    }
   ]
 }

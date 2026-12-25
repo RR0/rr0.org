@@ -1,9 +1,14 @@
 {
-  "birthTime": "1952",
   "occupations": [
     "engineer"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1952"
+    }
   ]
 }

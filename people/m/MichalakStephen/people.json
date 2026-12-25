@@ -1,11 +1,35 @@
 {
-  "birthTime": "1916",
-  "deathTime": "1999-10",
   "occupations": [
     "prospector",
     "ufoWitness"
   ],
   "countries": [
     "ca"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1916"
+    },
+    {
+      "type": "death",
+      "time": "1999-10",
+      "sources": [
+        {
+          "authors": [
+            "Rutkowski, Chris"
+          ],
+          "title": "Obituary: Stefan Michalak",
+          "url": "https://web.archive.org/web/20130302232146/http://www.ufoinfo.com/news/michalak.html",
+          "publication": {
+            "publisher": "UFO Updates",
+            "time": "1999-10-30"
+          }
+        }
+      ],
+      "notes": [
+        "à la fin du mois"
+      ]
+    }
   ]
 }

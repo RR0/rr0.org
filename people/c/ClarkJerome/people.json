@@ -1,7 +1,14 @@
 {
-  "birthTime": "1946-11-27",
+  "surname": "Jerry",
   "occupations": ["ufologist"],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1946-11-27",
+      "place": "Canby (Minnesota)"
+    }
   ]
 }

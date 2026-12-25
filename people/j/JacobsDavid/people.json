@@ -1,7 +1,12 @@
 {
-  "birthTime": "1942-08-10",
   "occupations": ["ufologist", "historian"],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1942-08-10"
+    }
   ]
 }

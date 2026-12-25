@@ -1,10 +1,16 @@
 {
-  "birthTime": "1973-04-03",
   "occupations": [
     "businessman",
     "producer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1973-04-03",
+      "place": "Pleasant Groove (Utah)"
+    }
   ]
 }

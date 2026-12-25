@@ -3,13 +3,32 @@
   "firstNames": [
     "Rémy"
   ],
-  "birthTime": "1913-10-10",
-  "deathTime": "2009-12-09",
   "occupations": [
     "ufologist",
     "biologist"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1913-10-10"
+    },
+    {
+      "type": "death",
+      "time": "2009-12-09",
+      "place": "Sainte-Croix-aux-Mines",
+      "sources": [
+        {
+          "title": "Décès Rémy Chauvin, éthologue de renom",
+          "url": "https://www.lalsace.fr/fr/permalien/article/2468318/Remy-Chauvin-ou-la-passion-de-la-recherche-et-de-l-humain.html",
+          "publication": {
+            "publisher": "L'Alsace",
+            "time": "2009-12-10"
+          }
+        }
+      ]
+    }
   ]
 }

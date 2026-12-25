@@ -1,9 +1,15 @@
 {
-  "birthTime": "1947-02-08",
   "occupations": [
     "astrophysicist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1947-02-08",
+      "place": "Louisville (Kentucky)"
+    }
   ]
 }

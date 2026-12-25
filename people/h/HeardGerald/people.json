@@ -1,6 +1,5 @@
 {
-  "birthTime": "1889-10-06",
-  "deathTime": "1971-08-14",
+  "surname": "Gerald",
   "occupations": [
     "historian",
     "writer"
@@ -8,5 +7,17 @@
   "countries": [
     "uk",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1889-10-06",
+      "place": "Londres (Angleterre)"
+    },
+    {
+      "type": "death",
+      "time": "1971-08-14",
+      "place": "Santa Monica (Californie)"
+    }
   ]
 }

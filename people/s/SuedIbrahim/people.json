@@ -1,11 +1,20 @@
 {
-  "birthTime": "1924-06-23",
-  "deathTime": "1995-10-01",
   "occupations": [
     "ufologist",
     "journalist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1924-06-23",
+      "place": "Botafogo, Rio de Janeiro (Brésil)"
+    },
+    {
+      "type": "death",
+      "time": "1995-10-01"
+    }
   ]
 }

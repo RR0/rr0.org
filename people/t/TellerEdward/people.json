@@ -1,6 +1,4 @@
 {
-  "birthTime": "1908-01-15",
-  "deathTime": "2003-09-09",
   "occupations": [
     "physicist",
     "chemist",
@@ -9,5 +7,17 @@
   "countries": [
     "hu",
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1908-01-15",
+      "place": "Budapest (Hongrie)"
+    },
+    {
+      "type": "death",
+      "time": "2003-09-09",
+      "place": "Stanford (Californie)"
+    }
   ]
 }

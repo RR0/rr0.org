@@ -1,11 +1,35 @@
 {
-  "birthTime": "1907-10-08",
-  "deathTime": "1975-11-05",
+  "surname": "Dick",
   "occupations": [
     "worker",
     "ufoWitness"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1907-10-08",
+      "place": "Berwick (Pennsylvanie, USA)"
+    },
+    {
+      "type": "death",
+      "time": "1975-11-05",
+      "place": "Summit (Arkansas)",
+      "sources": [
+        {
+          "authors": [
+            "Paijmans, Theo"
+          ],
+          "title": "Obituary notices",
+          "url": "https://www.softcom.net/users/vtown/obit.html",
+          "publication": {
+            "publisher": "Daily Journal de Stevens Point",
+            "time": "1975-11-14"
+          }
+        }
+      ]
+    }
   ]
 }

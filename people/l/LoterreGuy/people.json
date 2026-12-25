@@ -1,8 +1,16 @@
 {
-  "birthTime": "1945-01-20",
-  "deathTime": "2020-10",
   "occupations": ["ufologist", "musician"],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1945-01-20"
+    },
+    {
+      "type": "death",
+      "time": "2020-10"
+    }
   ]
 }

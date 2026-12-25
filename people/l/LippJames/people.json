@@ -1,10 +1,23 @@
 {
-  "birthTime": "1910-07-03",
-  "deathTime": "1993-08-13",
   "occupations": [
     "engineer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1910-07-03",
+      "place": "Washington (D.C.)",
+      "notes": [
+        "sous le nom de James Everett Lipp"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1993-08-13",
+      "place": "San Diego (Californie)"
+    }
   ]
 }

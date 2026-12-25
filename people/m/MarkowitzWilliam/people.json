@@ -1,10 +1,20 @@
 {
-  "birthTime": "1907-02-08",
-  "deathTime": "1998-10-10",
   "occupations": [
     "astronomer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1907-02-08",
+      "place": "Mlec (Autriche)"
+    },
+    {
+      "type": "death",
+      "time": "1998-10-10",
+      "place": "Pompano Beach (Floride)"
+    }
   ]
 }

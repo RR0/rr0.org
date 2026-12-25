@@ -1,9 +1,14 @@
 {
-  "birthTime": "1949-05-26",
   "occupations": [
     "softwareEngineer"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1949-05-26"
+    }
   ]
 }

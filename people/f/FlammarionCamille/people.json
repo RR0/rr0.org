@@ -1,10 +1,20 @@
 {
-  "birthTime": "1842-02-26",
-  "deathTime": "1925-06-03",
   "occupations": [
     "astronomer"
   ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1842-02-26",
+      "place": "Montigny-le-Roi (Haute-Marne)"
+    },
+    {
+      "type": "death",
+      "time": "1925-06-03",
+      "place": "Juvisy-sur-Orge (Essonne)"
+    }
   ]
 }

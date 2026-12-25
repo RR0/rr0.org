@@ -1,11 +1,24 @@
 {
-  "birthTime": "1214",
-  "deathTime": "1292",
   "occupations": [
     "astronomer",
     "physician"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1214",
+      "place": "Ilchester (Angleterre)",
+      "notes": [
+        "ou <time>1220</time>"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1292",
+      "place": "Oxford (Royaume-Uni)"
+    }
   ]
 }

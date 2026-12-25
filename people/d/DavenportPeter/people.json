@@ -1,8 +1,13 @@
 {
-  "birthTime": "1948",
   "deathTime": "2018-06-26",
   "occupations": ["ufologist", "biologist", "biochemist"],
   "countries": [
     "es"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1948"
+    }
   ]
 }

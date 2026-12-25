@@ -1,9 +1,16 @@
 {
-  "birthTime": "1985",
+  "surname": "FOBS",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1985",
+      "place": "Baldwinville"
+    }
   ]
 }

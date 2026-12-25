@@ -1,11 +1,29 @@
 {
-  "birthTime": "1891",
-  "deathTime": "1966-11-08",
   "occupations": [
     "physicist",
     "ufoWitness"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1891"
+    },
+    {
+      "type": "death",
+      "time": "1966-11-08",
+      "place": "Alma (comté de Gratiot, Michigan)",
+      "sources": [
+        {
+          "title": "Charles A. Maney",
+          "url": "https://fr.findagrave.com/memorial/129667039/charles-a_-maney",
+          "publication": {
+            "publisher": "Find A Grave"
+          }
+        }
+      ]
+    }
   ]
 }

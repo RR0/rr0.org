@@ -1,10 +1,20 @@
 {
-  "birthTime": "1913-04-17",
-  "deathTime": "1993-03-25",
   "occupations": [
     "psychologist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1913-04-17",
+      "place": "Richmond (Virginie, États-Unis)"
+    },
+    {
+      "type": "death",
+      "time": "1993-03-25",
+      "place": "Boulder (Colorado, États-Unis)"
+    }
   ]
 }

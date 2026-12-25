@@ -1,10 +1,29 @@
 {
-  "birthTime": "1908-11-21",
-  "deathTime": "1997-11-26",
+  "surname": "Don",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1908-11-21"
+    },
+    {
+      "type": "death",
+      "time": "1997-11-26",
+      "sources": [
+        {
+          "title": "Donald Langlitz Bower",
+          "url": "https://billiongraves.com/grave/Donald-Langlitz-Bower/11986677",
+          "publication": {
+            "publisher": "Find a grave",
+            "time": "2023"
+          }
+        }
+      ]
+    }
   ]
 }

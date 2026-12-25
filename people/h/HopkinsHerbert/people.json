@@ -1,6 +1,4 @@
 {
-  "birthTime": "1919-03-10",
-  "deathTime": "2005-03-29",
   "occupations": [
     "ufoWitness",
     "chemist",
@@ -9,5 +7,29 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1919-03-10",
+      "place": "Lawrence (Massachusetts)",
+      "sources": [
+        {
+          "title": "Herbert John Hopkins",
+          "url": "https://ancestors.familysearch.org/en/KWDP-Z14/herbert-john-hopkins-1919-2005",
+          "publication": {
+            "publisher": "Family Search"
+          }
+        }
+      ]
+    },
+    {
+      "type": "death",
+      "time": "2005-03-29",
+      "place": "Lake Placid (New York)",
+      "notes": [
+        "au Centre Médical"
+      ]
+    }
   ]
 }

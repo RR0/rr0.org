@@ -1,8 +1,6 @@
 {
   "lastName": "Van Tassel",
   "firstNames": ["George"],
-  "birthTime": "1910-03-12",
-  "deathTime": "1978-02-09",
   "occupations": [
     "contactee",
     "pilot",
@@ -10,5 +8,19 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1910-03-12",
+      "place": "Jefferson"
+    },
+    {
+      "type": "death",
+      "time": "1978-02-09",
+      "notes": [
+        "soudainement"
+      ]
+    }
   ]
 }

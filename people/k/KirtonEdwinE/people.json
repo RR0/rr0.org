@@ -1,9 +1,17 @@
 {
-  "birthTime": "1909-12",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1909-12",
+      "notes": [
+        "dans le <span class=\"place\">Montana</span>"
+      ]
+    }
   ]
 }

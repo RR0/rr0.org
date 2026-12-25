@@ -1,10 +1,17 @@
 {
-  "birthTime": "1946-08-19",
+  "surname": "Bill",
   "occupations": [
     "politician",
     "leader"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1946-08-19",
+      "place": "Hope (Arkansas)"
+    }
   ]
 }

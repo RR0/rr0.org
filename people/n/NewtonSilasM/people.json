@@ -1,5 +1,4 @@
 {
-  "birthTime": "1887-07-19",
   "deathTime": "1972",
   "occupations": [
     "ufoWitness2",
@@ -9,5 +8,14 @@
   "countries": [
     "us"
   ],
-  "discredited": true
+  "discredited": true,
+  "events": [
+    {
+      "type": "birth",
+      "time": "1887-07-19",
+      "notes": [
+        "dans le <span class=\"place\">comté de Shelby (Kentucky)</span>"
+      ]
+    }
+  ]
 }

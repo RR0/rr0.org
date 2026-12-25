@@ -1,11 +1,21 @@
 {
-  "birthTime": "1921-07-18",
-  "deathTime": "2016-12-08",
   "occupations": [
     "pilot",
     "astronaut"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1921-07-18",
+      "place": "New Concord (Ohio)"
+    },
+    {
+      "type": "death",
+      "time": "2016-12-08",
+      "place": "Colombus (Ohio)"
+    }
   ]
 }

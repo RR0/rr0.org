@@ -1,10 +1,23 @@
 {
-  "birthTime": "1869-01-04",
-  "deathTime": "1942-02-20",
   "occupations": [
     "military"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1869-01-04",
+      "place": "New York"
+    },
+    {
+      "type": "death",
+      "time": "1942-02-20",
+      "place": "Bethesda",
+      "notes": [
+        "au Centre Médical Naval National"
+      ]
+    }
   ]
 }

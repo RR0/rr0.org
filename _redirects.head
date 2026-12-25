@@ -18,3 +18,7 @@
 # .htaccess carries the character raw and with a splat, and matched neither.
 /people/c/CathalaFran%C3%A7ois       /people/c/CathalaFrancois/       301!
 /people/c/CathalaFran%C3%A7ois/*     /people/c/CathalaFrancois/:splat 301!
+
+# Two pages about the same person, merged into one.
+/people/b/BrazelWilliamRaymond       /people/b/BrazelWilliamJunior/       301!
+/people/b/BrazelWilliamRaymond/*     /people/b/BrazelWilliamJunior/:splat 301!

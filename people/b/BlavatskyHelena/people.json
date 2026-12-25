@@ -10,10 +10,21 @@
   "events": [
     {
       "type": "birth",
-      "time": "1831-07-31",
+      "time": "1831-08-12",
       "place": "Ekaterinoslav",
       "notes": [
+        "<time>1831-07-31</time> dans le calendrier julien",
         "aujourd'hui <span class=\"place\">Dniepropetrovsk en Ukraine</span>"
+      ],
+      "sources": [
+        {
+          "title": "Blavatsky, Helena Petrovna",
+          "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Blavatsky,_Helena_Petrovna",
+          "publication": {
+            "publisher": "Encyclopædia Britannica",
+            "time": "1911"
+          }
+        }
       ]
     },
     {
@@ -22,6 +33,15 @@
       "place": "Londres",
       "notes": [
         "<time>1891-04-26</time> dans le calendrier julien"
+      ],
+      "sources": [
+        {
+          "title": "Death of an Occultist",
+          "url": "https://www.historytoday.com/archive/months-past/death-occultist",
+          "publication": {
+            "publisher": "History Today"
+          }
+        }
       ]
     }
   ]

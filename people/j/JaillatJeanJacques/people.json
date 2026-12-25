@@ -1,7 +1,16 @@
 {
-  "birthTime": "1948",
-  "occupations": ["ufologist", "psychologist", "philosopher"],
+  "occupations": [
+    "ufologist",
+    "psychologist",
+    "philosopher"
+  ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1948"
+    }
   ]
 }

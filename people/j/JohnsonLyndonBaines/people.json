@@ -14,8 +14,17 @@
   "events": [
     {
       "type": "birth",
-      "time": "1913-07-14",
-      "place": "Stonewall (Texas)"
+      "time": "1908-08-27",
+      "place": "Stonewall (Texas)",
+      "sources": [
+        {
+          "title": "Lyndon B. Johnson",
+          "url": "https://www.wikidata.org/wiki/Q9640",
+          "publication": {
+            "publisher": "Wikidata"
+          }
+        }
+      ]
     },
     {
       "type": "death",

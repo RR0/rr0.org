@@ -3,13 +3,39 @@
   "firstNames": [
     "François"
   ],
-  "birthTime": "1935-09-30",
-  "deathTime": "2016-06-16",
   "occupations": [
     "writer",
     "exobiologist"
   ],
   "countries": [
-    "us"
+    "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1944-07-17",
+      "sources": [
+        {
+          "title": "François Raulin",
+          "url": "https://www.wikidata.org/wiki/Q113997731",
+          "publication": {
+            "publisher": "Wikidata"
+          }
+        }
+      ]
+    },
+    {
+      "type": "death",
+      "time": "2026-06-09",
+      "sources": [
+        {
+          "title": "François Raulin",
+          "url": "https://www.wikidata.org/wiki/Q113997731",
+          "publication": {
+            "publisher": "Wikidata"
+          }
+        }
+      ]
+    }
   ]
 }

@@ -1,7 +1,14 @@
 {
-  "birthTime": "1952",
-  "occupations": ["ufologist"],
+  "occupations": [
+    "ufologist"
+  ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1952"
+    }
   ]
 }

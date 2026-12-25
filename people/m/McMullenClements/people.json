@@ -14,8 +14,17 @@
     },
     {
       "type": "death",
-      "time": "1859-01-09",
-      "place": "San Antonio (Texas)"
+      "time": "1959-01-09",
+      "place": "San Antonio (Texas)",
+      "sources": [
+        {
+          "title": "Clements McMullen",
+          "url": "https://en.wikipedia.org/wiki/Clements_McMullen",
+          "publication": {
+            "publisher": "Wikipedia"
+          }
+        }
+      ]
     }
   ]
 }

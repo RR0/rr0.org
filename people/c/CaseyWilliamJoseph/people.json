@@ -1,5 +1,4 @@
 {
-  "deathTime": "1987-05-06",
   "occupations": [
     "politician"
   ],
@@ -11,6 +10,11 @@
       "type": "birth",
       "time": "1913-03-13",
       "place": "Elmhurst"
+    },
+    {
+      "type": "death",
+      "time": "1987-05-06",
+      "place": "Roslyn Harbor"
     }
   ]
 }

@@ -1,7 +1,15 @@
 {
-  "birthTime": "1970-02-24",
-  "occupations": ["ufologist"],
+  "occupations": [
+    "ufologist"
+  ],
   "countries": [
     "ca"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1970-02-24",
+      "place": "Edmonton (Canada)"
+    }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "deathTime": "1668-11",
   "occupations": [
     "astronomer",
     "engineer"
@@ -14,6 +13,26 @@
       "place": "Fawsley",
       "notes": [
         "à 4 km au sud de Daventry, dans le <span class=\"place\">Northamptonshire (Angleterre)</span>"
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1672-11-19",
+      "place": "Londres",
+      "sources": [
+        {
+          "title": "Athenæ Oxonienses",
+          "url": "https://words.fromoldbooks.org/Wood-AthenaeOxonienses/wilkins-john.html",
+          "publication": {
+            "publisher": "The History of Oxford Writers"
+          },
+          "authors": [
+            "Anthony Wood"
+          ]
+        }
+      ],
+      "notes": [
+        "chez John Tillotson, à Chancery Lane"
       ]
     }
   ]

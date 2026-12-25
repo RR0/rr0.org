@@ -1,5 +1,4 @@
 {
-  "birthTime": "1847-02-11",
   "occupations": [
     "engineer"
   ],
@@ -7,6 +6,11 @@
     "us"
   ],
   "events": [
+    {
+      "type": "birth",
+      "time": "1847-02-11",
+      "place": "Milan (Ohio)"
+    },
     {
       "type": "death",
       "time": "1931-10-18",

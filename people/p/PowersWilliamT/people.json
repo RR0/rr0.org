@@ -1,6 +1,5 @@
 {
   "surname": "Bill",
-  "deathTime": "1912-07-17",
   "occupations": [
     "physicist",
     "psychologist",
@@ -13,6 +12,20 @@
     {
       "type": "birth",
       "time": "1926-08-29"
+    },
+    {
+      "type": "death",
+      "time": "2013-05-24",
+      "place": "Lafayette (Colorado)",
+      "sources": [
+        {
+          "title": "William T. Powers",
+          "url": "https://www.iapct.org/in-memoriam/william-t-powers/",
+          "publication": {
+            "publisher": "IAPCT"
+          }
+        }
+      ]
     }
   ]
 }

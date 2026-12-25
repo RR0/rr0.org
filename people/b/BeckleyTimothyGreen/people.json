@@ -1,6 +1,8 @@
 {
   "surname": "Tim",
-  "occupations": ["ufologist"],
+  "occupations": [
+    "ufologist"
+  ],
   "countries": [
     "us"
   ],
@@ -9,7 +11,9 @@
       "type": "birth",
       "time": "1947-03-04",
       "place": "New Brunswick (New Jersey)",
-      "notes": ["sous le nom de Jeremy Stone"]
+      "notes": [
+        "sous le nom de Jeremy Stone"
+      ]
     },
     {
       "type": "death",
@@ -17,9 +21,22 @@
       "sources": [
         {
           "url": "https://boylanfh.com/tribute/details/977/Timothy-Beckley/obituary.html"
+        },
+        {
+          "title": "R.I.P. Mr. UFO",
+          "url": "https://podcastufo.com/?p=1891",
+          "publication": {
+            "publisher": "Podcast UFO",
+            "time": "2021-06-05"
+          },
+          "authors": [
+            "Charles Lear"
+          ]
         }
       ],
-      "notes": ["chez lui"]
+      "notes": [
+        "chez lui"
+      ]
     }
   ]
 }

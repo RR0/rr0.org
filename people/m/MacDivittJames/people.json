@@ -1,6 +1,8 @@
 {
   "lastName": "McDivitt",
-  "firstNames": ["James"],
+  "firstNames": [
+    "James"
+  ],
   "occupations": [
     "pilot",
     "astronaut"
@@ -12,7 +14,16 @@
     {
       "type": "birth",
       "time": "1929-06-10",
-      "place": "Chicago (Illinois)"
+      "place": "Chicago (Illinois)",
+      "sources": [
+        {
+          "title": "James A. McDivitt",
+          "url": "https://nasa.gov/humans-in-space/astronauts/former-astronauts/james-a-mcdivitt",
+          "publication": {
+            "publisher": "NASA"
+          }
+        }
+      ]
     }
   ]
 }

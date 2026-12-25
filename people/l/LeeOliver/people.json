@@ -1,5 +1,4 @@
 {
-  "birthTime": "1881-12-16",
   "occupations": [
     "astronomer"
   ],
@@ -7,6 +6,11 @@
     "us"
   ],
   "events": [
+    {
+      "type": "birth",
+      "time": "1881-12-16",
+      "place": "Montevideo (Minnesota)"
+    },
     {
       "type": "death",
       "time": "1964-01-13"

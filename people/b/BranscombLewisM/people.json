@@ -1,9 +1,15 @@
 {
-  "birthTime": "1926-08-17",
   "occupations": [
     "physicist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1926-08-17",
+      "place": "Durham (Caroline du Nord)"
+    }
   ]
 }

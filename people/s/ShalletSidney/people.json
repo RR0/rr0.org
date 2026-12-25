@@ -1,10 +1,36 @@
 {
-  "birthTime": "1929",
-  "deathTime": "2017-05-29",
   "occupations": [
     "ufologist"
   ],
   "countries": [
-    "it"
+    "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1911",
+      "sources": [
+        {
+          "title": "Sidney Shalett",
+          "url": "https://www.wikidata.org/wiki/Q59525724",
+          "publication": {
+            "publisher": "Wikidata"
+          }
+        }
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1965",
+      "sources": [
+        {
+          "title": "Sidney Shalett",
+          "url": "https://www.wikidata.org/wiki/Q59525724",
+          "publication": {
+            "publisher": "Wikidata"
+          }
+        }
+      ]
+    }
   ]
 }

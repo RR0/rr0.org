@@ -1,7 +1,25 @@
 {
-  "birthTime": "1939-10-15",
-  "occupations": ["ufologist", "psychologist"],
+  "occupations": [
+    "ufologist",
+    "psychologist"
+  ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1939-10-15",
+      "place": "Hollywood (Californie)",
+      "sources": [
+        {
+          "title": "Richard John Boylan",
+          "url": "https://prabook.com/web/richard_john.boylan/1698374",
+          "publication": {
+            "publisher": "Prabook"
+          }
+        }
+      ]
+    }
   ]
 }

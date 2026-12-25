@@ -1,5 +1,4 @@
 {
-  "birthTime": "1929-09-05",
   "occupations": [
     "ufologist",
     "librarian"
@@ -8,6 +7,11 @@
     "fr"
   ],
   "events": [
+    {
+      "type": "birth",
+      "time": "1929-09-05",
+      "place": "Vermenton (Yonne)"
+    },
     {
       "type": "death",
       "time": "1998-12-30"

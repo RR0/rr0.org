@@ -1,5 +1,4 @@
 {
-  "birthTime": "1906-05-12",
   "occupations": [
     "psychiatrist"
   ],
@@ -7,6 +6,10 @@
     "fr"
   ],
   "events": [
+    {
+      "type": "birth",
+      "time": "1923-01-18"
+    },
     {
       "type": "death",
       "time": "1999-06-07"

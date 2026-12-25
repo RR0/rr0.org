@@ -1,5 +1,4 @@
 {
-  "deathTime": "1972-05-02",
   "occupations": [
     "policeman"
   ],
@@ -11,6 +10,31 @@
       "type": "birth",
       "time": "1895-01-01",
       "place": "Washington (D.C.)"
+    },
+    {
+      "type": "death",
+      "time": "1972-05-02",
+      "place": "Washington (D.C.)",
+      "sources": [
+        {
+          "title": "The Administration: The Long Reign of J. Edgar Hoover",
+          "url": "https://time.com/archive/6639520/the-administration-the-long-reign-of-j-edgar-hoover",
+          "publication": {
+            "publisher": "Time",
+            "time": "1972-05-15"
+          }
+        },
+        {
+          "title": "May 2, 1972",
+          "url": "https://www.nixonlibrary.gov/research/almanac/may-2-1972",
+          "publication": {
+            "publisher": "Nixon Presidential Library"
+          }
+        }
+      ],
+      "notes": [
+        "d'une maladie cardiovasculaire"
+      ]
     }
   ]
 }

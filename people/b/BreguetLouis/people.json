@@ -1,5 +1,4 @@
 {
-  "birthTime": "1880-01-02",
   "occupations": [
     "engineer",
     "pilot"
@@ -8,6 +7,11 @@
     "fr"
   ],
   "events": [
+    {
+      "type": "birth",
+      "time": "1880-01-02",
+      "place": "Paris"
+    },
     {
       "type": "death",
       "time": "1955-05-04",

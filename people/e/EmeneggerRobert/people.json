@@ -1,7 +1,17 @@
 {
-  "birthTime": "1932-01-12",
-  "occupations": ["ufologist", "writer", "producer"],
+  "occupations": [
+    "ufologist",
+    "writer",
+    "producer"
+  ],
   "countries": [
     "us"
-  ]
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1932-01-12"
+    }
+  ],
+  "surname": "Bob"
 }

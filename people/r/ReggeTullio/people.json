@@ -1,10 +1,38 @@
 {
-  "birthTime": "1897",
-  "deathTime": "1957-11-03",
   "occupations": [
     "physicist"
   ],
   "countries": [
     "it"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1931-07-11",
+      "place": "Borgo d'Ale (Italie)",
+      "sources": [
+        {
+          "title": "Tullio Regge",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb122289327",
+          "publication": {
+            "publisher": "BnF"
+          }
+        }
+      ]
+    },
+    {
+      "type": "death",
+      "time": "2014-10-23",
+      "place": "Orbassano (Italie)",
+      "sources": [
+        {
+          "title": "Tullio Regge",
+          "url": "https://en.wikipedia.org/wiki/Tullio_Regge",
+          "publication": {
+            "publisher": "Wikipedia"
+          }
+        }
+      ]
+    }
   ]
 }

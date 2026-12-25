@@ -1,5 +1,4 @@
 {
-  "birthTime": "1905-05-25",
   "occupations": [
     "engineer"
   ],
@@ -8,6 +7,11 @@
     "us"
   ],
   "events": [
+    {
+      "type": "birth",
+      "time": "1905-05-25",
+      "place": "Anvers (Belgique)"
+    },
     {
       "type": "death",
       "time": "1985-09-12",

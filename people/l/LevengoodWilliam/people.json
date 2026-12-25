@@ -1,9 +1,15 @@
 {
-  "birthTime": "1925-03-13",
   "occupations": [
     "biophysicist"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1925-03-13",
+      "place": "Jackson (Michigan)"
+    }
   ]
 }

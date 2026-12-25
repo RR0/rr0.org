@@ -1,5 +1,4 @@
 {
-  "birthTime": "1926-03-22",
   "deathTime": "1962-12-03",
   "occupations": [
     "contactee",
@@ -8,5 +7,12 @@
   "countries": [
     "us"
   ],
-  "gender": "female"
+  "gender": "female",
+  "events": [
+    {
+      "type": "birth",
+      "time": "1926-03-22",
+      "place": "Los Angeles (Californie)"
+    }
+  ]
 }

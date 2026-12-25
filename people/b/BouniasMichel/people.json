@@ -1,5 +1,4 @@
 {
-  "birthTime": "1913-03-17",
   "occupations": [
     "mathematician",
     "biochemist"
@@ -8,6 +7,10 @@
     "fr"
   ],
   "events": [
+    {
+      "type": "birth",
+      "time": "1943-11-21"
+    },
     {
       "type": "death",
       "time": "2003-03-23"

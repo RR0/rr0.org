@@ -1,10 +1,15 @@
 {
-  "birthTime": "1923",
   "gender": "female",
   "occupations": [
     "ufoWitness2"
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1923"
+    }
   ]
 }

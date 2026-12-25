@@ -1,5 +1,4 @@
 {
-  "birthTime": "1883-04-19",
   "occupations": [
     "astronomer",
     "ufoWitness"
@@ -8,6 +7,11 @@
     "us"
   ],
   "events": [
+    {
+      "type": "birth",
+      "time": "1883-04-19",
+      "place": "Mankato (Blue Earth, Minnesota)"
+    },
     {
       "type": "death",
       "time": "1967-04-10",

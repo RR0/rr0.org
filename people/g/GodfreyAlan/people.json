@@ -1,6 +1,4 @@
 {
-  "birthTime": "1921-07-18",
-  "deathTime": "2016-12-08",
   "image": "/people/g/GodfreyAlan/godfrey2.jpg",
   "occupations": [
     "ufoWitness",
@@ -8,5 +6,20 @@
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1947-06-30",
+      "sources": [
+        {
+          "title": "Alan Godfrey",
+          "url": "https://www.wikidata.org/wiki/Q4706723",
+          "publication": {
+            "publisher": "Wikidata"
+          }
+        }
+      ]
+    }
   ]
 }

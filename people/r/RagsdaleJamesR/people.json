@@ -1,5 +1,4 @@
 {
-  "birthTime": "1925",
   "occupations": [
     "ufoWitness",
     "engineer"
@@ -10,8 +9,13 @@
   "discredited": true,
   "events": [
     {
+      "type": "birth",
+      "time": "1925"
+    },
+    {
       "type": "death",
       "time": "1995-07-01"
     }
-  ]
+  ],
+  "surname": "Jim"
 }

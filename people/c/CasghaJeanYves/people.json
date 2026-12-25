@@ -1,7 +1,16 @@
 {
-  "birthTime": "1952-05-31",
-  "occupations": ["ufologist", "writer"],
+  "occupations": [
+    "ufologist",
+    "writer"
+  ],
   "countries": [
     "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1952-05-31",
+      "place": "Tunis (Tunisie)"
+    }
   ]
 }

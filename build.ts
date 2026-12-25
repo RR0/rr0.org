@@ -29,6 +29,8 @@ import { getRR0Options } from "./RR0Options"
 import { UpdatesSection } from "./UpdatesSection"
 import { CodePresentationFactory } from "./CodePresentationFactory"
 import { buildCodePresentation } from "./code/build"
+import { ChromeDiagramRenderer } from "./DiagramRenderer"
+import { DiagramReplacerFactory } from "./DiagramReplacerFactory"
 
 interface CMSGeneratorArgs {
   /**
@@ -108,7 +110,7 @@ const copies = copiesArg ? copiesArg : [
   // answers for a page never opened, copied as is (it is not a templated page).
   "sw.js", "offline.html",
   "favicon.ico", "manifest.json", "opensearch.xml", "apple-touch-icon.png", "apple-touch-icon_400x400.png", "screenshot1.jpg",
-  "rr0.css", "map.css", "diagram.css", "diagram.js", "print.css", "figure.css", "section.css", "table.css", "nav.css", "math.css",
+  "rr0.css", "map.css", "diagram.css", "print.css", "figure.css", "section.css", "table.css", "nav.css", "math.css",
   // Images must be copied independently of their HTML processing: ImageCommand only
   // registers images whose dimensions it computes itself, so images with explicit
   // dimensions would otherwise be absent from the generated site.
@@ -210,8 +212,10 @@ getRR0Options().then(async ({mail, dataOptions, siteBaseUrl, sourceRegistryFileN
     new SsiLastModifiedReplaceCommand(timeFormat),
     new DescriptionReplaceCommand("UFO data for french-reading people", "abstract")
   ]
+  const diagramRenderer = new ChromeDiagramRenderer()
   const contentsReplacers = [
     new DomReplaceCommand("code", new CodePresentationFactory()),
+    new DomReplaceCommand("pre.mermaid", new DiagramReplacerFactory(diagramRenderer)),
     new ClassDomReplaceCommand(new PlaceReplacerFactory(), "place"),
     new ClassDomReplaceCommand(new WitnessReplacerFactory(), "temoin", "temoin1", "temoin2", "temoin3"),
     new ClassDomReplaceCommand(new IndexedReplacerFactory(), "indexed"),
@@ -238,5 +242,9 @@ getRR0Options().then(async ({mail, dataOptions, siteBaseUrl, sourceRegistryFileN
     mappings: mappings,
     contentReplacers: [...pageReplacers, ...contentsReplacers]
   })
-  await generator.generate(args)
+  try {
+    await generator.generate(args)
+  } finally {
+    await diagramRenderer.close()
+  }
 })

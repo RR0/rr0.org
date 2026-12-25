@@ -5,5 +5,20 @@
   ],
   "countries": [
     "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1940-11-11",
+      "sources": [
+        {
+          "title": "Michael D. Swords",
+          "url": "https://www.wikidata.org/wiki/Q3856277",
+          "publication": {
+            "publisher": "Wikidata"
+          }
+        }
+      ]
+    }
   ]
 }

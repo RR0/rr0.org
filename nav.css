@@ -105,12 +105,15 @@ nav ul > li {
   margin-left: 1.5em;
 }
 
+/* The whole line shows the focus, not only the text of its link. */
 .outline li:has(a:focus-visible) {
   background-color: rgba(11, 117, 178, .15);
+  outline: 2px solid var(--link-color);
+  outline-offset: -2px; /* Drawn inside, since the list clips what overflows. */
 }
 
 .outline a:focus-visible {
-  outline-offset: -2px; /* Drawn inside, since the list clips what overflows. */
+  outline: none;
 }
 
 /* :focus-visible rather than :focus-within, so that a choice made with the mouse closes the menu. */

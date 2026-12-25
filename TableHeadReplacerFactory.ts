@@ -8,11 +8,19 @@ import { DomReplacer, ReplacerFactory } from "ssg-api"
 export class TableHeadReplacerFactory implements ReplacerFactory<DomReplacer> {
   /**
    * @param row A table row.
-   * @return If the row contains header cells only.
+   * @return If the row contains header cells only, possibly after empty cells in the corner of the table.
    */
   protected static isHeader(row: HTMLTableRowElement): boolean {
     const cells = Array.from(row.cells)
-    return cells.length > 0 && cells.every(cell => cell.tagName === "TH")
+    const start = cells.findIndex(cell => cell.tagName === "TH")
+    const headers = cells.slice(start)
+    return start >= 0 && headers.every(cell => cell.tagName === "TH")
+      // A single header after an empty cell is more likely to be the header of a row.
+      && (start === 0 || headers.length > 1 && cells.slice(0, start).every(TableHeadReplacerFactory.isEmpty))
+  }
+
+  protected static isEmpty(cell: HTMLTableCellElement): boolean {
+    return cell.childElementCount === 0 && cell.textContent.trim() === ""
   }
 
   /**

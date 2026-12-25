@@ -30,8 +30,15 @@ describe("TableHeadReplacerFactory", () => {
     expect(table.tHead.textContent).toBe("ABC")
   })
 
+  test("moves header rows after an empty corner", async () => {
+    const table = (await render(`<table><tr><td colspan="2" rowspan="2"></td><th>A</th><th>B</th></tr>
+      <tr><th>C</th><th>D</th></tr><tr><th>E</th><th>F</th><td>1</td><td>2</td></tr></table>`)).querySelector("table")
+    expect(rowCounts(table)).toEqual([2, 1])
+  })
+
   test("keeps tables without a header row", async () => {
-    for (const rows of [data, "<tr><th>A</th><td>1</td></tr>", "<tr><th>A</th></tr><tr><th>B</th></tr>", ""]) {
+    for (const rows of [data, "<tr><th>A</th><td>1</td></tr>", "<tr><td></td><th>A</th></tr>" + data,
+      "<tr><td>1</td><th>A</th><th>B</th></tr>" + data, "<tr><th>A</th></tr><tr><th>B</th></tr>", ""]) {
       expect((await render(`<table>${rows}</table>`)).querySelector("thead")).toBeNull()
     }
   })

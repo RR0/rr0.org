@@ -27,7 +27,6 @@
       <th>Réseau</th>
     </tr>
     <tr>
-      <th></th>
       <td colspan="5"><a href="ARP.html">ARP</a>/<a
         href="/tech/info/soft/net/protocole/3/RARP.html">RARP</a>
       </td>
@@ -37,7 +36,6 @@
       <th>2 : Liaison données</th>
       <td colspan="4"><a href="../2/Ethernet.html">Ethernet</a></td>
       <td><a href="/tech/info/soft/net/protocole/2/TokenRing.html">Token Ring</a></td>
-      <th rowspan="3">Liaison</th>
     </tr>
     <tr>
       <th>1 : Physique</th>
@@ -45,7 +43,6 @@
       <td>Câble coaxial</td>
       <td colspan="2">Fibre optique</td>
       <td></td>
-      <th rowspan="3">Liaison</th>
     </tr>
     </tbody>
   </table>
@@ -74,133 +71,102 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
-      <th></th>
       <td>1-3</td>
       <td>Flow Label</td>
       <td>Qualité de service</td>
     </tr>
     <tr>
-      <th></th>
-      <th></th>
       <td>4-5</td>
       <td>Payload length</td>
       <td>Longueur (en octets) du reste du paquet (à l'exclusion de l'entête IPv6)</td>
     </tr>
     <tr>
-      <th></th>
-      <th></th>
       <td>6</td>
       <td>Type du prochain en-tête</td>
       <td></td>
     </tr>
     <tr>
-      <th></th>
-      <th></th>
       <td>7</td>
       <td>Hop limit</td>
       <td>Nombre maximum de noeuds intermédiaires (champ TTL de IPv4)</td>
     </tr>
     <tr>
-      <th></th>
-      <th></th>
       <td>8-23</td>
       <td>Adresse IP source</td>
       <td></td>
     </tr>
     <tr>
-      <th></th>
-      <th></th>
       <td>24-39</td>
       <td>Adresse IP destination</td>
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <td rowspan="3">Options nœuds</td>
       <td>on</td>
       <td>Type du prochain en-tête</td>
       <td rowspan="3">Facultatif</td>
     </tr>
     <tr>
-      <th></th>
-      <th></th>
       <td>on+1</td>
       <td>Longueur (en blocs de 8 octets) de l'en-tête (à l'exclusion des 8 premiers)</td>
-      <td></td>
     </tr>
     <tr>
-      <th></th>
-      <th></th>
       <td>on+2</td>
       <td></td>
-      <td></td>
     </tr>
     <tr>
-      <th></th>
       <td rowspan="2">Options destination (routeurs)</td>
       <td>2-3</td>
       <td>Type du prochain en-tête</td>
       <td rowspan="2">Facultatif</td>
     </tr>
     <tr>
-      <th></th>
-      <th></th>
       <td>options</td>
-      <td></td>
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <td>Routage explicite</td>
       <td>4-5</td>
       <td></td>
       <td>Facultatif</td>
     </tr>
     <tr>
-      <th></th>
       <td>Next Header</td>
       <td></td>
       <td>Type du prochain en-tête</td>
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <td>Fragmentation</td>
       <td>5-6</td>
       <td></td>
       <td>Facultatif</td>
     </tr>
     <tr>
-      <th></th>
       <td>Next Header</td>
       <td></td>
       <td>Type du prochain en-tête</td>
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <td>Authentification</td>
       <td>7</td>
       <td></td>
       <td>Facultatif</td>
     </tr>
     <tr>
-      <th></th>
       <td>Next Header</td>
       <td></td>
       <td>Type du prochain en-tête</td>
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <td>Options destination finale</td>
       <td>8</td>
       <td></td>
       <td>Facultatif</td>
     </tr>
     <tr>
-      <th></th>
       <td>Next Header</td>
       <td></td>
       <td>Type du prochain en-tête</td>
@@ -235,61 +201,51 @@
       <td>4 encore souvent, car IPV4 dure depuis 30 ans</td>
     </tr>
     <tr>
-      <th></th>
       <td>1</td>
       <td> Type de service</td>
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <td>2-3</td>
       <td>Longueur totale</td>
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <td>4-5</td>
       <td>Identification</td>
       <td>"N° de série" = N° de séquence pour ICMP</td>
     </tr>
     <tr>
-      <th></th>
       <td>5-6</td>
       <td>Drapeaux (4 bits) + Offset fragment (12 bits)</td>
       <td>Drapeaux = fragmente plus, ne fragmente pas...</td>
     </tr>
     <tr>
-      <th></th>
       <td>7</td>
       <td>TTL</td>
       <td>Time To Live</td>
     </tr>
     <tr>
-      <th></th>
       <td>8</td>
       <td>Protocole</td>
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <td>9-10</td>
       <td>Somme de contrôle en-tête</td>
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <td>11-14</td>
       <td>Adresse IP source</td>
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <td>15-18</td>
       <td>Adresse IP destination</td>
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <td>19-22</td>
       <td>Options IP (12 bits) + Remplissage par des zéros</td>
       <td>Les options IP sont peu utilisées</td>

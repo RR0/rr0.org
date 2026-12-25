@@ -80,7 +80,6 @@
         <td>1 pour l'ensemble des <a href="Classe.html">classes</a></td>
       </tr>
       <tr>
-        <th></th>
         <th>Mécanisme de typage</th>
         <td>Fonction de la table pour les classes concrètes. Stocké dans une colonne discriminante ou dans une table
           annexe pour les classes abstraites
@@ -96,7 +95,6 @@
         <td>Modification de la table unique</td>
       </tr>
       <tr>
-        <th></th>
         <th>Modification/ajout de classes dérivées</th>
         <td class="oui">Modification/ajout de tables</td>
         <td class="oui">Modification/ajout de tables</td>
@@ -110,7 +108,6 @@
         <td class="oui">Bon</td>
       </tr>
       <tr>
-        <th></th>
         <th>Lecture avec relation</th>
         <td class="oui">Bon</td>
         <td class="non">Mauvais</td>
@@ -124,7 +121,6 @@
         <td class="non">Grand</td>
       </tr>
       <tr>
-        <th></th>
         <th>Intégrité</th>
         <td class="oui">Très adapté</td>
         <td>Moyennement adapté</td>
@@ -162,16 +158,13 @@
         <td>Moyen</td>
       </tr>
       <tr>
-        <th></th>
         <th>1-n</th>
         <td rowspan="2" class="non">Impossible</td>
         <td>Moyen</td>
         <td class="oui">Bon</td>
       </tr>
       <tr>
-        <th></th>
         <th>n-m</th>
-        <td rowspan="2" class="non">Impossible</td>
         <td class="oui">Bon</td>
         <td>Impossible</td>
       </tr>
@@ -187,6 +180,7 @@
 <section>
   <h2>Exemples</h2>
   <p>Des exemples de solutions de persistance sont :</p>
+  <div class="scrollable">
   <table width="200%">
     <thead>
     <tr>
@@ -254,7 +248,6 @@
       <td><code>tx.begin, tx.commit</code></td>
     </tr>
     <tr>
-      <th></th>
       <th>Implicites</th>
       <td>?</td>
       <td class="non">Si encapsulsé dans <a href="/org/us/company/oracle/sun/ptf/java/api/ee/EJB.html">EJB</a></td>
@@ -277,7 +270,6 @@
       <td>Démarcation, propagation spécifiées en dehors du code.</td>
     </tr>
     <tr>
-      <th></th>
       <th>Pessimistes</th>
       <td>?</td>
       <td class="oui"></td>
@@ -296,7 +288,6 @@
       <td>Verrous</td>
     </tr>
     <tr>
-      <th></th>
       <th>Optimistes</th>
       <td>?</td>
       <td class="oui">Oui</td>
@@ -315,7 +306,6 @@
       <td>Sans verrous</td>
     </tr>
     <tr>
-      <th></th>
       <th>Distribuées</th>
       <td class="oui"><code>sessionmaker(twophase=True)</code></td>
       <td class="oui"><a href="/org/us/company/oracle/sun/ptf/java/api/ee/JTS.html">JTS</a></td>
@@ -334,7 +324,6 @@
       <td>Support de XA</td>
     </tr>
     <tr>
-      <th></th>
       <th>Mémoire</th>
       <td>?</td>
       <td class="oui"></td>
@@ -394,7 +383,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>Projections, vues</th>
       <td>?</td>
       <td class="non"></td>
@@ -415,7 +403,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>Fonctions aggrégats</th>
       <td>?</td>
       <td class="non"></td>
@@ -437,7 +424,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>SQL possible</th>
       <td>?</td>
       <td></td>
@@ -460,7 +446,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>Accès au code</th>
       <td>?</td>
       <td class="non"></td>
@@ -498,7 +483,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>Détection des modifications</th>
       <td>?</td>
       <td class="oui"></td>
@@ -538,7 +522,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>Relations (1-n, n-m)</th>
       <td>?</td>
       <td class="oui">Oui</td>
@@ -559,7 +542,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>Héritage</th>
       <td><code>polymorphic_identity, polymorphic_on __mapper_args__</code></td>
       <td class="oui">Oui</td>
@@ -581,7 +563,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>Collections</th>
       <td><code>relationship(Class, lazy="dynamic"), filter()</code></td>
       <td class="non"></td>
@@ -600,7 +581,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>Persistance de proche en proche</th>
       <td>?</td>
       <td class="non"></td>
@@ -620,7 +600,6 @@
       <td><em>Persistence by reachability</em></td>
     </tr>
     <tr>
-      <th></th>
       <th>Non intrusion dans le code des objets métier</th>
       <td>?</td>
       <td class="non"></td>
@@ -640,7 +619,6 @@
       <td>Pour maintenabilité et réutilisabilité des objets métier.</td>
     </tr>
     <tr>
-      <th></th>
       <th>Accès au graphe d'objets dépendants</th>
       <td>?</td>
       <td class="non"></td>
@@ -660,7 +638,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>Accès au modèle métier</th>
       <td>?</td>
       <td class="oui"></td>
@@ -699,7 +676,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>Top-down</th>
       <td>?</td>
       <td class="oui">Oui</td>
@@ -718,7 +694,6 @@
       <td>Génération du schéma de la base à partir du modèle objet</td>
     </tr>
     <tr>
-      <th></th>
       <th>Bottom-up</th>
       <td>?</td>
       <td class="oui">Oui</td>
@@ -737,7 +712,6 @@
       <td>Génération du modèle objet à partir du schéma d'une base existante</td>
     </tr>
     <tr>
-      <th></th>
       <th>Granularité fine</th>
       <td>?</td>
       <td></td>
@@ -786,7 +760,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>Support d'une base existante</th>
       <td>?</td>
       <td></td>
@@ -826,7 +799,6 @@
       </td>
     </tr>
     <tr>
-      <th></th>
       <th><a href="/org/us/company/oracle/sun/ptf/java/api/me/index.html">J2ME</a></th>
       <td><a href="/tech/info/soft/proj/impl/lang/python">Python</a></td>
       <td class="oui"></td>
@@ -846,7 +818,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th><a href="/org/us/company/oracle/sun/ptf/java/api/se">J2SE</a></th>
       <td><a href="/tech/info/soft/proj/impl/lang/python">Python</a></td>
       <td class="oui">1.2</td>
@@ -857,7 +828,6 @@
       <td class="oui">1.1</td>
       <td class="oui">1.2</td>
       <td class="oui">1.3</td>
-      <td>Windows .Net</td>
       <td class="oui">1.1</td>
       <td class="oui"></td>
       <td class="oui">1.1</td>
@@ -867,7 +837,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th><a href="/org/us/company/oracle/sun/ptf/java/api/ee">J2EE</a></th>
       <td><a href="/tech/info/soft/proj/impl/lang/python">Python</a></td>
       <td><a href="/org/us/company/ibm/product/soft/server/app/WAS.html">WAS</a>, <a
@@ -881,7 +850,6 @@
       <td class="oui">1.2</td>
       <td class="oui">1.3 (<a href="/org/us/company/oracle/sun/ptf/java/api/ee/Connectors.html">JCA</a>)</td>
       <td class="oui"></td>
-      <td>Windows .Net</td>
       <td class="oui"></td>
       <td class="oui"></td>
       <td class="oui">1.2</td>
@@ -895,7 +863,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>Implémentations</th>
       <td></td>
       <td></td>
@@ -939,7 +906,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>modèle dynamique</th>
       <td>?</td>
       <td></td>
@@ -958,7 +924,6 @@
       <td></td>
     </tr>
     <tr>
-      <th></th>
       <th>Métadonnées</th>
       <td><code>__tablename__, Column(type)</code>, introspection via <code>inspect()</code></td>
       <td></td>
@@ -998,6 +963,7 @@
     </tr>
     </tbody>
   </table>
+  </div>
 </section>
 <section>
   <h2>Limitations</h2>

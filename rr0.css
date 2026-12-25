@@ -879,13 +879,6 @@ dl.bullet dd {
     margin: 0
   }
 
-  .outline li:focus {
-    color: #FFF;
-    background-color: rgba(11, 117, 178, .4);
-    text-decoration: none;
-    cursor: pointer
-  }
-
   body {
     padding-top: var(--title-height);
     margin-left: var(--nav-width);

@@ -36,6 +36,12 @@ const style = `
 :host(:hover) #list, :host(:focus-within) #list {
   display: block;
 }
+@media (max-width: 59.99em) {
+  /* Closed by Escape (nav.js) */
+  :host #list[data-dismissed] {
+    display: none;
+  }
+}
 #list li {
   padding: 0;
 }

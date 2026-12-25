@@ -16,6 +16,91 @@ window.addEventListener("pagereveal", async (e) => {
   }
 })
 
+/**
+ * Keyboard use of the navigation menus (outline, tags): from the title of a menu the down and up arrows reach its first
+ * and last choices, then go from one to the next; Home and End reach the ends, Escape comes back to the title.
+ * Listens from the document because this script runs before the menus exist, and looks through the composed path because
+ * the tags menu lives in the shadow tree of its component.
+ */
+class MenuKeys {
+
+  static MENUS = [
+    {title: "#out-top", list: ".outline", choices: ".outline a[href]"},
+    {title: "#toggle", list: "#list", choices: "#list button"}
+  ]
+
+  /** Set on a list closed by Escape, until its title is left or pointed at (see nav.css and TagsComponent.mjs). */
+  static DISMISSED = "data-dismissed"
+
+  static start() {
+    document.addEventListener("keydown", event => MenuKeys.keydown(event))
+    for (const type of ["focusout", "pointerover"]) {
+      document.addEventListener(type, event => {
+        const menu = MenuKeys.menuOf(event)
+        if (menu?.index === -1) {
+          menu.list.removeAttribute(MenuKeys.DISMISSED)
+        }
+      })
+    }
+  }
+
+  /** The menu an event comes from, with the index of the choice concerned (-1 for the title), if any. */
+  static menuOf(event) {
+    const target = event.composedPath()[0]
+    if (!(target instanceof Element) || !target.closest("#main-nav, #toggle, #list")) {
+      return undefined
+    }
+    const root = target.getRootNode()
+    for (const menu of MenuKeys.MENUS) {
+      const title = root.querySelector(menu.title)
+      const list = root.querySelector(menu.list)
+      const choices = Array.from(root.querySelectorAll(menu.choices))
+      const index = choices.indexOf(target.closest(menu.choices))
+      if (title && list && (index >= 0 || title.contains(target))) {
+        return {title, list, choices, index}
+      }
+    }
+    return undefined
+  }
+
+  static keydown(event) {
+    if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) {
+      return
+    }
+    const menu = MenuKeys.menuOf(event)
+    if (!menu) {
+      return
+    }
+    const {title, list, choices, index} = menu
+    const last = choices.length - 1
+    let next
+    switch (event.key) {
+      case "ArrowDown":
+        next = index < last ? index + 1 : 0
+        break
+      case "ArrowUp":
+        next = index > 0 ? index - 1 : last
+        break
+      case "Home":
+        next = index >= 0 ? 0 : undefined  // From the title, the key keeps scrolling the page.
+        break
+      case "End":
+        next = index >= 0 ? last : undefined
+        break
+      case "Escape":
+        title.focus()
+        list.setAttribute(MenuKeys.DISMISSED, "")
+        return
+    }
+    if (choices[next]) {
+      event.preventDefault()
+      list.removeAttribute(MenuKeys.DISMISSED)
+      choices[next].focus()
+    }
+  }
+}
+MenuKeys.start()
+
 // Offline use: registers the worker once the page has loaded, so that it never competes with the page itself.
 // On a first visit this page was made without a worker, so none of what it loaded went through one: hand it the
 // list (and again a few seconds later, for what the page loads on its own) so the page just read can be reread offline.

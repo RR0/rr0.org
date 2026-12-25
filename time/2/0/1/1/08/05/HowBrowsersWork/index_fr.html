@@ -80,9 +80,9 @@
     La manière dont le navigateur interprète et affiche les fichiers HTML est décrite dans les spécifications HTML et
     CSS. Ces spécifications sont maintenues par l'organisation <a id="w3c">W3C</a> (Consortium World Wide Web), qui est
     l'organisation régissant les standards du web. Durant des années les navigateurs ne se sont conformés qu'à une
-    partie des specifications et ont développé leurs propres extensions. Cela a causé de sérieux problèmes de
+    partie des spécifications et ont développé leurs propres extensions. Cela a causé de sérieux problèmes de
     compatibilité pour les auteurs de pages web. Aujourd'hui la plupart des navigateurs se conforment plus ou moins à
-    ces specifications.
+    ces spécifications.
   </p>
   <p>
     Les interfaces utilisateur d'un navigateur se ressemblent beaucoup entre elles. Parmi les éléments les plus courants
@@ -304,7 +304,7 @@
     <p>
       Syntaxe :
     <ol>
-      <li>Les blocs de construction de la syntaxe du langage sont des expressions, des termes et des operations.
+      <li>Les blocs de construction de la syntaxe du langage sont des expressions, des termes et des opérations.
       <li>Notre langage peut inclure n'importe quel nombre d'expressions.</li>
       <li>Une expression est définie comme un "terme" suivi d'une "opération", suivie d'un autre terme</li>
       <li>Une opération est un token plus ou un token moins</li>
@@ -352,7 +352,7 @@ terme := ENTIER | expression
     <p>
       Il existe deux types d'analyseurs : les analyseurs descendants et les analyseurs ascendants. Une explication
       intuitive est que les analyseurs descendants examinent la structure de haut niveau de la syntaxe et tentent de
-      trouver une règle qui corresponde. Les analyseurs ascendants commençent par l'entrée et la transforment
+      trouver une règle qui corresponde. Les analyseurs ascendants commencent par l'entrée et la transforment
       progressivement dans les règles de syntaxe, en commeçant par les règles de bas niveau, jusqu'à trouver des
       correspondance avec les règles de haut niveau.
     </p>
@@ -432,7 +432,7 @@ terme := ENTIER | expression
   <section>
     <h3>Définition de la grammaire HTML</h3>
     <p>
-      Le vocabulaire et la syntaxe du HTML sont définis dans les <a href="#w3c">specifications</a> créées par
+      Le vocabulaire et la syntaxe du HTML sont définis dans les <a href="#w3c">spécifications</a> créées par
       l'organisation W3C.
     </p></section>
   <section>
@@ -973,7 +973,7 @@ class RenderObject{
 </pre>
   </p><p>
   Chaque rendu représente une zone rectangulaire correspondant généralement à la boîte CSS d'un nœud, comme c'est décrit
-  dans la spec CSS2. Cela inclut des informations géometriques comme la largeur, la hauteur et la position. <br> Le type
+  dans la spec CSS2. Cela inclut des informations géométriques comme la largeur, la hauteur et la position. <br> Le type
   de boîte dépend de la valeur "display" de l'attribut de style associé au nœud (voir la section de <a
   href="#style_computation">calcul du style</a>). Voici le code de WebKit pour décider quel type de rendu devrait être
   créé pour un nœud DOM, en fonction de l'attribut display :
@@ -1146,7 +1146,7 @@ div div div div{
   <p>
     Les contextes de style contiennent des valeurs finales. Les valeurs sont calculées en appliquant l'ensemble des
     règles correspondantes dans le bon ordre et en effectuant des manipulations les transformant de valeurs logiques en
-    valeurs concretes. Par exemple, si la valeur logique est un pourcentage de l'écran, elle sera calculée et
+    valeurs concrètes. Par exemple, si la valeur logique est un pourcentage de l'écran, elle sera calculée et
     transformée en unités absolues. L'idée de l'arbre de règles est vraiment maline. Elle permet de partager ces valeurs
     entre nœuds pour éviter de les recalculer. Cela économise aussi de la mémoire.
   </p>
@@ -1405,7 +1405,7 @@ table div {margin: 5px}
       a)</li>
     <li>compter le nombre d'attributs ID dans le sélecteur (= b) </li>
     <li>compter le nombre d'autres attributs et de pseudo-classes dans le sélecteur (= c) </li>
-    <li>compter le nombre d'éléments et de pseudo-elements dans le sélecteurs (= d) </li>
+    <li>compter le nombre d'éléments et de pseudo-éléments dans le sélecteurs (= d) </li>
   </ul>
   Concaténer les 4 nombres a-b-c-d (dans un système numérique avec une grande base) donne la spécificité.</p><p>
   La base numérique que vous devez utiliser est définie par le plus grand nombre que vous avez dans une des catégories.
@@ -1548,7 +1548,7 @@ static bool operator >(CSSRuleData& r1, CSSRuleData& r2)
   <h3 id="Width_calculation">Calcul de la largeur</h3>
   <p>
     La largeur du rendu est calculée en utilisant la largeur du bloc conteneur, la propriété "width" du style du rendu,
-    les marges et les bordures. <br> Par exemple la lageur de la div suivante :
+    les marges et les bordures. <br> Par exemple la largeur de la div suivante :
   <pre class="prettyprint">
 &lt;div style="width: 30%"/&gt;
 </pre>
@@ -1705,7 +1705,7 @@ none : aucune boîte n'est générée.
       <li>static et relative impliquent un flux normal</li>
       <li>absolute et fixed impliquent un positionnement absolu</li>
     </ul>
-    <br>En positionnement statique, aucune position n'est définie et le postionnement par défaut est utilisé. Dans les
+    <br>En positionnement statique, aucune position n'est définie et le positionnement par défaut est utilisé. Dans les
     autres schémas, l'auteur spécifie la position : top, bottom, left, right.</p><p>
     La manière dont la boîte est affichée est déterminée par :
     <ul>

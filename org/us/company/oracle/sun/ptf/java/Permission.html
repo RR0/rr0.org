@@ -127,7 +127,7 @@
     <blockquote><code> String userName = (String) <strong>AccessControler.doPrivileged</strong> (new
       PrivilegedUserNameAccess());</code></blockquote>
     <p>Dans cet exemple, le bloc permet de retourner la valeur d'une propriété qui ne serait pas accessible si la classe
-      appelante ne disposais pas de la permission nécessaire (en l'occurence <code>java.util.PropertyPermission
+      appelante ne disposais pas de la permission nécessaire (en l'occurrence <code>java.util.PropertyPermission
         ("user.name", "read")</code>).</p>
     <p>Cependant, il est possible de faire bénéficier une action privilégiée d'un contexte de sécurité différent de
       celui de la classe appelante (un contexte plus limité par exemple). Dans ce cas, il suffit de fournir à la méthode

@@ -85,7 +85,7 @@ KeyPair myKeyPair = myKeyPairGenerator.genKeyPair();
   <pre><code>
 MessageDigest monCondense = MessageDigest.getInstance("SHA");
   </code></pre>
-  <p>Reste ensuite à fournir les données à soumettre à la fonction de hachâge, sous forme de tableaux d'octets :</p>
+  <p>Reste ensuite à fournir les données à soumettre à la fonction de hachage, sous forme de tableaux d'octets :</p>
   <pre><code>
 byte[] donnees1= { 1, 21, 3, 4 };
 byte[] donnees2 = { 5, 2, 3, 7, 8, 12};
@@ -152,7 +152,7 @@ byte[] donneesCondense1et2 = monCondense.digest();</code></pre>
   <p>Ainsi que le code téléchargé à l'aide de l'URL
     <code>https://javarome.valtech.fr/classes/security/Example.class</code> sera considéré comme valide par exemple.</p>
   <p>Cette possibilité peut être utilisée au travers de <code>java.security.CodeSource.implies (CodeSource),</code> qui
-    renvoie si l'origine d'un code (URL et certficats) est compatible avec l'origine d'un autre code.</p>
+    renvoie si l'origine d'un code (URL et certificats) est compatible avec l'origine d'un autre code.</p>
   <h4><b><a href="/org/us/company/oracle/sun/ptf/java/ClassLoader.html">Chargeur de classe</a></b></h4>
   <h4><b><a href="/org/us/company/oracle/sun/ptf/java/vm/Verifier.html">Vérifieur de bytecode</a></b></h4>
   <h4><b><a href="/org/us/company/oracle/sun/ptf/java/api/se/security/SecurityManager.html">Gestionnaire de Sécurité</a></b></h4>
@@ -206,7 +206,7 @@ byte[] donneesCondense1et2 = monCondense.digest();</code></pre>
   <blockquote><code>String userName = (String) AccessControler.doPrivileged (new PrivilegedUserNameAccess());</code>
   </blockquote>
   <p>Dans cet exemple, le bloc permet de retourner la valeur d'une propriété qui ne serait pas accessible si la classe
-    appelante ne disposais pas de la permission nécessaire (en l'occurence <code>java.util.PropertyPermission
+    appelante ne disposais pas de la permission nécessaire (en l'occurrence <code>java.util.PropertyPermission
       ("user.name", "read")</code>).</p>
   <p>Cependant, il est possible de faire bénéficier une action privilégiée d'un contexte de sécurité différent de celui
     de la classe appelante (un contexte plus limité par exemple). Dans ce cas, il suffit de fournir à la méthode
@@ -240,7 +240,7 @@ byte[] donneesCondense1et2 = monCondense.digest();</code></pre>
     <li>les <a href="/tech/info/soft/sec/integrity/digest">condensés de messages</a> [1.1]</li>
     <li>Génération de clés asymétriques (privées et publiques)</li>
     <li>Paramètres d'algorithmes</li>
-    <li>le support des certficats <a href="/tech/info/soft/sec/auth/cert/X509.html">X.509</a> V3.
+    <li>le support des certificats <a href="/tech/info/soft/sec/auth/cert/X509.html">X.509</a> V3.
     </li>
     <li>peut être étendue par la <a href="/org/us/company/oracle/sun/ptf/java/api/se/security/JCE.html">JCE</a>.</li>
   </ul>

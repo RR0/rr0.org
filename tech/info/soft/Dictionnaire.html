@@ -15,7 +15,7 @@
   <p>Des dictionnaires peuvent être réalisés au travers de :
   </p>
   <ul>
-    <li><a href="proj/impl/struct/HashTable.html">tables de hâchage</a></li>
+    <li><a href="proj/impl/struct/HashTable.html">tables de hachage</a></li>
     <li><a href="/tech/info/soft/proj/impl/struct/graph/tree/binary">arbres binaires</a></li>
   </ul>
 </section>
@@ -31,7 +31,7 @@
   </p>
   <p>Les clés et valeurs étant des collection, on peut itérer sur chacune d'entre elles. Cependant, si l'on souhaite
     effectuer un traitement sur chaque couple clé-valeur, il est plus efficace d'itérer sur les entrées
-    (<code>Set<strong> entrySet()</strong></code>) du tableau de hâchage et travailler sur le couple clé-valeur
+    (<code>Set<strong> entrySet()</strong></code>) du tableau de hachage et travailler sur le couple clé-valeur
     (<code><strong>Map.Entry</strong></code>) plutôt que de rechercher à chaque itération la valeur de chaque clé :</p>
 
   <pre><code>Iterator mapEntriesIterator = myMap.entrySet().iterator();
@@ -51,9 +51,9 @@ while (mapEntriesIterator.hasNext()) {
       <th rowspan="2">Commentaire</th>
     </tr>
     <tr>
-      <th colspan="2">Tableau de hâchage</th>
+      <th colspan="2">Tableau de hachage</th>
       <th>Arbre équilibré</th>
-      <th>Tableau de hachâge + liste chaînée</th>
+      <th>Tableau de hachage + liste chaînée</th>
     </tr>
     </thead>
     <tbody>

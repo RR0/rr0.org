@@ -135,7 +135,7 @@
           <li>recherche multi-critères (requête JDO QL), itération sur les résultats, tris, etc.</li>
           <li>lecture partielles (groupe de champs chargés par défaut, et non pas tous les champs d'un objet)</li>
           <li>lecture non transactionnelles : plus performantes mais pouvant être incohérentes (un attribut lu n'est pas
-            garanti cohérent avec un autre lu précédement par exemple).</li>
+            garanti cohérent avec un autre lu précédemment par exemple).</li>
         </ul>
       </li>
       <li><strong>écritures </strong>: modification de l'état
@@ -292,7 +292,7 @@
     <tbody>
     <tr>
       <th rowspan="2">Egalité</th>
-      <th>Avec contante</th>
+      <th>Avec constante</th>
       <td>champ == valeur, champ != valeur, champ == null, champ != null</td>
       <td></td>
     </tr>
@@ -419,7 +419,7 @@
       curseurs) et des spécificités de tel ou tel SGBD.</li>
     <li><strong>J'ai effectué un comparatif et mon code <a
         href="/org/us/company/oracle/sun/ptf/java/api/se/JDBC.html">JDBC</a> se révèle plus rapide, pourquoi ? </strong>Cela
-      peut être dû au fait que vous vous limiter à récuperer des colonnes de tables et non des objets complets. Un
+      peut être dû au fait que vous vous limiter à récupérer des colonnes de tables et non des objets complets. Un
       comparatif représentatif doit comparer la création/modification/lecture de données sous forme d'objets et sur un
       nombre conséquent de <a
           href="/tech/info/soft/proj/impl/algo/tx">transactions</a>.</li>
@@ -445,7 +445,7 @@
       compatible <a
           href="/org/us/company/oracle/sun/ptf/java/api/ee">J2EE</a> 1.3 ou supérieur.</li>
     <li><strong>Peut-on faire du <a href="/tech/info/soft/data/dbms/r/sql">SQL</a> avec JDO ?</strong> La plupart des
-      implémentations existantes le permettent. En fait une Query JDO peut être paramètrée pour utiliser le langage de
+      implémentations existantes le permettent. En fait une Query JDO peut être paramétrée pour utiliser le langage de
       votre choix, et pas seulement JDO QL. Lorsque <a
         href="/tech/info/soft/data/dbms/r/sql">SQL</a> est supporté, c'est aussi souvent en apportant une valeur
       ajoutée, comme la construction automatique d'objets en fonction d'une clause <code>WHERE</code>, le support de
@@ -454,7 +454,7 @@
       sont censées précompiler des requêtes <a
         href="/tech/info/soft/data/dbms/r/sql">SQL</a> (ce qui n'est en réalité pas supporté par tous les <a
           href="/tech/info/soft/prod/server/sgbd/r">SGBDR</a>), une requête JDO peut être compilée avant une utilisation
-      repétée. Cette compilation s'effectue dans l'implémentation JDO et n'est donc pas dépendante des SGBD
+      répétée. Cette compilation s'effectue dans l'implémentation JDO et n'est donc pas dépendante des SGBD
       sous-jacents. De plus les implémentations JDO utilisent généralement elle-même des PreparedStatements (poolées,
       etc.).</li>
     <li><strong>Puis-je utiliser JDO dans une application Web ? </strong>Oui. JDO y est d'autant mieux adapté qu'il est
@@ -463,7 +463,7 @@
           href="/tech/info/soft/proj/impl/algo/tx">transactions</a> optimistes (potentiellement "longues" en raison du
       mode déconnecté de l'interaction client/serveur Web et du client <em>think time</em>).</li>
     <li><strong>Puis-je débugger des classes qui ont été enhancées ?</strong> Tout à fait. Un enhancer de byte code
-      modifie les numéros de ligne dans les infos de debogage lorsqu'il enhance le bytecode d'une classe.</li>
+      modifie les numéros de ligne dans les infos de débogage lorsqu'il enhance le bytecode d'une classe.</li>
     <li><strong>Quels sont les avantages de JDO par rapport aux entités <a
         href="/org/us/company/oracle/sun/ptf/java/api/ee/EJB.html">EJB</a> ?</strong> JDO n'offre d'avantages que dans
       le domaine de la <a href="/tech/info/soft/proj/impl/lang/oo/Persistance.html">persistance</a>. Si vous avez besoin
@@ -553,7 +553,7 @@
           fonctionnelles -- acceptables. Allez donc implémenter en JDBC la requête JDO QL : <code>manager.department.employees.contains
             (anEmployee) &amp;&amp; ((Woman) anEmployee).husband == this</code> par exemple. JDO saura le faire de la
           manière la plus optimisée possible, sans que le développeur perde du temps à descendre au niveau du support de
-          persistance aux paradigme, API et specificités différentes du niveau applicatif. </li>
+          persistance aux paradigme, API et spécificités différentes du niveau applicatif. </li>
       </ul>
     </li>
   </ul>

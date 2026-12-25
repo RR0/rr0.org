@@ -54,7 +54,7 @@
           <li>contrôlait les accès aux ressources en fonction
             <ul>
               <li><b>des permissions définies par le Contrôleur d'Accès</b> (appliquant la politique de sécurité définie
-                pour la plate-forme). Ces permissions sont, rappellons-le, fonction de l'<a href="#codesource">origine
+                pour la plate-forme). Ces permissions sont, rappelons-le, fonction de l'<a href="#codesource">origine
                   du code</a> appelant.</li>
               <li>de l'existence ou non d'un ClassLoader dans la pile d'exécution et de la position (profondeur) de ce
                 ClassLoader dans la pile d'exécution, sauf pour :
@@ -62,7 +62,7 @@
                   <li><b>les ClassLoaders système</b> (chargeurs de classes de la plate-forme Java, de ses extensions,
                     ou issues du CLASSPATH)</li>
                   <li><b>les classes disposant de la permission java.security.AllPermission</b></li>
-                  <li><b>les blocs de code privilégés</b></li>
+                  <li><b>les blocs de code privilégiés</b></li>
                 </ul>
               </li>
             </ul>
@@ -84,7 +84,7 @@
     <p>Tous les accès doivent donc maintenant être validés par le Contrôleur d'Accès, et non plus par le Gestionnaire de
       Sécurité. Ceci à pour inconvénient de devoir migrer les implémentations de Gestionnaire de Sécurité écrites pour
       Java 1.1.</p>
-    <p>Redéfinir les methodes <code>checkXXX()</code> d'un SecurityManager n'est donc plus valide en Java 2, dans la
+    <p>Redéfinir les méthodes <code>checkXXX()</code> d'un SecurityManager n'est donc plus valide en Java 2, dans la
       mesure ou cette redéfinition court-circuite l'appel à la vérification des permissions de Java 2. Il est donc
       nécessaire, soit d'appeler systématiquement super.checkXXX (qui appelera checkPermission) dans les methodes
       checkXXX() de notre SecurityManager, soit de réécrire le SecurityManager en prenant en compte la délégation du

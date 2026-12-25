@@ -34,4 +34,24 @@ describe("CopyrightReplaceCommand", () => {
     expect(context.file.meta.copyright).toBe("Some editor")
     expect(context.file.contents).toBe("<html><head></head><body>This is published by Some editor!</body></html>")
   })
+
+  test("author holds the copyright when no publisher is known", async () => {
+    const command = new SsiEchoVarReplaceCommand("copyright", [rr0DefaultCopyright])
+    const context = rr0TestUtil.newHtmlContext("time/1/9/5/4/index.html",
+      `This is published by <!--#echo var="copyright" -->!`)
+    context.file.meta.copyright = undefined
+    context.file.meta.author = ["Wendy Connors", "Michael Hall"]
+    await command.execute(context)
+    expect(context.file.contents).toBe(`<html><head></head><body>This is published by Wendy Connors &amp; Michael Hall!</body></html>`)
+  })
+
+  test("RR0 holds the copyright of its own author", async () => {
+    const command = new SsiEchoVarReplaceCommand("copyright", [rr0DefaultCopyright])
+    const context = rr0TestUtil.newHtmlContext("time/1/9/5/4/index.html",
+      `This is published by <!--#echo var="copyright" -->!`)
+    context.file.meta.copyright = undefined
+    context.file.meta.author = ["Jérôme Beau"]
+    await command.execute(context)
+    expect(context.file.contents).toBe(`<html><head></head><body>This is published by <a href="/GFDL.html">RR0</a>!</body></html>`)
+  })
 })

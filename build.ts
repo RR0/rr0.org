@@ -10,7 +10,6 @@ import {
   IndexedReplacerFactory,
   PlaceReplacerFactory,
   RR0CaseMapping,
-  rr0DefaultCopyright,
   RR0Mapping,
   UnitReplaceCommand,
   WitnessReplacerFactory
@@ -26,6 +25,7 @@ import {
   StringEchoVarReplaceCommand
 } from "ssg-api"
 import { getRR0Options } from "./RR0Options"
+import { rr0DefaultCopyright } from "./RR0DefaultCopyright"
 import { UpdatesSection } from "./UpdatesSection"
 import { CodePresentationFactory } from "./CodePresentationFactory"
 import { buildCodePresentation } from "./code/build"

@@ -31,6 +31,7 @@ import { CodePresentationFactory } from "./CodePresentationFactory"
 import { buildCodePresentation } from "./code/build"
 import { ChromeDiagramRenderer } from "./DiagramRenderer"
 import { DiagramReplacerFactory } from "./DiagramReplacerFactory"
+import { TableHeadReplacerFactory } from "./TableHeadReplacerFactory"
 
 interface CMSGeneratorArgs {
   /**
@@ -216,6 +217,7 @@ getRR0Options().then(async ({mail, dataOptions, siteBaseUrl, sourceRegistryFileN
   const contentsReplacers = [
     new DomReplaceCommand("code", new CodePresentationFactory()),
     new DomReplaceCommand("pre.mermaid", new DiagramReplacerFactory(diagramRenderer)),
+    new DomReplaceCommand("table", new TableHeadReplacerFactory()),
     new ClassDomReplaceCommand(new PlaceReplacerFactory(), "place"),
     new ClassDomReplaceCommand(new WitnessReplacerFactory(), "temoin", "temoin1", "temoin2", "temoin3"),
     new ClassDomReplaceCommand(new IndexedReplacerFactory(), "indexed"),

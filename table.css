@@ -25,12 +25,12 @@ th {
   border-bottom: 1px solid #d3d3d3;
 }
 
+/* The whole thead sticks, not each th, so that a header of several rows stays stacked. The build adds a missing thead
+   (see TableHeadReplacerFactory). */
 thead {
-  th {
-    position: sticky;
-    top: var(--sticky-top);
-    z-index: 10;
-  }
+  position: sticky;
+  top: var(--sticky-top);
+  z-index: 10;
 }
 
 table {
@@ -67,18 +67,15 @@ table.no-border {
 }
 
 /* A table in a .scrollable box scrolls in that box, both ways, not in the page: its header sticks to the top of the
-   box rather than below the page header, and as a whole thead so that a header of several rows stays stacked. */
+   box rather than below the page header. */
 .scrollable {
   max-height: calc(100vh - 8rem);
 
   thead {
-    position: sticky;
     top: 0;
-    z-index: 10;
 
     th {
-      position: static;
-      top: 0; /* For a th made sticky again to stay on the left */
+      top: 0; /* For a th made sticky to stay on the left */
     }
   }
 }

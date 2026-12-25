@@ -1,0 +1,132 @@
+<!--#include virtual="/header-start.html" -->
+<title>Paramètres UTM</title>
+<link href="/diagram.css" rel="stylesheet">
+<!--#include virtual="/header-end.html" -->
+<p class="tag-advertising">Paramètres ajoutés à l'adresse d'un lien pour indiquer d'où vient la visite, et compléter ainsi les <a href="/tech/advertising/metrics/">indicateurs publicitaires</a>. <abbr title="Urchin Tracking Module">UTM</abbr> signifie <i lang="en">Urchin Tracking Module</i>.</p>
+<section class="tag-advertising">
+  <h2>Motivation</h2>
+  <ul>
+    <li>Savoir quelle <a href="/tech/advertising/Campaign.html">campagne</a>, quel support ou quelle <a href="/tech/advertising/Creative.html">création</a> a amené un visiteur ;</li>
+    <li>comparer des canaux différents (bannière, courriel, réseau social) dans un même outil d'analyse ;</li>
+    <li>le faire sans dépendre des chiffres fournis par chaque support.</li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Analyse</h2>
+  <p>L'<a href="/tech/advertising/Advertiser.html">annonceur</a> choisit lui-même les valeurs et les inscrit dans le lien avant de le diffuser. Le <a href="/tech/advertising/metrics/Tracker.html">traceur</a> de son propre site les lit à l'arrivée du visiteur. Les paramètres UTM décrivent donc le <b>lien</b>, et non la personne qui le suit.</p>
+  <p>Ils ne renseignent que sur les visites : une <a href="/tech/advertising/Impression.html">impression</a> sans clic ne laisse aucune trace.</p>
+  <p>Le nom vient d'Urchin, logiciel de mesure d'audience dont l'éditeur est racheté par Google en <time>2005-04</time>, ce qui donne naissance à Google Analytics <span class="source">Wikipedia: <a href="https://en.wikipedia.org/wiki/Urchin_(software)">Urchin (software)</a></span>. L'aide d'Urchin emploie le sigle pour son dispositif de mesure, qu'elle nomme aussi <i lang="en">Urchin Traffic Monitor</i> <span class="source">Google: <a href="https://support.google.com/urchin/answer/28307?hl=en">Urchin Tracking Module (UTM)</a>, Urchin Help</span> ; l'usage l'a gardé pour les paramètres.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Conception</h2>
+  <pre class="mermaid">
+sequenceDiagram
+    actor I as Internaute
+    participant S as Site de l'annonceur
+    participant A as Outil d'analyse
+    I->>S: Clic : adresse avec paramètres UTM
+    S-->>I: Page et script de mesure
+    I->>A: Visite, avec l'adresse complète
+    A->>A: Classe la visite par source, support et campagne
+  </pre>
+  <p>Cinq paramètres sont d'usage courant <span class="source">Wikipedia: <a href="https://en.wikipedia.org/wiki/UTM_parameters">UTM parameters</a></span>, dont Google précise le sens <span class="source">Google: <a href="https://support.google.com/analytics/answer/10917952">URL builders: Collect campaign data with custom URLs</a>, Analytics Help</span> :</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Paramètre</th>
+        <th>Indique</th>
+        <th>Valeur possible</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><dfn id="utm_source" title="paramètre UTM"><code>utm_source</code></dfn></td>
+        <td>La source : site, moteur, lettre d'information</td>
+        <td><code>newsletter4</code></td>
+      </tr>
+      <tr>
+        <td><dfn id="utm_medium" title="paramètre UTM"><code>utm_medium</code></dfn></td>
+        <td>Le type de support</td>
+        <td><code>banner</code></td>
+      </tr>
+      <tr>
+        <td><dfn id="utm_campaign" title="paramètre UTM"><code>utm_campaign</code></dfn></td>
+        <td>La <a href="/tech/advertising/Campaign.html">campagne</a></td>
+        <td><code>rentree</code></td>
+      </tr>
+      <tr>
+        <td><dfn id="utm_term" title="paramètre UTM"><code>utm_term</code></dfn></td>
+        <td>Le mot-clé acheté</td>
+        <td><code>chaussures</code></td>
+      </tr>
+      <tr>
+        <td><dfn id="utm_content" title="paramètre UTM"><code>utm_content</code></dfn></td>
+        <td>La variante du lien ou de la création</td>
+        <td><code>bouton_haut</code></td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Google recommande de toujours renseigner les trois premiers, et a ajouté d'autres paramètres, dont <code>utm_id</code>, l'identifiant de la campagne, et <code>utm_source_platform</code>, la plateforme d'achat <span class="source">Google: <a href="https://support.google.com/analytics/answer/10917952">URL builders: Collect campaign data with custom URLs</a>, Analytics Help</span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Implémentation</h2>
+  <p>Les paramètres suivent le <code>?</code> de l'adresse, séparés par <code>&amp;</code> :</p>
+  <pre><code class="language-html">&lt;a href="https://annonceur.example/?utm_source=journal&amp;amp;utm_medium=banner&amp;amp;utm_campaign=rentree"&gt;Voir l'offre&lt;/a&gt;</code></pre>
+  <p>Google Analytics déduit ensuite un canal de ces valeurs. <code>utm_medium</code> doit donc employer les mots attendus <span class="source">Google: <a href="https://support.google.com/analytics/answer/9756891">Default channel group</a>, Analytics Help</span> :</p>
+  <table>
+    <thead>
+      <tr>
+        <th><code>utm_medium</code></th>
+        <th>Canal</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>display</code>, <code>banner</code>, <code>expandable</code>, <code>interstitial</code>, <code>cpm</code></td>
+        <td><i lang="en">Display</i></td>
+      </tr>
+      <tr>
+        <td><code>cpc</code>, <code>ppc</code>, <code>paid</code>...</td>
+        <td><i lang="en">Paid Search</i>, <i lang="en">Paid Social</i>, <i lang="en">Paid Video</i> ou <i lang="en">Paid Other</i>, selon la source</td>
+      </tr>
+      <tr>
+        <td><code>email</code></td>
+        <td><i lang="en">Email</i></td>
+      </tr>
+      <tr>
+        <td><code>affiliate</code></td>
+        <td><i lang="en">Affiliates</i></td>
+      </tr>
+      <tr>
+        <td>Valeur non reconnue</td>
+        <td><i lang="en">Unassigned</i></td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Google Ads peut se passer d'UTM : son marquage automatique ajoute au lien un seul paramètre, le <dfn id="GCLID" title="Google Click Identifier"><b><abbr title="Google Click Identifier">GCLID</abbr></b></dfn>, qui identifie le clic. Google Analytics 4 lui donne priorité sur les paramètres UTM <span class="source">Google: <a href="https://support.google.com/google-ads/answer/3095550">About auto-tagging</a>, Google Ads Help</span>.</p>
+</section>
+<section class="tag-advertising">
+  <h2>Exemples</h2>
+  <ul>
+    <li>Bannière sur le site d'un journal : <code>utm_source=journal&amp;utm_medium=banner&amp;utm_campaign=rentree</code></li>
+    <li>Même campagne, par courriel : <code>utm_source=newsletter4&amp;utm_medium=email&amp;utm_campaign=rentree</code></li>
+    <li>Deux créations comparées : <code>utm_content=video</code> et <code>utm_content=image</code></li>
+  </ul>
+</section>
+<section class="tag-advertising">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Les valeurs sont libres et sensibles à la casse : <code>google</code> et <code>Google</code> comptent pour deux sources <span class="source">Google: <a href="https://support.google.com/analytics/answer/10917952">URL builders: Collect campaign data with custom URLs</a>, Analytics Help</span>, d'où la nécessité d'une convention de nommage ;</li>
+    <li>le lien peut être copié et partagé avec ses paramètres : les visites suivantes sont alors attribuées à la campagne d'origine ;</li>
+    <li>chacun peut lire ou modifier ces valeurs dans l'adresse : elles ne prouvent rien, et ne doivent contenir aucune donnée personnelle, ce que Google interdit d'ailleurs <span class="source">Google: <a href="https://support.google.com/analytics/answer/6366371">Best practices to avoid sending Personally Identifiable Information (PII)</a>, Analytics Help</span> ;</li>
+    <li>les navigateurs retirent parfois des paramètres d'adresse. La navigation privée de Safari supprime ceux qui servent à suivre une personne d'un site à l'autre, mais son annonce donne en exemple un paramètre de campagne conservé <span class="source">Wilander, John; Wolfe, Charlie; Finkel, Matthew; Hsieh, Wenson; Holleman, Keith: <a href="https://webkit.org/blog/15697/private-browsing-2-0/">Private Browsing 2.0</a>, WebKit, <time data-context="none">2024-07-16</time></span> ;</li>
+    <li>la mesure elle-même dépend du traceur du site, donc du <a href="/tech/advertising/privacy/Consent.html">consentement</a> du visiteur et des bloqueurs.</li>
+  </ul>
+</section>
+<style>dfn {
+  font-style: normal;
+}
+dfn[id] {
+  scroll-margin-top: 110px;
+}</style>
+<!--#include virtual="/footer.html" -->

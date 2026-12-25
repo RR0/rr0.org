@@ -585,7 +585,8 @@
    "headingDeg": 41.3,
    "model": {
     "id": "mehdishahsavan-house-farm-wooden"
-   }
+   },
+   "localEdit": {"eastM":-0.42,"northM":7.82,"matchSurvey":true}
   },
   {
    "id": "line",
@@ -615,7 +616,8 @@
     ],
     "poles": "end",
     "diameterM": 0.006
-   }
+   },
+   "localEdit": {"eastM":3.89,"northM":1.77,"matchSurvey":true}
   }
  ],
  "weatherTrack": {
@@ -763,6 +765,11 @@
  },
  "sway": 0,
  "snapshots": {
+    "crops": {
+      "src": "observer-mcminnville.crops.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+    },
   "relief": {
    "src": "observer-mcminnville-closeup.relief.zip",
    "takenOn": "2026-10-20",
@@ -775,6 +782,7 @@
   },
   "roads": {
    "src": "observer-mcminnville-closeup.roads.json",
+   "playbackSrc": "playback.dee8583af3436fd1a897.json",
    "takenOn": "2026-12-13",
    "attribution": "Roads © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
   },

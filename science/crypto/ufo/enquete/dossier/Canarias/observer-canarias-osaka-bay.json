@@ -1,0 +1,690 @@
+{
+ "version": 5,
+ "id": "1976-06-22-OsakaBay",
+ "time": "1976-06-22T21:13:00",
+ "utcOffsetHours": {
+  "value": 0,
+  "basis": "stated",
+  "rationale": {
+   "en": "the times are given in GMT",
+   "fr": "les heures sont données en GMT"
+  },
+  "source": {
+   "document": {
+    "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+    "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+   },
+   "at": "pp. 66-68",
+   "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+  }
+ },
+ "durationSeconds": 1920,
+ "place": {
+  "value": {
+   "name": "Atlantic Ocean, 24° 25' N, 17° 09' W",
+   "locations": [
+    {
+     "lat": 24.41667,
+     "lng": -17.15
+    }
+   ]
+  },
+  "basis": "stated",
+  "rationale": {
+   "en": "\"Position of ship at 2115: 24° 25'N, 17° 09'W\"",
+   "fr": "« Position du navire à 21 h 15 : 24° 25' N, 17° 09' O »"
+  },
+  "source": {
+   "document": {
+    "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+    "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+   },
+   "at": "pp. 66-68",
+   "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+  }
+ },
+ "observer": {
+  "id": "MooreR",
+  "title": {
+   "en": "Captain R. Moore, s.s. Osaka Bay",
+   "fr": "Le capitaine R. Moore, s.s. Osaka Bay"
+  }
+ },
+ "description": {
+  "en": "On the way from Cape Town to Southampton, Captain Moore, Mr Illingworth, second officer, and Mr Smullen see a pale orange glow behind a bank of towering cumulus to the west at 2113 GMT. At 2115 a \"ghostly white disc\" stands 10° up at a bearing of 290°. It grows for ten minutes until it touches the horizon, its upper limb 24° 30' up, then goes on growing as it sinks, the stars visible through it all the time. The glow lengthens \"like a searchlight beam\". By 2140 the disc is gone; the beam lasts five minutes more.",
+  "fr": "En route du Cap à Southampton, le capitaine Moore, M. Illingworth, second officier, et M. Smullen voient à 21 h 13 GMT une lueur orange pâle derrière un banc de cumulus bourgeonnants à l'ouest. À 21 h 15, un « disque blanc fantomatique » se tient à 10° de hauteur, au relèvement 290°. Il grandit pendant dix minutes jusqu'à toucher l'horizon, son bord supérieur à 24° 30', puis continue de grandir en s'enfonçant, les étoiles restant visibles au travers. La lueur s'allonge « comme un faisceau de projecteur ». À 21 h 40 le disque a disparu ; le faisceau dure cinq minutes de plus."
+ },
+ "tags": [
+  "at sea",
+  "ship",
+  "missile",
+  "twilight phenomenon"
+ ],
+ "sources": [
+  {
+   "title": "Unidentified phenomenon",
+   "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/",
+   "publication": {
+    "publisher": "The Marine Observer, Met Office",
+    "time": "1977-04"
+   }
+  }
+ ],
+ "instrument": "eye",
+ "summaryTime": 720,
+ "weatherTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "weather": {
+     "cloudCover": {
+      "value": 0.08,
+      "basis": "stated",
+      "rationale": {
+       "en": "\"no cloud apart from the cumulus could be seen at the time of the observation\", a bank of it to the west",
+       "fr": "« aucun nuage autre que les cumulus n'était visible au moment de l'observation », un banc à l'ouest"
+      },
+      "source": {
+       "document": {
+        "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+        "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+       },
+       "at": "pp. 66-68",
+       "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+      }
+     },
+     "lowerCloudCover": 0.08,
+     "highCloudCover": 0,
+     "cloudDarkness": 0,
+     "cloudBaseM": 700,
+     "temperatureC": {
+      "value": 20.2,
+      "basis": "stated",
+      "rationale": {
+       "en": "\"dry bulb 20.2°C\"",
+       "fr": "« thermomètre sec 20,2 °C »"
+      },
+      "source": {
+       "document": {
+        "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+        "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+       },
+       "at": "pp. 66-68",
+       "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+      }
+     },
+     "relativeHumidity": {
+      "value": 0.89,
+      "basis": "derived",
+      "rationale": {
+       "en": "from the dry and wet bulbs, 20.2 and 19.0 °C",
+       "fr": "d'après les thermomètres sec et mouillé, 20,2 et 19,0 °C"
+      },
+      "source": {
+       "document": {
+        "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+        "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+       },
+       "at": "pp. 66-68",
+       "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+      }
+     },
+     "visibilityKm": {
+      "value": 22.2,
+      "basis": "stated",
+      "rationale": {
+       "en": "\"visibility was about 12 n. mile\"",
+       "fr": "« la visibilité était d'environ 12 milles »"
+      },
+      "source": {
+       "document": {
+        "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+        "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+       },
+       "at": "pp. 66-68",
+       "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+      }
+     },
+     "windDirectionDeg": {
+      "value": 200,
+      "basis": "stated",
+      "rationale": {
+       "en": "\"wind 020° 20 knots\": from 020, towards 200",
+       "fr": "« vent 020° 20 nœuds » : venant du 020, vers le 200"
+      },
+      "source": {
+       "document": {
+        "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+        "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+       },
+       "at": "pp. 66-68",
+       "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+      }
+     },
+     "windSpeed": {
+      "value": 10.3,
+      "basis": "stated",
+      "rationale": {
+       "en": "\"wind 020° 20 knots\"",
+       "fr": "« vent 020° 20 nœuds »"
+      },
+      "source": {
+       "document": {
+        "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+        "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+       },
+       "at": "pp. 66-68",
+       "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+      }
+     },
+     "precipitationType": "none",
+     "precipitationIntensity": 0,
+     "storm": false
+    }
+   }
+  ]
+ },
+ "observerTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "pose": {
+     "lat": 24.404671,
+     "lng": -17.152323,
+     "elevationM": 28.4,
+     "headingDeg": 293,
+     "pitchDeg": 9,
+     "fovDeg": 60
+    }
+   },
+   {
+    "t": 1920000,
+    "pose": {
+     "lat": 24.596607,
+     "lng": -17.115155,
+     "elevationM": 28.4,
+     "headingDeg": 293,
+     "pitchDeg": 9,
+     "fovDeg": 60
+    }
+   }
+  ]
+ },
+ "timeline": {
+  "keyframes": [
+   {
+    "t": 0,
+    "shapes": [
+     {
+      "sourceId": "glow",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#ff9a4d",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The pale orange glow, then \"beam\"",
+        "fr": "La lueur orange pâle, puis le « faisceau »"
+       },
+       "transparency": 0.7,
+       "brightness": 0.35,
+       "blur": 0.9,
+       "aim": {
+        "value": {
+         "azimuthDeg": 303,
+         "altitudeDeg": 3
+        },
+        "basis": "derived",
+        "rationale": {
+         "en": "\"to the west\"; on the sketches, some 13 degrees to the right of the disc, at the scale of its altitude",
+         "fr": "« à l'ouest » ; sur les croquis, quelque 13° à droite du disque, à l'échelle de sa hauteur"
+        },
+        "source": {
+         "document": {
+          "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+          "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+         },
+         "at": "pp. 66-68",
+         "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+        }
+       },
+       "angular": {
+        "widthDeg": 10,
+        "heightDeg": 5
+       }
+      }
+     },
+     {
+      "sourceId": "disc",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#eef2f6",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The \"ghostly white disc\"",
+        "fr": "Le « disque blanc fantomatique »"
+       },
+       "transparency": 1,
+       "brightness": 0.35,
+       "blur": 0.12,
+       "aim": {
+        "azimuthDeg": 290,
+        "altitudeDeg": 10
+       },
+       "angular": {
+        "widthDeg": 7.6,
+        "heightDeg": 7.6
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 120000,
+    "shapes": [
+     {
+      "sourceId": "glow",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 303,
+        "altitudeDeg": 3
+       },
+       "angular": {
+        "widthDeg": 10,
+        "heightDeg": 6
+       }
+      }
+     },
+     {
+      "sourceId": "disc",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#eef2f6",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The \"ghostly white disc\"",
+        "fr": "Le « disque blanc fantomatique »"
+       },
+       "transparency": 0.72,
+       "brightness": 0.35,
+       "blur": 0.12,
+       "aim": {
+        "value": {
+         "azimuthDeg": 290,
+         "altitudeDeg": 10
+        },
+        "basis": "stated",
+        "rationale": {
+         "en": "\"an approximate altitude of 10° and bearing 290°\"",
+         "fr": "« une hauteur approximative de 10° et un relèvement de 290° »"
+        },
+        "source": {
+         "document": {
+          "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+          "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+         },
+         "at": "pp. 66-68",
+         "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+        }
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 7.6,
+         "heightDeg": 7.6
+        },
+        "basis": "derived",
+        "rationale": {
+         "en": "measured on the sketch of 2115, at the scale of the disc's altitude",
+         "fr": "mesuré sur le croquis de 21 h 15, à l'échelle de la hauteur du disque"
+        },
+        "source": {
+         "document": {
+          "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+          "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+         },
+         "at": "pp. 66-68",
+         "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 420000,
+    "shapes": [
+     {
+      "sourceId": "glow",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 303,
+        "altitudeDeg": 4
+       },
+       "angular": {
+        "widthDeg": 10,
+        "heightDeg": 7
+       }
+      }
+     },
+     {
+      "sourceId": "disc",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 290,
+        "altitudeDeg": 11.5
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 16,
+         "heightDeg": 16
+        },
+        "basis": "derived",
+        "rationale": {
+         "en": "the sketch of 2120",
+         "fr": "le croquis de 21 h 20"
+        },
+        "source": {
+         "document": {
+          "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+          "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+         },
+         "at": "pp. 66-68",
+         "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 720000,
+    "shapes": [
+     {
+      "sourceId": "glow",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 303,
+        "altitudeDeg": 5
+       },
+       "angular": {
+        "widthDeg": 12,
+        "heightDeg": 6
+       }
+      }
+     },
+     {
+      "sourceId": "disc",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 290,
+        "altitudeDeg": 12.25
+       },
+       "blur": 0.05,
+       "angular": {
+        "value": {
+         "widthDeg": 24.5,
+         "heightDeg": 24.5
+        },
+        "basis": "stated",
+        "rationale": {
+         "en": "\"the lower limb was touching the horizon and the upper limb had reached an altitude of 24° 30'\"",
+         "fr": "« le bord inférieur touchait l'horizon et le bord supérieur avait atteint une hauteur de 24° 30' »"
+        },
+        "source": {
+         "document": {
+          "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+          "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+         },
+         "at": "pp. 66-68",
+         "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 1020000,
+    "shapes": [
+     {
+      "sourceId": "glow",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 304,
+        "altitudeDeg": 7
+       },
+       "angular": {
+        "widthDeg": 13,
+        "heightDeg": 2.5
+       },
+       "angle": -30
+      }
+     },
+     {
+      "sourceId": "disc",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 290,
+        "altitudeDeg": 0
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 49,
+         "heightDeg": 49
+        },
+        "basis": "stated",
+        "rationale": {
+         "en": "\"half of the enlarged disc was below the horizon although its upper limb was still at an altitude of 24° 30'\"",
+         "fr": "« la moitié du disque agrandi était sous l'horizon, bien que son bord supérieur fût toujours à 24° 30' de hauteur »"
+        },
+        "source": {
+         "document": {
+          "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+          "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+         },
+         "at": "pp. 66-68",
+         "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 1320000,
+    "shapes": [
+     {
+      "sourceId": "glow",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 305,
+        "altitudeDeg": 8
+       },
+       "angular": {
+        "widthDeg": 18,
+        "heightDeg": 2.5
+       },
+       "angle": -30
+      }
+     },
+     {
+      "sourceId": "disc",
+      "shape": {
+       "transparency": 0.88,
+       "aim": {
+        "azimuthDeg": 290,
+        "altitudeDeg": -8
+       },
+       "angular": {
+        "widthDeg": 65,
+        "heightDeg": 65
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 1620000,
+    "shapes": [
+     {
+      "sourceId": "glow",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 305,
+        "altitudeDeg": 8
+       },
+       "angular": {
+        "widthDeg": 18,
+        "heightDeg": 2.5
+       }
+      }
+     },
+     {
+      "sourceId": "disc",
+      "shape": {
+       "transparency": 1,
+       "aim": {
+        "azimuthDeg": 290,
+        "altitudeDeg": -8
+       },
+       "angular": {
+        "widthDeg": 65,
+        "heightDeg": 65
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 1920000,
+    "shapes": [
+     {
+      "sourceId": "glow",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 305,
+        "altitudeDeg": 8
+       },
+       "angular": {
+        "widthDeg": 18,
+        "heightDeg": 2.5
+       },
+       "transparency": 1
+      }
+     }
+    ]
+   }
+  ],
+  "order": [
+   "disc",
+   "glow"
+  ],
+  "groups": []
+ },
+ "soundTrack": {
+  "keyframes": []
+ },
+ "decor": [
+  {
+   "id": "ship",
+   "kind": "ship",
+   "title": {
+    "en": "The container ship Osaka Bay",
+    "fr": "Le porte-conteneurs Osaka Bay"
+   },
+   "eastM": 24.16,
+   "northM": 75.96,
+   "headingDeg": 10,
+   "sizeM": {
+    "value": {
+     "widthM": 32.36,
+     "lengthM": 289.5,
+     "heightM": 50
+    },
+    "basis": "derived",
+    "rationale": {
+     "en": "289.5 m by 32.3 m, as the five ships of her class (P&O Nedlloyd's fleet list); her masthead's height assumed",
+     "fr": "289,5 m sur 32,3 m, comme les cinq navires de sa classe (liste de la flotte P&O Nedlloyd) ; la hauteur de son mât est supposée"
+    }
+   },
+   "model": {
+    "id": "ufoathome-ship-container"
+   },
+   "track": [
+    {
+     "t": 0,
+     "eastM": 24.16,
+     "northM": 75.96,
+     "headingDeg": 10
+    },
+    {
+     "t": 1920000,
+     "eastM": 3791.63,
+     "northM": 21442.35,
+     "headingDeg": 10
+    }
+   ]
+  }
+ ],
+ "snapshots": {
+  "relief": {
+   "src": "observer-canarias-osaka-bay.relief.zip",
+   "takenOn": "2026-12-25",
+   "attribution": "© AWS Open Data (SRTM, ETOPO1)"
+  },
+  "imagery": {
+   "src": "observer-canarias-osaka-bay.imagery.zip",
+   "takenOn": "2026-12-25",
+   "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "observationYear": 1976
+  },
+  "map": {
+   "src": "observer-canarias-osaka-bay.map.zip",
+   "takenOn": "2026-12-25",
+   "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+  },
+  "roads": {
+   "src": "observer-canarias-osaka-bay.roads.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Roads © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+  },
+  "water": {
+   "src": "observer-canarias-osaka-bay.water.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Water © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere"
+  },
+  "railways": {
+   "src": "observer-canarias-osaka-bay.railways.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Railways © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+  },
+  "crops": {
+   "src": "observer-canarias-osaka-bay.crops.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+  }
+ }
+}

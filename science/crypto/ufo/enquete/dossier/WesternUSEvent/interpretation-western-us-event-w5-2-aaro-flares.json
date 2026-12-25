@@ -447,6 +447,11 @@
  },
  "image": "https://ufoathome.org/demo-data/share/western-us-event-w5-2.jpg",
  "snapshots": {
+    "crops": {
+      "src": "observer-western-us-event-w5-1.crops.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+    },
   "relief": {
    "src": "observer-western-us-event-w5-1.relief.zip",
    "takenOn": "2026-10-25",

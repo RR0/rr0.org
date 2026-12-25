@@ -139,6 +139,8 @@ const copies = copiesArg ? copiesArg : [
   "science/crypto/ufo/enquete/dossier/**/observer-*.json", "science/crypto/ufo/enquete/dossier/**/interpretation-*.json","science/crypto/ufo/enquete/dossier/**/case.json",
   // The annexes a recording keeps its frozen relief, imagery and map in, named relative to it.
   "science/crypto/ufo/enquete/dossier/**/*.zip", "science/crypto/ufo/enquete/dossier/**/*.decor.json",
+  // The lighter surveys a recording is replayed with, and the annexes of a recording published under a demo's own name.
+  "science/crypto/ufo/enquete/dossier/**/playback.*.json", "science/crypto/ufo/enquete/dossier/**/sky-test-*.json",
   // The interview files <rr0-interview> reads, beside the page that shows them.
   "**/interview*.json",
   "nav.js", "tag/**/*.mjs"

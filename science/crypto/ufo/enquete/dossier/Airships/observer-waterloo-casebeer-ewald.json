@@ -1,0 +1,586 @@
+{
+ "version": 5,
+ "id": "1897-04-08-Waterloo-CasebeerJ-EwaldW",
+ "time": {
+  "value": "1897-04-08T01:00:00",
+  "basis": "stated",
+  "rationale": {
+   "en": "\"It passed over the city at 1 o'clock this morning\" (Waterloo Daily Courier, Apr. 8)",
+   "fr": "« Il passa au-dessus de la ville à 1 heure ce matin » (Waterloo Daily Courier, 8 avril)"
+  },
+  "source": {
+   "document": {
+    "en": "\"The air ship. It was seen flying over Waterloo this morning\", Waterloo Daily Courier, 1897-04-08, in T. E. Bullard, The Airship File (1982), p. 105",
+    "fr": "« The air ship. It was seen flying over Waterloo this morning », Waterloo Daily Courier, 8 avril 1897, dans T. E. Bullard, The Airship File (1982), p. 105"
+   },
+   "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=126"
+  }
+ },
+ "utcOffsetHours": {
+  "value": -6,
+  "basis": "assumed",
+  "rationale": {
+   "en": "Central standard time, the railway time of Iowa since 1883; the newspaper does not say which time it gives",
+   "fr": "heure normale du Centre, l'heure des chemins de fer de l'Iowa depuis 1883 ; le journal ne dit pas quelle heure il donne"
+  }
+ },
+ "timeZone": "America/Chicago",
+ "durationSeconds": {
+  "value": 300,
+  "basis": "assumed",
+  "rationale": {
+   "en": "not said: the time to pass over the city",
+   "fr": "non dite : le temps de passer au-dessus de la ville"
+  }
+ },
+ "place": {
+  "value": {
+   "name": "Waterloo, Iowa",
+   "locations": [
+    {
+     "lat": 42.4928,
+     "lng": -92.3426
+    }
+   ]
+  },
+  "basis": "assumed",
+  "rationale": {
+   "en": "\"It passed over the city\": where the two witnesses stood is not said, taken downtown",
+   "fr": "« Il passa au-dessus de la ville » : où se tenaient les deux témoins n'est pas dit, pris au centre-ville"
+  },
+  "source": {
+   "document": {
+    "en": "\"The air ship. It was seen flying over Waterloo this morning\", Waterloo Daily Courier, 1897-04-08, in T. E. Bullard, The Airship File (1982), p. 105",
+    "fr": "« The air ship. It was seen flying over Waterloo this morning », Waterloo Daily Courier, 8 avril 1897, dans T. E. Bullard, The Airship File (1982), p. 105"
+   },
+   "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=126"
+  }
+ },
+ "observer": {
+  "id": "CasebeerJ-EwaldW",
+  "title": "Jack Casebeer, Will Ewald"
+ },
+ "account": {
+  "source": {
+   "value": "press",
+   "basis": "stated",
+   "rationale": {
+    "en": "a newsroom text of the Waterloo Daily Courier the same day, \"vouched for by Jack Casebeer and Will Ewald\"; its tone is joking (a \"right-of-way franchise\" dropped on the city hall)",
+    "fr": "un texte de la rédaction du Waterloo Daily Courier le jour même, « garanti par Jack Casebeer et Will Ewald » ; son ton est badin (une « demande de servitude de passage » lâchée sur l'hôtel de ville)"
+   },
+   "source": {
+    "document": {
+     "en": "\"The air ship. It was seen flying over Waterloo this morning\", Waterloo Daily Courier, 1897-04-08, in T. E. Bullard, The Airship File (1982), p. 105",
+     "fr": "« The air ship. It was seen flying over Waterloo this morning », Waterloo Daily Courier, 8 avril 1897, dans T. E. Bullard, The Airship File (1982), p. 105"
+    },
+    "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=126"
+   }
+  }
+ },
+ "description": {
+  "en": "\"The mysterious has arrived at Waterloo. It passed over the city at 1 o'clock this morning. It was going in a southerly direction, coming here from Cedar Falls, where it is understood an application for a right-of-way franchise was dropped on the city hall.\" \"Those who saw the mysterious traveller of the air say that it is a dark object about the shape of a 'Col. Rafferty' cigar, lighted at both ends. In the rear it carried a red light and in front a green lamp cast a weird shadow in the path it was taking.\" \"The story is vouched for by Jack Casebeer and Will Ewald.\"",
+  "fr": "« Le mystérieux est arrivé à Waterloo. Il est passé au-dessus de la ville à 1 heure ce matin. Il allait vers le sud, venant de Cedar Falls, où l'on dit qu'une demande de servitude de passage a été lâchée sur l'hôtel de ville. » « Ceux qui ont vu le mystérieux voyageur des airs disent que c'est un objet sombre à peu près de la forme d'un cigare \"Col. Rafferty\", éclairé aux deux bouts. À l'arrière il portait une lumière rouge et à l'avant une lampe verte jetait une ombre étrange sur son chemin. » « L'histoire est garantie par Jack Casebeer et Will Ewald. »"
+ },
+ "instrument": "eye",
+ "observerTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "pose": {
+     "lat": 42.4928,
+     "lng": -92.3426,
+     "elevationM": 0,
+     "fovDeg": 60,
+     "headingDeg": 299,
+     "pitchDeg": 8
+    }
+   },
+   {
+    "t": 120000,
+    "pose": {
+     "headingDeg": 299,
+     "pitchDeg": 50
+    }
+   },
+   {
+    "t": 170000,
+    "pose": {
+     "headingDeg": 180,
+     "pitchDeg": 50
+    }
+   },
+   {
+    "t": 300000,
+    "pose": {
+     "headingDeg": 180,
+     "pitchDeg": 8
+    }
+   }
+  ]
+ },
+ "weatherTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "weather": {
+     "cloudCover": {
+      "value": 0.2,
+      "basis": "assumed",
+      "rationale": {
+       "en": "not said; the airship was reported night after night in Iowa that week",
+       "fr": "non dite ; le dirigeable fut signalé nuit après nuit en Iowa cette semaine-là"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "lightPollution": {
+  "value": 21,
+  "basis": "assumed",
+  "rationale": {
+   "en": "a town of some 8,000 in 1897, at 1 am",
+   "fr": "une ville d'environ 8 000 habitants en 1897, à 1 h du matin"
+  }
+ },
+ "timeline": {
+  "keyframes": [
+   {
+    "t": 0,
+    "shapes": [
+     {
+      "sourceId": "green",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.15,
+       "color": "#30ff70",
+       "selected": false,
+       "title": {
+        "en": "A green lamp in front",
+        "fr": "Une lampe verte à l'avant"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 299.0,
+         "altitudeDeg": 5.7
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "coming \"from Cedar Falls\", west-north-west of the city; how far off it was first seen is not said: 3 km supposed; \"In the rear it carried a red light and in front a green lamp\"; its height is not given (300 m supposed), nor the lamps' spacing (16 m supposed)",
+         "fr": "venant « de Cedar Falls », à l'ouest-nord-ouest de la ville ; à quelle distance elle fut vue d'abord n'est pas dit : 3 km supposés ; « À l'arrière il portait une lumière rouge et à l'avant une lampe verte » ; sa hauteur n'est pas donnée (300 m supposés), ni l'écartement des feux (16 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"The air ship. It was seen flying over Waterloo this morning\", Waterloo Daily Courier, 1897-04-08, in T. E. Bullard, The Airship File (1982), p. 105",
+          "fr": "« The air ship. It was seen flying over Waterloo this morning », Waterloo Daily Courier, 8 avril 1897, dans T. E. Bullard, The Airship File (1982), p. 105"
+         },
+         "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=126"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "red",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.15,
+       "color": "#ff3020",
+       "selected": false,
+       "title": {
+        "en": "A red light in the rear",
+        "fr": "Une lumière rouge à l'arrière"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 299.0,
+         "altitudeDeg": 5.67
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "coming \"from Cedar Falls\", west-north-west of the city; how far off it was first seen is not said: 3 km supposed; \"In the rear it carried a red light and in front a green lamp\"; its height is not given (300 m supposed), nor the lamps' spacing (16 m supposed)",
+         "fr": "venant « de Cedar Falls », à l'ouest-nord-ouest de la ville ; à quelle distance elle fut vue d'abord n'est pas dit : 3 km supposés ; « À l'arrière il portait une lumière rouge et à l'avant une lampe verte » ; sa hauteur n'est pas donnée (300 m supposés), ni l'écartement des feux (16 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"The air ship. It was seen flying over Waterloo this morning\", Waterloo Daily Courier, 1897-04-08, in T. E. Bullard, The Airship File (1982), p. 105",
+          "fr": "« The air ship. It was seen flying over Waterloo this morning », Waterloo Daily Courier, 8 avril 1897, dans T. E. Bullard, The Airship File (1982), p. 105"
+         },
+         "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=126"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 150000,
+    "shapes": [
+     {
+      "sourceId": "green",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.15,
+       "color": "#30ff70",
+       "selected": false,
+       "title": {
+        "en": "A green lamp in front",
+        "fr": "Une lampe verte à l'avant"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 180.0,
+         "altitudeDeg": 88.46
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "\"It passed over the city\"; \"In the rear it carried a red light and in front a green lamp\"; its height is not given (300 m supposed), nor the lamps' spacing (16 m supposed)",
+         "fr": "« Il passa au-dessus de la ville » ; « À l'arrière il portait une lumière rouge et à l'avant une lampe verte » ; sa hauteur n'est pas donnée (300 m supposés), ni l'écartement des feux (16 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"The air ship. It was seen flying over Waterloo this morning\", Waterloo Daily Courier, 1897-04-08, in T. E. Bullard, The Airship File (1982), p. 105",
+          "fr": "« The air ship. It was seen flying over Waterloo this morning », Waterloo Daily Courier, 8 avril 1897, dans T. E. Bullard, The Airship File (1982), p. 105"
+         },
+         "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=126"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "red",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.15,
+       "color": "#ff3020",
+       "selected": false,
+       "title": {
+        "en": "A red light in the rear",
+        "fr": "Une lumière rouge à l'arrière"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 0.0,
+         "altitudeDeg": 88.46
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "\"It passed over the city\"; \"In the rear it carried a red light and in front a green lamp\"; its height is not given (300 m supposed), nor the lamps' spacing (16 m supposed)",
+         "fr": "« Il passa au-dessus de la ville » ; « À l'arrière il portait une lumière rouge et à l'avant une lampe verte » ; sa hauteur n'est pas donnée (300 m supposés), ni l'écartement des feux (16 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"The air ship. It was seen flying over Waterloo this morning\", Waterloo Daily Courier, 1897-04-08, in T. E. Bullard, The Airship File (1982), p. 105",
+          "fr": "« The air ship. It was seen flying over Waterloo this morning », Waterloo Daily Courier, 8 avril 1897, dans T. E. Bullard, The Airship File (1982), p. 105"
+         },
+         "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=126"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 300000,
+    "shapes": [
+     {
+      "sourceId": "green",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.15,
+       "color": "#30ff70",
+       "selected": false,
+       "title": {
+        "en": "A green lamp in front",
+        "fr": "Une lampe verte à l'avant"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 180.0,
+         "altitudeDeg": 5.67
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "\"It was going in a southerly direction\"; where it went out of sight is not said: 3 km supposed; \"In the rear it carried a red light and in front a green lamp\"; its height is not given (300 m supposed), nor the lamps' spacing (16 m supposed)",
+         "fr": "« Il allait vers le sud » ; où il disparut n'est pas dit : 3 km supposés ; « À l'arrière il portait une lumière rouge et à l'avant une lampe verte » ; sa hauteur n'est pas donnée (300 m supposés), ni l'écartement des feux (16 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"The air ship. It was seen flying over Waterloo this morning\", Waterloo Daily Courier, 1897-04-08, in T. E. Bullard, The Airship File (1982), p. 105",
+          "fr": "« The air ship. It was seen flying over Waterloo this morning », Waterloo Daily Courier, 8 avril 1897, dans T. E. Bullard, The Airship File (1982), p. 105"
+         },
+         "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=126"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "red",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.15,
+       "color": "#ff3020",
+       "selected": false,
+       "title": {
+        "en": "A red light in the rear",
+        "fr": "Une lumière rouge à l'arrière"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 180.0,
+         "altitudeDeg": 5.7
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "\"It was going in a southerly direction\"; where it went out of sight is not said: 3 km supposed; \"In the rear it carried a red light and in front a green lamp\"; its height is not given (300 m supposed), nor the lamps' spacing (16 m supposed)",
+         "fr": "« Il allait vers le sud » ; où il disparut n'est pas dit : 3 km supposés ; « À l'arrière il portait une lumière rouge et à l'avant une lampe verte » ; sa hauteur n'est pas donnée (300 m supposés), ni l'écartement des feux (16 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"The air ship. It was seen flying over Waterloo this morning\", Waterloo Daily Courier, 1897-04-08, in T. E. Bullard, The Airship File (1982), p. 105",
+          "fr": "« The air ship. It was seen flying over Waterloo this morning », Waterloo Daily Courier, 8 avril 1897, dans T. E. Bullard, The Airship File (1982), p. 105"
+         },
+         "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=126"
+        }
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "milestones": [
+  {
+   "t": 0,
+   "label": "A",
+   "note": {
+    "en": "Coming from Cedar Falls, west-north-west. Betelgeuse set some two hours ago.",
+    "fr": "Il vient de Cedar Falls, à l'ouest-nord-ouest. Bételgeuse s'est couchée il y a environ deux heures."
+   }
+  },
+  {
+   "t": 150000,
+   "label": "B",
+   "note": {
+    "en": "1:00: over the city, red in the rear, green in front.",
+    "fr": "1 h : au-dessus de la ville, rouge à l'arrière, vert à l'avant."
+   }
+  },
+  {
+   "t": 300000,
+   "label": "C",
+   "note": {
+    "en": "Gone south.",
+    "fr": "Parti vers le sud."
+   }
+  }
+ ],
+ "tags": [
+  "NL",
+  "airship",
+  "1897 wave"
+ ],
+ "sources": [
+  {
+   "title": "The Air Ship. It Was Seen Flying Over Waterloo this Morning",
+   "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=126",
+   "publication": {
+    "publisher": "Waterloo Daily Courier",
+    "time": "1897-04-08"
+   }
+  },
+  {
+   "title": "The Airship File",
+   "authors": [
+    "Thomas E. Bullard"
+   ],
+   "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=126",
+   "publication": {
+    "time": "1982"
+   }
+  },
+  {
+   "title": "Coded dataset (unit 283)",
+   "authors": [
+    "Stéphane C. Baron",
+    "Clara Guimbert"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.24804404",
+   "publication": {
+    "publisher": "Zenodo",
+    "time": "2026"
+   }
+  },
+  {
+   "title": "The social production of the extraordinary: A symmetrical approach to the phantom airships (1896-1897)",
+   "authors": [
+    "Stéphane C. Baron",
+    "Clara Guimbert"
+   ],
+   "url": "https://rr0.org/time/2/0/2/6/12/04/Baron-Guimbert_TheSocialProductionOfTheExtraordinary_PraxisSociologica/",
+   "publication": {
+    "publisher": "Praxis Sociológica",
+    "time": "2026-12-04"
+   }
+  }
+ ],
+  "snapshots": {
+    "relief": {
+      "src": "observer-waterloo-casebeer-ewald.relief.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Relief © IGN, LiDAR HD and RGE ALTI (Licence Ouverte 2.0) in France; © AWS Open Data (SRTM, ETOPO1) elsewhere"
+    },
+    "imagery": {
+      "src": "observer-waterloo-casebeer-ewald.imagery.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community · USFS NLCD TCC 1985",
+      "observationYear": 1897
+    },
+    "map": {
+      "src": "observer-waterloo-casebeer-ewald.map.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+    },
+    "roads": {
+      "src": "observer-waterloo-casebeer-ewald.roads.json",
+      "playbackSrc": "playback.369af748702aca93cd36.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Roads © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+    },
+    "water": {
+      "src": "observer-waterloo-casebeer-ewald.water.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Water © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere"
+    },
+    "railways": {
+      "src": "observer-waterloo-casebeer-ewald.railways.json",
+      "playbackSrc": "playback.3fc62050d1a7d252f46f.json",
+      "takenOn": "2026-12-21",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    "crops": {
+      "src": "observer-waterloo-casebeer-ewald.crops.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+    }
+  }
+}

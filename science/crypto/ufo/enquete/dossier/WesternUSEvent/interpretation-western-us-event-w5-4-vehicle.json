@@ -1137,7 +1137,8 @@
      "northM": -197.55,
      "headingDeg": 188.0
     }
-   ]
+   ],
+   "localEdit": {"eastM":79.94,"northM":594.66}
   }
  ],
  "interpretation": {
@@ -3031,6 +3032,11 @@
  },
  "image": "https://ufoathome.org/demo-data/share/western-us-event-w5-4.jpg",
  "snapshots": {
+    "crops": {
+      "src": "observer-western-us-event-w5-4.crops.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+    },
   "relief": {
    "src": "observer-western-us-event-w5-4.relief.zip",
    "takenOn": "2026-10-25",
@@ -3043,6 +3049,7 @@
   },
   "roads": {
    "src": "observer-western-us-event-w5-4.roads.json",
+   "playbackSrc": "playback.92e977d9621020de692f.json",
    "takenOn": "2026-10-25",
    "attribution": "Roads © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
   },

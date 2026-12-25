@@ -3196,7 +3196,8 @@
    "occludesSourceIds": [
     "disc"
    ],
-   "aircraftSound": "airliner-narrow"
+   "aircraftSound": "airliner-narrow",
+   "localEdit": {"eastM":0.3,"northM":0.63}
   },
   {
    "id": "af3532-captain",

@@ -1,0 +1,471 @@
+{
+ "version": 5,
+ "id": "1896-11-17-Sacramento-SnyderGC",
+ "time": {
+  "value": "1896-11-17T18:50:00",
+  "basis": "stated",
+  "rationale": {
+   "en": "\"about ten minutes before 7 o'clock\" (Snyder, Sacramento Evening Bee); the light had been in sight for some minutes already, \"for more than a half-hour\" in all",
+   "fr": "« vers 7 heures moins dix » (Snyder, Sacramento Evening Bee) ; la lumière était en vue depuis quelques minutes, « plus d'une demi-heure » en tout"
+  },
+  "source": {
+   "document": {
+    "en": "Sacramento Evening Bee, 1896-11-18 (as transcribed by Patrick Gross)",
+    "fr": "Sacramento Evening Bee, 18 novembre 1896 (transcription de Patrick Gross)"
+   },
+   "url": "https://ufology.patrickgross.org/htm/airships.htm"
+  }
+ },
+ "utcOffsetHours": {
+  "value": -8,
+  "basis": "assumed",
+  "rationale": {
+   "en": "Pacific standard time, the railway time Sacramento kept since 1883; no newspaper says which time it gives",
+   "fr": "heure normale du Pacifique, l'heure des chemins de fer que Sacramento suivait depuis 1883 ; aucun journal ne dit quelle heure il donne"
+  }
+ },
+ "timeZone": "America/Los_Angeles",
+ "durationSeconds": {
+  "value": 1800,
+  "basis": "stated",
+  "rationale": {
+   "en": "\"in sight for more than a half-hour\" (Record-Union), \"visible for upward of thirty minutes\" (Vogel, Call)",
+   "fr": "« en vue plus d'une demi-heure » (Record-Union), « visible plus de trente minutes » (Vogel, Call)"
+  },
+  "source": {
+   "document": {
+    "en": "\"What was it?\", Sacramento Daily Record-Union, 1896-11-18, p. 4",
+    "fr": "« What was it? », Sacramento Daily Record-Union, 18 novembre 1896, p. 4"
+   },
+   "url": "https://www.loc.gov/resource/sn82015104/1896-11-18/ed-1/?sp=4"
+  }
+ },
+ "place": {
+  "value": {
+   "name": "27th and P Streets, Sacramento, California",
+   "locations": [
+    {
+     "lat": 38.567447,
+     "lng": -121.473315
+    }
+   ]
+  },
+  "basis": "assumed",
+  "rationale": {
+   "en": "Snyder saw the light \"above, approximately, Twenty-Seventh and P Streets\" and says it \"passed over this building\", the car barn, whose address is not given: taken below that corner",
+   "fr": "Snyder vit la lumière « à peu près au-dessus de la 27e rue et de P Street » et dit qu'elle « passa au-dessus de ce bâtiment », le dépôt des tramways, dont l'adresse n'est pas donnée : pris sous ce carrefour"
+  },
+  "source": {
+   "document": {
+    "en": "Sacramento Evening Bee, 1896-11-18 (as transcribed by Patrick Gross)",
+    "fr": "Sacramento Evening Bee, 18 novembre 1896 (transcription de Patrick Gross)"
+   },
+   "url": "https://ufology.patrickgross.org/htm/airships.htm"
+  }
+ },
+ "observer": {
+  "id": "SnyderGC",
+  "title": "G. C. Snyder"
+ },
+ "account": {
+  "source": {
+   "value": "press",
+   "basis": "stated",
+   "rationale": {
+    "en": "told to the Sacramento Evening Bee and the San Francisco Call the next day",
+    "fr": "racontée au Sacramento Evening Bee et au San Francisco Call le lendemain"
+   },
+   "source": {
+    "document": {
+     "en": "Sacramento Evening Bee, 1896-11-18 (as transcribed by Patrick Gross)",
+     "fr": "Sacramento Evening Bee, 18 novembre 1896 (transcription de Patrick Gross)"
+    },
+    "url": "https://ufology.patrickgross.org/htm/airships.htm"
+   }
+  }
+ },
+ "description": {
+  "en": "\"About ten minutes before 7 o'clock, I saw a light, which was then above, approximately, Twenty-Seventh and P Streets, sailing in a southwesterly direction. It was a white light.\" It \"passed over this building\", but \"at too great an elevation\" to make out more. Hundreds of people in Sacramento saw \"a big ball of fire, like an electric light\" come out of the east and go south-west over the city for more than half an hour, under heavy clouds, until it disappeared \"in the mist and darkness\".",
+  "fr": "« Vers 7 heures moins dix, j'ai vu une lumière, qui était alors à peu près au-dessus de la 27e rue et de P Street, filant vers le sud-ouest. C'était une lumière blanche. » Elle « passa au-dessus de ce bâtiment », mais « à une trop grande hauteur » pour en voir plus. Des centaines de personnes à Sacramento virent « une grosse boule de feu, comme une lampe électrique » venir de l'est et passer au-dessus de la ville vers le sud-ouest pendant plus d'une demi-heure, sous d'épais nuages, jusqu'à disparaître « dans la brume et l'obscurité »."
+ },
+ "instrument": "eye",
+ "observerTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "pose": {
+     "lat": 38.567447,
+     "lng": -121.473315,
+     "elevationM": 0,
+     "fovDeg": 60,
+     "headingDeg": 60,
+     "pitchDeg": 8
+    }
+   },
+   {
+    "t": 450000,
+    "pose": {
+     "headingDeg": 62,
+     "pitchDeg": 30
+    }
+   },
+   {
+    "t": 900000,
+    "pose": {
+     "headingDeg": 225,
+     "pitchDeg": 60
+    }
+   },
+   {
+    "t": 1350000,
+    "pose": {
+     "headingDeg": 225,
+     "pitchDeg": 20
+    }
+   },
+   {
+    "t": 1800000,
+    "pose": {
+     "headingDeg": 225,
+     "pitchDeg": 8
+    }
+   }
+  ]
+ },
+ "weatherTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "weather": {
+     "cloudCover": {
+      "value": 1,
+      "basis": "stated",
+      "rationale": {
+       "en": "\"The sky was obscured by heavy clouds\" (Call, Nov. 18); the light went out of sight \"in the mist\" (Record-Union). Rain is said only by later books",
+       "fr": "« Le ciel était masqué par d'épais nuages » (Call, 18 nov.) ; la lumière disparut « dans la brume » (Record-Union). La pluie n'est dite que par des livres plus tardifs"
+      },
+      "source": {
+       "document": {
+        "en": "\"Claim they saw a flying airship\", San Francisco Call, 1896-11-18, p. 3",
+        "fr": "« Claim they saw a flying airship », San Francisco Call, 18 novembre 1896, p. 3"
+       },
+       "url": "https://chroniclingamerica.loc.gov/lccn/sn85066387/1896-11-18/ed-1/seq-3/"
+      }
+     },
+     "cloudBaseM": {
+      "value": 900,
+      "basis": "assumed",
+      "rationale": {
+       "en": "the light flew under the clouds at up to 2000 feet (610 m): the base was higher, how much is not said",
+       "fr": "la lumière volait sous les nuages jusqu'à 2000 pieds (610 m) : la base était plus haute, de combien n'est pas dit"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "lightPollution": {
+  "value": 19.5,
+  "basis": "assumed",
+  "rationale": {
+   "en": "a town of some 30,000 lit by electric arc lamps in 1896, under clouds that sent its light back",
+   "fr": "une ville d'environ 30 000 habitants éclairée par des lampes à arc en 1896, sous des nuages qui lui renvoyaient sa lumière"
+  }
+ },
+ "timeline": {
+  "keyframes": [
+   {
+    "t": 0,
+    "shapes": [
+     {
+      "sourceId": "light",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.6,
+       "brightness": 0.5,
+       "color": "#fff4e0",
+       "selected": false,
+       "title": {
+        "en": "A white light like an electric light",
+        "fr": "Une lumière blanche comme une lampe électrique"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.05,
+         "heightDeg": 0.05
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 60.0,
+         "altitudeDeg": 4.95
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "where it was first seen: \"approaching from a northeasterly direction\" at \"about 1000 feet high\" (Call, Nov. 18); \"It came out of the East\" (Bee). How far off is not said: 3.5 km supposed",
+         "fr": "où elle fut vue d'abord : « venant du nord-est » à « environ 1000 pieds » (Call, 18 nov.) ; « Elle vint de l'Est » (Bee). La distance n'est pas dite : 3,5 km supposés"
+        },
+        "source": {
+         "document": {
+          "en": "\"Claim they saw a flying airship\", San Francisco Call, 1896-11-18, p. 3",
+          "fr": "« Claim they saw a flying airship », San Francisco Call, 18 novembre 1896, p. 3"
+         },
+         "url": "https://chroniclingamerica.loc.gov/lccn/sn85066387/1896-11-18/ed-1/seq-3/"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 900000,
+    "shapes": [
+     {
+      "sourceId": "light",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.6,
+       "brightness": 0.5,
+       "color": "#fff4e0",
+       "selected": false,
+       "title": {
+        "en": "A white light like an electric light",
+        "fr": "Une lumière blanche comme une lampe électrique"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.05,
+         "heightDeg": 0.05
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 225,
+         "altitudeDeg": 88.5
+        },
+        "basis": "derived",
+        "rationale": {
+         "en": "\"about ten minutes before 7 o'clock, I saw a light, which was then above, approximately, Twenty-Seventh and P Streets\" (Snyder); near the city \"it arose to probably an elevation of 2000 feet\" (Call, Nov. 18)",
+         "fr": "« vers 7 heures moins dix, j'ai vu une lumière, qui était alors à peu près au-dessus de la 27e rue et de P Street » (Snyder) ; près de la ville « elle s'éleva à probablement 2000 pieds » (Call, 18 nov.)"
+        },
+        "source": {
+         "document": {
+          "en": "Sacramento Evening Bee, 1896-11-18 (as transcribed by Patrick Gross)",
+          "fr": "Sacramento Evening Bee, 18 novembre 1896 (transcription de Patrick Gross)"
+         },
+         "url": "https://ufology.patrickgross.org/htm/airships.htm"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 1800000,
+    "shapes": [
+     {
+      "sourceId": "light",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.6,
+       "brightness": 0.5,
+       "color": "#fff4e0",
+       "selected": false,
+       "title": {
+        "en": "A white light like an electric light",
+        "fr": "Une lumière blanche comme une lampe électrique"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.05,
+         "heightDeg": 0.05
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 225.0,
+         "altitudeDeg": 9.86
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "\"sailing in a southwesterly direction\" (Snyder), \"finally disappearing in the mist and darkness\" (Record-Union), \"visible for upward of thirty minutes\" (Call): where it went out of sight is not said, 3.5 km supposed",
+         "fr": "« filant vers le sud-ouest » (Snyder), « disparaissant enfin dans la brume et l'obscurité » (Record-Union), « visible plus d'une demi-heure » (Call) : où elle disparut n'est pas dit, 3,5 km supposés"
+        },
+        "source": {
+         "document": {
+          "en": "\"What was it?\", Sacramento Daily Record-Union, 1896-11-18, p. 4",
+          "fr": "« What was it? », Sacramento Daily Record-Union, 18 novembre 1896, p. 4"
+         },
+         "url": "https://www.loc.gov/resource/sn82015104/1896-11-18/ed-1/?sp=4"
+        }
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "milestones": [
+  {
+   "t": 0,
+   "label": "A",
+   "note": {
+    "en": "It comes out of the east-north-east, about 1000 feet up.",
+    "fr": "Elle arrive de l'est-nord-est, à environ 1000 pieds."
+   }
+  },
+  {
+   "t": 900000,
+   "label": "B",
+   "note": {
+    "en": "18:50: above 27th and P Streets, Snyder's car barn.",
+    "fr": "18 h 50 : au-dessus de la 27e rue et de P Street, le dépôt de Snyder."
+   }
+  },
+  {
+   "t": 1800000,
+   "label": "C",
+   "note": {
+    "en": "Gone south-west \"in the mist and darkness\". Betelgeuse rises at 19:35 in the east.",
+    "fr": "Disparue au sud-ouest « dans la brume et l'obscurité ». Bételgeuse se lève à 19 h 35, à l'est."
+   }
+  }
+ ],
+ "tags": [
+  "NL",
+  "airship",
+  "1896 wave"
+ ],
+ "sources": [
+  {
+   "title": "G. C. Snyder's account",
+   "url": "https://ufology.patrickgross.org/htm/airships.htm",
+   "publication": {
+    "publisher": "Sacramento Evening Bee",
+    "time": "1896-11-18"
+   }
+  },
+  {
+   "title": "What Was It?",
+   "url": "https://www.loc.gov/resource/sn82015104/1896-11-18/ed-1/?sp=4",
+   "publication": {
+    "publisher": "Sacramento Daily Record-Union",
+    "time": "1896-11-18"
+   }
+  },
+  {
+   "title": "Claim They Saw a Flying Airship",
+   "url": "https://chroniclingamerica.loc.gov/lccn/sn85066387/1896-11-18/ed-1/seq-3/",
+   "publication": {
+    "publisher": "San Francisco Call",
+    "time": "1896-11-18"
+   }
+  },
+  {
+   "title": "Strange Craft of the Sky",
+   "url": "https://chroniclingamerica.loc.gov/lccn/sn85066387/1896-11-19/ed-1/seq-1/",
+   "publication": {
+    "publisher": "San Francisco Call",
+    "time": "1896-11-19"
+   }
+  },
+  {
+   "title": "The social production of the extraordinary: A symmetrical approach to the phantom airships (1896-1897)",
+   "authors": [
+    "Stéphane C. Baron",
+    "Clara Guimbert"
+   ],
+   "url": "https://rr0.org/time/2/0/2/6/12/04/Baron-Guimbert_TheSocialProductionOfTheExtraordinary_PraxisSociologica/",
+   "publication": {
+    "publisher": "Praxis Sociológica",
+    "time": "2026-12-04"
+   }
+  },
+  {
+   "title": "L'airship de Sacramento",
+   "url": "https://rr0.org/time/1/8/9/6/11/17/SacramentoAirship/",
+   "publication": {
+    "publisher": "RR0"
+   }
+  }
+ ],
+  "snapshots": {
+    "relief": {
+      "src": "observer-sacramento-snyder.relief.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Relief © IGN, LiDAR HD and RGE ALTI (Licence Ouverte 2.0) in France; © AWS Open Data (SRTM, ETOPO1) elsewhere"
+    },
+    "imagery": {
+      "src": "observer-sacramento-snyder.imagery.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community · USFS NLCD TCC 1985",
+      "observationYear": 1896
+    },
+    "map": {
+      "src": "observer-sacramento-snyder.map.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+    },
+    "roads": {
+      "src": "observer-sacramento-snyder.roads.json",
+      "playbackSrc": "playback.2aa4ad96d6c87280de57.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Roads © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+    },
+    "water": {
+      "src": "observer-sacramento-snyder.water.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Water © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere"
+    },
+    "railways": {
+      "src": "observer-sacramento-snyder.railways.json",
+      "playbackSrc": "playback.a7ed12b3a3e7f5cf145a.json",
+      "takenOn": "2026-12-21",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    "crops": {
+      "src": "observer-sacramento-snyder.crops.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+    }
+  }
+}

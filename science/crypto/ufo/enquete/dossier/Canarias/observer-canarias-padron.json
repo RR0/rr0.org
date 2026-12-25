@@ -1,0 +1,5414 @@
+{
+ "version": 5,
+ "id": "1976-06-22-Padron",
+ "time": {
+  "value": "1976-06-22T22:30:00",
+  "basis": "stated",
+  "rationale": {
+   "en": "\"eran las 22:30 horas\"",
+   "fr": "« il était 22 h 30 »"
+  },
+  "source": {
+   "document": {
+    "en": "Dr F. J. Padrón León, Spanish Air Force file 760622, quoted by R. Campo Pérez",
+    "fr": "Dr F. J. Padrón León, dossier 760622 de l'armée de l'Air espagnole, cité par R. Campo Pérez"
+   },
+   "at": "pp. 32-36",
+   "url": "https://naukas.com/2016/06/22/dos-gigantes-rojos-cabalgando-un-misil/"
+  }
+ },
+ "utcOffsetHours": {
+  "value": 1,
+  "basis": "stated",
+  "rationale": {
+   "en": "local time, as in the same file: \"21:27Z (22:27 hora local)\"",
+   "fr": "heure locale, comme dans le même dossier : « 21:27Z (22:27 heure locale) »"
+  },
+  "source": {
+   "document": {
+    "en": "Commander of the Atrevida, Spanish Air Force file 760622, quoted by R. Campo Pérez",
+    "fr": "Commandant de l'Atrevida, dossier 760622 de l'armée de l'Air espagnole, cité par R. Campo Pérez"
+   },
+   "at": "p. 66",
+   "url": "https://naukas.com/2016/06/22/dos-gigantes-rojos-cabalgando-un-misil/"
+  }
+ },
+ "durationSeconds": {
+  "value": 240,
+  "basis": "assumed",
+  "rationale": {
+   "en": "no duration is given for any part of his account: the pace of the scenes is supposed",
+   "fr": "aucune durée n'est donnée pour aucune partie de son récit : le rythme des scènes est supposé"
+  }
+ },
+ "place": {
+  "value": {
+   "name": "Las Rosas, Gáldar, Gran Canaria",
+   "locations": [
+    {
+     "lat": 28.111109,
+     "lng": -15.6809
+    }
+   ]
+  },
+  "basis": "derived",
+  "rationale": {
+   "en": "Las Rosas, Gáldar, \"al remontar el último repecho fuerte del camino\": the road into the hamlet; the house is not located",
+   "fr": "Las Rosas, Gáldar, « en gravissant la dernière forte côte du chemin » : la route qui entre dans le hameau ; la maison n'est pas située"
+  },
+  "source": {
+   "document": {
+    "en": "Dr F. J. Padrón León, Spanish Air Force file 760622, quoted by R. Campo Pérez",
+    "fr": "Dr F. J. Padrón León, dossier 760622 de l'armée de l'Air espagnole, cité par R. Campo Pérez"
+   },
+   "at": "pp. 32-36",
+   "url": "https://naukas.com/2016/06/22/dos-gigantes-rojos-cabalgando-un-misil/"
+  }
+ },
+ "observer": {
+  "id": "PadronLeonFranciscoJulio",
+  "title": {
+   "en": "Dr Francisco Julio Padrón León, physician",
+   "fr": "Dr Francisco Julio Padrón León, médecin"
+  }
+ },
+ "description": {
+  "en": "Called to a sick woman in Las Rosas, the physician of Guía rides in a taxi with the driver and one of her sons. On the last steep climb the headlights catch a slightly luminous sphere, still and very close to the ground, so transparent that the stars show through, of a faint electric blue. In its lower third he sees an aluminium-coloured platform, three large consoles and two huge figures, 2.5 to 3 m tall, all in red, facing each other, always in profile. The driver sees it too. As the car reaches the house a bluish smoke comes out of a central tube and spreads inside the sphere, which grows as huge as a 20-storey house, the platform and the figures keeping their size, and rises slowly with, it seems to him, a very faint whistling. High up, it moves slowly towards Tenerife, then at enormous speed, dissolves into a bluish spindle with red underneath, a white halo then a blue one, and is gone.",
+  "fr": "Appelé auprès d'une malade à Las Rosas, le médecin de Guía est dans un taxi avec le chauffeur et l'un des fils de celle-ci. Dans la dernière forte côte, les phares éclairent une sphère un peu lumineuse, immobile et très près du sol, si transparente que les étoiles se voient au travers, d'un bleu électrique ténu. Dans son tiers inférieur, il voit une plate-forme couleur aluminium, trois grandes consoles et deux personnages énormes, de 2,50 à 3 m, tout en rouge, face à face, toujours de profil. Le chauffeur la voit aussi. Quand la voiture atteint la maison, une fumée bleutée sort d'un tube central et se répand dans la sphère, qui grossit jusqu'à la taille d'une maison de 20 étages, la plate-forme et les personnages gardant la leur, et s'élève lentement avec, lui semble-t-il, un sifflement très ténu. Une fois haute, elle va lentement vers Tenerife, puis à une vitesse énorme, se dissout en un fuseau bleuté, rouge en dessous, avec un halo blanc puis un bleu, et disparaît."
+ },
+ "tags": [
+  "entities",
+  "taxi",
+  "sphere",
+  "missile",
+  "twilight phenomenon"
+ ],
+ "sources": [
+  {
+   "title": "Dos gigantes rojos cabalgando un misil",
+   "url": "https://naukas.com/2016/06/22/dos-gigantes-rojos-cabalgando-un-misil/",
+   "publication": {
+    "publisher": "Naukas",
+    "time": "2016-06-22"
+   }
+  },
+  {
+   "title": "Canary Islands, June 22, 1976",
+   "url": "https://ufologie.patrickgross.org/htm/canaries.htm",
+   "publication": {
+    "publisher": "Patrick Gross"
+   }
+  }
+ ],
+ "instrument": "eye",
+ "summaryTime": 40,
+ "weatherTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "weather": {
+     "cloudCover": {
+      "value": 0,
+      "basis": "stated",
+      "rationale": {
+       "en": "\"a través de ella se podía ver las estrellas del cielo\"",
+       "fr": "« à travers elle on pouvait voir les étoiles du ciel »"
+      },
+      "source": {
+       "document": {
+        "en": "Dr F. J. Padrón León, Spanish Air Force file 760622, quoted by R. Campo Pérez",
+        "fr": "Dr F. J. Padrón León, dossier 760622 de l'armée de l'Air espagnole, cité par R. Campo Pérez"
+       },
+       "at": "pp. 32-36",
+       "url": "https://naukas.com/2016/06/22/dos-gigantes-rojos-cabalgando-un-misil/"
+      }
+     },
+     "lowerCloudCover": 0,
+     "highCloudCover": 0,
+     "cloudDarkness": 0,
+     "precipitationType": "none",
+     "precipitationIntensity": 0,
+     "storm": false,
+     "windDirectionDeg": 20,
+     "windSpeed": 4
+    }
+   }
+  ]
+ },
+ "observerTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "pose": {
+     "lat": 28.111066,
+     "lng": -15.680493,
+     "elevationM": 0,
+     "headingDeg": 272,
+     "pitchDeg": 9,
+     "fovDeg": 75
+    }
+   },
+   {
+    "t": 12000,
+    "pose": {
+     "lat": 28.111093,
+     "lng": -15.680773,
+     "elevationM": 0,
+     "headingDeg": 272,
+     "pitchDeg": 9,
+     "fovDeg": 75
+    }
+   },
+   {
+    "t": 20000,
+    "pose": {
+     "lat": 28.111109,
+     "lng": -15.6809,
+     "elevationM": 0,
+     "headingDeg": 272,
+     "pitchDeg": 9,
+     "fovDeg": 75
+    }
+   },
+   {
+    "t": 23000,
+    "pose": {
+     "lat": 28.111124,
+     "lng": -15.6809,
+     "elevationM": 0,
+     "headingDeg": 272,
+     "pitchDeg": 16,
+     "fovDeg": 75
+    }
+   },
+   {
+    "t": 30000,
+    "pose": {
+     "lat": 28.111132,
+     "lng": -15.6809,
+     "elevationM": 0,
+     "headingDeg": 272,
+     "pitchDeg": 20,
+     "fovDeg": 75
+    }
+   },
+   {
+    "t": 55000,
+    "pose": {
+     "lat": 28.111132,
+     "lng": -15.6809,
+     "elevationM": 0,
+     "headingDeg": 272,
+     "pitchDeg": 20,
+     "fovDeg": 75
+    }
+   },
+   {
+    "t": 80000,
+    "pose": {
+     "lat": 28.111132,
+     "lng": -15.6809,
+     "elevationM": 0,
+     "headingDeg": 272,
+     "pitchDeg": 27,
+     "fovDeg": 75
+    }
+   },
+   {
+    "t": 125000,
+    "pose": {
+     "lat": 28.111132,
+     "lng": -15.6809,
+     "elevationM": 0,
+     "headingDeg": 272,
+     "pitchDeg": 38,
+     "fovDeg": 75
+    }
+   },
+   {
+    "t": 160000,
+    "pose": {
+     "lat": 28.111132,
+     "lng": -15.6809,
+     "elevationM": 0,
+     "headingDeg": 281,
+     "pitchDeg": 14,
+     "fovDeg": 75
+    }
+   },
+   {
+    "t": 240000,
+    "pose": {
+     "lat": 28.111132,
+     "lng": -15.6809,
+     "elevationM": 0,
+     "headingDeg": 281,
+     "pitchDeg": 10,
+     "fovDeg": 75
+    }
+   }
+  ]
+ },
+ "timeline": {
+  "keyframes": [
+   {
+    "t": 0,
+    "shapes": [
+     {
+      "sourceId": "sphere",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#2f7dff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The transparent sphere, electric blue",
+        "fr": "La sphère transparente, bleu électrique"
+       },
+       "brightness": 0.35,
+       "transparency": 0.85,
+       "blur": 0.04,
+       "aim": {
+        "value": {
+         "azimuthDeg": 272,
+         "altitudeDeg": 11.16
+        },
+        "basis": "derived",
+        "rationale": {
+         "en": "no direction is given for the first sight; the file's sketch (p. 89) puts the great sphere towards Tenerife, to the left of the Teide, which bears 281 from here",
+         "fr": "aucune direction n'est donnée pour la première vue ; le croquis du dossier (p. 89) met la grande sphère vers Tenerife, à gauche du Teide, qui est au 281 d'ici"
+        },
+        "source": {
+         "document": {
+          "en": "Dr F. J. Padrón León, Spanish Air Force file 760622, quoted by R. Campo Pérez",
+          "fr": "Dr F. J. Padrón León, dossier 760622 de l'armée de l'Air espagnole, cité par R. Campo Pérez"
+         },
+         "at": "pp. 32-36",
+         "url": "https://naukas.com/2016/06/22/dos-gigantes-rojos-cabalgando-un-misil/"
+        }
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 23.4,
+         "heightDeg": 23.4
+        },
+        "basis": "derived",
+        "rationale": {
+         "en": "\"su radio era como de 30m\", then \"huge like a 20-story house\", which is the same size: 30 m is taken as its width before it grew, as Campo does, near the 25 by 20 m of the taxi driver. He gives no distance: 15 to 20 m to its nearest side, as Campo puts it",
+         "fr": "« son rayon était d'environ 30 m », puis « énorme comme une maison de 20 étages », ce qui est la même taille : 30 m est pris pour sa largeur avant qu'elle grossisse, comme le fait Campo, près des 25 m sur 20 du chauffeur. Il ne donne pas de distance : de 15 à 20 m jusqu'à son bord le plus proche, comme l'écrit Campo"
+        },
+        "source": {
+         "document": {
+          "en": "Dr F. J. Padrón León, Spanish Air Force file 760622, quoted by R. Campo Pérez",
+          "fr": "Dr F. J. Padrón León, dossier 760622 de l'armée de l'Air espagnole, cité par R. Campo Pérez"
+         },
+         "at": "pp. 32-36",
+         "url": "https://naukas.com/2016/06/22/dos-gigantes-rojos-cabalgando-un-misil/"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "platform",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#b4bac0",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The aluminium-coloured platform",
+        "fr": "La plate-forme couleur aluminium"
+       },
+       "brightness": 0.35,
+       "transparency": 0.1,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 6.92
+       },
+       "angular": {
+        "widthDeg": 21.7,
+        "heightDeg": 0.94
+       }
+      }
+     },
+     {
+      "sourceId": "tube",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#9cc4e8",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The semi-transparent central tube",
+        "fr": "Le tube central semi-transparent"
+       },
+       "brightness": 0.3,
+       "transparency": 0.75,
+       "blur": 0.1,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 13.05
+       },
+       "angular": {
+        "widthDeg": 1.23,
+        "heightDeg": 10.75
+       }
+      }
+     },
+     {
+      "sourceId": "console-1",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 1 of three",
+        "fr": "Console 1 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 268.05,
+        "altitudeDeg": 7.62
+       },
+       "angular": {
+        "widthDeg": 1.72,
+        "heightDeg": 1.25
+       }
+      }
+     },
+     {
+      "sourceId": "console-2",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 2 of three",
+        "fr": "Console 2 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 7.62
+       },
+       "angular": {
+        "widthDeg": 1.72,
+        "heightDeg": 1.25
+       }
+      }
+     },
+     {
+      "sourceId": "console-3",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 3 of three",
+        "fr": "Console 3 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 275.95,
+        "altitudeDeg": 7.62
+       },
+       "angular": {
+        "widthDeg": 1.72,
+        "heightDeg": 1.25
+       }
+      }
+     },
+     {
+      "sourceId": "figure-left",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 0.6000000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.6,
+         "y": 0
+        },
+        {
+         "x": 5,
+         "y": 1
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 2.6
+        },
+        {
+         "x": 3.6,
+         "y": 3.2
+        },
+        {
+         "x": 5.199999999999999,
+         "y": 4.6
+        },
+        {
+         "x": 7.4,
+         "y": 6.8
+        },
+        {
+         "x": 6.799999999999999,
+         "y": 7.6
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 6.4
+        },
+        {
+         "x": 4.6,
+         "y": 10
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 15
+        },
+        {
+         "x": 4.6,
+         "y": 19
+        },
+        {
+         "x": 6.6,
+         "y": 20
+        },
+        {
+         "x": 1,
+         "y": 20
+        },
+        {
+         "x": 1.4,
+         "y": 15
+        },
+        {
+         "x": 0.6000000000000001,
+         "y": 10
+        },
+        {
+         "x": 0,
+         "y": 6
+        },
+        {
+         "x": 0.8000000000000003,
+         "y": 3.6
+        },
+        {
+         "x": 0,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the left, in profile",
+        "fr": "Personnage en rouge, à gauche, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 0,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 269.95,
+        "altitudeDeg": 8.09
+       },
+       "angular": {
+        "widthDeg": 0.86,
+        "heightDeg": 2.15
+       }
+      }
+     },
+     {
+      "sourceId": "figure-right",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 6.800000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 0
+        },
+        {
+         "x": 2.4000000000000004,
+         "y": 1
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 2.6
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 3.2
+        },
+        {
+         "x": 2.200000000000001,
+         "y": 4.6
+        },
+        {
+         "x": 0,
+         "y": 6.8
+        },
+        {
+         "x": 0.6000000000000014,
+         "y": 7.6
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 6.4
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 10
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 15
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 19
+        },
+        {
+         "x": 0.8000000000000007,
+         "y": 20
+        },
+        {
+         "x": 6.4,
+         "y": 20
+        },
+        {
+         "x": 6,
+         "y": 15
+        },
+        {
+         "x": 6.800000000000001,
+         "y": 10
+        },
+        {
+         "x": 7.4,
+         "y": 6
+        },
+        {
+         "x": 6.6,
+         "y": 3.6
+        },
+        {
+         "x": 7.4,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the right, in profile",
+        "fr": "Personnage en rouge, à droite, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 0,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 274.05,
+        "altitudeDeg": 8.09
+       },
+       "angular": {
+        "widthDeg": 0.86,
+        "heightDeg": 2.15
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 12000,
+    "shapes": [
+     {
+      "sourceId": "sphere",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#2f7dff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The transparent sphere, electric blue",
+        "fr": "La sphère transparente, bleu électrique"
+       },
+       "brightness": 0.35,
+       "transparency": 0.85,
+       "blur": 0.04,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 17.63
+       },
+       "angular": {
+        "widthDeg": 37,
+        "heightDeg": 37
+       }
+      }
+     },
+     {
+      "sourceId": "platform",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#b4bac0",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The aluminium-coloured platform",
+        "fr": "La plate-forme couleur aluminium"
+       },
+       "brightness": 0.35,
+       "transparency": 0.1,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 11.06
+       },
+       "angular": {
+        "widthDeg": 33.96,
+        "heightDeg": 1.5
+       }
+      }
+     },
+     {
+      "sourceId": "tube",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#9cc4e8",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The semi-transparent central tube",
+        "fr": "Le tube central semi-transparent"
+       },
+       "brightness": 0.3,
+       "transparency": 0.75,
+       "blur": 0.1,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 20.47
+       },
+       "angular": {
+        "widthDeg": 1.91,
+        "heightDeg": 16.58
+       }
+      }
+     },
+     {
+      "sourceId": "console-1",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 1 of three",
+        "fr": "Console 1 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 265.66,
+        "altitudeDeg": 12.16
+       },
+       "angular": {
+        "widthDeg": 2.74,
+        "heightDeg": 1.99
+       }
+      }
+     },
+     {
+      "sourceId": "console-2",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 2 of three",
+        "fr": "Console 2 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 12.16
+       },
+       "angular": {
+        "widthDeg": 2.74,
+        "heightDeg": 1.99
+       }
+      }
+     },
+     {
+      "sourceId": "console-3",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 3 of three",
+        "fr": "Console 3 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 278.34,
+        "altitudeDeg": 12.16
+       },
+       "angular": {
+        "widthDeg": 2.74,
+        "heightDeg": 1.99
+       }
+      }
+     },
+     {
+      "sourceId": "figure-left",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 0.6000000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.6,
+         "y": 0
+        },
+        {
+         "x": 5,
+         "y": 1
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 2.6
+        },
+        {
+         "x": 3.6,
+         "y": 3.2
+        },
+        {
+         "x": 5.199999999999999,
+         "y": 4.6
+        },
+        {
+         "x": 7.4,
+         "y": 6.8
+        },
+        {
+         "x": 6.799999999999999,
+         "y": 7.6
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 6.4
+        },
+        {
+         "x": 4.6,
+         "y": 10
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 15
+        },
+        {
+         "x": 4.6,
+         "y": 19
+        },
+        {
+         "x": 6.6,
+         "y": 20
+        },
+        {
+         "x": 1,
+         "y": 20
+        },
+        {
+         "x": 1.4,
+         "y": 15
+        },
+        {
+         "x": 0.6000000000000001,
+         "y": 10
+        },
+        {
+         "x": 0,
+         "y": 6
+        },
+        {
+         "x": 0.8000000000000003,
+         "y": 3.6
+        },
+        {
+         "x": 0,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the left, in profile",
+        "fr": "Personnage en rouge, à gauche, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 0,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 268.69,
+        "altitudeDeg": 12.89
+       },
+       "angular": {
+        "widthDeg": 1.37,
+        "heightDeg": 3.41
+       }
+      }
+     },
+     {
+      "sourceId": "figure-right",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 6.800000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 0
+        },
+        {
+         "x": 2.4000000000000004,
+         "y": 1
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 2.6
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 3.2
+        },
+        {
+         "x": 2.200000000000001,
+         "y": 4.6
+        },
+        {
+         "x": 0,
+         "y": 6.8
+        },
+        {
+         "x": 0.6000000000000014,
+         "y": 7.6
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 6.4
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 10
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 15
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 19
+        },
+        {
+         "x": 0.8000000000000007,
+         "y": 20
+        },
+        {
+         "x": 6.4,
+         "y": 20
+        },
+        {
+         "x": 6,
+         "y": 15
+        },
+        {
+         "x": 6.800000000000001,
+         "y": 10
+        },
+        {
+         "x": 7.4,
+         "y": 6
+        },
+        {
+         "x": 6.6,
+         "y": 3.6
+        },
+        {
+         "x": 7.4,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the right, in profile",
+        "fr": "Personnage en rouge, à droite, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 0,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 275.31,
+        "altitudeDeg": 12.89
+       },
+       "angular": {
+        "widthDeg": 1.37,
+        "heightDeg": 3.41
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 20000,
+    "shapes": [
+     {
+      "sourceId": "sphere",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#2f7dff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The transparent sphere, electric blue",
+        "fr": "La sphère transparente, bleu électrique"
+       },
+       "brightness": 0.35,
+       "transparency": 0.85,
+       "blur": 0.04,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 23.75
+       },
+       "angular": {
+        "widthDeg": 50,
+        "heightDeg": 50
+       }
+      }
+     },
+     {
+      "sourceId": "platform",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#b4bac0",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The aluminium-coloured platform",
+        "fr": "La plate-forme couleur aluminium"
+       },
+       "brightness": 0.35,
+       "transparency": 0.1,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 15.15
+       },
+       "angular": {
+        "widthDeg": 45.15,
+        "heightDeg": 2.04
+       }
+      }
+     },
+     {
+      "sourceId": "tube",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#9cc4e8",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The semi-transparent central tube",
+        "fr": "Le tube central semi-transparent"
+       },
+       "brightness": 0.3,
+       "transparency": 0.75,
+       "blur": 0.1,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 27.34
+       },
+       "angular": {
+        "widthDeg": 2.51,
+        "heightDeg": 21.66
+       }
+      }
+     },
+     {
+      "sourceId": "console-1",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 1 of three",
+        "fr": "Console 1 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 263.25,
+        "altitudeDeg": 16.62
+       },
+       "angular": {
+        "widthDeg": 3.72,
+        "heightDeg": 2.7
+       }
+      }
+     },
+     {
+      "sourceId": "console-2",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 2 of three",
+        "fr": "Console 2 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 16.62
+       },
+       "angular": {
+        "widthDeg": 3.72,
+        "heightDeg": 2.7
+       }
+      }
+     },
+     {
+      "sourceId": "console-3",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 3 of three",
+        "fr": "Console 3 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 280.75,
+        "altitudeDeg": 16.62
+       },
+       "angular": {
+        "widthDeg": 3.72,
+        "heightDeg": 2.7
+       }
+      }
+     },
+     {
+      "sourceId": "figure-left",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 0.6000000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.6,
+         "y": 0
+        },
+        {
+         "x": 5,
+         "y": 1
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 2.6
+        },
+        {
+         "x": 3.6,
+         "y": 3.2
+        },
+        {
+         "x": 5.199999999999999,
+         "y": 4.6
+        },
+        {
+         "x": 7.4,
+         "y": 6.8
+        },
+        {
+         "x": 6.799999999999999,
+         "y": 7.6
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 6.4
+        },
+        {
+         "x": 4.6,
+         "y": 10
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 15
+        },
+        {
+         "x": 4.6,
+         "y": 19
+        },
+        {
+         "x": 6.6,
+         "y": 20
+        },
+        {
+         "x": 1,
+         "y": 20
+        },
+        {
+         "x": 1.4,
+         "y": 15
+        },
+        {
+         "x": 0.6000000000000001,
+         "y": 10
+        },
+        {
+         "x": 0,
+         "y": 6
+        },
+        {
+         "x": 0.8000000000000003,
+         "y": 3.6
+        },
+        {
+         "x": 0,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the left, in profile",
+        "fr": "Personnage en rouge, à gauche, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 0,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 267.43,
+        "altitudeDeg": 17.58
+       },
+       "angular": {
+        "widthDeg": 1.85,
+        "heightDeg": 4.62
+       }
+      }
+     },
+     {
+      "sourceId": "figure-right",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 6.800000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 0
+        },
+        {
+         "x": 2.4000000000000004,
+         "y": 1
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 2.6
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 3.2
+        },
+        {
+         "x": 2.200000000000001,
+         "y": 4.6
+        },
+        {
+         "x": 0,
+         "y": 6.8
+        },
+        {
+         "x": 0.6000000000000014,
+         "y": 7.6
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 6.4
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 10
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 15
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 19
+        },
+        {
+         "x": 0.8000000000000007,
+         "y": 20
+        },
+        {
+         "x": 6.4,
+         "y": 20
+        },
+        {
+         "x": 6,
+         "y": 15
+        },
+        {
+         "x": 6.800000000000001,
+         "y": 10
+        },
+        {
+         "x": 7.4,
+         "y": 6
+        },
+        {
+         "x": 6.6,
+         "y": 3.6
+        },
+        {
+         "x": 7.4,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the right, in profile",
+        "fr": "Personnage en rouge, à droite, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 0,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 276.57,
+        "altitudeDeg": 17.58
+       },
+       "angular": {
+        "widthDeg": 1.85,
+        "heightDeg": 4.62
+       }
+      }
+     },
+     {
+      "sourceId": "smoke",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#7fb0e6",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The bluish smoke, spreading along the inside of the sphere",
+        "fr": "La fumée bleutée, qui gagne le pourtour intérieur de la sphère"
+       },
+       "brightness": 0.35,
+       "blur": 0.7,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 36.22
+       },
+       "angular": {
+        "widthDeg": 2.28,
+        "heightDeg": 2.28
+       },
+       "transparency": 1
+      }
+     }
+    ]
+   },
+   {
+    "t": 30000,
+    "shapes": [
+     {
+      "sourceId": "sphere",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#2f7dff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The transparent sphere, electric blue",
+        "fr": "La sphère transparente, bleu électrique"
+       },
+       "brightness": 0.35,
+       "transparency": 0.85,
+       "blur": 0.04,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 23.75
+       },
+       "angular": {
+        "widthDeg": 50,
+        "heightDeg": 50
+       }
+      }
+     },
+     {
+      "sourceId": "platform",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#b4bac0",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The aluminium-coloured platform",
+        "fr": "La plate-forme couleur aluminium"
+       },
+       "brightness": 0.35,
+       "transparency": 0.1,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 15.15
+       },
+       "angular": {
+        "widthDeg": 45.15,
+        "heightDeg": 2.04
+       }
+      }
+     },
+     {
+      "sourceId": "tube",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#9cc4e8",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The semi-transparent central tube",
+        "fr": "Le tube central semi-transparent"
+       },
+       "brightness": 0.3,
+       "transparency": 0.75,
+       "blur": 0.1,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 27.34
+       },
+       "angular": {
+        "widthDeg": 2.51,
+        "heightDeg": 21.66
+       }
+      }
+     },
+     {
+      "sourceId": "smoke",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#7fb0e6",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The bluish smoke, spreading along the inside of the sphere",
+        "fr": "La fumée bleutée, qui gagne le pourtour intérieur de la sphère"
+       },
+       "brightness": 0.35,
+       "blur": 0.7,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 36.22
+       },
+       "angular": {
+        "widthDeg": 2.28,
+        "heightDeg": 2.28
+       },
+       "transparency": 0.9
+      }
+     },
+     {
+      "sourceId": "console-1",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 1 of three",
+        "fr": "Console 1 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 263.25,
+        "altitudeDeg": 16.62
+       },
+       "angular": {
+        "widthDeg": 3.72,
+        "heightDeg": 2.7
+       }
+      }
+     },
+     {
+      "sourceId": "console-2",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 2 of three",
+        "fr": "Console 2 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 16.62
+       },
+       "angular": {
+        "widthDeg": 3.72,
+        "heightDeg": 2.7
+       }
+      }
+     },
+     {
+      "sourceId": "console-3",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 3 of three",
+        "fr": "Console 3 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 280.75,
+        "altitudeDeg": 16.62
+       },
+       "angular": {
+        "widthDeg": 3.72,
+        "heightDeg": 2.7
+       }
+      }
+     },
+     {
+      "sourceId": "figure-left",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 0.6000000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.6,
+         "y": 0
+        },
+        {
+         "x": 5,
+         "y": 1
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 2.6
+        },
+        {
+         "x": 3.6,
+         "y": 3.2
+        },
+        {
+         "x": 5.199999999999999,
+         "y": 4.6
+        },
+        {
+         "x": 7.4,
+         "y": 6.8
+        },
+        {
+         "x": 6.799999999999999,
+         "y": 7.6
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 6.4
+        },
+        {
+         "x": 4.6,
+         "y": 10
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 15
+        },
+        {
+         "x": 4.6,
+         "y": 19
+        },
+        {
+         "x": 6.6,
+         "y": 20
+        },
+        {
+         "x": 1,
+         "y": 20
+        },
+        {
+         "x": 1.4,
+         "y": 15
+        },
+        {
+         "x": 0.6000000000000001,
+         "y": 10
+        },
+        {
+         "x": 0,
+         "y": 6
+        },
+        {
+         "x": 0.8000000000000003,
+         "y": 3.6
+        },
+        {
+         "x": 0,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the left, in profile",
+        "fr": "Personnage en rouge, à gauche, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 0,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 267.43,
+        "altitudeDeg": 17.58
+       },
+       "angular": {
+        "widthDeg": 1.85,
+        "heightDeg": 4.62
+       }
+      }
+     },
+     {
+      "sourceId": "figure-right",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 6.800000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 0
+        },
+        {
+         "x": 2.4000000000000004,
+         "y": 1
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 2.6
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 3.2
+        },
+        {
+         "x": 2.200000000000001,
+         "y": 4.6
+        },
+        {
+         "x": 0,
+         "y": 6.8
+        },
+        {
+         "x": 0.6000000000000014,
+         "y": 7.6
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 6.4
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 10
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 15
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 19
+        },
+        {
+         "x": 0.8000000000000007,
+         "y": 20
+        },
+        {
+         "x": 6.4,
+         "y": 20
+        },
+        {
+         "x": 6,
+         "y": 15
+        },
+        {
+         "x": 6.800000000000001,
+         "y": 10
+        },
+        {
+         "x": 7.4,
+         "y": 6
+        },
+        {
+         "x": 6.6,
+         "y": 3.6
+        },
+        {
+         "x": 7.4,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the right, in profile",
+        "fr": "Personnage en rouge, à droite, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 0,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 276.57,
+        "altitudeDeg": 17.58
+       },
+       "angular": {
+        "widthDeg": 1.85,
+        "heightDeg": 4.62
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 50000,
+    "shapes": [
+     {
+      "sourceId": "sphere",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#2f7dff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The transparent sphere, electric blue",
+        "fr": "La sphère transparente, bleu électrique"
+       },
+       "brightness": 0.35,
+       "transparency": 0.85,
+       "blur": 0.04,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 23.75
+       },
+       "angular": {
+        "widthDeg": 50,
+        "heightDeg": 50
+       }
+      }
+     },
+     {
+      "sourceId": "platform",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#b4bac0",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The aluminium-coloured platform",
+        "fr": "La plate-forme couleur aluminium"
+       },
+       "brightness": 0.35,
+       "transparency": 0.1,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 15.15
+       },
+       "angular": {
+        "widthDeg": 45.15,
+        "heightDeg": 2.04
+       }
+      }
+     },
+     {
+      "sourceId": "tube",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#9cc4e8",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The semi-transparent central tube",
+        "fr": "Le tube central semi-transparent"
+       },
+       "brightness": 0.3,
+       "transparency": 0.75,
+       "blur": 0.1,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 27.34
+       },
+       "angular": {
+        "widthDeg": 2.51,
+        "heightDeg": 21.66
+       }
+      }
+     },
+     {
+      "sourceId": "smoke",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#7fb0e6",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The bluish smoke, spreading along the inside of the sphere",
+        "fr": "La fumée bleutée, qui gagne le pourtour intérieur de la sphère"
+       },
+       "brightness": 0.35,
+       "blur": 0.7,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 23.75
+       },
+       "angular": {
+        "widthDeg": 50,
+        "heightDeg": 50
+       },
+       "transparency": 0.9
+      }
+     },
+     {
+      "sourceId": "console-1",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 1 of three",
+        "fr": "Console 1 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 263.25,
+        "altitudeDeg": 16.62
+       },
+       "angular": {
+        "widthDeg": 3.72,
+        "heightDeg": 2.7
+       }
+      }
+     },
+     {
+      "sourceId": "console-2",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 2 of three",
+        "fr": "Console 2 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 16.62
+       },
+       "angular": {
+        "widthDeg": 3.72,
+        "heightDeg": 2.7
+       }
+      }
+     },
+     {
+      "sourceId": "console-3",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 3 of three",
+        "fr": "Console 3 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 280.75,
+        "altitudeDeg": 16.62
+       },
+       "angular": {
+        "widthDeg": 3.72,
+        "heightDeg": 2.7
+       }
+      }
+     },
+     {
+      "sourceId": "figure-left",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 0.6000000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.6,
+         "y": 0
+        },
+        {
+         "x": 5,
+         "y": 1
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 2.6
+        },
+        {
+         "x": 3.6,
+         "y": 3.2
+        },
+        {
+         "x": 5.199999999999999,
+         "y": 4.6
+        },
+        {
+         "x": 7.4,
+         "y": 6.8
+        },
+        {
+         "x": 6.799999999999999,
+         "y": 7.6
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 6.4
+        },
+        {
+         "x": 4.6,
+         "y": 10
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 15
+        },
+        {
+         "x": 4.6,
+         "y": 19
+        },
+        {
+         "x": 6.6,
+         "y": 20
+        },
+        {
+         "x": 1,
+         "y": 20
+        },
+        {
+         "x": 1.4,
+         "y": 15
+        },
+        {
+         "x": 0.6000000000000001,
+         "y": 10
+        },
+        {
+         "x": 0,
+         "y": 6
+        },
+        {
+         "x": 0.8000000000000003,
+         "y": 3.6
+        },
+        {
+         "x": 0,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the left, in profile",
+        "fr": "Personnage en rouge, à gauche, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 0,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 267.43,
+        "altitudeDeg": 17.58
+       },
+       "angular": {
+        "widthDeg": 1.85,
+        "heightDeg": 4.62
+       }
+      }
+     },
+     {
+      "sourceId": "figure-right",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 6.800000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 0
+        },
+        {
+         "x": 2.4000000000000004,
+         "y": 1
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 2.6
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 3.2
+        },
+        {
+         "x": 2.200000000000001,
+         "y": 4.6
+        },
+        {
+         "x": 0,
+         "y": 6.8
+        },
+        {
+         "x": 0.6000000000000014,
+         "y": 7.6
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 6.4
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 10
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 15
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 19
+        },
+        {
+         "x": 0.8000000000000007,
+         "y": 20
+        },
+        {
+         "x": 6.4,
+         "y": 20
+        },
+        {
+         "x": 6,
+         "y": 15
+        },
+        {
+         "x": 6.800000000000001,
+         "y": 10
+        },
+        {
+         "x": 7.4,
+         "y": 6
+        },
+        {
+         "x": 6.6,
+         "y": 3.6
+        },
+        {
+         "x": 7.4,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the right, in profile",
+        "fr": "Personnage en rouge, à droite, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 0,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 276.57,
+        "altitudeDeg": 17.58
+       },
+       "angular": {
+        "widthDeg": 1.85,
+        "heightDeg": 4.62
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 80000,
+    "shapes": [
+     {
+      "sourceId": "sphere",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#2f7dff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The transparent sphere, electric blue",
+        "fr": "La sphère transparente, bleu électrique"
+       },
+       "brightness": 0.35,
+       "transparency": 0.85,
+       "blur": 0.04,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 42.52
+       },
+       "angular": {
+        "widthDeg": 85.7,
+        "heightDeg": 85.7
+       }
+      }
+     },
+     {
+      "sourceId": "platform",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#b4bac0",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The aluminium-coloured platform",
+        "fr": "La plate-forme couleur aluminium"
+       },
+       "brightness": 0.35,
+       "transparency": 0.1,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 15.15
+       },
+       "angular": {
+        "widthDeg": 45.15,
+        "heightDeg": 2.04
+       }
+      }
+     },
+     {
+      "sourceId": "tube",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#9cc4e8",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The semi-transparent central tube",
+        "fr": "Le tube central semi-transparent"
+       },
+       "brightness": 0.3,
+       "transparency": 0.75,
+       "blur": 0.1,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 27.34
+       },
+       "angular": {
+        "widthDeg": 2.51,
+        "heightDeg": 21.66
+       }
+      }
+     },
+     {
+      "sourceId": "smoke",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#7fb0e6",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The bluish smoke, spreading along the inside of the sphere",
+        "fr": "La fumée bleutée, qui gagne le pourtour intérieur de la sphère"
+       },
+       "brightness": 0.35,
+       "blur": 0.7,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 42.52
+       },
+       "angular": {
+        "widthDeg": 85.7,
+        "heightDeg": 85.7
+       },
+       "transparency": 0.9
+      }
+     },
+     {
+      "sourceId": "console-1",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 1 of three",
+        "fr": "Console 1 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 263.25,
+        "altitudeDeg": 16.62
+       },
+       "angular": {
+        "widthDeg": 3.72,
+        "heightDeg": 2.7
+       }
+      }
+     },
+     {
+      "sourceId": "console-2",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 2 of three",
+        "fr": "Console 2 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 16.62
+       },
+       "angular": {
+        "widthDeg": 3.72,
+        "heightDeg": 2.7
+       }
+      }
+     },
+     {
+      "sourceId": "console-3",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 3 of three",
+        "fr": "Console 3 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 280.75,
+        "altitudeDeg": 16.62
+       },
+       "angular": {
+        "widthDeg": 3.72,
+        "heightDeg": 2.7
+       }
+      }
+     },
+     {
+      "sourceId": "figure-left",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 0.6000000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.6,
+         "y": 0
+        },
+        {
+         "x": 5,
+         "y": 1
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 2.6
+        },
+        {
+         "x": 3.6,
+         "y": 3.2
+        },
+        {
+         "x": 5.199999999999999,
+         "y": 4.6
+        },
+        {
+         "x": 7.4,
+         "y": 6.8
+        },
+        {
+         "x": 6.799999999999999,
+         "y": 7.6
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 6.4
+        },
+        {
+         "x": 4.6,
+         "y": 10
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 15
+        },
+        {
+         "x": 4.6,
+         "y": 19
+        },
+        {
+         "x": 6.6,
+         "y": 20
+        },
+        {
+         "x": 1,
+         "y": 20
+        },
+        {
+         "x": 1.4,
+         "y": 15
+        },
+        {
+         "x": 0.6000000000000001,
+         "y": 10
+        },
+        {
+         "x": 0,
+         "y": 6
+        },
+        {
+         "x": 0.8000000000000003,
+         "y": 3.6
+        },
+        {
+         "x": 0,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the left, in profile",
+        "fr": "Personnage en rouge, à gauche, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 0,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 267.43,
+        "altitudeDeg": 17.58
+       },
+       "angular": {
+        "widthDeg": 1.85,
+        "heightDeg": 4.62
+       }
+      }
+     },
+     {
+      "sourceId": "figure-right",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 6.800000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 0
+        },
+        {
+         "x": 2.4000000000000004,
+         "y": 1
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 2.6
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 3.2
+        },
+        {
+         "x": 2.200000000000001,
+         "y": 4.6
+        },
+        {
+         "x": 0,
+         "y": 6.8
+        },
+        {
+         "x": 0.6000000000000014,
+         "y": 7.6
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 6.4
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 10
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 15
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 19
+        },
+        {
+         "x": 0.8000000000000007,
+         "y": 20
+        },
+        {
+         "x": 6.4,
+         "y": 20
+        },
+        {
+         "x": 6,
+         "y": 15
+        },
+        {
+         "x": 6.800000000000001,
+         "y": 10
+        },
+        {
+         "x": 7.4,
+         "y": 6
+        },
+        {
+         "x": 6.6,
+         "y": 3.6
+        },
+        {
+         "x": 7.4,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the right, in profile",
+        "fr": "Personnage en rouge, à droite, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 0,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 276.57,
+        "altitudeDeg": 17.58
+       },
+       "angular": {
+        "widthDeg": 1.85,
+        "heightDeg": 4.62
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 125000,
+    "shapes": [
+     {
+      "sourceId": "sphere",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#2f7dff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The transparent sphere, electric blue",
+        "fr": "La sphère transparente, bleu électrique"
+       },
+       "brightness": 0.35,
+       "transparency": 0.85,
+       "blur": 0.04,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 42.92
+       },
+       "angular": {
+        "widthDeg": 15.8,
+        "heightDeg": 15.8
+       }
+      }
+     },
+     {
+      "sourceId": "platform",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#b4bac0",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The aluminium-coloured platform",
+        "fr": "La plate-forme couleur aluminium"
+       },
+       "brightness": 0.35,
+       "transparency": 0.1,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 41.95
+       },
+       "angular": {
+        "widthDeg": 7.45,
+        "heightDeg": 0.32
+       }
+      }
+     },
+     {
+      "sourceId": "tube",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#9cc4e8",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The semi-transparent central tube",
+        "fr": "Le tube central semi-transparent"
+       },
+       "brightness": 0.3,
+       "transparency": 0.75,
+       "blur": 0.1,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 43.49
+       },
+       "angular": {
+        "widthDeg": 0.42,
+        "heightDeg": 3.64
+       }
+      }
+     },
+     {
+      "sourceId": "smoke",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#7fb0e6",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The bluish smoke, spreading along the inside of the sphere",
+        "fr": "La fumée bleutée, qui gagne le pourtour intérieur de la sphère"
+       },
+       "brightness": 0.35,
+       "blur": 0.7,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 42.92
+       },
+       "angular": {
+        "widthDeg": 15.8,
+        "heightDeg": 15.8
+       },
+       "transparency": 0.9
+      }
+     },
+     {
+      "sourceId": "console-1",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 1 of three",
+        "fr": "Console 1 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 270.21,
+        "altitudeDeg": 42.15
+       },
+       "angular": {
+        "widthDeg": 0.58,
+        "heightDeg": 0.42
+       }
+      }
+     },
+     {
+      "sourceId": "console-2",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 2 of three",
+        "fr": "Console 2 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 42.15
+       },
+       "angular": {
+        "widthDeg": 0.58,
+        "heightDeg": 0.42
+       }
+      }
+     },
+     {
+      "sourceId": "console-3",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 3 of three",
+        "fr": "Console 3 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 0,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 273.79,
+        "altitudeDeg": 42.15
+       },
+       "angular": {
+        "widthDeg": 0.58,
+        "heightDeg": 0.42
+       }
+      }
+     },
+     {
+      "sourceId": "figure-left",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 0.6000000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.6,
+         "y": 0
+        },
+        {
+         "x": 5,
+         "y": 1
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 2.6
+        },
+        {
+         "x": 3.6,
+         "y": 3.2
+        },
+        {
+         "x": 5.199999999999999,
+         "y": 4.6
+        },
+        {
+         "x": 7.4,
+         "y": 6.8
+        },
+        {
+         "x": 6.799999999999999,
+         "y": 7.6
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 6.4
+        },
+        {
+         "x": 4.6,
+         "y": 10
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 15
+        },
+        {
+         "x": 4.6,
+         "y": 19
+        },
+        {
+         "x": 6.6,
+         "y": 20
+        },
+        {
+         "x": 1,
+         "y": 20
+        },
+        {
+         "x": 1.4,
+         "y": 15
+        },
+        {
+         "x": 0.6000000000000001,
+         "y": 10
+        },
+        {
+         "x": 0,
+         "y": 6
+        },
+        {
+         "x": 0.8000000000000003,
+         "y": 3.6
+        },
+        {
+         "x": 0,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the left, in profile",
+        "fr": "Personnage en rouge, à gauche, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 0,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 271.07,
+        "altitudeDeg": 42.24
+       },
+       "angular": {
+        "widthDeg": 0.29,
+        "heightDeg": 0.73
+       }
+      }
+     },
+     {
+      "sourceId": "figure-right",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 6.800000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 0
+        },
+        {
+         "x": 2.4000000000000004,
+         "y": 1
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 2.6
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 3.2
+        },
+        {
+         "x": 2.200000000000001,
+         "y": 4.6
+        },
+        {
+         "x": 0,
+         "y": 6.8
+        },
+        {
+         "x": 0.6000000000000014,
+         "y": 7.6
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 6.4
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 10
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 15
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 19
+        },
+        {
+         "x": 0.8000000000000007,
+         "y": 20
+        },
+        {
+         "x": 6.4,
+         "y": 20
+        },
+        {
+         "x": 6,
+         "y": 15
+        },
+        {
+         "x": 6.800000000000001,
+         "y": 10
+        },
+        {
+         "x": 7.4,
+         "y": 6
+        },
+        {
+         "x": 6.6,
+         "y": 3.6
+        },
+        {
+         "x": 7.4,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the right, in profile",
+        "fr": "Personnage en rouge, à droite, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 0,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 272.93,
+        "altitudeDeg": 42.24
+       },
+       "angular": {
+        "widthDeg": 0.29,
+        "heightDeg": 0.73
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 160000,
+    "shapes": [
+     {
+      "sourceId": "sphere",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#2f7dff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The transparent sphere, electric blue",
+        "fr": "La sphère transparente, bleu électrique"
+       },
+       "brightness": 0.35,
+       "transparency": 0.5,
+       "blur": 0.04,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 14
+       },
+       "angular": {
+        "widthDeg": 1.4,
+        "heightDeg": 1.4
+       }
+      }
+     },
+     {
+      "sourceId": "platform",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#b4bac0",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The aluminium-coloured platform",
+        "fr": "La plate-forme couleur aluminium"
+       },
+       "brightness": 0.35,
+       "transparency": 1,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 41.95
+       },
+       "angular": {
+        "widthDeg": 7.45,
+        "heightDeg": 0.32
+       }
+      }
+     },
+     {
+      "sourceId": "tube",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#9cc4e8",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The semi-transparent central tube",
+        "fr": "Le tube central semi-transparent"
+       },
+       "brightness": 0.3,
+       "transparency": 1,
+       "blur": 0.1,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 43.49
+       },
+       "angular": {
+        "widthDeg": 0.42,
+        "heightDeg": 3.64
+       }
+      }
+     },
+     {
+      "sourceId": "console-1",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 1 of three",
+        "fr": "Console 1 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 1,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 270.21,
+        "altitudeDeg": 42.15
+       },
+       "angular": {
+        "widthDeg": 0.58,
+        "heightDeg": 0.42
+       }
+      }
+     },
+     {
+      "sourceId": "console-2",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 2 of three",
+        "fr": "Console 2 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 1,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 42.15
+       },
+       "angular": {
+        "widthDeg": 0.58,
+        "heightDeg": 0.42
+       }
+      }
+     },
+     {
+      "sourceId": "console-3",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 1,
+         "y": 0
+        },
+        {
+         "x": 9,
+         "y": 0
+        },
+        {
+         "x": 10,
+         "y": 3
+        },
+        {
+         "x": 8.6,
+         "y": 4
+        },
+        {
+         "x": 8.6,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 10
+        },
+        {
+         "x": 1.4,
+         "y": 4
+        },
+        {
+         "x": 0,
+         "y": 3
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8d949b",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Console 3 of three",
+        "fr": "Console 3 sur trois"
+       },
+       "brightness": 0.35,
+       "transparency": 1,
+       "blur": 0.05,
+       "aim": {
+        "azimuthDeg": 273.79,
+        "altitudeDeg": 42.15
+       },
+       "angular": {
+        "widthDeg": 0.58,
+        "heightDeg": 0.42
+       }
+      }
+     },
+     {
+      "sourceId": "figure-left",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 0.6000000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.6,
+         "y": 0
+        },
+        {
+         "x": 5,
+         "y": 1
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 2.6
+        },
+        {
+         "x": 3.6,
+         "y": 3.2
+        },
+        {
+         "x": 5.199999999999999,
+         "y": 4.6
+        },
+        {
+         "x": 7.4,
+         "y": 6.8
+        },
+        {
+         "x": 6.799999999999999,
+         "y": 7.6
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 6.4
+        },
+        {
+         "x": 4.6,
+         "y": 10
+        },
+        {
+         "x": 4.800000000000001,
+         "y": 15
+        },
+        {
+         "x": 4.6,
+         "y": 19
+        },
+        {
+         "x": 6.6,
+         "y": 20
+        },
+        {
+         "x": 1,
+         "y": 20
+        },
+        {
+         "x": 1.4,
+         "y": 15
+        },
+        {
+         "x": 0.6000000000000001,
+         "y": 10
+        },
+        {
+         "x": 0,
+         "y": 6
+        },
+        {
+         "x": 0.8000000000000003,
+         "y": 3.6
+        },
+        {
+         "x": 0,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the left, in profile",
+        "fr": "Personnage en rouge, à gauche, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 1,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 271.07,
+        "altitudeDeg": 42.24
+       },
+       "angular": {
+        "widthDeg": 0.29,
+        "heightDeg": 0.73
+       }
+      }
+     },
+     {
+      "sourceId": "figure-right",
+      "shape": {
+       "kind": "polygon",
+       "points": [
+        {
+         "x": 6.800000000000001,
+         "y": 0
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 0
+        },
+        {
+         "x": 2.4000000000000004,
+         "y": 1
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 2.6
+        },
+        {
+         "x": 3.8000000000000003,
+         "y": 3.2
+        },
+        {
+         "x": 2.200000000000001,
+         "y": 4.6
+        },
+        {
+         "x": 0,
+         "y": 6.8
+        },
+        {
+         "x": 0.6000000000000014,
+         "y": 7.6
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 6.4
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 10
+        },
+        {
+         "x": 2.5999999999999996,
+         "y": 15
+        },
+        {
+         "x": 2.8000000000000007,
+         "y": 19
+        },
+        {
+         "x": 0.8000000000000007,
+         "y": 20
+        },
+        {
+         "x": 6.4,
+         "y": 20
+        },
+        {
+         "x": 6,
+         "y": 15
+        },
+        {
+         "x": 6.800000000000001,
+         "y": 10
+        },
+        {
+         "x": 7.4,
+         "y": 6
+        },
+        {
+         "x": 6.6,
+         "y": 3.6
+        },
+        {
+         "x": 7.4,
+         "y": 1.4
+        }
+       ],
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 7.4,
+        "height": 20
+       },
+       "color": "#c8101c",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "Figure in red, on the right, in profile",
+        "fr": "Personnage en rouge, à droite, de profil"
+       },
+       "brightness": 0.45,
+       "transparency": 1,
+       "blur": 0.03,
+       "aim": {
+        "azimuthDeg": 272.93,
+        "altitudeDeg": 42.24
+       },
+       "angular": {
+        "widthDeg": 0.29,
+        "heightDeg": 0.73
+       }
+      }
+     },
+     {
+      "sourceId": "smoke",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#7fb0e6",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The bluish smoke, spreading along the inside of the sphere",
+        "fr": "La fumée bleutée, qui gagne le pourtour intérieur de la sphère"
+       },
+       "brightness": 0.35,
+       "blur": 0.7,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 42.92
+       },
+       "angular": {
+        "widthDeg": 15.8,
+        "heightDeg": 15.8
+       },
+       "transparency": 1
+      }
+     },
+     {
+      "sourceId": "spindle",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8ab6f2",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The bluish spindle",
+        "fr": "Le fuseau bleuté"
+       },
+       "brightness": 0.8,
+       "transparency": 1,
+       "blur": 0.25,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 12
+       },
+       "angular": {
+        "widthDeg": 1,
+        "heightDeg": 3
+       }
+      }
+     },
+     {
+      "sourceId": "red",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#e2482e",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The red underneath",
+        "fr": "Le rouge en dessous"
+       },
+       "brightness": 0.7,
+       "transparency": 1,
+       "blur": 0.3,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 10.2
+       },
+       "angular": {
+        "widthDeg": 0.8,
+        "heightDeg": 1
+       }
+      }
+     },
+     {
+      "sourceId": "white-halo",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#f2f5fb",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The brilliant white halo",
+        "fr": "Le halo blanc brillant"
+       },
+       "brightness": 0.35,
+       "transparency": 1,
+       "blur": 0.5,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 12
+       },
+       "angular": {
+        "widthDeg": 2,
+        "heightDeg": 2
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 166000,
+    "shapes": [
+     {
+      "sourceId": "sphere",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#2f7dff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The transparent sphere, electric blue",
+        "fr": "La sphère transparente, bleu électrique"
+       },
+       "brightness": 0,
+       "transparency": 1,
+       "blur": 0.04,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 12
+       },
+       "angular": {
+        "widthDeg": 1.2,
+        "heightDeg": 1.2
+       }
+      }
+     },
+     {
+      "sourceId": "spindle",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8ab6f2",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The bluish spindle",
+        "fr": "Le fuseau bleuté"
+       },
+       "brightness": 0.8,
+       "transparency": 0,
+       "blur": 0.25,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 12
+       },
+       "angular": {
+        "widthDeg": 1,
+        "heightDeg": 3
+       }
+      }
+     },
+     {
+      "sourceId": "red",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#e2482e",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The red underneath",
+        "fr": "Le rouge en dessous"
+       },
+       "brightness": 0.7,
+       "transparency": 0,
+       "blur": 0.3,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 10.2
+       },
+       "angular": {
+        "widthDeg": 0.8,
+        "heightDeg": 1
+       }
+      }
+     },
+     {
+      "sourceId": "white-halo",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#f2f5fb",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The brilliant white halo",
+        "fr": "Le halo blanc brillant"
+       },
+       "brightness": 0.35,
+       "transparency": 0.95,
+       "blur": 0.5,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 12
+       },
+       "angular": {
+        "widthDeg": 2,
+        "heightDeg": 2
+       }
+      }
+     },
+     {
+      "sourceId": "blue-halo",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#5c93ff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The second halo, brilliant blue",
+        "fr": "Le second halo, bleu très brillant"
+       },
+       "brightness": 0.4,
+       "transparency": 1,
+       "blur": 0.5,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 11
+       },
+       "angular": {
+        "widthDeg": 7,
+        "heightDeg": 7
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 185000,
+    "shapes": [
+     {
+      "sourceId": "spindle",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8ab6f2",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The bluish spindle",
+        "fr": "Le fuseau bleuté"
+       },
+       "brightness": 0.8,
+       "transparency": 0,
+       "blur": 0.25,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 11
+       },
+       "angular": {
+        "widthDeg": 1,
+        "heightDeg": 3
+       }
+      }
+     },
+     {
+      "sourceId": "red",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#e2482e",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The red underneath",
+        "fr": "Le rouge en dessous"
+       },
+       "brightness": 0.7,
+       "transparency": 0,
+       "blur": 0.3,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 9.2
+       },
+       "angular": {
+        "widthDeg": 0.8,
+        "heightDeg": 1
+       }
+      }
+     },
+     {
+      "sourceId": "white-halo",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#f2f5fb",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The brilliant white halo",
+        "fr": "Le halo blanc brillant"
+       },
+       "brightness": 0.35,
+       "transparency": 0.82,
+       "blur": 0.5,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 11
+       },
+       "angular": {
+        "widthDeg": 7,
+        "heightDeg": 7
+       }
+      }
+     },
+     {
+      "sourceId": "blue-halo",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#5c93ff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The second halo, brilliant blue",
+        "fr": "Le second halo, bleu très brillant"
+       },
+       "brightness": 0.4,
+       "transparency": 0.95,
+       "blur": 0.5,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 11
+       },
+       "angular": {
+        "widthDeg": 7,
+        "heightDeg": 7
+       }
+      }
+     },
+     {
+      "sourceId": "sphere",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#2f7dff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The transparent sphere, electric blue",
+        "fr": "La sphère transparente, bleu électrique"
+       },
+       "brightness": 0,
+       "transparency": 1,
+       "blur": 0.04,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 12
+       },
+       "angular": {
+        "widthDeg": 1.2,
+        "heightDeg": 1.2
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 215000,
+    "shapes": [
+     {
+      "sourceId": "spindle",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8ab6f2",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The bluish spindle",
+        "fr": "Le fuseau bleuté"
+       },
+       "brightness": 0.8,
+       "transparency": 0,
+       "blur": 0.25,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 9
+       },
+       "angular": {
+        "widthDeg": 0.4,
+        "heightDeg": 1.2
+       }
+      }
+     },
+     {
+      "sourceId": "red",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#e2482e",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The red underneath",
+        "fr": "Le rouge en dessous"
+       },
+       "brightness": 0.7,
+       "transparency": 0,
+       "blur": 0.3,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 8.4
+       },
+       "angular": {
+        "widthDeg": 0.3,
+        "heightDeg": 0.4
+       }
+      }
+     },
+     {
+      "sourceId": "white-halo",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#f2f5fb",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The brilliant white halo",
+        "fr": "Le halo blanc brillant"
+       },
+       "brightness": 0.35,
+       "transparency": 0.82,
+       "blur": 0.5,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 9
+       },
+       "angular": {
+        "widthDeg": 9,
+        "heightDeg": 9
+       }
+      }
+     },
+     {
+      "sourceId": "blue-halo",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#5c93ff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The second halo, brilliant blue",
+        "fr": "Le second halo, bleu très brillant"
+       },
+       "brightness": 0.4,
+       "transparency": 0.82,
+       "blur": 0.5,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 9
+       },
+       "angular": {
+        "widthDeg": 14,
+        "heightDeg": 14
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 235000,
+    "shapes": [
+     {
+      "sourceId": "spindle",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#8ab6f2",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The bluish spindle",
+        "fr": "Le fuseau bleuté"
+       },
+       "brightness": 0,
+       "transparency": 1,
+       "blur": 0.25,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 8
+       },
+       "angular": {
+        "widthDeg": 0.2,
+        "heightDeg": 0.6
+       }
+      }
+     },
+     {
+      "sourceId": "red",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#e2482e",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The red underneath",
+        "fr": "Le rouge en dessous"
+       },
+       "brightness": 0,
+       "transparency": 1,
+       "blur": 0.3,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 7.7
+       },
+       "angular": {
+        "widthDeg": 0.2,
+        "heightDeg": 0.2
+       }
+      }
+     },
+     {
+      "sourceId": "white-halo",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#f2f5fb",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The brilliant white halo",
+        "fr": "Le halo blanc brillant"
+       },
+       "brightness": 0,
+       "transparency": 1,
+       "blur": 0.5,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 8
+       },
+       "angular": {
+        "widthDeg": 10,
+        "heightDeg": 10
+       }
+      }
+     },
+     {
+      "sourceId": "blue-halo",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#5c93ff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The second halo, brilliant blue",
+        "fr": "Le second halo, bleu très brillant"
+       },
+       "brightness": 0,
+       "transparency": 1,
+       "blur": 0.5,
+       "aim": {
+        "azimuthDeg": 281,
+        "altitudeDeg": 8
+       },
+       "angular": {
+        "widthDeg": 16,
+        "heightDeg": 16
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "order": [
+   "sphere",
+   "smoke",
+   "blue-halo",
+   "white-halo",
+   "red",
+   "spindle",
+   "tube",
+   "platform",
+   "console-1",
+   "console-2",
+   "console-3",
+   "figure-left",
+   "figure-right"
+  ],
+  "groups": []
+ },
+ "soundTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "sound": {
+     "kind": "none",
+     "volume": 0,
+     "pitchHz": 0
+    }
+   },
+   {
+    "t": 85000,
+    "sound": {
+     "kind": "whistle",
+     "volume": 0.12,
+     "pitchHz": 2000
+    }
+   },
+   {
+    "t": 125000,
+    "sound": {
+     "kind": "none",
+     "volume": 0,
+     "pitchHz": 0
+    }
+   }
+  ]
+ },
+ "decor": [
+  {
+   "id": "taxi",
+   "kind": "vehicle",
+   "title": {
+    "en": "The taxi (its make is not given)",
+    "fr": "Le taxi (sa marque n'est pas donnée)"
+   },
+   "eastM": 0,
+   "northM": 0,
+   "headingDeg": 272,
+   "lit": false,
+   "track": [
+    {
+     "t": 0,
+     "eastM": 0,
+     "northM": 0,
+     "headingDeg": 272
+    },
+    {
+     "t": 12000,
+     "eastM": -27.49,
+     "northM": 3.01,
+     "headingDeg": 272
+    },
+    {
+     "t": 20000,
+     "eastM": -39.96,
+     "northM": 4.79,
+     "headingDeg": 272
+    },
+    {
+     "t": 240000,
+     "eastM": -39.96,
+     "northM": 4.79,
+     "headingDeg": 272
+    }
+   ],
+   "occludesSourceIds": [
+    "sphere",
+    "smoke",
+    "blue-halo",
+    "white-halo",
+    "red",
+    "spindle",
+    "tube",
+    "platform",
+    "console-1",
+    "console-2",
+    "console-3",
+    "figure-left",
+    "figure-right"
+   ],
+   "sizeM": {
+    "value": {
+     "widthM": 1.8,
+     "lengthM": 4.6,
+     "heightM": 1.45
+    },
+    "basis": "assumed",
+    "rationale": {
+     "en": "a saloon of the time; no source gives the car",
+     "fr": "une berline de l'époque ; aucune source ne donne la voiture"
+    }
+   },
+   "observerFacing": "front",
+   "observerKeyframes": [
+    {
+     "t": 0,
+     "side": "front-right",
+     "facing": "front"
+    },
+    {
+     "t": 23000
+    }
+   ],
+   "engine": {
+    "kind": "car",
+    "noise": 1
+   },
+   "headlights": "auto",
+   "headlightKeyframes": [
+    {
+     "t": 0,
+     "mode": "auto"
+    },
+    {
+     "t": 23000,
+     "mode": "off"
+    }
+   ],
+   "windows": {
+    "front": 10,
+    "front-left": 10,
+    "front-right": 10,
+    "behind-left": 10,
+    "behind-right": 10
+   }
+  }
+ ],
+ "snapshots": {
+  "relief": {
+   "src": "observer-canarias-padron.relief.zip",
+   "takenOn": "2026-12-25",
+   "attribution": "© AWS Open Data (SRTM, ETOPO1)"
+  },
+  "imagery": {
+   "src": "observer-canarias-padron.imagery.zip",
+   "takenOn": "2026-12-25",
+   "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "observationYear": 1976
+  },
+  "map": {
+   "src": "observer-canarias-padron.map.zip",
+   "takenOn": "2026-12-25",
+   "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+  },
+  "roads": {
+   "src": "observer-canarias-padron.roads.json",
+   "playbackSrc": "playback.1ef2c77b60d4b9aec824.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Roads © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+  },
+  "water": {
+   "src": "observer-canarias-padron.water.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Water © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere"
+  },
+  "railways": {
+   "src": "observer-canarias-padron.railways.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Railways © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+  },
+  "crops": {
+   "src": "observer-canarias-padron.crops.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+  }
+ }
+}

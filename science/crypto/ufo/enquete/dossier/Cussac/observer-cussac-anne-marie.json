@@ -11806,6 +11806,11 @@
   ]
  },
  "snapshots": {
+    "crops": {
+      "src": "observer-cussac-anne-marie.crops.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+    },
   "relief": {
    "src": "observer-cussac-anne-marie.relief.zip",
    "takenOn": "2026-10-20",
@@ -11818,6 +11823,7 @@
   },
   "roads": {
    "src": "observer-cussac-anne-marie.roads.json",
+   "playbackSrc": "playback.deb6945b651922c64399.json",
    "takenOn": "2026-10-20",
    "attribution": "Roads © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
   },

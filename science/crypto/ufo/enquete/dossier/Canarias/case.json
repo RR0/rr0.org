@@ -4,5 +4,92 @@
     "hynek": "NL"
   },
   "image": "/science/crypto/ufo/enquete/dossier/Canarias/canaryislandlarge.jpg",
-  "conclusion": "misinterpretation"
+  "conclusion": "misinterpretation",
+  "events": [
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "id": "osaka-bay",
+      "time": "1976-06-22 21:13",
+      "title": {
+        "en": "Captain R. Moore, s.s. Osaka Bay",
+        "fr": "Le capitaine R. Moore, s.s. Osaka Bay"
+      },
+      "url": "observer-canarias-osaka-bay.json"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "interpretationOf": "osaka-bay",
+      "title": {
+        "en": "Two Poseidon C-3 missiles fired from a submarine 800 to 1,000 km to the west, their gas still in the Sun",
+        "fr": "Deux missiles Poseidon C-3 tirés d'un sous-marin de 800 à 1 000 km à l'ouest, leurs gaz encore au soleil",
+        "es": "Dos misiles Poseidon C-3 lanzados desde un submarino entre 800 y 1.000 km al oeste, su gas todavía al sol",
+        "it": "Due missili Poseidon C-3 lanciati da un sottomarino da 800 a 1.000 km a ovest, il loro gas ancora al sole"
+      },
+      "url": "interpretation-canarias-osaka-bay-poseidon.json",
+      "time": "2026-12-25"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "id": "atrevida",
+      "time": "1976-06-22 21:27",
+      "title": {
+        "en": "The commander of the corvette Atrevida",
+        "fr": "Le commandant de la corvette Atrevida"
+      },
+      "url": "observer-canarias-atrevida.json"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "interpretationOf": "atrevida",
+      "title": {
+        "en": "Two Poseidon C-3 missiles fired from a submarine 800 to 1,000 km to the west, their gas still in the Sun",
+        "fr": "Deux missiles Poseidon C-3 tirés d'un sous-marin de 800 à 1 000 km à l'ouest, leurs gaz encore au soleil",
+        "es": "Dos misiles Poseidon C-3 lanzados desde un submarino entre 800 y 1.000 km al oeste, su gas todavía al sol",
+        "it": "Due missili Poseidon C-3 lanciati da un sottomarino da 800 a 1.000 km a ovest, il loro gas ancora al sole"
+      },
+      "url": "interpretation-canarias-atrevida-poseidon.json",
+      "time": "2026-12-25"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "id": "padron",
+      "time": "1976-06-22 21:30",
+      "title": {
+        "en": "Dr Francisco Julio Padrón León, physician",
+        "fr": "Dr Francisco Julio Padrón León, médecin"
+      },
+      "url": "observer-canarias-padron.json"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "interpretationOf": "padron",
+      "title": {
+        "en": "Two Poseidon C-3 missiles fired from a submarine 800 to 1,000 km to the west, their gas still in the Sun",
+        "fr": "Deux missiles Poseidon C-3 tirés d'un sous-marin de 800 à 1 000 km à l'ouest, leurs gaz encore au soleil",
+        "es": "Dos misiles Poseidon C-3 lanzados desde un submarino entre 800 y 1.000 km al oeste, su gas todavía al sol",
+        "it": "Due missili Poseidon C-3 lanciati da un sottomarino da 800 a 1.000 km a ovest, il loro gas ancora al sole"
+      },
+      "url": "interpretation-canarias-padron-poseidon.json",
+      "time": "2026-12-25"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "interpretationOf": "padron",
+      "title": {
+        "en": "Scenario: the same two missiles, if it was 22:20 and not 22:30",
+        "fr": "Scénario : les deux mêmes missiles, s'il était 22 h 20 et non 22 h 30",
+        "es": "Escenario: los dos mismos misiles, si eran las 22:20 y no las 22:30",
+        "it": "Scenario: gli stessi due missili, se erano le 22:20 e non le 22:30"
+      },
+      "url": "interpretation-canarias-padron-poseidon-2220.json",
+      "time": "2026-12-25"
+    }
+  ]
 }

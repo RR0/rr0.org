@@ -4,5 +4,86 @@
   "classification": {
     "hynek": "CE1"
   },
-  "image": "/time/1/9/1/3/PhantomAirships.jpg"
+  "image": "/time/1/9/1/3/PhantomAirships.jpg",
+  "events": [
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "id": "snyder",
+      "time": "1896-11-17 18:50",
+      "title": {
+        "en": "Sacramento: G. C. Snyder",
+        "fr": "Sacramento : G. C. Snyder"
+      },
+      "url": "observer-sacramento-snyder.json"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "id": "waterloo",
+      "time": "1897-04-08 01:00",
+      "title": {
+        "en": "Waterloo: Jack Casebeer and Will Ewald",
+        "fr": "Waterloo : Jack Casebeer et Will Ewald"
+      },
+      "url": "observer-waterloo-casebeer-ewald.json"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "id": "davis-street",
+      "time": "1897-04-09 20:30",
+      "title": {
+        "en": "Evanston: the crowd of Davis Street",
+        "fr": "Evanston : la foule de Davis Street"
+      },
+      "url": "observer-evanston-davis-street.json"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "id": "davis-street-balloon",
+      "time": "2026-12-07",
+      "interpretationOf": "davis-street",
+      "title": {
+        "en": "Reading: a candle balloon carried by the wind (set aside)",
+        "fr": "Lecture : un ballon à bougies porté par le vent (écarté)"
+      },
+      "url": "interpretation-evanston-balloon.json"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "id": "hough",
+      "time": "1897-04-09 22:00",
+      "title": {
+        "en": "Evanston: George W. Hough",
+        "fr": "Evanston : George W. Hough"
+      },
+      "url": "observer-evanston-hough.json"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "id": "milwaukee",
+      "time": "1897-04-11 20:30",
+      "title": {
+        "en": "Milwaukee: Stationkeeper Moore",
+        "fr": "Milwaukee : le gardien Moore"
+      },
+      "url": "observer-milwaukee-moore.json"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "id": "milwaukee-kite",
+      "time": "2026-12-14",
+      "interpretationOf": "milwaukee",
+      "title": {
+        "en": "Reading: the canoe club's kite flown from North Point",
+        "fr": "Lecture : le cerf-volant du club de canoë lâché de North Point"
+      },
+      "url": "interpretation-milwaukee-kite.json"
+    }
+  ]
 }

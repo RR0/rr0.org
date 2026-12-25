@@ -2095,7 +2095,8 @@
     "widthM": 0.6,
     "lengthM": 80,
     "heightM": 1
-   }
+   },
+   "localEdit": {"eastM":-1,"northM":3.9}
   },
   {
    "id": "haie-1",
@@ -2118,7 +2119,8 @@
    },
    "occludesSourceIds": [
     "boule"
-   ]
+   ],
+   "localEdit": {"eastM":-62.7,"northM":0.5,"matchSurvey":true}
   },
   {
    "id": "haie-1b",
@@ -2141,7 +2143,8 @@
    },
    "occludesSourceIds": [
     "boule"
-   ]
+   ],
+   "localEdit": {"eastM":-65.2,"northM":0.5,"matchSurvey":true}
   },
   {
    "id": "haie-2",
@@ -2164,7 +2167,8 @@
    },
    "occludesSourceIds": [
     "boule"
-   ]
+   ],
+   "localEdit": {"eastM":-64.2,"northM":6.3,"matchSurvey":true}
   },
   {
    "id": "haie-3",
@@ -2187,7 +2191,8 @@
    },
    "occludesSourceIds": [
     "boule"
-   ]
+   ],
+   "localEdit": {"eastM":-65.6,"northM":11.5,"matchSurvey":true}
   },
   {
    "id": "haie-4",
@@ -2210,7 +2215,8 @@
    },
    "occludesSourceIds": [
     "boule"
-   ]
+   ],
+   "localEdit": {"eastM":-68.4,"northM":22.0,"matchSurvey":true}
   },
   {
    "id": "haie-5",
@@ -2233,7 +2239,8 @@
    },
    "occludesSourceIds": [
     "boule"
-   ]
+   ],
+   "localEdit": {"eastM":-71.3,"northM":32.7,"matchSurvey":true}
   },
   {
    "id": "haie-6",
@@ -2256,7 +2263,8 @@
    },
    "occludesSourceIds": [
     "boule"
-   ]
+   ],
+   "localEdit": {"eastM":-73.5,"northM":41.1,"matchSurvey":true}
   },
   {
    "id": "haie-7",
@@ -2279,7 +2287,8 @@
    },
    "occludesSourceIds": [
     "boule"
-   ]
+   ],
+   "localEdit": {"eastM":-76.5,"northM":52.1,"matchSurvey":true}
   },
   {
    "id": "anne-marie",
@@ -2317,7 +2326,8 @@
     "widthM": 1.8,
     "lengthM": 3.2,
     "heightM": 2.2
-   }
+   },
+   "localEdit": {"eastM":-147.4,"northM":103.2}
   },
   {
    "id": "vache-1",
@@ -2338,7 +2348,8 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
-   }
+   },
+   "localEdit": {"eastM":15.6,"northM":-14.2}
   },
   {
    "id": "vache-2",
@@ -2359,7 +2370,8 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
-   }
+   },
+   "localEdit": {"eastM":18.1,"northM":-21.9}
   },
   {
    "id": "vache-3",
@@ -2380,7 +2392,8 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
-   }
+   },
+   "localEdit": {"eastM":10.1,"northM":-16.7}
   },
   {
    "id": "vache-4",
@@ -2401,7 +2414,8 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
-   }
+   },
+   "localEdit": {"eastM":14.1,"northM":-33.7}
   },
   {
    "id": "vache-5",
@@ -2422,7 +2436,8 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
-   }
+   },
+   "localEdit": {"eastM":6.0,"northM":-27.0}
   },
   {
    "id": "vache-6",
@@ -2443,7 +2458,8 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
-   }
+   },
+   "localEdit": {"eastM":29.5,"northM":-30.7}
   },
   {
    "id": "vache-7",
@@ -2464,7 +2480,8 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
-   }
+   },
+   "localEdit": {"eastM":29.4,"northM":-43.8}
   },
   {
    "id": "vache-8",
@@ -2485,7 +2502,8 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
-   }
+   },
+   "localEdit": {"eastM":19.9,"northM":-39.2}
   },
   {
    "id": "vache-9",
@@ -2506,7 +2524,8 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
-   }
+   },
+   "localEdit": {"eastM":16.8,"northM":-47.5}
   },
   {
    "id": "vache-10",
@@ -2527,7 +2546,8 @@
    },
    "model": {
     "id": "irahulrajput-brown-cow"
-   }
+   },
+   "localEdit": {"eastM":6.6,"northM":-34.7}
   },
   {
    "id": "medor",
@@ -2548,7 +2568,8 @@
    },
    "model": {
     "id": "neighbor-dog"
-   }
+   },
+   "localEdit": {"eastM":-6.0,"northM":0.5}
   }
  ],
  "weatherTrack": {
@@ -9511,6 +9532,11 @@
   "groups": []
  },
  "snapshots": {
+    "crops": {
+      "src": "observer-cussac.crops.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+    },
   "relief": {
    "src": "observer-cussac.relief.zip",
    "takenOn": "2026-10-20",
@@ -9523,6 +9549,7 @@
   },
   "roads": {
    "src": "observer-cussac.roads.json",
+   "playbackSrc": "playback.51ed93d384e826f67754.json",
    "takenOn": "2026-10-20",
    "attribution": "Roads © IGN, BD TOPO (Licence Ouverte 2.0), as drawn today"
   },

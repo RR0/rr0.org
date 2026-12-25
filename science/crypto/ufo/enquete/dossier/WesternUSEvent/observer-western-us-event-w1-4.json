@@ -1145,11 +1145,17 @@
      "northM": -197.55,
      "headingDeg": 188.0
     }
-   ]
+   ],
+   "localEdit": {"eastM":79.94,"northM":594.66}
   }
  ],
  "image": "https://ufoathome.org/demo-data/share/western-us-event-w1-4.jpg",
  "snapshots": {
+    "crops": {
+      "src": "observer-western-us-event-w5-4.crops.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+    },
   "relief": {
    "src": "observer-western-us-event-w5-4.relief.zip",
    "takenOn": "2026-10-25",

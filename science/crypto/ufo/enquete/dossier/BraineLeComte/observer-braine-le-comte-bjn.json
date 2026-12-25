@@ -1222,7 +1222,8 @@
    },
    "occludesSourceIds": [
     "pan"
-   ]
+   ],
+   "localEdit": {"eastM":-38.65,"northM":10.3,"matchSurvey":true}
   },
   {
    "id": "toit-2",
@@ -1244,7 +1245,8 @@
    },
    "occludesSourceIds": [
     "pan"
-   ]
+   ],
+   "localEdit": {"eastM":-35.07,"northM":19.24,"matchSurvey":true}
   },
   {
    "id": "toit-3",
@@ -1266,7 +1268,8 @@
    },
    "occludesSourceIds": [
     "pan"
-   ]
+   ],
+   "localEdit": {"eastM":-29.45,"northM":27.07,"matchSurvey":true}
   },
   {
    "id": "toit-4",
@@ -1288,7 +1291,8 @@
    },
    "occludesSourceIds": [
     "pan"
-   ]
+   ],
+   "localEdit": {"eastM":-22.12,"northM":33.33,"matchSurvey":true}
   },
   {
    "id": "toit-5",
@@ -1310,7 +1314,8 @@
    },
    "occludesSourceIds": [
     "pan"
-   ]
+   ],
+   "localEdit": {"eastM":-13.51,"northM":37.65,"matchSurvey":true}
   },
   {
    "id": "toit-6",
@@ -1332,7 +1337,8 @@
    },
    "occludesSourceIds": [
     "pan"
-   ]
+   ],
+   "localEdit": {"eastM":-4.11,"northM":39.79,"matchSurvey":true}
   },
   {
    "id": "toit-7",
@@ -1354,7 +1360,8 @@
    },
    "occludesSourceIds": [
     "pan"
-   ]
+   ],
+   "localEdit": {"eastM":5.53,"northM":39.62,"matchSurvey":true}
   },
   {
    "id": "toit-8",
@@ -1376,7 +1383,8 @@
    },
    "occludesSourceIds": [
     "pan"
-   ]
+   ],
+   "localEdit": {"eastM":14.84,"northM":37.15,"matchSurvey":true}
   },
   {
    "id": "toit-9",
@@ -1398,7 +1406,8 @@
    },
    "occludesSourceIds": [
     "pan"
-   ]
+   ],
+   "localEdit": {"eastM":23.29,"northM":32.52,"matchSurvey":true}
   }
  ],
  "weatherTrack": {
@@ -1424,6 +1433,11 @@
   "url": "http://www.cobeps.org/pdf/BraineLeComte_20150712.pdf"
  },
  "snapshots": {
+  "crops": {
+    "src": "observer-braine-le-comte-akh.crops.json",
+    "takenOn": "2026-12-19",
+    "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+  },
   "relief": {
    "src": "observer-braine-le-comte-akh.relief.zip",
    "takenOn": "2026-10-20",

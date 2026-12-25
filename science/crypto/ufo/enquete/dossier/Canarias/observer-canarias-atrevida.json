@@ -1,0 +1,557 @@
+{
+ "version": 5,
+ "id": "1976-06-22-Atrevida",
+ "time": {
+  "value": "1976-06-22T22:13:00",
+  "basis": "assumed",
+  "rationale": {
+   "en": "\"A las 21:27Z (22:27 hora local)\". The Osaka Bay, whose officers timed it, saw it from 2113: the recording starts there, the corvette's clock being taken as some fourteen minutes late or its hour as that of the entry",
+   "fr": "« À 21:27Z (22:27 heure locale) ». L'Osaka Bay, dont les officiers ont minuté l'observation, l'a vu dès 21 h 13 : l'enregistrement commence là, l'heure de la corvette étant prise pour en retard de quelque quatorze minutes, ou pour celle de la consignation"
+  },
+  "source": {
+   "document": {
+    "en": "Commander of the Atrevida, Spanish Air Force file 760622, quoted by R. Campo Pérez",
+    "fr": "Commandant de l'Atrevida, dossier 760622 de l'armée de l'Air espagnole, cité par R. Campo Pérez"
+   },
+   "at": "p. 66",
+   "url": "https://naukas.com/2016/06/22/dos-gigantes-rojos-cabalgando-un-misil/"
+  }
+ },
+ "utcOffsetHours": {
+  "value": 1,
+  "basis": "stated",
+  "rationale": {
+   "en": "\"21:27Z (22:27 hora local)\"",
+   "fr": "« 21:27Z (22:27 heure locale) »"
+  },
+  "source": {
+   "document": {
+    "en": "Commander of the Atrevida, Spanish Air Force file 760622, quoted by R. Campo Pérez",
+    "fr": "Commandant de l'Atrevida, dossier 760622 de l'armée de l'Air espagnole, cité par R. Campo Pérez"
+   },
+   "at": "p. 66",
+   "url": "https://naukas.com/2016/06/22/dos-gigantes-rojos-cabalgando-un-misil/"
+  }
+ },
+ "durationSeconds": 1920,
+ "place": {
+  "value": {
+   "name": "3 nautical miles off Punta Lantailla, Fuerteventura",
+   "locations": [
+    {
+     "lat": 28.19,
+     "lng": -13.9
+    }
+   ]
+  },
+  "basis": "derived",
+  "rationale": {
+   "en": "3 nautical miles off Punta Lantailla (the file's final report), taken to the south-east, the side of the open sea",
+   "fr": "à 3 milles nautiques de Punta Lantailla (rapport final du dossier), pris au sud-est, du côté du large"
+  },
+  "source": {
+   "document": {
+    "en": "Investigating officer's report, file 760622, as translated by P. Gross's site",
+    "fr": "Rapport de l'officier enquêteur, dossier 760622, traduit sur le site de P. Gross"
+   },
+   "url": "https://ufologie.patrickgross.org/htm/canaries.htm"
+  }
+ },
+ "observer": {
+  "id": "AtrevidaCommander",
+  "title": {
+   "en": "The commander of the corvette Atrevida",
+   "fr": "Le commandant de la corvette Atrevida"
+  }
+ },
+ "description": {
+  "en": "The crew of the Spanish Navy corvette Atrevida, off the coast of Fuerteventura, sees an intense yellow-blue light come out of the land and rise towards the ship. It stops 15 to 18 degrees up. For some two minutes it turns its beam, then a great halo forms and stays for forty minutes. The light splits: the smaller part becomes a bluish cloud in the middle of the halo, the upper climbs in a fast, irregular spiral and is gone. The commander infers from the light on land and sea that it was near.",
+  "fr": "L'équipage de la corvette Atrevida de la marine espagnole, au large de Fuerteventura, voit une intense lumière jaune-bleu sortir de terre et s'élever vers le navire. Elle s'arrête à 15 à 18° de hauteur. Pendant deux minutes environ elle fait tourner son faisceau, puis un grand halo se forme et demeure quarante minutes. La lumière se divise : la partie la plus petite devient un nuage bleuté au centre du halo, la supérieure monte en une spirale rapide et irrégulière et disparaît. Le commandant déduit de la lumière sur la terre et la mer qu'il était proche."
+ },
+ "tags": [
+  "at sea",
+  "ship",
+  "navy",
+  "missile",
+  "twilight phenomenon"
+ ],
+ "sources": [
+  {
+   "title": "Dos gigantes rojos cabalgando un misil",
+   "url": "https://naukas.com/2016/06/22/dos-gigantes-rojos-cabalgando-un-misil/",
+   "publication": {
+    "publisher": "Naukas",
+    "time": "2016-06-22"
+   }
+  },
+  {
+   "title": "Canary Islands, June 22, 1976",
+   "url": "https://ufologie.patrickgross.org/htm/canaries.htm",
+   "publication": {
+    "publisher": "Patrick Gross"
+   }
+  }
+ ],
+ "instrument": "eye",
+ "summaryTime": 540,
+ "weatherTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "weather": {
+     "cloudCover": {
+      "value": 0,
+      "basis": "assumed",
+      "rationale": {
+       "en": "no source states the sky; stars were seen through the globe from Gáldar",
+       "fr": "aucune source ne dit l'état du ciel ; de Gáldar, on voyait les étoiles à travers le globe"
+      }
+     },
+     "lowerCloudCover": 0,
+     "highCloudCover": 0,
+     "cloudDarkness": 0,
+     "precipitationType": "none",
+     "precipitationIntensity": 0,
+     "storm": false,
+     "windDirectionDeg": 200,
+     "windSpeed": 6
+    }
+   }
+  ]
+ },
+ "observerTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "pose": {
+     "lat": 28.19,
+     "lng": -13.9,
+     "elevationM": 7.4,
+     "headingDeg": 272,
+     "pitchDeg": 10,
+     "fovDeg": 60
+    }
+   },
+   {
+    "t": 1920000,
+    "pose": {
+     "lat": 28.123481,
+     "lng": -13.989943,
+     "elevationM": 7.4,
+     "headingDeg": 272,
+     "pitchDeg": 10,
+     "fovDeg": 60
+    }
+   }
+  ]
+ },
+ "timeline": {
+  "keyframes": [
+   {
+    "t": 0,
+    "shapes": [
+     {
+      "sourceId": "focus",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#f4f0c8",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 1,
+       "title": {
+        "en": "The \"focus\" of intense yellow-blue light",
+        "fr": "Le « foyer » de lumière jaune-bleu intense"
+       },
+       "transparency": 0,
+       "brightness": 1,
+       "blur": 0.4,
+       "aim": {
+        "value": {
+         "azimuthDeg": 272,
+         "altitudeDeg": 1
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "He gives no bearing, only \"coming out of the land\": the island lies from the south-west to the north of the ship, and every other sighting puts it west",
+         "fr": "Il ne donne pas de relèvement, seulement « sortant de terre » : l'île s'étend du sud-ouest au nord du navire, et toutes les autres observations le placent à l'ouest"
+        },
+        "source": {
+         "document": {
+          "en": "Commander of the Atrevida, Spanish Air Force file 760622, quoted by R. Campo Pérez",
+          "fr": "Commandant de l'Atrevida, dossier 760622 de l'armée de l'Air espagnole, cité par R. Campo Pérez"
+         },
+         "at": "p. 66",
+         "url": "https://naukas.com/2016/06/22/dos-gigantes-rojos-cabalgando-un-misil/"
+        }
+       },
+       "angular": {
+        "widthDeg": 0.5,
+        "heightDeg": 0.5
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 60000,
+    "shapes": [
+     {
+      "sourceId": "focus",
+      "shape": {
+       "aim": {
+        "value": {
+         "azimuthDeg": 272,
+         "altitudeDeg": 16.5
+        },
+        "basis": "stated",
+        "rationale": {
+         "en": "\"Una vez tomada cierta altura (15º-18º) quedó quieto\"",
+         "fr": "« Ayant pris une certaine hauteur (15°-18°), il resta immobile »"
+        },
+        "source": {
+         "document": {
+          "en": "Commander of the Atrevida, Spanish Air Force file 760622, quoted by R. Campo Pérez",
+          "fr": "Commandant de l'Atrevida, dossier 760622 de l'armée de l'Air espagnole, cité par R. Campo Pérez"
+         },
+         "at": "p. 66",
+         "url": "https://naukas.com/2016/06/22/dos-gigantes-rojos-cabalgando-un-misil/"
+        }
+       },
+       "angular": {
+        "widthDeg": 0.7,
+        "heightDeg": 0.7
+       }
+      }
+     },
+     {
+      "sourceId": "halo",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#e6ecd8",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The great yellow-blue halo",
+        "fr": "Le grand halo jaune-bleu"
+       },
+       "transparency": 1,
+       "brightness": 0.35,
+       "blur": 0.15,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 16.5
+       },
+       "angular": {
+        "widthDeg": 6,
+        "heightDeg": 6
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 180000,
+    "shapes": [
+     {
+      "sourceId": "focus",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 16.5
+       }
+      }
+     },
+     {
+      "sourceId": "halo",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#e6ecd8",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The great yellow-blue halo",
+        "fr": "Le grand halo jaune-bleu"
+       },
+       "transparency": 0.75,
+       "brightness": 0.35,
+       "blur": 0.15,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 16.5
+       },
+       "angular": {
+        "widthDeg": 6,
+        "heightDeg": 6
+       }
+      }
+     },
+     {
+      "sourceId": "small",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#a9c8ff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The smaller part, a bluish cloud",
+        "fr": "La partie plus petite, un nuage bleuté"
+       },
+       "transparency": 1,
+       "brightness": 0.5,
+       "blur": 0.6,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 16
+       },
+       "angular": {
+        "widthDeg": 1.5,
+        "heightDeg": 1.2
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 300000,
+    "shapes": [
+     {
+      "sourceId": "focus",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 18
+       }
+      }
+     },
+     {
+      "sourceId": "small",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 10,
+        "height": 10
+       },
+       "color": "#a9c8ff",
+       "angle": 0,
+       "selected": false,
+       "haloScale": 0,
+       "title": {
+        "en": "The smaller part, a bluish cloud",
+        "fr": "La partie plus petite, un nuage bleuté"
+       },
+       "transparency": 0.4,
+       "brightness": 0.5,
+       "blur": 0.6,
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 16
+       },
+       "angular": {
+        "widthDeg": 1.5,
+        "heightDeg": 1.2
+       }
+      }
+     },
+     {
+      "sourceId": "halo",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 16.5
+       },
+       "angular": {
+        "widthDeg": 24,
+        "heightDeg": 24
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 345000,
+    "shapes": [
+     {
+      "sourceId": "focus",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 268,
+        "altitudeDeg": 26
+       },
+       "angular": {
+        "widthDeg": 0.3,
+        "heightDeg": 0.3
+       }
+      }
+     },
+     {
+      "sourceId": "small",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 16
+       }
+      }
+     },
+     {
+      "sourceId": "halo",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 272,
+        "altitudeDeg": 16.5
+       },
+       "angular": {
+        "widthDeg": 24,
+        "heightDeg": 24
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 360000,
+    "shapes": [
+     {
+      "sourceId": "small",
+      "shape": {}
+     },
+     {
+      "sourceId": "halo",
+      "shape": {}
+     },
+     {
+      "sourceId": "focus",
+      "shape": {
+       "aim": {
+        "azimuthDeg": 268,
+        "altitudeDeg": 26
+       },
+       "angular": {
+        "widthDeg": 0.3,
+        "heightDeg": 0.3
+       },
+       "transparency": 1
+      }
+     }
+    ]
+   }
+  ],
+  "order": [
+   "focus",
+   "small",
+   "halo"
+  ],
+  "groups": []
+ },
+ "soundTrack": {
+  "keyframes": []
+ },
+ "decor": [
+  {
+   "id": "ship",
+   "kind": "ship",
+   "title": {
+    "en": "The corvette Atrevida",
+    "fr": "La corvette Atrevida"
+   },
+   "eastM": 5.75,
+   "northM": 4.82,
+   "headingDeg": 230,
+   "sizeM": {
+    "value": {
+     "widthM": 10.2,
+     "lengthM": 75.5,
+     "heightM": 22
+    },
+    "basis": "derived",
+    "rationale": {
+     "en": "75.5 m by 10.2 m (Hispanopedia, Navypedia); her masthead's height assumed",
+     "fr": "75,5 m sur 10,2 m (Hispanopedia, Navypedia) ; la hauteur de son mât est supposée"
+    }
+   },
+   "model": {
+    "id": "ufoathome-ship-corvette"
+   },
+   "track": [
+    {
+     "t": 0,
+     "eastM": 5.75,
+     "northM": 4.82,
+     "headingDeg": 230
+    },
+    {
+     "t": 1920000,
+     "eastM": -8819.09,
+     "northM": -7400.09,
+     "headingDeg": 230
+    }
+   ]
+  }
+ ],
+ "snapshots": {
+  "relief": {
+   "src": "observer-canarias-atrevida.relief.zip",
+   "takenOn": "2026-12-25",
+   "attribution": "© AWS Open Data (SRTM, ETOPO1)"
+  },
+  "imagery": {
+   "src": "observer-canarias-atrevida.imagery.zip",
+   "takenOn": "2026-12-25",
+   "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "observationYear": 1976
+  },
+  "map": {
+   "src": "observer-canarias-atrevida.map.zip",
+   "takenOn": "2026-12-25",
+   "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+  },
+  "roads": {
+   "src": "observer-canarias-atrevida.roads.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Roads © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+  },
+  "water": {
+   "src": "observer-canarias-atrevida.water.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Water © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere"
+  },
+  "railways": {
+   "src": "observer-canarias-atrevida.railways.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Railways © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+  },
+  "crops": {
+   "src": "observer-canarias-atrevida.crops.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+  }
+ }
+}

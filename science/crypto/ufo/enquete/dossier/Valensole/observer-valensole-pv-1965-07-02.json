@@ -2109,6 +2109,11 @@
     ]
   },
   "snapshots": {
+    "crops": {
+      "src": "observer-valensole.crops.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+    },
     "relief": {
       "src": "observer-valensole-pv-1965-07-02.relief.zip",
       "takenOn": "2026-10-20",
@@ -2121,6 +2126,7 @@
     },
     "roads": {
       "src": "observer-valensole-pv-1965-07-02.roads.json",
+      "playbackSrc": "playback.518488c2bf516fce5534.json",
       "takenOn": "2026-10-20",
       "attribution": "Roads © IGN, BD TOPO (Licence Ouverte 2.0), as drawn today"
     },

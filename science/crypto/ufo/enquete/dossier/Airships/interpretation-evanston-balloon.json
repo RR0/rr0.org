@@ -1,0 +1,381 @@
+{
+ "version": 5,
+ "time": {
+  "value": "1897-04-09T20:30:00",
+  "basis": "stated",
+  "rationale": {
+   "en": "\"reached Chicago at 8:30 o'clock last evening\" (Chicago Daily Tribune, Apr. 10); the time of the Evanston sighting itself is not given apart",
+   "fr": "« arrivé à Chicago à 8 h 30 hier soir » (Chicago Daily Tribune, 10 avril) ; l'heure de l'observation d'Evanston n'est pas donnée à part"
+  },
+  "source": {
+   "document": {
+    "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+    "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+   },
+   "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+  }
+ },
+ "utcOffsetHours": {
+  "value": -6,
+  "basis": "assumed",
+  "rationale": {
+   "en": "Central standard time, the railway time Chicago kept since 1883; the article does not say which time it gives",
+   "fr": "heure normale du Centre, l'heure des chemins de fer que Chicago suivait depuis 1883 ; l'article ne dit pas quelle heure il donne"
+  }
+ },
+ "timeZone": "America/Chicago",
+ "durationSeconds": {
+  "value": 600,
+  "basis": "assumed",
+  "rationale": {
+   "en": "\"watched in its flight by a small crowd that grew into a multitude before the vision had disappeared\": several minutes, how many is not said",
+   "fr": "« suivie dans son vol par une petite foule devenue multitude avant que la vision ait disparu » : plusieurs minutes, combien n'est pas dit"
+  },
+  "source": {
+   "document": {
+    "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+    "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+   },
+   "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+  }
+ },
+ "place": {
+  "value": {
+   "name": "Davis Street, Evanston, Illinois",
+   "locations": [
+    {
+     "lat": 42.047115,
+     "lng": -87.68395
+    }
+   ]
+  },
+  "basis": "assumed",
+  "rationale": {
+   "en": "\"nearly eight hundred others agape in Davis street, Evanston\": where along the street is not said, taken in its business blocks",
+   "fr": "« près de huit cents autres bouche bée dans Davis Street, à Evanston » : où dans la rue n'est pas dit, pris dans ses pâtés commerçants"
+  },
+  "source": {
+   "document": {
+    "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+    "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+   },
+   "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+  }
+ },
+ "observerTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "pose": {
+     "lat": 42.047115,
+     "lng": -87.68395,
+     "elevationM": 0,
+     "fovDeg": 60,
+     "headingDeg": 90,
+     "pitchDeg": 4
+    }
+   },
+   {
+    "t": 180000,
+    "pose": {
+     "headingDeg": 90,
+     "pitchDeg": 12
+    }
+   },
+   {
+    "t": 280000,
+    "pose": {
+     "headingDeg": 90,
+     "pitchDeg": 60
+    }
+   },
+   {
+    "t": 330000,
+    "pose": {
+     "headingDeg": 270,
+     "pitchDeg": 60
+    }
+   },
+   {
+    "t": 420000,
+    "pose": {
+     "headingDeg": 270,
+     "pitchDeg": 12
+    }
+   },
+   {
+    "t": 600000,
+    "pose": {
+     "headingDeg": 272,
+     "pitchDeg": 4
+    }
+   }
+  ]
+ },
+ "weatherTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "weather": {
+     "cloudCover": {
+      "value": 0.1,
+      "basis": "assumed",
+      "rationale": {
+       "en": "the weather of Apr. 10 \"is rapidly giving away to clear weather\" (Tribune, p. 1), and Hough looked at Alpha Orionis at 10 o'clock: a clear enough sky",
+       "fr": "le temps du 10 avril « laisse rapidement place au beau temps » (Tribune, p. 1), et Hough observa Alpha d'Orion à 22 h : un ciel assez dégagé"
+      },
+      "source": {
+       "document": {
+        "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+        "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+       },
+       "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+      }
+     },
+     "windDirectionDeg": {
+      "value": 195,
+      "basis": "established",
+      "rationale": {
+       "en": "from the north-north-east at some 16 km/h, blowing towards 195°: at 21:00 CST the 20th Century Reanalysis gives a wind from 23° at 14 km/h over the land and from 7° at 19 km/h over the lake, its 80 members agreeing within some 1.5 m/s; the Weather Bureau's Chicago station read north-east, 12 mph, at 7 am on the 9th, and west, 6 mph (a land breeze at dawn), at 7 am on the 10th. A breeze off the lake at 20:30 is unlikely",
+       "fr": "du nord-nord-est à environ 16 km/h, soufflant vers 195° : à 21 h (heure du Centre) la 20th Century Reanalysis donne un vent de 23° à 14 km/h sur la terre et de 7° à 19 km/h sur le lac, ses 80 membres s'accordant à environ 1,5 m/s près ; la station du Weather Bureau à Chicago lisait nord-est, 12 mph, à 7 h le 9, et ouest, 6 mph (une brise de terre à l'aube), à 7 h le 10. Une brise venue du lac à 20 h 30 est peu probable"
+      },
+      "source": {
+       "document": {
+        "en": "NOAA-CIRES-DOE 20th Century Reanalysis V3 (Slivinski et al. 2019), 10 m wind, ensemble mean of 80 members, 1897-04-10 03 UTC, 42° N 88° W and 87° W",
+        "fr": "NOAA-CIRES-DOE 20th Century Reanalysis V3 (Slivinski et al. 2019), vent à 10 m, moyenne de l'ensemble de 80 membres, 10 avril 1897 à 03 UTC, 42° N 88° O et 87° O"
+       },
+       "url": "https://psl.noaa.gov/thredds/catalog/Datasets/20thC_ReanV3/10mSI/catalog.html"
+      }
+     },
+     "windSpeed": {
+      "value": 4.4,
+      "basis": "established",
+      "rationale": {
+       "en": "from the north-north-east at some 16 km/h, blowing towards 195°: at 21:00 CST the 20th Century Reanalysis gives a wind from 23° at 14 km/h over the land and from 7° at 19 km/h over the lake, its 80 members agreeing within some 1.5 m/s; the Weather Bureau's Chicago station read north-east, 12 mph, at 7 am on the 9th, and west, 6 mph (a land breeze at dawn), at 7 am on the 10th. A breeze off the lake at 20:30 is unlikely",
+       "fr": "du nord-nord-est à environ 16 km/h, soufflant vers 195° : à 21 h (heure du Centre) la 20th Century Reanalysis donne un vent de 23° à 14 km/h sur la terre et de 7° à 19 km/h sur le lac, ses 80 membres s'accordant à environ 1,5 m/s près ; la station du Weather Bureau à Chicago lisait nord-est, 12 mph, à 7 h le 9, et ouest, 6 mph (une brise de terre à l'aube), à 7 h le 10. Une brise venue du lac à 20 h 30 est peu probable"
+      },
+      "source": {
+       "document": {
+        "en": "NOAA-CIRES-DOE 20th Century Reanalysis V3 (Slivinski et al. 2019), 10 m wind, ensemble mean of 80 members, 1897-04-10 03 UTC, 42° N 88° W and 87° W",
+        "fr": "NOAA-CIRES-DOE 20th Century Reanalysis V3 (Slivinski et al. 2019), vent à 10 m, moyenne de l'ensemble de 80 membres, 10 avril 1897 à 03 UTC, 42° N 88° O et 87° O"
+       },
+       "url": "https://psl.noaa.gov/thredds/catalog/Datasets/20thC_ReanV3/10mSI/catalog.html"
+      }
+     },
+     "temperatureC": {
+      "value": 2,
+      "basis": "assumed",
+      "rationale": {
+       "en": "the Weather Bureau's Chicago station read 32 °F at 7 am on the 9th and 34 °F at 7 am on the 10th, with a highest of 38 °F on the 9th: some 2 °C in the evening",
+       "fr": "la station du Weather Bureau à Chicago lisait 32 °F à 7 h le 9 et 34 °F à 7 h le 10, avec un maximum de 38 °F le 9 : environ 2 °C le soir"
+      },
+      "source": {
+       "document": {
+        "en": "U.S. Department of Agriculture, Weather Bureau, Weather map, 1897-04-09 and 1897-04-10, 8 am (Eastern)",
+        "fr": "U.S. Department of Agriculture, Weather Bureau, carte du temps, 9 et 10 avril 1897, 8 h (heure de l'Est)"
+       },
+       "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1897/18970409.pdf"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "weatherSource": {
+  "value": {
+   "id": "20crv3",
+   "name": "NOAA-CIRES-DOE 20th Century Reanalysis V3 (10 m wind) and U.S. Weather Bureau maps (temperature)",
+   "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/uwnd.10m.1897.nc.ascii?uwnd%5B793:794%5D%5B131:133%5D%5B271:274%5D"
+  },
+  "basis": "established",
+  "rationale": {
+   "en": "not Open-Meteo, which starts in 1940: the wind is the 20th Century Reanalysis V3's ensemble mean, 3-hourly, 1°, asked by OPeNDAP for 1897-04-10 00 and 03 UTC around 42° N 88° W, u from https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/uwnd.10m.1897.nc.ascii?uwnd%5B793:794%5D%5B131:133%5D%5B271:274%5D and v from https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/vwnd.10m.1897.nc.ascii?vwnd%5B793:794%5D%5B131:133%5D%5B271:274%5D (ensemble spread from the same paths under /spreads/); the temperature is read off the Weather Bureau maps of 9 and 10 April 1897, 8 am Eastern, https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1897/18970409.pdf and https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1897/18970410.pdf",
+   "fr": "pas Open-Meteo, qui commence en 1940 : le vent est la moyenne d'ensemble de la 20th Century Reanalysis V3, toutes les 3 heures, au degré, demandée par OPeNDAP pour le 10 avril 1897 à 00 et 03 UTC autour de 42° N 88° O, u par https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/uwnd.10m.1897.nc.ascii?uwnd%5B793:794%5D%5B131:133%5D%5B271:274%5D et v par https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/vwnd.10m.1897.nc.ascii?vwnd%5B793:794%5D%5B131:133%5D%5B271:274%5D (dispersion de l'ensemble par les mêmes chemins sous /spreads/) ; la température est lue sur les cartes du Weather Bureau des 9 et 10 avril 1897, 8 h heure de l'Est, https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1897/18970409.pdf et https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1897/18970410.pdf"
+  }
+ },
+ "lightPollution": {
+  "value": 20.5,
+  "basis": "assumed",
+  "rationale": {
+   "en": "a town of about 15,000 on the edge of Chicago in 1897, lit by gas and arc lamps",
+   "fr": "une ville d'environ 15 000 habitants aux portes de Chicago en 1897, éclairée au gaz et par des lampes à arc"
+  }
+ },
+ "id": "1897-04-09-Evanston-DavisStreet-interpretation-balloon",
+ "observer": {
+  "id": "DavisStreet",
+  "title": {
+   "en": "The crowd of Davis Street",
+   "fr": "La foule de Davis Street"
+  }
+ },
+ "timeline": {
+  "keyframes": []
+ },
+ "tags": [
+  "interpretation",
+  "1897 wave"
+ ],
+ "interpretation": {
+  "title": {
+   "en": "A candle balloon carried by the wind (set aside)",
+   "fr": "Un ballon à bougies porté par le vent (écarté)"
+  },
+  "bodies": [],
+  "balloons": [
+   {
+    "id": "candle-balloon",
+    "title": {
+     "en": "A paper balloon with candles",
+     "fr": "Un ballon de papier à bougies"
+    },
+    "balloon": "prank-candles",
+    "site": {
+     "value": {
+      "eastM": 388,
+      "northM": 1449
+     },
+     "basis": "fitted",
+     "rationale": {
+      "en": "where a balloon must be let go for the wind of the evening to bring it over Davis Street: 1.5 km up the wind, to the north-north-east, in the town; Stéphane C. Baron's suggestion of a balloon (letter of 2026-12-06), placed at its best",
+      "fr": "là où un ballon doit être lâché pour que le vent du soir l'amène au-dessus de Davis Street : 1,5 km en amont du vent, au nord-nord-est, dans la ville ; la suggestion d'un ballon par Stéphane C. Baron (lettre du 6 décembre 2026), placée au mieux pour elle"
+     }
+    },
+    "releases": [
+     {
+      "t": 0
+     }
+    ],
+    "wind": {
+     "value": {
+      "towardDeg": 195,
+      "speedMS": 4.4
+     },
+     "basis": "established",
+     "rationale": {
+      "en": "from the north-north-east at some 16 km/h, blowing towards 195°: at 21:00 CST the 20th Century Reanalysis gives a wind from 23° at 14 km/h over the land and from 7° at 19 km/h over the lake, its 80 members agreeing within some 1.5 m/s; the Weather Bureau's Chicago station read north-east, 12 mph, at 7 am on the 9th, and west, 6 mph (a land breeze at dawn), at 7 am on the 10th. A breeze off the lake at 20:30 is unlikely",
+      "fr": "du nord-nord-est à environ 16 km/h, soufflant vers 195° : à 21 h (heure du Centre) la 20th Century Reanalysis donne un vent de 23° à 14 km/h sur la terre et de 7° à 19 km/h sur le lac, ses 80 membres s'accordant à environ 1,5 m/s près ; la station du Weather Bureau à Chicago lisait nord-est, 12 mph, à 7 h le 9, et ouest, 6 mph (une brise de terre à l'aube), à 7 h le 10. Une brise venue du lac à 20 h 30 est peu probable"
+     },
+     "source": {
+      "document": {
+       "en": "NOAA-CIRES-DOE 20th Century Reanalysis V3 (Slivinski et al. 2019), 10 m wind, ensemble mean of 80 members, 1897-04-10 03 UTC, 42° N 88° W and 87° W",
+       "fr": "NOAA-CIRES-DOE 20th Century Reanalysis V3 (Slivinski et al. 2019), vent à 10 m, moyenne de l'ensemble de 80 membres, 10 avril 1897 à 03 UTC, 42° N 88° O et 87° O"
+      },
+      "url": "https://psl.noaa.gov/thredds/catalog/Datasets/20thC_ReanV3/10mSI/catalog.html"
+     }
+    },
+    "airTemperatureC": {
+     "value": 2,
+     "basis": "assumed",
+     "rationale": {
+      "en": "some 2 °C in the evening (Weather Bureau, Chicago: 32 °F at 7 am on the 9th, 38 °F at most)",
+      "fr": "environ 2 °C le soir (Weather Bureau, Chicago : 32 °F à 7 h le 9, 38 °F au plus)"
+     },
+     "source": {
+      "document": {
+       "en": "U.S. Department of Agriculture, Weather Bureau, Weather map, 1897-04-09 and 1897-04-10, 8 am (Eastern)",
+       "fr": "U.S. Department of Agriculture, Weather Bureau, carte du temps, 9 et 10 avril 1897, 8 h (heure de l'Est)"
+      },
+      "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1897/18970409.pdf"
+     }
+    },
+    "explains": [
+     "white",
+     "red",
+     "white-small",
+     "green"
+    ],
+    "durationS": 600
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "Airship or a Star",
+   "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100",
+   "publication": {
+    "publisher": "Chicago Daily Tribune",
+    "time": "1897-04-10"
+   }
+  },
+  {
+   "title": "20th Century Reanalysis V3",
+   "authors": [
+    "Laura C. Slivinski",
+    "et al."
+   ],
+   "url": "https://psl.noaa.gov/thredds/catalog/Datasets/20thC_ReanV3/10mSI/catalog.html",
+   "publication": {
+    "publisher": "NOAA Physical Sciences Laboratory",
+    "time": "2019"
+   }
+  },
+  {
+   "title": "Weather map, April 9 and 10, 1897",
+   "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1897/18970409.pdf",
+   "publication": {
+    "publisher": "U.S. Weather Bureau",
+    "time": "1897-04-09"
+   }
+  },
+  {
+   "title": "The social production of the extraordinary: A symmetrical approach to the phantom airships (1896-1897)",
+   "authors": [
+    "Stéphane C. Baron",
+    "Clara Guimbert"
+   ],
+   "url": "https://rr0.org/time/2/0/2/6/12/04/Baron-Guimbert_TheSocialProductionOfTheExtraordinary_PraxisSociologica/",
+   "publication": {
+    "publisher": "Praxis Sociológica",
+    "time": "2026-12-04"
+   }
+  },
+  {
+   "title": "La vague de 1897",
+   "url": "https://rr0.org/science/crypto/ufo/enquete/dossier/Airships/1897/",
+   "publication": {
+    "publisher": "RR0"
+   }
+  }
+ ],
+  "snapshots": {
+    "relief": {
+      "src": "observer-evanston-davis-street.relief.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Relief © IGN, LiDAR HD and RGE ALTI (Licence Ouverte 2.0) in France; © AWS Open Data (SRTM, ETOPO1) elsewhere"
+    },
+    "imagery": {
+      "src": "observer-evanston-davis-street.imagery.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community · USFS NLCD TCC 1985",
+      "observationYear": 1897
+    },
+    "map": {
+      "src": "observer-evanston-davis-street.map.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+    },
+    "roads": {
+      "src": "observer-evanston-davis-street.roads.json",
+      "playbackSrc": "playback.f06ef8e5c413fd86e88e.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Roads © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+    },
+    "water": {
+      "src": "observer-evanston-davis-street.water.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Water © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere"
+    },
+    "railways": {
+      "src": "observer-evanston-davis-street.railways.json",
+      "playbackSrc": "playback.c70a9bd6b843b03038b4.json",
+      "takenOn": "2026-12-21",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    "crops": {
+      "src": "observer-evanston-davis-street.crops.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+    }
+  }
+}

@@ -1,0 +1,907 @@
+{
+ "version": 5,
+ "id": "sky-test-washington-capitol",
+ "image": "https://ufoathome.org/demo-data/share/sky-test-washington-capitol.jpg",
+ "summaryTime": 6,
+ "tags": [
+  "interpretation",
+  "lens flare",
+  "lens ghost",
+  "photograph",
+  "Washington 1952"
+ ],
+ "description": {
+  "en": "The Capitol at night, July 1952, with lights above the dome: each the ghost of a lamp standard at its foot, mirrored through the lens's axis by a filter, laid out to the photograph laid over it.",
+  "fr": "Le Capitole la nuit, juillet 1952, avec des lumières au-dessus du dôme : chacune est le reflet d'un candélabre à son pied, renvoyé à l'opposé de l'axe de l'objectif par un filtre, la scène étant calée sur la photo posée par-dessus.",
+  "es": "El Capitolio de noche, julio de 1952, con luces sobre la cúpula: cada una es el reflejo de un candelabro a su pie, devuelto al otro lado del eje del objetivo por un filtro, con la escena ajustada a la foto superpuesta.",
+  "it": "Il Campidoglio di notte, luglio 1952, con luci sopra la cupola: ognuna è il riflesso di un candelabro ai suoi piedi, rimandato dalla parte opposta dell'asse dell'obiettivo da un filtro, con la scena allineata alla foto sovrapposta."
+ },
+ "sources": [
+  {
+   "type": "article",
+   "title": "Le carousel de Washington",
+   "url": "https://rr0.org/science/crypto/ufo/enquete/dossier/Washington/"
+  }
+ ],
+ "time": "1952-07-19T23:30:00",
+ "utcOffsetHours": -4,
+ "durationSeconds": 68,
+ "place": {
+  "name": "Washington, D.C.",
+  "locations": [
+   {
+    "lat": 38.88992,
+    "lng": -77.01169715745546
+   }
+  ]
+ },
+ "instrument": "rectilinear-lens",
+ "exposureSeconds": 0.03333333333333333,
+ "iso": 2000,
+ "lens": {
+  "glass": {
+   "value": "filter",
+   "basis": "assumed",
+   "rationale": "The lights of the sky lie across the lens's axis from the lamps, nearly in focus: the ghost a flat glass on the lens makes."
+  }
+ },
+ "references": [
+  {
+   "id": "capitol-1952",
+   "kind": "photo",
+   "src": "washington-capitol-1952.jpg",
+   "title": {
+    "en": "The Capitol, July 1952",
+    "fr": "Le Capitole, juillet 1952",
+    "es": "El Capitolio, julio de 1952",
+    "it": "Il Campidoglio, luglio 1952"
+   },
+   "credit": "rr0.org",
+   "creditUrl": "https://rr0.org/science/crypto/ufo/enquete/dossier/Washington/",
+   "t": 0,
+   "from": {
+    "lat": 38.88992,
+    "lng": -77.01169715745546
+   },
+   "opacity": 0.5,
+   "registration": {
+    "headingDeg": 90.34,
+    "pitchDeg": 13.08,
+    "fovDeg": 21.51
+   }
+  }
+ ],
+ "weatherTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "weather": {
+     "cloudCover": {
+      "value": 0,
+      "basis": "assumed",
+      "rationale": "Assumed: the photograph is undated beyond July 1952, and its photographer, camera and standpoint are unknown."
+     },
+     "cloudDarkness": 0,
+     "cloudBaseM": 2000,
+     "lowerCloudCover": 0,
+     "highCloudCover": 0,
+     "precipitationType": "none",
+     "precipitationIntensity": 0,
+     "windDirectionDeg": 0,
+     "windSpeed": 1,
+     "storm": false
+    }
+   }
+  ]
+ },
+ "interpretation": {
+  "title": {
+   "fr": "Reflets des candélabres dans un filtre de l’objectif",
+   "en": "Lamp reflections in a lens filter",
+   "es": "Reflejos de las farolas en un filtro del objetivo",
+   "it": "Riflessi dei lampioni in un filtro dell’obiettivo"
+  },
+  "bodies": []
+ },
+ "timeline": {
+  "keyframes": [
+   {
+    "t": 0,
+    "shapes": []
+   }
+  ],
+  "order": [],
+  "groups": []
+ },
+ "observerTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "pose": {
+     "lat": 38.88992,
+     "lng": -77.01169715745546,
+     "elevationM": 0,
+     "headingDeg": 88.10714622600489,
+     "pitchDeg": 12.789070223238243,
+     "fovDeg": 30,
+     "fNumber": 4
+    }
+   },
+   {
+    "t": 14000,
+    "pose": {
+     "lat": 38.88992,
+     "lng": -77.01169715745546,
+     "elevationM": 0,
+     "headingDeg": 88.11,
+     "pitchDeg": 12.79,
+     "fovDeg": 30,
+     "fNumber": 4
+    }
+   },
+   {
+    "t": 18071,
+    "pose": {
+     "lat": 38.88992,
+     "lng": -77.0116313727837,
+     "elevationM": 0,
+     "headingDeg": 88.11,
+     "pitchDeg": 13.15,
+     "fovDeg": 30,
+     "fNumber": 4
+    }
+   },
+   {
+    "t": 22143,
+    "pose": {
+     "lat": 38.88992,
+     "lng": -77.01156558811195,
+     "elevationM": 0,
+     "headingDeg": 88.11,
+     "pitchDeg": 13.52,
+     "fovDeg": 30,
+     "fNumber": 4
+    }
+   },
+   {
+    "t": 26214,
+    "pose": {
+     "lat": 38.88992,
+     "lng": -77.01149980344019,
+     "elevationM": 0,
+     "headingDeg": 88.11,
+     "pitchDeg": 13.92,
+     "fovDeg": 30,
+     "fNumber": 4
+    }
+   },
+   {
+    "t": 30286,
+    "pose": {
+     "lat": 38.88992,
+     "lng": -77.01143401876844,
+     "elevationM": 0,
+     "headingDeg": 88.11,
+     "pitchDeg": 14.34,
+     "fovDeg": 30,
+     "fNumber": 4
+    }
+   },
+   {
+    "t": 34357,
+    "pose": {
+     "lat": 38.88992,
+     "lng": -77.01136823409668,
+     "elevationM": 0,
+     "headingDeg": 88.11,
+     "pitchDeg": 14.79,
+     "fovDeg": 30,
+     "fNumber": 4
+    }
+   },
+   {
+    "t": 40357,
+    "pose": {
+     "lat": 38.88992,
+     "lng": -77.01136823409668,
+     "elevationM": 0,
+     "headingDeg": 88.11,
+     "pitchDeg": 14.79,
+     "fovDeg": 30,
+     "fNumber": 4
+    }
+   },
+   {
+    "t": 61786,
+    "pose": {
+     "lat": 38.890189493352494,
+     "lng": -77.01136823409668,
+     "elevationM": 0,
+     "headingDeg": 96.64,
+     "pitchDeg": 14.79,
+     "fovDeg": 30,
+     "fNumber": 4
+    }
+   },
+   {
+    "t": 68000,
+    "pose": {
+     "lat": 38.890189493352494,
+     "lng": -77.01136823409668,
+     "elevationM": 0,
+     "headingDeg": 96.64,
+     "pitchDeg": 14.79,
+     "fovDeg": 30,
+     "fNumber": 4
+    }
+   }
+  ]
+ },
+ "soundTrack": {
+  "keyframes": []
+ },
+ "milestones": [
+  {
+   "t": 0,
+   "label": "A",
+   "note": {
+    "en": "Slide the photograph in and out: each light above the dome falls on the ghost of a lamp at its foot. Point at one to see which, and the line through the lens's axis.",
+    "fr": "Faites varier l'opacité de la photo : chaque lumière au-dessus du dôme tombe sur le reflet d'un candélabre à son pied. Pointez-en une pour voir lequel, et la ligne qui passe par l'axe de l'objectif.",
+    "es": "Varía la opacidad de la foto: cada luz sobre la cúpula cae sobre el reflejo de un candelabro a su pie. Señala una para ver cuál, y la línea que pasa por el eje del objetivo.",
+    "it": "Varia l'opacità della foto: ogni luce sopra la cupola cade sul riflesso di un candelabro ai suoi piedi. Indicane una per vedere quale, e la linea che passa per l'asse dell'obiettivo."
+   }
+  },
+  {
+   "t": 6000,
+   "label": "B",
+   "note": {
+    "en": "Why no lights in front of the Capitol? There are ghosts there too, of the lit dome above, sent down: but a ghost carries a thousandth of its light, spread. Measured here, they add 3 % to the lit facade, invisible; the lamps' ghosts, points on a black sky, outshine it up to 500 times.",
+    "fr": "Pourquoi pas de lumières devant le Capitole ? Il y a des reflets là aussi, ceux du dôme éclairé, renvoyés vers le bas : mais un reflet porte un millième de sa lumière, étalé. Mesurés ici, ils ajoutent 3 % à la façade éclairée, invisibles ; ceux des candélabres, des points sur un ciel noir, y brillent jusqu'à 500 fois plus que lui.",
+    "es": "¿Por qué no hay luces delante del Capitolio? También hay reflejos ahí, los de la cúpula iluminada, devueltos hacia abajo: pero un reflejo lleva una milésima de su luz, extendida. Medidos aquí, añaden un 3 % a la fachada iluminada, invisibles; los de los candelabros, puntos sobre un cielo negro, brillan hasta 500 veces más que él.",
+    "it": "Perché nessuna luce davanti al Campidoglio? Anche lì ci sono riflessi, quelli della cupola illuminata, rimandati verso il basso: ma un riflesso porta un millesimo della sua luce, sparsa. Misurati qui, aggiungono il 3 % alla facciata illuminata, invisibili; quelli dei candelabri, punti su un cielo nero, brillano fino a 500 volte più di esso."
+   }
+  },
+  {
+   "t": 14000,
+   "label": "C",
+   "note": {
+    "en": "The photographer walks towards the dome, and stops for a photograph (pause on it): the lamps nearer, brighter and wider apart, and each ghost, always across the lens's axis from its lamp, brighter with it.",
+    "fr": "Le photographe s'approche du dôme et s'arrête pour une photo (mettez en pause) : les candélabres plus proches, plus vifs et plus écartés, et chaque reflet, toujours à l'opposé de son candélabre par rapport à l'axe de l'objectif, plus vif avec lui.",
+    "es": "El fotógrafo se acerca a la cúpula y se detiene para una foto (pausa en ella): los candelabros más cerca, más vivos y más separados, y cada reflejo, siempre al otro lado del eje del objetivo respecto a su candelabro, más vivo con él.",
+    "it": "Il fotografo si avvicina alla cupola e si ferma per una foto (metti in pausa): i candelabri più vicini, più vivi e più distanziati, e ogni riflesso, sempre dalla parte opposta dell'asse dell'obiettivo rispetto al suo candelabro, più vivo con esso."
+   }
+  },
+  {
+   "t": 40357,
+   "label": "D",
+   "note": {
+    "en": "He steps to the left, keeping the dome in the middle of the picture, and stops for another: the lamps, nearer than the dome, slide to the right against it, and their ghosts, across the axis from them, to the left.",
+    "fr": "Il se décale vers la gauche en gardant le dôme au milieu de l'image, et s'arrête pour une autre photo : les candélabres, plus proches que le dôme, glissent vers la droite par rapport à lui, et leurs reflets, à l'opposé par rapport à l'axe, vers la gauche.",
+    "es": "Se desplaza hacia la izquierda manteniendo la cúpula en el centro de la imagen, y se detiene para otra foto: los candelabros, más cerca que la cúpula, se deslizan hacia la derecha respecto a ella, y sus reflejos, al otro lado del eje, hacia la izquierda.",
+    "it": "Si sposta verso sinistra tenendo la cupola al centro dell'immagine, e si ferma per un'altra foto: i candelabri, più vicini della cupola, scivolano verso destra rispetto a essa, e i loro riflessi, dalla parte opposta dell'asse, verso sinistra."
+   }
+  }
+ ],
+ "decor": [
+  {
+   "id": "capitol",
+   "kind": "building",
+   "title": {
+    "en": "Capitol",
+    "fr": "Capitole",
+    "es": "Capitolio",
+    "it": "Campidoglio"
+   },
+   "eastM": 225.8,
+   "northM": 6.7,
+   "headingDeg": 142.7,
+   "sizeM": {
+    "widthM": 367.7,
+    "lengthM": 383,
+    "heightM": 101.9
+   },
+   "model": {
+    "id": "ycpan3468-us-capitol"
+   },
+   "track": [
+    {
+     "t": 0,
+     "eastM": 225.8,
+     "northM": 6.7,
+     "altitudeM": 0,
+     "headingDeg": 142.7
+    }
+   ],
+   "localEdit": {"eastM":225.8,"northM":6.7,"matchSurvey":true}
+  },
+  {
+   "id": "lamp-1",
+   "kind": "streetlight",
+   "title": {
+    "en": "Lamp standard",
+    "fr": "Candélabre",
+    "es": "Candelabro",
+    "it": "Candelabro"
+   },
+   "eastM": 153,
+   "northM": -11.8,
+   "headingDeg": 270,
+   "sizeM": {
+    "widthM": 0.5,
+    "lengthM": 0.5,
+    "heightM": 9.6
+   },
+   "lit": false,
+   "lights": [
+    {
+     "id": "globe-1",
+     "offsetM": {
+      "x": -0.35,
+      "y": 9.6,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    },
+    {
+     "id": "globe-2",
+     "offsetM": {
+      "x": 0.35,
+      "y": 9.6,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    }
+   ],
+   "localEdit": {"eastM":153,"northM":-11.8,"matchSurvey":true}
+  },
+  {
+   "id": "lamp-2",
+   "kind": "streetlight",
+   "title": {
+    "en": "Lamp standard",
+    "fr": "Candélabre",
+    "es": "Candelabro",
+    "it": "Candelabro"
+   },
+   "eastM": 153.3,
+   "northM": -7.5,
+   "headingDeg": 270,
+   "sizeM": {
+    "widthM": 0.5,
+    "lengthM": 0.5,
+    "heightM": 9.6
+   },
+   "lit": false,
+   "lights": [
+    {
+     "id": "globe-1",
+     "offsetM": {
+      "x": -0.35,
+      "y": 9.6,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    },
+    {
+     "id": "globe-2",
+     "offsetM": {
+      "x": 0.35,
+      "y": 9.6,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    }
+   ],
+   "localEdit": {"eastM":153.3,"northM":-7.5,"matchSurvey":true}
+  },
+  {
+   "id": "lamp-3",
+   "kind": "streetlight",
+   "title": {
+    "en": "Lamp standard",
+    "fr": "Candélabre",
+    "es": "Candelabro",
+    "it": "Candelabro"
+   },
+   "eastM": 153.5,
+   "northM": -3.6,
+   "headingDeg": 270,
+   "sizeM": {
+    "widthM": 0.5,
+    "lengthM": 0.5,
+    "heightM": 9.6
+   },
+   "lit": false,
+   "lights": [
+    {
+     "id": "globe-1",
+     "offsetM": {
+      "x": -0.35,
+      "y": 9.6,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    },
+    {
+     "id": "globe-2",
+     "offsetM": {
+      "x": 0.35,
+      "y": 9.6,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    }
+   ],
+   "localEdit": {"eastM":153.5,"northM":-3.6,"matchSurvey":true}
+  },
+  {
+   "id": "lamp-4",
+   "kind": "streetlight",
+   "title": {
+    "en": "Lamp standard",
+    "fr": "Candélabre",
+    "es": "Candelabro",
+    "it": "Candelabro"
+   },
+   "eastM": 153.5,
+   "northM": 0.4,
+   "headingDeg": 270,
+   "sizeM": {
+    "widthM": 0.5,
+    "lengthM": 0.5,
+    "heightM": 9.6
+   },
+   "lit": false,
+   "lights": [
+    {
+     "id": "globe-1",
+     "offsetM": {
+      "x": -0.35,
+      "y": 9.6,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    },
+    {
+     "id": "globe-2",
+     "offsetM": {
+      "x": 0.35,
+      "y": 9.6,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    }
+   ],
+   "localEdit": {"eastM":153.5,"northM":0.4,"matchSurvey":true}
+  },
+  {
+   "id": "lamp-5",
+   "kind": "streetlight",
+   "title": {
+    "en": "Lamp standard",
+    "fr": "Candélabre",
+    "es": "Candelabro",
+    "it": "Candelabro"
+   },
+   "eastM": 153.4,
+   "northM": 4.4,
+   "headingDeg": 270,
+   "sizeM": {
+    "widthM": 0.5,
+    "lengthM": 0.5,
+    "heightM": 9.6
+   },
+   "lit": false,
+   "lights": [
+    {
+     "id": "globe-1",
+     "offsetM": {
+      "x": -0.35,
+      "y": 9.6,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    },
+    {
+     "id": "globe-2",
+     "offsetM": {
+      "x": 0.35,
+      "y": 9.6,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    }
+   ],
+   "localEdit": {"eastM":153.4,"northM":4.4,"matchSurvey":true}
+  },
+  {
+   "id": "lamp-6",
+   "kind": "streetlight",
+   "title": {
+    "en": "Lamp standard",
+    "fr": "Candélabre",
+    "es": "Candelabro",
+    "it": "Candelabro"
+   },
+   "eastM": 152.6,
+   "northM": 16.3,
+   "headingDeg": 270,
+   "sizeM": {
+    "widthM": 0.5,
+    "lengthM": 0.5,
+    "heightM": 9.6
+   },
+   "lit": false,
+   "lights": [
+    {
+     "id": "globe-1",
+     "offsetM": {
+      "x": -0.35,
+      "y": 9.6,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    },
+    {
+     "id": "globe-2",
+     "offsetM": {
+      "x": 0.35,
+      "y": 9.6,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    }
+   ],
+   "localEdit": {"eastM":152.6,"northM":16.3,"matchSurvey":true}
+  },
+  {
+   "id": "lamp-7",
+   "kind": "streetlight",
+   "title": {
+    "en": "Lamp standard",
+    "fr": "Candélabre",
+    "es": "Candelabro",
+    "it": "Candelabro"
+   },
+   "eastM": 153.5,
+   "northM": -0.1,
+   "headingDeg": 270,
+   "sizeM": {
+    "widthM": 0.5,
+    "lengthM": 0.5,
+    "heightM": 8.9
+   },
+   "lit": false,
+   "lights": [
+    {
+     "id": "globe-1",
+     "offsetM": {
+      "x": -0.35,
+      "y": 8.9,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    },
+    {
+     "id": "globe-2",
+     "offsetM": {
+      "x": 0.35,
+      "y": 8.9,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    }
+   ],
+   "localEdit": {"eastM":153.5,"northM":-0.1,"matchSurvey":true}
+  },
+  {
+   "id": "lamp-8",
+   "kind": "streetlight",
+   "title": {
+    "en": "Lamp standard",
+    "fr": "Candélabre",
+    "es": "Candelabro",
+    "it": "Candelabro"
+   },
+   "eastM": 153.5,
+   "northM": 3.1,
+   "headingDeg": 270,
+   "sizeM": {
+    "widthM": 0.5,
+    "lengthM": 0.5,
+    "heightM": 8.9
+   },
+   "lit": false,
+   "lights": [
+    {
+     "id": "globe-1",
+     "offsetM": {
+      "x": -0.35,
+      "y": 8.9,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    },
+    {
+     "id": "globe-2",
+     "offsetM": {
+      "x": 0.35,
+      "y": 8.9,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    }
+   ],
+   "localEdit": {"eastM":153.5,"northM":3.1,"matchSurvey":true}
+  },
+  {
+   "id": "lamp-9",
+   "kind": "streetlight",
+   "title": {
+    "en": "Lamp standard",
+    "fr": "Candélabre",
+    "es": "Candelabro",
+    "it": "Candelabro"
+   },
+   "eastM": 118.4,
+   "northM": -5.4,
+   "headingDeg": 270,
+   "sizeM": {
+    "widthM": 0.5,
+    "lengthM": 0.5,
+    "heightM": 4.9
+   },
+   "lit": false,
+   "lights": [
+    {
+     "id": "globe-1",
+     "offsetM": {
+      "x": -0.35,
+      "y": 4.9,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    },
+    {
+     "id": "globe-2",
+     "offsetM": {
+      "x": 0.35,
+      "y": 4.9,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    }
+   ],
+   "localEdit": {"eastM":118.4,"northM":-5.4,"matchSurvey":true}
+  },
+  {
+   "id": "lamp-10",
+   "kind": "streetlight",
+   "title": {
+    "en": "Lamp standard",
+    "fr": "Candélabre",
+    "es": "Candelabro",
+    "it": "Candelabro"
+   },
+   "eastM": 118.5,
+   "northM": 1.4,
+   "headingDeg": 270,
+   "sizeM": {
+    "widthM": 0.5,
+    "lengthM": 0.5,
+    "heightM": 5.2
+   },
+   "lit": false,
+   "lights": [
+    {
+     "id": "globe-1",
+     "offsetM": {
+      "x": -0.35,
+      "y": 5.2,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    },
+    {
+     "id": "globe-2",
+     "offsetM": {
+      "x": 0.35,
+      "y": 5.2,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    }
+   ],
+   "localEdit": {"eastM":118.5,"northM":1.4,"matchSurvey":true}
+  },
+  {
+   "id": "lamp-11",
+   "kind": "streetlight",
+   "title": {
+    "en": "Lamp standard",
+    "fr": "Candélabre",
+    "es": "Candelabro",
+    "it": "Candelabro"
+   },
+   "eastM": 118.1,
+   "northM": 10.3,
+   "headingDeg": 270,
+   "sizeM": {
+    "widthM": 0.5,
+    "lengthM": 0.5,
+    "heightM": 4.9
+   },
+   "lit": false,
+   "lights": [
+    {
+     "id": "globe-1",
+     "offsetM": {
+      "x": -0.35,
+      "y": 4.9,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    },
+    {
+     "id": "globe-2",
+     "offsetM": {
+      "x": 0.35,
+      "y": 4.9,
+      "z": 0
+     },
+     "color": "#ffd9a8",
+     "intensity": 1.5,
+     "radiusM": 0.2,
+     "pattern": {
+      "kind": "steady"
+     }
+    }
+   ],
+   "localEdit": {"eastM":118.1,"northM":10.3,"matchSurvey":true}
+  }
+ ],
+ "snapshots": {
+    "crops": {
+      "src": "sky-test-washington-capitol.crops.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+    },
+  "relief": {
+   "src": "sky-test-washington-capitol.relief.zip",
+   "takenOn": "2026-11-01",
+   "attribution": "Relief © IGN, LiDAR HD and RGE ALTI (Licence Ouverte 2.0) in France; © AWS Open Data (SRTM, ETOPO1) elsewhere"
+  },
+  "imagery": {
+   "src": "sky-test-washington-capitol.imagery.zip",
+   "takenOn": "2026-11-01",
+   "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+  },
+  "roads": {
+   "src": "sky-test-washington-capitol.roads.json",
+   "playbackSrc": "playback.c809d3250c00be2c1b2c.json",
+   "takenOn": "2026-12-13",
+   "attribution": "Roads © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+  },
+  "water": {
+   "src": "sky-test-washington-capitol.water.json",
+   "takenOn": "2026-11-01",
+   "attribution": "Water © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere"
+  },
+  "railways": {
+   "src": "sky-test-washington-capitol.railways.json",
+   "playbackSrc": "playback.94da3096eeb77e2f92a6.json",
+   "takenOn": "2026-11-01",
+   "attribution": "Railways © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+  },
+  "map": {
+   "src": "sky-test-washington-capitol.map.zip",
+   "takenOn": "2026-11-01",
+   "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+  }
+ }
+}

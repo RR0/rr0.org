@@ -1,0 +1,1291 @@
+{
+ "version": 5,
+ "id": "1976-06-22-OsakaBay-poseidon",
+ "time": "1976-06-22T21:13:00",
+ "utcOffsetHours": {
+  "value": 0,
+  "basis": "stated",
+  "rationale": {
+   "en": "the times are given in GMT",
+   "fr": "les heures sont données en GMT"
+  },
+  "source": {
+   "document": {
+    "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+    "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+   },
+   "at": "pp. 66-68",
+   "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+  }
+ },
+ "durationSeconds": 1920,
+ "place": {
+  "value": {
+   "name": "Atlantic Ocean, 24° 25' N, 17° 09' W",
+   "locations": [
+    {
+     "lat": 24.41667,
+     "lng": -17.15
+    }
+   ]
+  },
+  "basis": "stated",
+  "rationale": {
+   "en": "\"Position of ship at 2115: 24° 25'N, 17° 09'W\"",
+   "fr": "« Position du navire à 21 h 15 : 24° 25' N, 17° 09' O »"
+  },
+  "source": {
+   "document": {
+    "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+    "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+   },
+   "at": "pp. 66-68",
+   "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+  }
+ },
+ "observer": {
+  "id": "MooreR",
+  "title": {
+   "en": "Captain R. Moore, s.s. Osaka Bay",
+   "fr": "Le capitaine R. Moore, s.s. Osaka Bay"
+  }
+ },
+ "tags": [
+  "at sea",
+  "ship",
+  "missile",
+  "twilight phenomenon"
+ ],
+ "sources": [
+  {
+   "title": "Unidentified phenomenon",
+   "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/",
+   "publication": {
+    "publisher": "The Marine Observer, Met Office",
+    "time": "1977-04"
+   }
+  }
+ ],
+ "instrument": "eye",
+ "summaryTime": 720,
+ "weatherTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "weather": {
+     "cloudCover": {
+      "value": 0.08,
+      "basis": "stated",
+      "rationale": {
+       "en": "\"no cloud apart from the cumulus could be seen at the time of the observation\", a bank of it to the west",
+       "fr": "« aucun nuage autre que les cumulus n'était visible au moment de l'observation », un banc à l'ouest"
+      },
+      "source": {
+       "document": {
+        "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+        "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+       },
+       "at": "pp. 66-68",
+       "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+      }
+     },
+     "lowerCloudCover": 0.08,
+     "highCloudCover": 0,
+     "cloudDarkness": 0,
+     "cloudBaseM": 700,
+     "temperatureC": {
+      "value": 20.2,
+      "basis": "stated",
+      "rationale": {
+       "en": "\"dry bulb 20.2°C\"",
+       "fr": "« thermomètre sec 20,2 °C »"
+      },
+      "source": {
+       "document": {
+        "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+        "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+       },
+       "at": "pp. 66-68",
+       "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+      }
+     },
+     "relativeHumidity": {
+      "value": 0.89,
+      "basis": "derived",
+      "rationale": {
+       "en": "from the dry and wet bulbs, 20.2 and 19.0 °C",
+       "fr": "d'après les thermomètres sec et mouillé, 20,2 et 19,0 °C"
+      },
+      "source": {
+       "document": {
+        "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+        "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+       },
+       "at": "pp. 66-68",
+       "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+      }
+     },
+     "visibilityKm": {
+      "value": 22.2,
+      "basis": "stated",
+      "rationale": {
+       "en": "\"visibility was about 12 n. mile\"",
+       "fr": "« la visibilité était d'environ 12 milles »"
+      },
+      "source": {
+       "document": {
+        "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+        "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+       },
+       "at": "pp. 66-68",
+       "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+      }
+     },
+     "windDirectionDeg": {
+      "value": 200,
+      "basis": "stated",
+      "rationale": {
+       "en": "\"wind 020° 20 knots\": from 020, towards 200",
+       "fr": "« vent 020° 20 nœuds » : venant du 020, vers le 200"
+      },
+      "source": {
+       "document": {
+        "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+        "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+       },
+       "at": "pp. 66-68",
+       "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+      }
+     },
+     "windSpeed": {
+      "value": 10.3,
+      "basis": "stated",
+      "rationale": {
+       "en": "\"wind 020° 20 knots\"",
+       "fr": "« vent 020° 20 nœuds »"
+      },
+      "source": {
+       "document": {
+        "en": "R. Moore, \"Unidentified phenomenon\", The Marine Observer, vol. 47, April 1977",
+        "fr": "R. Moore, « Unidentified phenomenon », The Marine Observer, vol. 47, avril 1977"
+       },
+       "at": "pp. 66-68",
+       "url": "https://digital.nmla.metoffice.gov.uk/IO_fd829588-f436-4f3e-a74b-bbc5d68a251d/"
+      }
+     },
+     "precipitationType": "none",
+     "precipitationIntensity": 0,
+     "storm": false
+    }
+   }
+  ]
+ },
+ "observerTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "pose": {
+     "lat": 24.404671,
+     "lng": -17.152323,
+     "elevationM": 28.4,
+     "headingDeg": 293,
+     "pitchDeg": 9,
+     "fovDeg": 60
+    }
+   },
+   {
+    "t": 1920000,
+    "pose": {
+     "lat": 24.596607,
+     "lng": -17.115155,
+     "elevationM": 28.4,
+     "headingDeg": 293,
+     "pitchDeg": 9,
+     "fovDeg": 60
+    }
+   }
+  ]
+ },
+ "timeline": {
+  "keyframes": [],
+  "order": [],
+  "groups": []
+ },
+ "soundTrack": {
+  "keyframes": []
+ },
+ "decor": [
+  {
+   "id": "ship",
+   "kind": "ship",
+   "title": {
+    "en": "The container ship Osaka Bay",
+    "fr": "Le porte-conteneurs Osaka Bay"
+   },
+   "eastM": 24.16,
+   "northM": 75.96,
+   "headingDeg": 10,
+   "sizeM": {
+    "value": {
+     "widthM": 32.36,
+     "lengthM": 289.5,
+     "heightM": 50
+    },
+    "basis": "derived",
+    "rationale": {
+     "en": "289.5 m by 32.3 m, as the five ships of her class (P&O Nedlloyd's fleet list); her masthead's height assumed",
+     "fr": "289,5 m sur 32,3 m, comme les cinq navires de sa classe (liste de la flotte P&O Nedlloyd) ; la hauteur de son mât est supposée"
+    }
+   },
+   "model": {
+    "id": "ufoathome-ship-container"
+   },
+   "track": [
+    {
+     "t": 0,
+     "eastM": 24.16,
+     "northM": 75.96,
+     "headingDeg": 10
+    },
+    {
+     "t": 1920000,
+     "eastM": 3791.63,
+     "northM": 21442.35,
+     "headingDeg": 10
+    }
+   ]
+  }
+ ],
+ "skyEvents": {
+  "launches": [
+   {
+    "id": "poseidon-1",
+    "title": {
+     "en": "Poseidon C-3 missile, no. 1 of the two",
+     "fr": "Missile Poseidon C-3, n° 1 des deux"
+    },
+    "vehicle": {
+     "name": "Poseidon C-3",
+     "mission": "SSBN-632, Eastern Test Range",
+     "engine": {
+      "propellant": {
+       "value": "solid",
+       "basis": "stated",
+       "rationale": {
+        "en": "both stages of a Poseidon burn solid propellant",
+        "fr": "les deux étages d'un Poseidon brûlent un propergol solide"
+       },
+       "source": {
+        "document": {
+         "en": "J. McDowell, General Catalog of Artificial Space Objects, launch list, 1976-S207 and S208",
+         "fr": "J. McDowell, General Catalog of Artificial Space Objects, liste des lancements, 1976-S207 et S208"
+        },
+        "url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv"
+       }
+      }
+     }
+    },
+    "track": [
+     {
+      "t": -108000,
+      "lat": {
+       "value": 27.75,
+       "basis": "assumed",
+       "rationale": {
+        "en": "ASSUMED: no source gives the place or the path. The place is where the glow's direction on the Osaka Bay's sketch crosses due west of the islands; the path is a Poseidon's full range, 4 600 km, on the least-energy ellipse, flown west",
+        "fr": "SUPPOSÉ : aucune source ne donne le lieu ni la trajectoire. Le lieu est là où la direction de la lueur sur le croquis de l'Osaka Bay croise le plein ouest des îles ; la trajectoire est la portée entière d'un Poseidon, 4 600 km, sur l'ellipse de moindre énergie, vers l'ouest"
+       }
+      },
+      "lng": {
+       "value": -24.3,
+       "basis": "assumed",
+       "rationale": {
+        "en": "ASSUMED: no source gives the place or the path. The place is where the glow's direction on the Osaka Bay's sketch crosses due west of the islands; the path is a Poseidon's full range, 4 600 km, on the least-energy ellipse, flown west",
+        "fr": "SUPPOSÉ : aucune source ne donne le lieu ni la trajectoire. Le lieu est là où la direction de la lueur sur le croquis de l'Osaka Bay croise le plein ouest des îles ; la trajectoire est la portée entière d'un Poseidon, 4 600 km, sur l'ellipse de moindre énergie, vers l'ouest"
+       }
+      },
+      "altitudeKm": {
+       "value": 0,
+       "basis": "assumed",
+       "rationale": {
+        "en": "ASSUMED: no source gives the place or the path. The place is where the glow's direction on the Osaka Bay's sketch crosses due west of the islands; the path is a Poseidon's full range, 4 600 km, on the least-energy ellipse, flown west",
+        "fr": "SUPPOSÉ : aucune source ne donne le lieu ni la trajectoire. Le lieu est là où la direction de la lueur sur le croquis de l'Osaka Bay croise le plein ouest des îles ; la trajectoire est la portée entière d'un Poseidon, 4 600 km, sur l'ellipse de moindre énergie, vers l'ouest"
+       }
+      }
+     },
+     {
+      "t": -93000,
+      "lat": 27.75,
+      "lng": -24.3102,
+      "altitudeKm": 4
+     },
+     {
+      "t": -78000,
+      "lat": 27.75,
+      "lng": -24.361,
+      "altitudeKm": 14
+     },
+     {
+      "t": -63000,
+      "lat": 27.7499,
+      "lng": -24.4829,
+      "altitudeKm": 30
+     },
+     {
+      "t": -48000,
+      "lat": 27.7494,
+      "lng": -24.7065,
+      "altitudeKm": 52
+     },
+     {
+      "t": -33000,
+      "lat": 27.7481,
+      "lng": -25.0317,
+      "altitudeKm": 80
+     },
+     {
+      "t": -18000,
+      "lat": 27.7453,
+      "lng": -25.4381,
+      "altitudeKm": 112
+     },
+     {
+      "t": -3000,
+      "lat": 27.7411,
+      "lng": -25.875,
+      "altitudeKm": 142
+     },
+     {
+      "t": 12000,
+      "lat": 27.7366,
+      "lng": -26.2306,
+      "altitudeKm": 164
+     },
+     {
+      "t": 17000,
+      "lat": 27.7351,
+      "lng": -26.3322,
+      "altitudeKm": 170
+     },
+     {
+      "t": 37000,
+      "lat": 27.7326,
+      "lng": -27.2561,
+      "altitudeKm": 234.7
+     },
+     {
+      "t": 57000,
+      "lat": 27.7252,
+      "lng": -28.164,
+      "altitudeKm": 296.8
+     },
+     {
+      "t": 77000,
+      "lat": 27.7131,
+      "lng": -29.0568,
+      "altitudeKm": 356.4
+     },
+     {
+      "t": 97000,
+      "lat": 27.6967,
+      "lng": -29.9354,
+      "altitudeKm": 413.4
+     },
+     {
+      "t": 117000,
+      "lat": 27.6762,
+      "lng": -30.8008,
+      "altitudeKm": 468.1
+     },
+     {
+      "t": 137000,
+      "lat": 27.6516,
+      "lng": -31.6538,
+      "altitudeKm": 520.3
+     },
+     {
+      "t": 157000,
+      "lat": 27.6233,
+      "lng": -32.4951,
+      "altitudeKm": 570.1
+     },
+     {
+      "t": 177000,
+      "lat": 27.5913,
+      "lng": -33.3255,
+      "altitudeKm": 617.5
+     },
+     {
+      "t": 197000,
+      "lat": 27.5558,
+      "lng": -34.1456,
+      "altitudeKm": 662.6
+     },
+     {
+      "t": 217000,
+      "lat": 27.517,
+      "lng": -34.956,
+      "altitudeKm": 705.4
+     },
+     {
+      "t": 237000,
+      "lat": 27.4749,
+      "lng": -35.7574,
+      "altitudeKm": 745.9
+     },
+     {
+      "t": 257000,
+      "lat": 27.4297,
+      "lng": -36.5503,
+      "altitudeKm": 784.1
+     },
+     {
+      "t": 277000,
+      "lat": 27.3814,
+      "lng": -37.3354,
+      "altitudeKm": 820.1
+     },
+     {
+      "t": 297000,
+      "lat": 27.3301,
+      "lng": -38.113,
+      "altitudeKm": 853.8
+     },
+     {
+      "t": 317000,
+      "lat": 27.2759,
+      "lng": -38.8838,
+      "altitudeKm": 885.3
+     },
+     {
+      "t": 337000,
+      "lat": 27.2188,
+      "lng": -39.6481,
+      "altitudeKm": 914.6
+     },
+     {
+      "t": 357000,
+      "lat": 27.1589,
+      "lng": -40.4065,
+      "altitudeKm": 941.7
+     },
+     {
+      "t": 377000,
+      "lat": 27.0963,
+      "lng": -41.1593,
+      "altitudeKm": 966.6
+     },
+     {
+      "t": 397000,
+      "lat": 27.0309,
+      "lng": -41.9071,
+      "altitudeKm": 989.4
+     },
+     {
+      "t": 417000,
+      "lat": 26.9628,
+      "lng": -42.6502,
+      "altitudeKm": 1010
+     },
+     {
+      "t": 437000,
+      "lat": 26.892,
+      "lng": -43.3889,
+      "altitudeKm": 1028.4
+     },
+     {
+      "t": 457000,
+      "lat": 26.8186,
+      "lng": -44.1238,
+      "altitudeKm": 1044.8
+     },
+     {
+      "t": 477000,
+      "lat": 26.7425,
+      "lng": -44.8552,
+      "altitudeKm": 1059
+     },
+     {
+      "t": 497000,
+      "lat": 26.6638,
+      "lng": -45.5834,
+      "altitudeKm": 1071.1
+     },
+     {
+      "t": 517000,
+      "lat": 26.5824,
+      "lng": -46.3087,
+      "altitudeKm": 1081
+     },
+     {
+      "t": 537000,
+      "lat": 26.4983,
+      "lng": -47.0316,
+      "altitudeKm": 1088.9
+     },
+     {
+      "t": 557000,
+      "lat": 26.4116,
+      "lng": -47.7525,
+      "altitudeKm": 1094.6
+     },
+     {
+      "t": 577000,
+      "lat": 26.3221,
+      "lng": -48.4715,
+      "altitudeKm": 1098.3
+     },
+     {
+      "t": 597000,
+      "lat": 26.2299,
+      "lng": -49.1891,
+      "altitudeKm": 1099.8
+     },
+     {
+      "t": 617000,
+      "lat": 26.135,
+      "lng": -49.9056,
+      "altitudeKm": 1099.2
+     },
+     {
+      "t": 637000,
+      "lat": 26.0372,
+      "lng": -50.6213,
+      "altitudeKm": 1096.6
+     },
+     {
+      "t": 657000,
+      "lat": 25.9366,
+      "lng": -51.3366,
+      "altitudeKm": 1091.8
+     },
+     {
+      "t": 677000,
+      "lat": 25.8331,
+      "lng": -52.0518,
+      "altitudeKm": 1084.9
+     },
+     {
+      "t": 697000,
+      "lat": 25.7267,
+      "lng": -52.7672,
+      "altitudeKm": 1075.9
+     },
+     {
+      "t": 717000,
+      "lat": 25.6172,
+      "lng": -53.4831,
+      "altitudeKm": 1064.8
+     },
+     {
+      "t": 737000,
+      "lat": 25.5046,
+      "lng": -54.2,
+      "altitudeKm": 1051.6
+     },
+     {
+      "t": 757000,
+      "lat": 25.3889,
+      "lng": -54.9181,
+      "altitudeKm": 1036.3
+     },
+     {
+      "t": 777000,
+      "lat": 25.2699,
+      "lng": -55.6377,
+      "altitudeKm": 1018.8
+     },
+     {
+      "t": 797000,
+      "lat": 25.1476,
+      "lng": -56.3593,
+      "altitudeKm": 999.2
+     },
+     {
+      "t": 817000,
+      "lat": 25.0219,
+      "lng": -57.0832,
+      "altitudeKm": 977.4
+     },
+     {
+      "t": 837000,
+      "lat": 24.8926,
+      "lng": -57.8097,
+      "altitudeKm": 953.5
+     },
+     {
+      "t": 857000,
+      "lat": 24.7596,
+      "lng": -58.5393,
+      "altitudeKm": 927.4
+     },
+     {
+      "t": 877000,
+      "lat": 24.6229,
+      "lng": -59.2723,
+      "altitudeKm": 899.1
+     },
+     {
+      "t": 897000,
+      "lat": 24.4822,
+      "lng": -60.0091,
+      "altitudeKm": 868.7
+     },
+     {
+      "t": 917000,
+      "lat": 24.3374,
+      "lng": -60.7502,
+      "altitudeKm": 836
+     },
+     {
+      "t": 937000,
+      "lat": 24.1884,
+      "lng": -61.4959,
+      "altitudeKm": 801.1
+     },
+     {
+      "t": 957000,
+      "lat": 24.0351,
+      "lng": -62.2467,
+      "altitudeKm": 763.9
+     },
+     {
+      "t": 977000,
+      "lat": 23.8771,
+      "lng": -63.0031,
+      "altitudeKm": 724.5
+     },
+     {
+      "t": 997000,
+      "lat": 23.7143,
+      "lng": -63.7655,
+      "altitudeKm": 682.7
+     },
+     {
+      "t": 1017000,
+      "lat": 23.5466,
+      "lng": -64.5345,
+      "altitudeKm": 638.7
+     },
+     {
+      "t": 1037000,
+      "lat": 23.3736,
+      "lng": -65.3106,
+      "altitudeKm": 592.4
+     },
+     {
+      "t": 1057000,
+      "lat": 23.1951,
+      "lng": -66.0943,
+      "altitudeKm": 543.7
+     },
+     {
+      "t": 1077000,
+      "lat": 23.0109,
+      "lng": -66.8864,
+      "altitudeKm": 492.6
+     },
+     {
+      "t": 1097000,
+      "lat": 22.8206,
+      "lng": -67.6873,
+      "altitudeKm": 439.1
+     },
+     {
+      "t": 1117000,
+      "lat": 22.624,
+      "lng": -68.4977,
+      "altitudeKm": 383.1
+     },
+     {
+      "t": 1137000,
+      "lat": 22.4207,
+      "lng": -69.3184,
+      "altitudeKm": 324.7
+     },
+     {
+      "t": 1157000,
+      "lat": 22.2103,
+      "lng": -70.1502,
+      "altitudeKm": 263.8
+     },
+     {
+      "t": 1177000,
+      "lat": 21.9924,
+      "lng": -70.9938,
+      "altitudeKm": 200.3
+     },
+     {
+      "t": 1197000,
+      "lat": 21.7665,
+      "lng": -71.8501,
+      "altitudeKm": 134.2
+     }
+    ],
+    "burnFromT": -108000,
+    "burnUntilT": 17000,
+    "jets": [
+     {
+      "id": "globe",
+      "kind": "burst",
+      "fromT": 77000,
+      "untilT": 79000,
+      "massKgPerS": {
+       "value": 250,
+       "basis": "assumed",
+       "rationale": {
+        "en": "gas let out all round once the motors are spent: half a tonne, which leaves the globe visible until about 2135, as said",
+        "fr": "du gaz lâché tout autour une fois les moteurs éteints : une demi-tonne, qui laisse le globe visible jusque vers 21 h 35, comme dit"
+       }
+      },
+      "condensedShare": 0.27,
+      "particleRadiusUm": 0.8,
+      "initialRadiusKm": 1,
+      "lifetimeS": 1620,
+      "speedKmPerS": {
+       "value": 2.8,
+       "basis": "fitted",
+       "rationale": {
+        "en": "fitted on the upper limb's altitudes measured from the Osaka Bay from 2120 to 2135, which it does not meet everywhere: taken where the light falls to a third of its brightest, the computed limb is some 17 degrees up at 2125, for 24.5 measured, and 23 at 2130. A solid motor's exhaust leaves at about that speed",
+        "fr": "ajusté sur les hauteurs du bord supérieur mesurées de l'Osaka Bay de 21 h 20 à 21 h 35, sans les rejoindre partout : pris là où la lumière tombe au tiers de son maximum, le bord calculé est vers 17° à 21 h 25, pour 24,5° mesurés, et vers 23° à 21 h 30. Les gaz d'un moteur à propergol solide sortent à peu près à cette vitesse"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "poseidon-2",
+    "title": {
+     "en": "Poseidon C-3 missile, no. 2 of the two",
+     "fr": "Missile Poseidon C-3, n° 2 des deux"
+    },
+    "vehicle": {
+     "name": "Poseidon C-3",
+     "mission": "SSBN-632, Eastern Test Range",
+     "engine": {
+      "propellant": {
+       "value": "solid",
+       "basis": "stated",
+       "rationale": {
+        "en": "both stages of a Poseidon burn solid propellant",
+        "fr": "les deux étages d'un Poseidon brûlent un propergol solide"
+       },
+       "source": {
+        "document": {
+         "en": "J. McDowell, General Catalog of Artificial Space Objects, launch list, 1976-S207 and S208",
+         "fr": "J. McDowell, General Catalog of Artificial Space Objects, liste des lancements, 1976-S207 et S208"
+        },
+        "url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv"
+       }
+      }
+     }
+    },
+    "track": [
+     {
+      "t": -48000,
+      "lat": {
+       "value": 27.75,
+       "basis": "assumed",
+       "rationale": {
+        "en": "ASSUMED: no source gives the place or the path. The place is where the glow's direction on the Osaka Bay's sketch crosses due west of the islands; the path is a Poseidon's full range, 4 600 km, on the least-energy ellipse, flown west",
+        "fr": "SUPPOSÉ : aucune source ne donne le lieu ni la trajectoire. Le lieu est là où la direction de la lueur sur le croquis de l'Osaka Bay croise le plein ouest des îles ; la trajectoire est la portée entière d'un Poseidon, 4 600 km, sur l'ellipse de moindre énergie, vers l'ouest"
+       }
+      },
+      "lng": {
+       "value": -24.3,
+       "basis": "assumed",
+       "rationale": {
+        "en": "ASSUMED: no source gives the place or the path. The place is where the glow's direction on the Osaka Bay's sketch crosses due west of the islands; the path is a Poseidon's full range, 4 600 km, on the least-energy ellipse, flown west",
+        "fr": "SUPPOSÉ : aucune source ne donne le lieu ni la trajectoire. Le lieu est là où la direction de la lueur sur le croquis de l'Osaka Bay croise le plein ouest des îles ; la trajectoire est la portée entière d'un Poseidon, 4 600 km, sur l'ellipse de moindre énergie, vers l'ouest"
+       }
+      },
+      "altitudeKm": {
+       "value": 0,
+       "basis": "assumed",
+       "rationale": {
+        "en": "ASSUMED: no source gives the place or the path. The place is where the glow's direction on the Osaka Bay's sketch crosses due west of the islands; the path is a Poseidon's full range, 4 600 km, on the least-energy ellipse, flown west",
+        "fr": "SUPPOSÉ : aucune source ne donne le lieu ni la trajectoire. Le lieu est là où la direction de la lueur sur le croquis de l'Osaka Bay croise le plein ouest des îles ; la trajectoire est la portée entière d'un Poseidon, 4 600 km, sur l'ellipse de moindre énergie, vers l'ouest"
+       }
+      }
+     },
+     {
+      "t": -33000,
+      "lat": 27.75,
+      "lng": -24.3102,
+      "altitudeKm": 4
+     },
+     {
+      "t": -18000,
+      "lat": 27.75,
+      "lng": -24.361,
+      "altitudeKm": 14
+     },
+     {
+      "t": -3000,
+      "lat": 27.7499,
+      "lng": -24.4829,
+      "altitudeKm": 30
+     },
+     {
+      "t": 12000,
+      "lat": 27.7494,
+      "lng": -24.7065,
+      "altitudeKm": 52
+     },
+     {
+      "t": 27000,
+      "lat": 27.7481,
+      "lng": -25.0317,
+      "altitudeKm": 80
+     },
+     {
+      "t": 42000,
+      "lat": 27.7453,
+      "lng": -25.4381,
+      "altitudeKm": 112
+     },
+     {
+      "t": 57000,
+      "lat": 27.7411,
+      "lng": -25.875,
+      "altitudeKm": 142
+     },
+     {
+      "t": 72000,
+      "lat": 27.7366,
+      "lng": -26.2306,
+      "altitudeKm": 164
+     },
+     {
+      "t": 77000,
+      "lat": 27.7351,
+      "lng": -26.3322,
+      "altitudeKm": 170
+     },
+     {
+      "t": 97000,
+      "lat": 27.7326,
+      "lng": -27.2561,
+      "altitudeKm": 234.7
+     },
+     {
+      "t": 117000,
+      "lat": 27.7252,
+      "lng": -28.164,
+      "altitudeKm": 296.8
+     },
+     {
+      "t": 137000,
+      "lat": 27.7131,
+      "lng": -29.0568,
+      "altitudeKm": 356.4
+     },
+     {
+      "t": 157000,
+      "lat": 27.6967,
+      "lng": -29.9354,
+      "altitudeKm": 413.4
+     },
+     {
+      "t": 177000,
+      "lat": 27.6762,
+      "lng": -30.8008,
+      "altitudeKm": 468.1
+     },
+     {
+      "t": 197000,
+      "lat": 27.6516,
+      "lng": -31.6538,
+      "altitudeKm": 520.3
+     },
+     {
+      "t": 217000,
+      "lat": 27.6233,
+      "lng": -32.4951,
+      "altitudeKm": 570.1
+     },
+     {
+      "t": 237000,
+      "lat": 27.5913,
+      "lng": -33.3255,
+      "altitudeKm": 617.5
+     },
+     {
+      "t": 257000,
+      "lat": 27.5558,
+      "lng": -34.1456,
+      "altitudeKm": 662.6
+     },
+     {
+      "t": 277000,
+      "lat": 27.517,
+      "lng": -34.956,
+      "altitudeKm": 705.4
+     },
+     {
+      "t": 297000,
+      "lat": 27.4749,
+      "lng": -35.7574,
+      "altitudeKm": 745.9
+     },
+     {
+      "t": 317000,
+      "lat": 27.4297,
+      "lng": -36.5503,
+      "altitudeKm": 784.1
+     },
+     {
+      "t": 337000,
+      "lat": 27.3814,
+      "lng": -37.3354,
+      "altitudeKm": 820.1
+     },
+     {
+      "t": 357000,
+      "lat": 27.3301,
+      "lng": -38.113,
+      "altitudeKm": 853.8
+     },
+     {
+      "t": 377000,
+      "lat": 27.2759,
+      "lng": -38.8838,
+      "altitudeKm": 885.3
+     },
+     {
+      "t": 397000,
+      "lat": 27.2188,
+      "lng": -39.6481,
+      "altitudeKm": 914.6
+     },
+     {
+      "t": 417000,
+      "lat": 27.1589,
+      "lng": -40.4065,
+      "altitudeKm": 941.7
+     },
+     {
+      "t": 437000,
+      "lat": 27.0963,
+      "lng": -41.1593,
+      "altitudeKm": 966.6
+     },
+     {
+      "t": 457000,
+      "lat": 27.0309,
+      "lng": -41.9071,
+      "altitudeKm": 989.4
+     },
+     {
+      "t": 477000,
+      "lat": 26.9628,
+      "lng": -42.6502,
+      "altitudeKm": 1010
+     },
+     {
+      "t": 497000,
+      "lat": 26.892,
+      "lng": -43.3889,
+      "altitudeKm": 1028.4
+     },
+     {
+      "t": 517000,
+      "lat": 26.8186,
+      "lng": -44.1238,
+      "altitudeKm": 1044.8
+     },
+     {
+      "t": 537000,
+      "lat": 26.7425,
+      "lng": -44.8552,
+      "altitudeKm": 1059
+     },
+     {
+      "t": 557000,
+      "lat": 26.6638,
+      "lng": -45.5834,
+      "altitudeKm": 1071.1
+     },
+     {
+      "t": 577000,
+      "lat": 26.5824,
+      "lng": -46.3087,
+      "altitudeKm": 1081
+     },
+     {
+      "t": 597000,
+      "lat": 26.4983,
+      "lng": -47.0316,
+      "altitudeKm": 1088.9
+     },
+     {
+      "t": 617000,
+      "lat": 26.4116,
+      "lng": -47.7525,
+      "altitudeKm": 1094.6
+     },
+     {
+      "t": 637000,
+      "lat": 26.3221,
+      "lng": -48.4715,
+      "altitudeKm": 1098.3
+     },
+     {
+      "t": 657000,
+      "lat": 26.2299,
+      "lng": -49.1891,
+      "altitudeKm": 1099.8
+     },
+     {
+      "t": 677000,
+      "lat": 26.135,
+      "lng": -49.9056,
+      "altitudeKm": 1099.2
+     },
+     {
+      "t": 697000,
+      "lat": 26.0372,
+      "lng": -50.6213,
+      "altitudeKm": 1096.6
+     },
+     {
+      "t": 717000,
+      "lat": 25.9366,
+      "lng": -51.3366,
+      "altitudeKm": 1091.8
+     },
+     {
+      "t": 737000,
+      "lat": 25.8331,
+      "lng": -52.0518,
+      "altitudeKm": 1084.9
+     },
+     {
+      "t": 757000,
+      "lat": 25.7267,
+      "lng": -52.7672,
+      "altitudeKm": 1075.9
+     },
+     {
+      "t": 777000,
+      "lat": 25.6172,
+      "lng": -53.4831,
+      "altitudeKm": 1064.8
+     },
+     {
+      "t": 797000,
+      "lat": 25.5046,
+      "lng": -54.2,
+      "altitudeKm": 1051.6
+     },
+     {
+      "t": 817000,
+      "lat": 25.3889,
+      "lng": -54.9181,
+      "altitudeKm": 1036.3
+     },
+     {
+      "t": 837000,
+      "lat": 25.2699,
+      "lng": -55.6377,
+      "altitudeKm": 1018.8
+     },
+     {
+      "t": 857000,
+      "lat": 25.1476,
+      "lng": -56.3593,
+      "altitudeKm": 999.2
+     },
+     {
+      "t": 877000,
+      "lat": 25.0219,
+      "lng": -57.0832,
+      "altitudeKm": 977.4
+     },
+     {
+      "t": 897000,
+      "lat": 24.8926,
+      "lng": -57.8097,
+      "altitudeKm": 953.5
+     },
+     {
+      "t": 917000,
+      "lat": 24.7596,
+      "lng": -58.5393,
+      "altitudeKm": 927.4
+     },
+     {
+      "t": 937000,
+      "lat": 24.6229,
+      "lng": -59.2723,
+      "altitudeKm": 899.1
+     },
+     {
+      "t": 957000,
+      "lat": 24.4822,
+      "lng": -60.0091,
+      "altitudeKm": 868.7
+     },
+     {
+      "t": 977000,
+      "lat": 24.3374,
+      "lng": -60.7502,
+      "altitudeKm": 836
+     },
+     {
+      "t": 997000,
+      "lat": 24.1884,
+      "lng": -61.4959,
+      "altitudeKm": 801.1
+     },
+     {
+      "t": 1017000,
+      "lat": 24.0351,
+      "lng": -62.2467,
+      "altitudeKm": 763.9
+     },
+     {
+      "t": 1037000,
+      "lat": 23.8771,
+      "lng": -63.0031,
+      "altitudeKm": 724.5
+     },
+     {
+      "t": 1057000,
+      "lat": 23.7143,
+      "lng": -63.7655,
+      "altitudeKm": 682.7
+     },
+     {
+      "t": 1077000,
+      "lat": 23.5466,
+      "lng": -64.5345,
+      "altitudeKm": 638.7
+     },
+     {
+      "t": 1097000,
+      "lat": 23.3736,
+      "lng": -65.3106,
+      "altitudeKm": 592.4
+     },
+     {
+      "t": 1117000,
+      "lat": 23.1951,
+      "lng": -66.0943,
+      "altitudeKm": 543.7
+     },
+     {
+      "t": 1137000,
+      "lat": 23.0109,
+      "lng": -66.8864,
+      "altitudeKm": 492.6
+     },
+     {
+      "t": 1157000,
+      "lat": 22.8206,
+      "lng": -67.6873,
+      "altitudeKm": 439.1
+     },
+     {
+      "t": 1177000,
+      "lat": 22.624,
+      "lng": -68.4977,
+      "altitudeKm": 383.1
+     },
+     {
+      "t": 1197000,
+      "lat": 22.4207,
+      "lng": -69.3184,
+      "altitudeKm": 324.7
+     },
+     {
+      "t": 1217000,
+      "lat": 22.2103,
+      "lng": -70.1502,
+      "altitudeKm": 263.8
+     },
+     {
+      "t": 1237000,
+      "lat": 21.9924,
+      "lng": -70.9938,
+      "altitudeKm": 200.3
+     },
+     {
+      "t": 1257000,
+      "lat": 21.7665,
+      "lng": -71.8501,
+      "altitudeKm": 134.2
+     }
+    ],
+    "burnFromT": -48000,
+    "burnUntilT": 77000,
+    "jets": [
+     {
+      "id": "globe",
+      "kind": "burst",
+      "fromT": 137000,
+      "untilT": 139000,
+      "massKgPerS": {
+       "value": 250,
+       "basis": "assumed",
+       "rationale": {
+        "en": "gas let out all round once the motors are spent: half a tonne, which leaves the globe visible until about 2135, as said",
+        "fr": "du gaz lâché tout autour une fois les moteurs éteints : une demi-tonne, qui laisse le globe visible jusque vers 21 h 35, comme dit"
+       }
+      },
+      "condensedShare": 0.27,
+      "particleRadiusUm": 0.8,
+      "initialRadiusKm": 1,
+      "lifetimeS": 1620,
+      "speedKmPerS": {
+       "value": 2.8,
+       "basis": "fitted",
+       "rationale": {
+        "en": "fitted on the upper limb's altitudes measured from the Osaka Bay from 2120 to 2135, which it does not meet everywhere: taken where the light falls to a third of its brightest, the computed limb is some 17 degrees up at 2125, for 24.5 measured, and 23 at 2130. A solid motor's exhaust leaves at about that speed",
+        "fr": "ajusté sur les hauteurs du bord supérieur mesurées de l'Osaka Bay de 21 h 20 à 21 h 35, sans les rejoindre partout : pris là où la lumière tombe au tiers de son maximum, le bord calculé est vers 17° à 21 h 25, pour 24,5° mesurés, et vers 23° à 21 h 30. Les gaz d'un moteur à propergol solide sortent à peu près à cette vitesse"
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "snapshots": {
+  "relief": {
+   "src": "observer-canarias-osaka-bay.relief.zip",
+   "takenOn": "2026-12-25",
+   "attribution": "© AWS Open Data (SRTM, ETOPO1)"
+  },
+  "imagery": {
+   "src": "observer-canarias-osaka-bay.imagery.zip",
+   "takenOn": "2026-12-25",
+   "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "observationYear": 1976
+  },
+  "map": {
+   "src": "observer-canarias-osaka-bay.map.zip",
+   "takenOn": "2026-12-25",
+   "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+  },
+  "roads": {
+   "src": "observer-canarias-osaka-bay.roads.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Roads © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+  },
+  "water": {
+   "src": "observer-canarias-osaka-bay.water.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Water © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere"
+  },
+  "railways": {
+   "src": "observer-canarias-osaka-bay.railways.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Railways © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+  },
+  "crops": {
+   "src": "observer-canarias-osaka-bay.crops.json",
+   "takenOn": "2026-12-25",
+   "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+  }
+ }
+}

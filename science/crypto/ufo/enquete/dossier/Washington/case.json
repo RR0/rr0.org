@@ -5,5 +5,33 @@
   "classification": {
     "hynek": "RV"
   },
-  "image": "/science/crypto/ufo/enquete/dossier/Washington/1952-07-Capitol_color.jpg"
+  "image": "/science/crypto/ufo/enquete/dossier/Washington/1952-07-Capitol_color.jpg",
+  "events": [
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "id": "photo",
+      "time": "1952-07",
+      "title": {
+        "en": "The Capitol, July 1952",
+        "fr": "Le Capitole, juillet 1952",
+        "es": "El Capitolio, julio de 1952",
+        "it": "Il Campidoglio, luglio 1952"
+      },
+      "url": "observer-washington-capitol.json"
+    },
+    {
+      "type": "event",
+      "eventType": "sighting",
+      "id": "filter",
+      "interpretationOf": "photo",
+      "title": {
+        "fr": "Reflets des candélabres dans un filtre de l’objectif",
+        "en": "Lamp reflections in a lens filter",
+        "es": "Reflejos de las farolas en un filtro del objetivo",
+        "it": "Riflessi dei lampioni in un filtro dell’obiettivo"
+      },
+      "url": "sky-test-washington-capitol.json"
+    }
+  ]
 }

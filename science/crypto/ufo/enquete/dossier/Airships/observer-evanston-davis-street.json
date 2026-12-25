@@ -1,0 +1,1433 @@
+{
+ "version": 5,
+ "image": "https://ufoathome.org/demo-data/share/evanston-davis-street.jpg",
+ "id": "1897-04-09-Evanston-DavisStreet",
+ "time": {
+  "value": "1897-04-09T20:30:00",
+  "basis": "stated",
+  "rationale": {
+   "en": "\"reached Chicago at 8:30 o'clock last evening\" (Chicago Daily Tribune, Apr. 10); the time of the Evanston sighting itself is not given apart",
+   "fr": "« arrivé à Chicago à 8 h 30 hier soir » (Chicago Daily Tribune, 10 avril) ; l'heure de l'observation d'Evanston n'est pas donnée à part"
+  },
+  "source": {
+   "document": {
+    "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+    "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+   },
+   "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+  }
+ },
+ "utcOffsetHours": {
+  "value": -6,
+  "basis": "assumed",
+  "rationale": {
+   "en": "Central standard time, the railway time Chicago kept since 1883; the article does not say which time it gives",
+   "fr": "heure normale du Centre, l'heure des chemins de fer que Chicago suivait depuis 1883 ; l'article ne dit pas quelle heure il donne"
+  }
+ },
+ "timeZone": "America/Chicago",
+ "durationSeconds": {
+  "value": 600,
+  "basis": "assumed",
+  "rationale": {
+   "en": "\"watched in its flight by a small crowd that grew into a multitude before the vision had disappeared\": several minutes, how many is not said",
+   "fr": "« suivie dans son vol par une petite foule devenue multitude avant que la vision ait disparu » : plusieurs minutes, combien n'est pas dit"
+  },
+  "source": {
+   "document": {
+    "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+    "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+   },
+   "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+  }
+ },
+ "durationText": "PT5M/PT20M",
+ "place": {
+  "value": {
+   "name": "Davis Street, Evanston, Illinois",
+   "locations": [
+    {
+     "lat": 42.047115,
+     "lng": -87.68395
+    }
+   ]
+  },
+  "basis": "assumed",
+  "rationale": {
+   "en": "\"nearly eight hundred others agape in Davis street, Evanston\": where along the street is not said, taken in its business blocks",
+   "fr": "« près de huit cents autres bouche bée dans Davis Street, à Evanston » : où dans la rue n'est pas dit, pris dans ses pâtés commerçants"
+  },
+  "source": {
+   "document": {
+    "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+    "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+   },
+   "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+  }
+ },
+ "observer": {
+  "id": "DavisStreet",
+  "title": {
+   "en": "The crowd of Davis Street",
+   "fr": "La foule de Davis Street"
+  }
+ },
+ "account": {
+  "source": {
+   "value": "press",
+   "basis": "stated",
+   "rationale": {
+    "en": "the Chicago Daily Tribune of the next morning, which names some of them: the life-saving crew Thorne and Libberton, Capt. Lawson and his wife, J. W. Donnell, N. D. Wright, editor of the Index",
+    "fr": "le Chicago Daily Tribune du lendemain matin, qui en nomme certains : les sauveteurs Thorne et Libberton, le capitaine Lawson et sa femme, J. W. Donnell, N. D. Wright, rédacteur de l'Index"
+   },
+   "source": {
+    "document": {
+     "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+     "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+    },
+    "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+   }
+  }
+ },
+ "description": {
+  "en": "At Evanston the object was \"first observed in the east, over the lake and low in the sky. It came nearer and nearer, being watched in its flight by a small crowd that grew into a multitude before the vision had disappeared.\" It \"seemed to be about 400 feet above the earth\" and \"held a practically true course westward\". \"The brightest light was white, and seemed to be backed by a reflector\", swinging its rays from side to side. \"Behind this some discerned a small red light, which others failed to observe\", and \"still farther behind\" a smaller white light and a green light, side by side. The watchers had only field-glasses.",
+  "fr": "À Evanston, l'objet fut « vu d'abord à l'est, au-dessus du lac et bas dans le ciel. Il s'approcha de plus en plus, suivi dans son vol par une petite foule devenue multitude avant que la vision ait disparu. » Il « semblait à environ 400 pieds au-dessus du sol » et « tint un cap presque plein ouest ». « La lumière la plus brillante était blanche, et semblait munie d'un réflecteur », balayant ses rayons d'un côté à l'autre. « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », et « plus loin encore derrière » une plus petite lumière blanche et une lumière verte, côte à côte. Les spectateurs n'avaient que des jumelles."
+ },
+ "instrument": "eye",
+ "observerTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "pose": {
+     "lat": 42.047115,
+     "lng": -87.68395,
+     "elevationM": 0,
+     "fovDeg": 60,
+     "headingDeg": 90,
+     "pitchDeg": 4
+    }
+   },
+   {
+    "t": 180000,
+    "pose": {
+     "headingDeg": 90,
+     "pitchDeg": 12
+    }
+   },
+   {
+    "t": 280000,
+    "pose": {
+     "headingDeg": 90,
+     "pitchDeg": 60
+    }
+   },
+   {
+    "t": 330000,
+    "pose": {
+     "headingDeg": 270,
+     "pitchDeg": 60
+    }
+   },
+   {
+    "t": 420000,
+    "pose": {
+     "headingDeg": 270,
+     "pitchDeg": 12
+    }
+   },
+   {
+    "t": 600000,
+    "pose": {
+     "headingDeg": 272,
+     "pitchDeg": 4
+    }
+   }
+  ]
+ },
+ "weatherTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "weather": {
+     "cloudCover": {
+      "value": 0.1,
+      "basis": "assumed",
+      "rationale": {
+       "en": "the weather of Apr. 10 \"is rapidly giving away to clear weather\" (Tribune, p. 1), and Hough looked at Alpha Orionis at 10 o'clock: a clear enough sky",
+       "fr": "le temps du 10 avril « laisse rapidement place au beau temps » (Tribune, p. 1), et Hough observa Alpha d'Orion à 22 h : un ciel assez dégagé"
+      },
+      "source": {
+       "document": {
+        "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+        "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+       },
+       "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+      }
+     },
+     "windDirectionDeg": {
+      "value": 195,
+      "basis": "established",
+      "rationale": {
+       "en": "from the north-north-east at some 16 km/h, blowing towards 195°: at 21:00 CST the 20th Century Reanalysis gives a wind from 23° at 14 km/h over the land and from 7° at 19 km/h over the lake, its 80 members agreeing within some 1.5 m/s; the Weather Bureau's Chicago station read north-east, 12 mph, at 7 am on the 9th, and west, 6 mph (a land breeze at dawn), at 7 am on the 10th. A breeze off the lake at 20:30 is unlikely",
+       "fr": "du nord-nord-est à environ 16 km/h, soufflant vers 195° : à 21 h (heure du Centre) la 20th Century Reanalysis donne un vent de 23° à 14 km/h sur la terre et de 7° à 19 km/h sur le lac, ses 80 membres s'accordant à environ 1,5 m/s près ; la station du Weather Bureau à Chicago lisait nord-est, 12 mph, à 7 h le 9, et ouest, 6 mph (une brise de terre à l'aube), à 7 h le 10. Une brise venue du lac à 20 h 30 est peu probable"
+      },
+      "source": {
+       "document": {
+        "en": "NOAA-CIRES-DOE 20th Century Reanalysis V3 (Slivinski et al. 2019), 10 m wind, ensemble mean of 80 members, 1897-04-10 03 UTC, 42° N 88° W and 87° W",
+        "fr": "NOAA-CIRES-DOE 20th Century Reanalysis V3 (Slivinski et al. 2019), vent à 10 m, moyenne de l'ensemble de 80 membres, 10 avril 1897 à 03 UTC, 42° N 88° O et 87° O"
+       },
+       "url": "https://psl.noaa.gov/thredds/catalog/Datasets/20thC_ReanV3/10mSI/catalog.html"
+      }
+     },
+     "windSpeed": {
+      "value": 4.4,
+      "basis": "established",
+      "rationale": {
+       "en": "from the north-north-east at some 16 km/h, blowing towards 195°: at 21:00 CST the 20th Century Reanalysis gives a wind from 23° at 14 km/h over the land and from 7° at 19 km/h over the lake, its 80 members agreeing within some 1.5 m/s; the Weather Bureau's Chicago station read north-east, 12 mph, at 7 am on the 9th, and west, 6 mph (a land breeze at dawn), at 7 am on the 10th. A breeze off the lake at 20:30 is unlikely",
+       "fr": "du nord-nord-est à environ 16 km/h, soufflant vers 195° : à 21 h (heure du Centre) la 20th Century Reanalysis donne un vent de 23° à 14 km/h sur la terre et de 7° à 19 km/h sur le lac, ses 80 membres s'accordant à environ 1,5 m/s près ; la station du Weather Bureau à Chicago lisait nord-est, 12 mph, à 7 h le 9, et ouest, 6 mph (une brise de terre à l'aube), à 7 h le 10. Une brise venue du lac à 20 h 30 est peu probable"
+      },
+      "source": {
+       "document": {
+        "en": "NOAA-CIRES-DOE 20th Century Reanalysis V3 (Slivinski et al. 2019), 10 m wind, ensemble mean of 80 members, 1897-04-10 03 UTC, 42° N 88° W and 87° W",
+        "fr": "NOAA-CIRES-DOE 20th Century Reanalysis V3 (Slivinski et al. 2019), vent à 10 m, moyenne de l'ensemble de 80 membres, 10 avril 1897 à 03 UTC, 42° N 88° O et 87° O"
+       },
+       "url": "https://psl.noaa.gov/thredds/catalog/Datasets/20thC_ReanV3/10mSI/catalog.html"
+      }
+     },
+     "temperatureC": {
+      "value": 2,
+      "basis": "assumed",
+      "rationale": {
+       "en": "the Weather Bureau's Chicago station read 32 °F at 7 am on the 9th and 34 °F at 7 am on the 10th, with a highest of 38 °F on the 9th: some 2 °C in the evening",
+       "fr": "la station du Weather Bureau à Chicago lisait 32 °F à 7 h le 9 et 34 °F à 7 h le 10, avec un maximum de 38 °F le 9 : environ 2 °C le soir"
+      },
+      "source": {
+       "document": {
+        "en": "U.S. Department of Agriculture, Weather Bureau, Weather map, 1897-04-09 and 1897-04-10, 8 am (Eastern)",
+        "fr": "U.S. Department of Agriculture, Weather Bureau, carte du temps, 9 et 10 avril 1897, 8 h (heure de l'Est)"
+       },
+       "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1897/18970409.pdf"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "weatherSource": {
+  "value": {
+   "id": "20crv3",
+   "name": "NOAA-CIRES-DOE 20th Century Reanalysis V3 (10 m wind) and U.S. Weather Bureau maps (temperature)",
+   "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/uwnd.10m.1897.nc.ascii?uwnd%5B793:794%5D%5B131:133%5D%5B271:274%5D"
+  },
+  "basis": "established",
+  "rationale": {
+   "en": "not Open-Meteo, which starts in 1940: the wind is the 20th Century Reanalysis V3's ensemble mean, 3-hourly, 1°, asked by OPeNDAP for 1897-04-10 00 and 03 UTC around 42° N 88° W, u from https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/uwnd.10m.1897.nc.ascii?uwnd%5B793:794%5D%5B131:133%5D%5B271:274%5D and v from https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/vwnd.10m.1897.nc.ascii?vwnd%5B793:794%5D%5B131:133%5D%5B271:274%5D (ensemble spread from the same paths under /spreads/); the temperature is read off the Weather Bureau maps of 9 and 10 April 1897, 8 am Eastern, https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1897/18970409.pdf and https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1897/18970410.pdf",
+   "fr": "pas Open-Meteo, qui commence en 1940 : le vent est la moyenne d'ensemble de la 20th Century Reanalysis V3, toutes les 3 heures, au degré, demandée par OPeNDAP pour le 10 avril 1897 à 00 et 03 UTC autour de 42° N 88° O, u par https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/uwnd.10m.1897.nc.ascii?uwnd%5B793:794%5D%5B131:133%5D%5B271:274%5D et v par https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/vwnd.10m.1897.nc.ascii?vwnd%5B793:794%5D%5B131:133%5D%5B271:274%5D (dispersion de l'ensemble par les mêmes chemins sous /spreads/) ; la température est lue sur les cartes du Weather Bureau des 9 et 10 avril 1897, 8 h heure de l'Est, https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1897/18970409.pdf et https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1897/18970410.pdf"
+  }
+ },
+ "lightPollution": {
+  "value": 20.5,
+  "basis": "assumed",
+  "rationale": {
+   "en": "a town of about 15,000 on the edge of Chicago in 1897, lit by gas and arc lamps",
+   "fr": "une ville d'environ 15 000 habitants aux portes de Chicago en 1897, éclairée au gaz et par des lampes à arc"
+  }
+ },
+ "timeline": {
+  "keyframes": [
+   {
+    "t": 0,
+    "shapes": [
+     {
+      "sourceId": "white",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.8,
+       "brightness": 0.6,
+       "color": "#ffffff",
+       "selected": false,
+       "title": {
+        "en": "The bright white light",
+        "fr": "La lumière blanche brillante"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.06,
+         "heightDeg": 0.06
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "azimuthDeg": {
+         "value": 90.0,
+         "basis": "stated",
+         "rationale": {
+          "en": "\"first observed in the east, over the lake and low in the sky\"",
+          "fr": "« vue d'abord à l'est, au-dessus du lac et basse dans le ciel »"
+         },
+         "source": {
+          "document": {
+           "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+           "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+          },
+          "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+         }
+        },
+        "altitudeDeg": {
+         "value": 1.72,
+         "basis": "assumed",
+         "rationale": {
+          "en": "\"first observed in the east, over the lake and low in the sky\"; \"about 400 feet above the earth\"; how far off is not said: 4 km supposed, 1.7° up",
+          "fr": "« vue d'abord à l'est, au-dessus du lac et basse dans le ciel » ; « à environ 400 pieds au-dessus du sol » ; la distance n'est pas dite : 4 km supposés, 1,7° de hauteur"
+         },
+         "source": {
+          "document": {
+           "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+           "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+          },
+          "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+         }
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "red",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#ff3020",
+       "selected": false,
+       "title": {
+        "en": "A small red light",
+        "fr": "Une petite lumière rouge"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 90.0,
+         "altitudeDeg": 1.72
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "\"first observed in the east, over the lake and low in the sky\"; \"about 400 feet above the earth\"; how far off is not said: 4 km supposed, 1.7° up; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "« vue d'abord à l'est, au-dessus du lac et basse dans le ciel » ; « à environ 400 pieds au-dessus du sol » ; la distance n'est pas dite : 4 km supposés, 1,7° de hauteur ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "white-small",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#fff8f0",
+       "selected": false,
+       "title": {
+        "en": "A smaller white light",
+        "fr": "Une plus petite lumière blanche"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 89.98,
+         "altitudeDeg": 1.72
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "\"first observed in the east, over the lake and low in the sky\"; \"about 400 feet above the earth\"; how far off is not said: 4 km supposed, 1.7° up; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "« vue d'abord à l'est, au-dessus du lac et basse dans le ciel » ; « à environ 400 pieds au-dessus du sol » ; la distance n'est pas dite : 4 km supposés, 1,7° de hauteur ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "green",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#30ff70",
+       "selected": false,
+       "title": {
+        "en": "A green light",
+        "fr": "Une lumière verte"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 90.02,
+         "altitudeDeg": 1.72
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "\"first observed in the east, over the lake and low in the sky\"; \"about 400 feet above the earth\"; how far off is not said: 4 km supposed, 1.7° up; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "« vue d'abord à l'est, au-dessus du lac et basse dans le ciel » ; « à environ 400 pieds au-dessus du sol » ; la distance n'est pas dite : 4 km supposés, 1,7° de hauteur ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 240000,
+    "shapes": [
+     {
+      "sourceId": "white",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.8,
+       "brightness": 0.6,
+       "color": "#ffffff",
+       "selected": false,
+       "title": {
+        "en": "The bright white light",
+        "fr": "La lumière blanche brillante"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.06,
+         "heightDeg": 0.06
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 90.0,
+         "altitudeDeg": 11.35
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "on its course westward at 400 feet: \"It came nearer and nearer\"; whether it passed right over Davis Street is not said",
+         "fr": "sur son cap vers l'ouest à 400 pieds : « Elle s'approcha de plus en plus » ; qu'elle soit passée juste au-dessus de Davis Street n'est pas dit"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "red",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#ff3020",
+       "selected": false,
+       "title": {
+        "en": "A small red light",
+        "fr": "Une petite lumière rouge"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 90.0,
+         "altitudeDeg": 11.17
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "on its course westward at 400 feet: \"It came nearer and nearer\"; whether it passed right over Davis Street is not said; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "sur son cap vers l'ouest à 400 pieds : « Elle s'approcha de plus en plus » ; qu'elle soit passée juste au-dessus de Davis Street n'est pas dit ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "white-small",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#fff8f0",
+       "selected": false,
+       "title": {
+        "en": "A smaller white light",
+        "fr": "Une plus petite lumière blanche"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 89.86,
+         "altitudeDeg": 10.99
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "on its course westward at 400 feet: \"It came nearer and nearer\"; whether it passed right over Davis Street is not said; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "sur son cap vers l'ouest à 400 pieds : « Elle s'approcha de plus en plus » ; qu'elle soit passée juste au-dessus de Davis Street n'est pas dit ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "green",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#30ff70",
+       "selected": false,
+       "title": {
+        "en": "A green light",
+        "fr": "Une lumière verte"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 90.14,
+         "altitudeDeg": 10.99
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "on its course westward at 400 feet: \"It came nearer and nearer\"; whether it passed right over Davis Street is not said; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "sur son cap vers l'ouest à 400 pieds : « Elle s'approcha de plus en plus » ; qu'elle soit passée juste au-dessus de Davis Street n'est pas dit ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 300000,
+    "shapes": [
+     {
+      "sourceId": "white",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.8,
+       "brightness": 0.6,
+       "color": "#ffffff",
+       "selected": false,
+       "title": {
+        "en": "The bright white light",
+        "fr": "La lumière blanche brillante"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.06,
+         "heightDeg": 0.06
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 0.0,
+         "altitudeDeg": 90.0
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "on its course westward at 400 feet: \"It came nearer and nearer\"; whether it passed right over Davis Street is not said",
+         "fr": "sur son cap vers l'ouest à 400 pieds : « Elle s'approcha de plus en plus » ; qu'elle soit passée juste au-dessus de Davis Street n'est pas dit"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "red",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#ff3020",
+       "selected": false,
+       "title": {
+        "en": "A small red light",
+        "fr": "Une petite lumière rouge"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 90.0,
+         "altitudeDeg": 85.25
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "on its course westward at 400 feet: \"It came nearer and nearer\"; whether it passed right over Davis Street is not said; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "sur son cap vers l'ouest à 400 pieds : « Elle s'approcha de plus en plus » ; qu'elle soit passée juste au-dessus de Davis Street n'est pas dit ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "white-small",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#fff8f0",
+       "selected": false,
+       "title": {
+        "en": "A smaller white light",
+        "fr": "Une plus petite lumière blanche"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 85.71,
+         "altitudeDeg": 80.54
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "on its course westward at 400 feet: \"It came nearer and nearer\"; whether it passed right over Davis Street is not said; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "sur son cap vers l'ouest à 400 pieds : « Elle s'approcha de plus en plus » ; qu'elle soit passée juste au-dessus de Davis Street n'est pas dit ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "green",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#30ff70",
+       "selected": false,
+       "title": {
+        "en": "A green light",
+        "fr": "Une lumière verte"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 94.29,
+         "altitudeDeg": 80.54
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "on its course westward at 400 feet: \"It came nearer and nearer\"; whether it passed right over Davis Street is not said; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "sur son cap vers l'ouest à 400 pieds : « Elle s'approcha de plus en plus » ; qu'elle soit passée juste au-dessus de Davis Street n'est pas dit ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 360000,
+    "shapes": [
+     {
+      "sourceId": "white",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.8,
+       "brightness": 0.6,
+       "color": "#ffffff",
+       "selected": false,
+       "title": {
+        "en": "The bright white light",
+        "fr": "La lumière blanche brillante"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.06,
+         "heightDeg": 0.06
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 270.0,
+         "altitudeDeg": 11.35
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "on its course westward at 400 feet: \"It came nearer and nearer\"; whether it passed right over Davis Street is not said",
+         "fr": "sur son cap vers l'ouest à 400 pieds : « Elle s'approcha de plus en plus » ; qu'elle soit passée juste au-dessus de Davis Street n'est pas dit"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "red",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#ff3020",
+       "selected": false,
+       "title": {
+        "en": "A small red light",
+        "fr": "Une petite lumière rouge"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 270.0,
+         "altitudeDeg": 11.53
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "on its course westward at 400 feet: \"It came nearer and nearer\"; whether it passed right over Davis Street is not said; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "sur son cap vers l'ouest à 400 pieds : « Elle s'approcha de plus en plus » ; qu'elle soit passée juste au-dessus de Davis Street n'est pas dit ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "white-small",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#fff8f0",
+       "selected": false,
+       "title": {
+        "en": "A smaller white light",
+        "fr": "Une plus petite lumière blanche"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 270.15,
+         "altitudeDeg": 11.73
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "on its course westward at 400 feet: \"It came nearer and nearer\"; whether it passed right over Davis Street is not said; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "sur son cap vers l'ouest à 400 pieds : « Elle s'approcha de plus en plus » ; qu'elle soit passée juste au-dessus de Davis Street n'est pas dit ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "green",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#30ff70",
+       "selected": false,
+       "title": {
+        "en": "A green light",
+        "fr": "Une lumière verte"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 269.85,
+         "altitudeDeg": 11.73
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "on its course westward at 400 feet: \"It came nearer and nearer\"; whether it passed right over Davis Street is not said; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "sur son cap vers l'ouest à 400 pieds : « Elle s'approcha de plus en plus » ; qu'elle soit passée juste au-dessus de Davis Street n'est pas dit ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 600000,
+    "shapes": [
+     {
+      "sourceId": "white",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.8,
+       "brightness": 0.6,
+       "color": "#ffffff",
+       "selected": false,
+       "title": {
+        "en": "The bright white light",
+        "fr": "La lumière blanche brillante"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.06,
+         "heightDeg": 0.06
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "azimuthDeg": {
+         "value": 270.0,
+         "basis": "stated",
+         "rationale": {
+          "en": "\"held a practically true course westward\" until \"the vision had disappeared\"",
+          "fr": "« tint un cap presque plein ouest » jusqu'à ce que « la vision ait disparu »"
+         },
+         "source": {
+          "document": {
+           "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+           "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+          },
+          "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+         }
+        },
+        "altitudeDeg": {
+         "value": 1.72,
+         "basis": "assumed",
+         "rationale": {
+          "en": "\"held a practically true course westward\" until \"the vision had disappeared\": where is not said, 4 km supposed",
+          "fr": "« tint un cap presque plein ouest » jusqu'à ce que « la vision ait disparu » : où n'est pas dit, 4 km supposés"
+         },
+         "source": {
+          "document": {
+           "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+           "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+          },
+          "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+         }
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "red",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#ff3020",
+       "selected": false,
+       "title": {
+        "en": "A small red light",
+        "fr": "Une petite lumière rouge"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 270.0,
+         "altitudeDeg": 1.73
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "\"held a practically true course westward\" until \"the vision had disappeared\": where is not said, 4 km supposed; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "« tint un cap presque plein ouest » jusqu'à ce que « la vision ait disparu » : où n'est pas dit, 4 km supposés ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "white-small",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#fff8f0",
+       "selected": false,
+       "title": {
+        "en": "A smaller white light",
+        "fr": "Une plus petite lumière blanche"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 270.02,
+         "altitudeDeg": 1.73
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "\"held a practically true course westward\" until \"the vision had disappeared\": where is not said, 4 km supposed; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "« tint un cap presque plein ouest » jusqu'à ce que « la vision ait disparu » : où n'est pas dit, 4 km supposés ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     },
+     {
+      "sourceId": "green",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.0,
+       "brightness": 0.1,
+       "color": "#30ff70",
+       "selected": false,
+       "title": {
+        "en": "A green light",
+        "fr": "Une lumière verte"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.03,
+         "heightDeg": 0.03
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 269.98,
+         "altitudeDeg": 1.73
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "\"held a practically true course westward\" until \"the vision had disappeared\": where is not said, 4 km supposed; the lights' order is the article's: \"Behind this some discerned a small red light, which others failed to observe\", \"still farther behind… a smaller white light, and a green light, side by side\"; their spacing is not given (10 and 20 m supposed)",
+         "fr": "« tint un cap presque plein ouest » jusqu'à ce que « la vision ait disparu » : où n'est pas dit, 4 km supposés ; l'ordre des feux est celui de l'article : « Derrière, certains distinguèrent une petite lumière rouge, que d'autres ne virent pas », « plus loin encore derrière… une plus petite lumière blanche et une lumière verte, côte à côte » ; leur écartement n'est pas donné (10 et 20 m supposés)"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship or a star\", Chicago Daily Tribune, 1897-04-10, pp. 1-2",
+          "fr": "« Airship or a star », Chicago Daily Tribune, 10 avril 1897, p. 1-2"
+         },
+         "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100"
+        }
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "milestones": [
+  {
+   "t": 0,
+   "label": "A",
+   "note": {
+    "en": "First seen in the east, over the lake, low in the sky. Betelgeuse is 27° up in the west-south-west, behind the watchers.",
+    "fr": "Vue d'abord à l'est, au-dessus du lac, basse dans le ciel. Bételgeuse est à 27° au-dessus de l'ouest-sud-ouest, dans le dos des spectateurs."
+   }
+  },
+  {
+   "t": 300000,
+   "label": "B",
+   "note": {
+    "en": "About 400 feet up, on a course westward.",
+    "fr": "À environ 400 pieds, cap à l'ouest."
+   }
+  },
+  {
+   "t": 600000,
+   "label": "C",
+   "note": {
+    "en": "\"The vision had disappeared\" in the west.",
+    "fr": "« La vision avait disparu » à l'ouest."
+   }
+  }
+ ],
+ "tags": [
+  "NL",
+  "airship",
+  "1897 wave"
+ ],
+ "sources": [
+  {
+   "title": "Airship or a Star",
+   "url": "https://archive.org/details/per_chicago-daily-tribune_the-chicago-daily-tribun_1897-04-10_56_100",
+   "publication": {
+    "publisher": "Chicago Daily Tribune",
+    "time": "1897-04-10"
+   }
+  },
+  {
+   "title": "20th Century Reanalysis V3",
+   "authors": [
+    "Laura C. Slivinski",
+    "et al."
+   ],
+   "url": "https://psl.noaa.gov/thredds/catalog/Datasets/20thC_ReanV3/10mSI/catalog.html",
+   "publication": {
+    "publisher": "NOAA Physical Sciences Laboratory",
+    "time": "2019"
+   }
+  },
+  {
+   "title": "Weather map, April 9 and 10, 1897",
+   "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1897/18970409.pdf",
+   "publication": {
+    "publisher": "U.S. Weather Bureau",
+    "time": "1897-04-09"
+   }
+  },
+  {
+   "title": "The social production of the extraordinary: A symmetrical approach to the phantom airships (1896-1897)",
+   "authors": [
+    "Stéphane C. Baron",
+    "Clara Guimbert"
+   ],
+   "url": "https://rr0.org/time/2/0/2/6/12/04/Baron-Guimbert_TheSocialProductionOfTheExtraordinary_PraxisSociologica/",
+   "publication": {
+    "publisher": "Praxis Sociológica",
+    "time": "2026-12-04"
+   }
+  },
+  {
+   "title": "La vague de 1897",
+   "url": "https://rr0.org/science/crypto/ufo/enquete/dossier/Airships/1897/",
+   "publication": {
+    "publisher": "RR0"
+   }
+  }
+ ],
+  "snapshots": {
+    "relief": {
+      "src": "observer-evanston-davis-street.relief.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Relief © IGN, LiDAR HD and RGE ALTI (Licence Ouverte 2.0) in France; © AWS Open Data (SRTM, ETOPO1) elsewhere"
+    },
+    "imagery": {
+      "src": "observer-evanston-davis-street.imagery.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community · USFS NLCD TCC 1985",
+      "observationYear": 1897
+    },
+    "map": {
+      "src": "observer-evanston-davis-street.map.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+    },
+    "roads": {
+      "src": "observer-evanston-davis-street.roads.json",
+      "playbackSrc": "playback.f06ef8e5c413fd86e88e.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Roads © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+    },
+    "water": {
+      "src": "observer-evanston-davis-street.water.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Water © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere"
+    },
+    "railways": {
+      "src": "observer-evanston-davis-street.railways.json",
+      "playbackSrc": "playback.c70a9bd6b843b03038b4.json",
+      "takenOn": "2026-12-21",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    "crops": {
+      "src": "observer-evanston-davis-street.crops.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+    }
+  }
+}

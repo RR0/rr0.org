@@ -1,0 +1,503 @@
+{
+ "version": 5,
+ "id": "1897-04-11-Milwaukee-MooreStationkeeper",
+ "time": {
+  "value": "1897-04-11T20:30:00",
+  "basis": "stated",
+  "rationale": {
+   "en": "\"A little group of men clustered about the intersection of Broadway and Biddle street at 8:30 o'clock were positive they had caught a sight of the wonderful traveler\" (Milwaukee Sentinel, Apr. 12)",
+   "fr": "« Un petit groupe d'hommes rassemblés au croisement de Broadway et de Biddle Street à 8 h 30 étaient sûrs d'avoir aperçu le merveilleux voyageur » (Milwaukee Sentinel, 12 avril)"
+  },
+  "source": {
+   "document": {
+    "en": "\"Airship is seen again\", Milwaukee Sentinel, 1897-04-12, p. 1, in T. E. Bullard, The Airship File (1982), p. 138",
+    "fr": "« Airship is seen again », Milwaukee Sentinel, 12 avril 1897, p. 1, dans T. E. Bullard, The Airship File (1982), p. 138"
+   },
+   "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=159"
+  }
+ },
+ "utcOffsetHours": {
+  "value": -6,
+  "basis": "assumed",
+  "rationale": {
+   "en": "Central standard time, the railway time Milwaukee kept since 1883; the newspaper does not say which time it gives",
+   "fr": "heure normale du Centre, l'heure des chemins de fer que Milwaukee suivait depuis 1883 ; le journal ne dit pas quelle heure il donne"
+  }
+ },
+ "timeZone": "America/Chicago",
+ "durationSeconds": {
+  "value": 600,
+  "basis": "assumed",
+  "rationale": {
+   "en": "not said: the time for it to bob up and down and skip off southward",
+   "fr": "non dite : le temps de monter, descendre et filer vers le sud"
+  },
+  "source": {
+   "document": {
+    "en": "\"Airship is seen again\", Milwaukee Sentinel, 1897-04-12, p. 1, in T. E. Bullard, The Airship File (1982), p. 138",
+    "fr": "« Airship is seen again », Milwaukee Sentinel, 12 avril 1897, p. 1, dans T. E. Bullard, The Airship File (1982), p. 138"
+   },
+   "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=159"
+  }
+ },
+ "place": {
+  "value": {
+   "name": "Broadway and Biddle Street (now Kilbourn Avenue), Milwaukee, Wisconsin",
+   "locations": [
+    {
+     "lat": 43.0424,
+     "lng": -87.908
+    }
+   ]
+  },
+  "basis": "stated",
+  "rationale": {
+   "en": "\"the intersection of Broadway and Biddle street\"; Biddle Street is today's East Kilbourn Avenue",
+   "fr": "« le croisement de Broadway et de Biddle Street » ; Biddle Street est l'actuelle East Kilbourn Avenue"
+  },
+  "source": {
+   "document": {
+    "en": "\"Airship is seen again\", Milwaukee Sentinel, 1897-04-12, p. 1, in T. E. Bullard, The Airship File (1982), p. 138",
+    "fr": "« Airship is seen again », Milwaukee Sentinel, 12 avril 1897, p. 1, dans T. E. Bullard, The Airship File (1982), p. 138"
+   },
+   "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=159"
+  }
+ },
+ "observer": {
+  "id": "MooreStationkeeper",
+  "title": {
+   "en": "Stationkeeper Moore and the group of Broadway and Biddle Street",
+   "fr": "Le gardien Moore et le groupe de Broadway et Biddle Street"
+  }
+ },
+ "account": {
+  "source": {
+   "value": "press",
+   "basis": "stated",
+   "rationale": {
+    "en": "the Milwaukee Sentinel of the next morning, which quotes Stationkeeper Moore of the Central police station, \"among the stargazers\"",
+    "fr": "le Milwaukee Sentinel du lendemain matin, qui cite le gardien Moore du poste central de police, « parmi les observateurs d'étoiles »"
+   },
+   "source": {
+    "document": {
+     "en": "\"Airship is seen again\", Milwaukee Sentinel, 1897-04-12, p. 1, in T. E. Bullard, The Airship File (1982), p. 138",
+     "fr": "« Airship is seen again », Milwaukee Sentinel, 12 avril 1897, p. 1, dans T. E. Bullard, The Airship File (1982), p. 138"
+    },
+    "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=159"
+   }
+  },
+  "observerOccupation": {
+   "en": "stationkeeper, Central police station",
+   "fr": "gardien du poste central de police"
+  }
+ },
+ "description": {
+  "en": "\"A little group of men clustered about the intersection of Broadway and Biddle street at 8:30 o'clock were positive they had caught a sight of the wonderful traveler sailing southward over the northwestern section of the city. Stationkeeper Moore of the Central was among the stargazers, and says that he caught a good view of the stranger. 'It was too large for a star - about as big as four ordinary stars,' he declared. 'And besides this, it bobbed up and down, and skipped off southward.'\" Later that night Lieut. Frank D. Miller of the same station put it down to the members of the Hahn-a-Wauk canoe club, who had \"that big tailless kite\": \"they took their kite up to North Point, tied a light to it, and let it fly over the city\".",
+  "fr": "« Un petit groupe d'hommes rassemblés au croisement de Broadway et de Biddle Street à 8 h 30 étaient sûrs d'avoir aperçu le merveilleux voyageur filant vers le sud au-dessus de la partie nord-ouest de la ville. Le gardien Moore, du poste central, était parmi les observateurs, et dit l'avoir bien vu. \"C'était trop gros pour une étoile, à peu près comme quatre étoiles ordinaires\", déclara-t-il. \"Et en plus, ça montait et descendait, et ça a filé vers le sud.\" » Plus tard dans la nuit, le lieutenant Frank D. Miller, du même poste, l'attribua aux membres du club de canoë Hahn-a-Wauk, qui avaient « ce grand cerf-volant sans queue » : « ils ont monté leur cerf-volant à North Point, y ont attaché une lumière, et l'ont laissé voler au-dessus de la ville »."
+ },
+ "instrument": "eye",
+ "observerTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "pose": {
+     "lat": 43.0424,
+     "lng": -87.908,
+     "elevationM": 0,
+     "fovDeg": 60,
+     "headingDeg": 330,
+     "pitchDeg": 12
+    }
+   },
+   {
+    "t": 300000,
+    "pose": {
+     "headingDeg": 300,
+     "pitchDeg": 11
+    }
+   },
+   {
+    "t": 600000,
+    "pose": {
+     "headingDeg": 265,
+     "pitchDeg": 7
+    }
+   }
+  ]
+ },
+ "weatherTrack": {
+  "keyframes": [
+   {
+    "t": 0,
+    "weather": {
+     "cloudCover": {
+      "value": 0.1,
+      "basis": "assumed",
+      "rationale": {
+       "en": "\"Visible to thousands in the western sky\" (the Sentinel's headline): a clear enough sky",
+       "fr": "« Visible par des milliers de gens dans le ciel de l'ouest » (titre du Sentinel) : un ciel assez dégagé"
+      },
+      "source": {
+       "document": {
+        "en": "\"Airship is seen again\", Milwaukee Sentinel, 1897-04-12, p. 1, in T. E. Bullard, The Airship File (1982), p. 138",
+        "fr": "« Airship is seen again », Milwaukee Sentinel, 12 avril 1897, p. 1, dans T. E. Bullard, The Airship File (1982), p. 138"
+       },
+       "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=159"
+      }
+     },
+     "windDirectionDeg": {
+      "value": 263,
+      "basis": "established",
+      "rationale": {
+       "en": "20th Century Reanalysis V3, 10 m wind at 43° N 88° W, ensemble mean: from the east at 3.3 m/s at 00 UTC on the 12th (18:00 Central), 3.4 m/s at 03 UTC (21:00), blowing toward 258° then 264°; https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/uwnd.10m.1897.nc.ascii?uwnd%5B808:809%5D%5B132:134%5D%5B271:273%5D and https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/vwnd.10m.1897.nc.ascii?vwnd%5B808:809%5D%5B132:134%5D%5B271:273%5D. A wind off the lake",
+       "fr": "20th Century Reanalysis V3, vent à 10 m à 43° N 88° O, moyenne d'ensemble : de l'est à 3,3 m/s à 00 UTC le 12 (18 h, heure du Centre), 3,4 m/s à 03 UTC (21 h), soufflant vers 258° puis 264° ; https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/uwnd.10m.1897.nc.ascii?uwnd%5B808:809%5D%5B132:134%5D%5B271:273%5D et https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/vwnd.10m.1897.nc.ascii?vwnd%5B808:809%5D%5B132:134%5D%5B271:273%5D. Un vent venu du lac"
+      },
+      "source": {
+       "document": {
+        "en": "20th Century Reanalysis V3",
+        "fr": "20th Century Reanalysis V3"
+       },
+       "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/uwnd.10m.1897.nc.ascii?uwnd%5B808:809%5D%5B132:134%5D%5B271:273%5D"
+      }
+     },
+     "windSpeed": {
+      "value": 3.4,
+      "basis": "established",
+      "rationale": {
+       "en": "20th Century Reanalysis V3, 10 m wind at 43° N 88° W, ensemble mean: from the east at 3.3 m/s at 00 UTC on the 12th (18:00 Central), 3.4 m/s at 03 UTC (21:00), blowing toward 258° then 264°; https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/uwnd.10m.1897.nc.ascii?uwnd%5B808:809%5D%5B132:134%5D%5B271:273%5D and https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/vwnd.10m.1897.nc.ascii?vwnd%5B808:809%5D%5B132:134%5D%5B271:273%5D. A wind off the lake",
+       "fr": "20th Century Reanalysis V3, vent à 10 m à 43° N 88° O, moyenne d'ensemble : de l'est à 3,3 m/s à 00 UTC le 12 (18 h, heure du Centre), 3,4 m/s à 03 UTC (21 h), soufflant vers 258° puis 264° ; https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/uwnd.10m.1897.nc.ascii?uwnd%5B808:809%5D%5B132:134%5D%5B271:273%5D et https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/vwnd.10m.1897.nc.ascii?vwnd%5B808:809%5D%5B132:134%5D%5B271:273%5D. Un vent venu du lac"
+      },
+      "source": {
+       "document": {
+        "en": "20th Century Reanalysis V3",
+        "fr": "20th Century Reanalysis V3"
+       },
+       "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/uwnd.10m.1897.nc.ascii?uwnd%5B808:809%5D%5B132:134%5D%5B271:273%5D"
+      }
+     },
+     "temperatureC": {
+      "value": 1,
+      "basis": "established",
+      "rationale": {
+       "en": "20th Century Reanalysis V3, 2 m temperature at 43° N 88° W: 1.7 °C at 18:00 Central, -0.4 °C at 21:00",
+       "fr": "20th Century Reanalysis V3, température à 2 m à 43° N 88° O : 1,7 °C à 18 h (heure du Centre), -0,4 °C à 21 h"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "weatherSource": {
+  "value": {
+   "id": "20crv3",
+   "name": "NOAA-CIRES-DOE 20th Century Reanalysis V3 (10 m wind, 2 m temperature)",
+   "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/20thC_ReanV3/10mSI/uwnd.10m.1897.nc.ascii?uwnd%5B808:809%5D%5B132:134%5D%5B271:273%5D"
+  },
+  "basis": "established",
+  "rationale": {
+   "en": "not Open-Meteo, which starts in 1940: the 20th Century Reanalysis V3's ensemble mean, 3-hourly, 1°, asked by OPeNDAP for 1897-04-12 00 and 03 UTC around 43° N 88° W",
+   "fr": "pas Open-Meteo, qui commence en 1940 : la moyenne d'ensemble de la 20th Century Reanalysis V3, toutes les 3 heures, au degré, demandée par OPeNDAP pour le 12 avril 1897 à 00 et 03 UTC autour de 43° N 88° O"
+  }
+ },
+ "lightPollution": {
+  "value": 20,
+  "basis": "assumed",
+  "rationale": {
+   "en": "the business district of a city of some 280,000 in 1897, lit by gas and arc lamps",
+   "fr": "le quartier des affaires d'une ville d'environ 280 000 habitants en 1897, éclairée au gaz et par des lampes à arc"
+  }
+ },
+ "timeline": {
+  "keyframes": [
+   {
+    "t": 0,
+    "shapes": [
+     {
+      "sourceId": "light",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.4,
+       "brightness": 0.35,
+       "color": "#fff0d0",
+       "selected": false,
+       "title": {
+        "en": "A light too large for a star",
+        "fr": "Une lumière trop grosse pour une étoile"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.06,
+         "heightDeg": 0.06
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "azimuthDeg": {
+         "value": 330,
+         "basis": "stated",
+         "rationale": {
+          "en": "\"sailing southward over the northwestern section of the city\": north-west at first; how high is not said",
+          "fr": "« filant vers le sud au-dessus de la partie nord-ouest de la ville » : au nord-ouest d'abord ; la hauteur n'est pas dite"
+         },
+         "source": {
+          "document": {
+           "en": "\"Airship is seen again\", Milwaukee Sentinel, 1897-04-12, p. 1, in T. E. Bullard, The Airship File (1982), p. 138",
+           "fr": "« Airship is seen again », Milwaukee Sentinel, 12 avril 1897, p. 1, dans T. E. Bullard, The Airship File (1982), p. 138"
+          },
+          "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=159"
+         }
+        },
+        "altitudeDeg": {
+         "value": 14,
+         "basis": "assumed",
+         "rationale": {
+          "en": "\"sailing southward over the northwestern section of the city\": north-west at first; how high is not said",
+          "fr": "« filant vers le sud au-dessus de la partie nord-ouest de la ville » : au nord-ouest d'abord ; la hauteur n'est pas dite"
+         },
+         "source": {
+          "document": {
+           "en": "\"Airship is seen again\", Milwaukee Sentinel, 1897-04-12, p. 1, in T. E. Bullard, The Airship File (1982), p. 138",
+           "fr": "« Airship is seen again », Milwaukee Sentinel, 12 avril 1897, p. 1, dans T. E. Bullard, The Airship File (1982), p. 138"
+          },
+          "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=159"
+         }
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 300000,
+    "shapes": [
+     {
+      "sourceId": "light",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.4,
+       "brightness": 0.35,
+       "color": "#fff0d0",
+       "selected": false,
+       "title": {
+        "en": "A light too large for a star",
+        "fr": "Une lumière trop grosse pour une étoile"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.06,
+         "heightDeg": 0.06
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 300,
+         "altitudeDeg": 12
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "\"it bobbed up and down\": on its way southward, west of north-west",
+         "fr": "« elle montait et descendait » : en route vers le sud, à l'ouest-nord-ouest"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship is seen again\", Milwaukee Sentinel, 1897-04-12, p. 1, in T. E. Bullard, The Airship File (1982), p. 138",
+          "fr": "« Airship is seen again », Milwaukee Sentinel, 12 avril 1897, p. 1, dans T. E. Bullard, The Airship File (1982), p. 138"
+         },
+         "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=159"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "t": 600000,
+    "shapes": [
+     {
+      "sourceId": "light",
+      "shape": {
+       "kind": "oval",
+       "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 2,
+        "height": 2
+       },
+       "angle": 0,
+       "transparency": 0,
+       "haloScale": 1.4,
+       "brightness": 0.35,
+       "color": "#fff0d0",
+       "selected": false,
+       "title": {
+        "en": "A light too large for a star",
+        "fr": "Une lumière trop grosse pour une étoile"
+       },
+       "angular": {
+        "value": {
+         "widthDeg": 0.06,
+         "heightDeg": 0.06
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "a point of light: no size is given",
+         "fr": "un point lumineux : aucune taille n'est donnée"
+        }
+       },
+       "aim": {
+        "value": {
+         "azimuthDeg": 262,
+         "altitudeDeg": 7
+        },
+        "basis": "assumed",
+        "rationale": {
+         "en": "\"and skipped off southward\": where it was lost is not said, low in the west supposed",
+         "fr": "« et fila vers le sud » : où elle fut perdue n'est pas dit, bas à l'ouest supposé"
+        },
+        "source": {
+         "document": {
+          "en": "\"Airship is seen again\", Milwaukee Sentinel, 1897-04-12, p. 1, in T. E. Bullard, The Airship File (1982), p. 138",
+          "fr": "« Airship is seen again », Milwaukee Sentinel, 12 avril 1897, p. 1, dans T. E. Bullard, The Airship File (1982), p. 138"
+         },
+         "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=159"
+        }
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "milestones": [
+  {
+   "t": 0,
+   "label": "A",
+   "note": {
+    "en": "8:30: over the north-west of the city. Betelgeuse is 25° up in the west-south-west, Venus 4° up in the west-north-west; North Point is to the north-east.",
+    "fr": "20 h 30 : au-dessus du nord-ouest de la ville. Bételgeuse est à 25° à l'ouest-sud-ouest, Vénus à 4° à l'ouest-nord-ouest ; North Point est au nord-est."
+   }
+  },
+  {
+   "t": 600000,
+   "label": "B",
+   "note": {
+    "en": "\"Skipped off southward.\"",
+    "fr": "« A filé vers le sud. »"
+   }
+  }
+ ],
+ "tags": [
+  "NL",
+  "airship",
+  "1897 wave"
+ ],
+ "sources": [
+  {
+   "title": "Airship Is Seen Again",
+   "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=159",
+   "publication": {
+    "publisher": "Milwaukee Sentinel",
+    "time": "1897-04-12"
+   }
+  },
+  {
+   "title": "The Airship File",
+   "authors": [
+    "Thomas E. Bullard"
+   ],
+   "url": "https://files.afu.se/Downloads/Books/Other/Bullard%2C%20Thomas%20-%20The%20Airship%20File.pdf#page=159",
+   "publication": {
+    "time": "1982"
+   }
+  },
+  {
+   "title": "20th Century Reanalysis V3",
+   "authors": [
+    "Laura C. Slivinski",
+    "et al."
+   ],
+   "url": "https://psl.noaa.gov/thredds/catalog/Datasets/20thC_ReanV3/10mSI/catalog.html",
+   "publication": {
+    "publisher": "NOAA Physical Sciences Laboratory",
+    "time": "2019"
+   }
+  },
+  {
+   "title": "The social production of the extraordinary: A symmetrical approach to the phantom airships (1896-1897)",
+   "authors": [
+    "Stéphane C. Baron",
+    "Clara Guimbert"
+   ],
+   "url": "https://rr0.org/time/2/0/2/6/12/04/Baron-Guimbert_TheSocialProductionOfTheExtraordinary_PraxisSociologica/",
+   "publication": {
+    "publisher": "Praxis Sociológica",
+    "time": "2026-12-04"
+   }
+  }
+ ],
+  "snapshots": {
+    "relief": {
+      "src": "observer-milwaukee-moore.relief.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Relief © IGN, LiDAR HD and RGE ALTI (Licence Ouverte 2.0) in France; © AWS Open Data (SRTM, ETOPO1) elsewhere"
+    },
+    "imagery": {
+      "src": "observer-milwaukee-moore.imagery.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community · USFS NLCD TCC 1985",
+      "observationYear": 1897
+    },
+    "map": {
+      "src": "observer-milwaukee-moore.map.zip",
+      "takenOn": "2026-12-21",
+      "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+    },
+    "roads": {
+      "src": "observer-milwaukee-moore.roads.json",
+      "playbackSrc": "playback.41774aca82b3d6785166.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Roads © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere, as drawn today"
+    },
+    "water": {
+      "src": "observer-milwaukee-moore.water.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Water © IGN, BD TOPO, in France; © OpenStreetMap contributors elsewhere"
+    },
+    "railways": {
+      "src": "observer-milwaukee-moore.railways.json",
+      "playbackSrc": "playback.7268a8a0516676ccc187.json",
+      "takenOn": "2026-12-21",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    "crops": {
+      "src": "observer-milwaukee-moore.crops.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+    }
+  }
+}

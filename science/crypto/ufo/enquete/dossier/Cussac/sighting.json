@@ -12897,6 +12897,11 @@
   ]
  },
  "snapshots": {
+    "crops": {
+      "src": "observer-cussac.crops.json",
+      "takenOn": "2026-12-21",
+      "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+    },
   "relief": {
    "src": "observer-cussac.relief.zip",
    "takenOn": "2026-10-20",
@@ -12909,6 +12914,7 @@
   },
   "roads": {
    "src": "observer-cussac.roads.json",
+   "playbackSrc": "playback.51ed93d384e826f67754.json",
    "takenOn": "2026-10-20",
    "attribution": "Roads © IGN, BD TOPO (Licence Ouverte 2.0), as drawn today"
   },

@@ -282,10 +282,12 @@
       "phase":0.5
      }
     }
-   ]
+   ],
+   "localEdit": {"eastM":3328.2,"northM":2381.3}
   },
   {
    "id":"van",
+   "occludesSourceIds":["pan","blanc-g","blanc-d","rouge","rect-g","rect-d"],
    "kind":"vehicle",
    "title":{
     "fr":"Le fourgon des gendarmes (modèle supposé : Peugeot Expert)",
@@ -321,7 +323,8 @@
     "front-right":12,
     "behind-left":12,
     "behind-right":12
-   }
+   },
+   "localEdit": {"eastM":-0.106,"northM":-0.522}
   }
  ],
  "instrument":"eye",
@@ -477,6 +480,11 @@
   ]
  },
  "snapshots":{
+  "crops": {
+    "src": "observer-silly-le-long.crops.json",
+    "takenOn": "2026-12-19",
+    "attribution": "Crops © ASP and IGN, Registre parcellaire graphique of the year (Licence Ouverte 2.0)"
+  },
   "relief":{
    "src":"observer-silly-le-long.relief.zip",
    "takenOn":"2026-10-20",
@@ -489,6 +497,7 @@
   },
   "roads":{
    "src":"observer-silly-le-long.roads.json",
+   "playbackSrc":"playback.fb5a509fca68e4b89014.json",
    "takenOn":"2026-10-20",
    "attribution":"Roads © IGN, BD TOPO (Licence Ouverte 2.0), as drawn today"
   },

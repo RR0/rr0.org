@@ -1,0 +1,39 @@
+{
+  "firstNames": [
+    "Evry",
+    "Léon"
+  ],
+  "lastName": "Schatzman",
+  "occupations": [
+    "astrophysicist",
+    "writer"
+  ],
+  "countries": [
+    "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1920-09-16",
+      "place": "Neuilly-sur-Seine (France)"
+    },
+    {
+      "type": "death",
+      "time": "2010-04-25",
+      "place": "Paris (France)",
+      "sources": [
+        {
+          "authors": [
+            "Luminet, Jean-Pierre"
+          ],
+          "title": "Evry Léon Schatzman",
+          "url": "https://arxiv.org/abs/1503.08328",
+          "publication": {
+            "publisher": "arXiv",
+            "time": "2015-03"
+          }
+        }
+      ]
+    }
+  ]
+}

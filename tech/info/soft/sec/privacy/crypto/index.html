@@ -87,16 +87,16 @@
       <td></td>
     </tr>
   </table>
-  <p>Afin de permettre à tout éditeur de fournir une implémentationd'un ou de plusieurs concepts de sécurité introduits
-    dans Java2, tout classe de sécurité générique (<i lang="en">engineclass</i>) est implémentée sous forme de fabrique
-    (<i>factory</i>)retournant les implémentations paramétrées dans la plate-forme (on retrouve là le modèle de <a
+  <p>Afin de permettre à tout éditeur de fournir une implémentation d'un ou de plusieurs concepts de sécurité introduits
+    dans Java2, toute classe de sécurité générique (<i lang="en">engine class</i>) est implémentée sous forme de fabrique
+    (<i>factory</i>) retournant les implémentations paramétrées dans la plate-forme (on retrouve là le modèle de <a
       href="/tech/info/soft/SPI.html">SPI</a>)
   </p>
-  <p>Tout fournisseur est effectivement susceptible de ne pas implémenterun protocole demandé par une application (il
+  <p>Tout fournisseur est effectivement susceptible de ne pas implémenter un protocole demandé par une application (il
     pourra fournir une implémentation de signature RSA/MD2 mais pas de RSA/MD5 par exemple). Il est donc
-    possibled'installer dans la plate-forme plusieurs implémentations des classes de sécurité, avec un ordre de
+    possible d'installer dans la plate-forme plusieurs implémentations des classes de sécurité, avec un ordre de
     préférence. Pour un algorithme donné, la première implémentation trouvée dans cette liste de préférence sera
-    utilisée. Il est également possible pour une application de spécifier son fournisseur de prédilectionpar
+    utilisée. Il est également possible pour une application de spécifier son fournisseur de prédilection par
     programmation.</p>
   <p>Les concepts implémentables par un fournisseur sont :</p>
   <ul>
@@ -117,11 +117,11 @@
   <section>
     <h3>Base de clés</h3>
     <p>L'implémentation par défaut de la base de clés est la base "<abbr
-      title="Java Key Store">JKS</abbr>" de Sun. Cette implémentationeffectue la persistance de l'objet <code>java.security.KeyStore</code>
-      dansun fichier au format propriétaire.</p>
-    <p>Sun fournit de plus dans le JDK 1.2 l'outil <code>keytool</code>, qui permetun accès utilisateur (bien qu'en
-      ligne de commande) à un objetKeyStore stocké dans un tel fichier.</p>
-    <p>Si l'on utilise la base de clé JKS de Sun, le fichier chargépar défaut par la plate-forme (et par
+      title="Java Key Store">JKS</abbr>" de Sun. Cette implémentation effectue la persistance de l'objet <code>java.security.KeyStore</code>
+      dans un fichier au format propriétaire.</p>
+    <p>Sun fournit de plus dans le JDK 1.2 l'outil <code>keytool</code>, qui permet un accès utilisateur (bien qu'en
+      ligne de commande) à un objet KeyStore stocké dans un tel fichier.</p>
+    <p>Si l'on utilise la base de clé JKS de Sun, le fichier chargé par défaut par la plate-forme (et par
       <code>keytool</code>) est par ordre de préférence :</p>
     <ol>
       <li>le fichier <code>.keystore</code> trouvé dans le répertoire HOME de l'utilisateur courant (<code>d:\WINNT\Profiles\Administrateur</code>
@@ -172,7 +172,7 @@
       prendre de décision raisonnable si l'on ne sait pas qui est Joe Schmoe.</li>
   </ul>
   <p><b><a id="RIPEMD"></a>RIPEMD-160</b></p>
-  <p>Acronyme pour <i>RIPE Message Digest,</i> algorithme de hâchage permettant de générer des <a
+  <p>Acronyme pour <i>RIPE Message Digest,</i> algorithme de hachage permettant de générer des <a
     href="/tech/info/soft/sec/integrity/digest">condensés de messages</a>.</p>
   <p>RIPEMD-160 ou <a href="/tech/info/soft/sec/integrity/digest/sha">SHA</a> sont considérés comme plus sûr que MD5,
     dans la mesure ou MD5 a été cassé (pour des messages courts cependant). <a
@@ -183,7 +183,7 @@
   <p>Java 2 ne fournit qu'une implémentation de nombres pseudo-aléatoires (<a href="#PRNG">PRNG</a>).</p>
   <p><b><a id="PRNG"></a>PRNG</b></p>
   <p>Acronyme pour <i>Pseudo Random Number Generation</i>, algorithme sécurisé de génération de nombres
-    pseudo-aléatoires (pérodiques), utilisé pour la génération de clés.</p>
+    pseudo-aléatoires (périodiques), utilisé pour la génération de clés.</p>
   <p>Java 2 inclut une implémentation de PRNG, via le générateur <span class="code">java.security.SecureRandom</span>.
   </p>
   <p><b><a id="SET"></a>SET</b></p>
@@ -196,7 +196,7 @@
   <p>Comme <a href="SSL.html">SSL</a>, SET exploite les <a
     href="../auth/cert">certificats</a> <a href="../../auth/cert/X509.html">X509</a>.</p>
   <p><b><a id="TIPEM"></a>TIPEM</b></p>
-  <p>Acronyme pour <i>Toolkit for Interoperable Privacy Ehanced Mail</i>, librarie de <a
+  <p>Acronyme pour <i>Toolkit for Interoperable Privacy Ehanced Mail</i>, librairie de <a
     href="/org/us/company/RSA.html">RSA</a> permettant de développer des produits intégrant <a
     href="/tech/info/soft/net/protocole/SMIME.html">S/MIME</a> dans les applications de courrier électronique.</p>
   <h2> Voir</h2>

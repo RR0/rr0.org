@@ -59,12 +59,10 @@ figure ul {
   padding-left: 1em;
 }
 
-figure.video {
-  overflow: hidden;
-  padding-bottom: 56.25%;
-  position: relative;
-  height: 0;
+/* The player keeps its own height, so that the caption shows below it instead of being covered. */
+figure.video, figure:has(> iframe) {
   width: 100%;
+  max-height: none;
 }
 
 figure img {
@@ -82,11 +80,10 @@ figure video {
 }
 
 figure iframe {
-  left: 0;
-  top: 0;
-  height: 100%;
+  display: block;
   width: 100%;
-  position: absolute;
+  height: auto;
+  aspect-ratio: 16 / 9;
 }
 
 figure:hover figcaption, figcaption:hover {

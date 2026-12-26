@@ -15,6 +15,18 @@
   ],
   "events": [
     {
+      "type": "image",
+      "url": "portrait.jpg",
+      "time": "~1862",
+      "name": "Mendel vers 1862",
+      "sources": [
+        {
+          "title": "Gregor Mendel",
+          "url": "https://commons.wikimedia.org/wiki/File:Gregor_Mendel_2.jpg"
+        }
+      ]
+    },
+    {
       "type": "birth",
       "time": "1822-07-20",
       "place": "Hynčice (République tchèque)",

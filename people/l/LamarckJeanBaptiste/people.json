@@ -17,6 +17,18 @@
   ],
   "events": [
     {
+      "type": "image",
+      "url": "portrait.jpg",
+      "time": "~1802",
+      "name": "Lamarck peint par <span class=\"people\">Charles Thévenin</span> vers 1802",
+      "sources": [
+        {
+          "title": "Jean-Baptiste de Lamarck",
+          "url": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_de_Lamarck.jpg"
+        }
+      ]
+    },
+    {
       "type": "birth",
       "time": "1744-08-01",
       "place": "Bazentin (Somme)",

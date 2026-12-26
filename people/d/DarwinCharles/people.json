@@ -15,6 +15,18 @@
   ],
   "events": [
     {
+      "type": "image",
+      "url": "portrait.jpg",
+      "time": "1881",
+      "name": "Darwin photographié par <span class=\"people\">Herbert Rose Barraud</span> en 1881",
+      "sources": [
+        {
+          "title": "Charles Darwin, photograph by Herbert Rose Barraud, 1881",
+          "url": "https://picryl.com/media/charles-darwin-photograph-by-herbert-rose-barraud-1881-2-9805b4"
+        }
+      ]
+    },
+    {
       "type": "birth",
       "time": "1809-02-12",
       "place": "Shrewsbury (Angleterre)",

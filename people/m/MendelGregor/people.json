@@ -1,0 +1,42 @@
+{
+  "firstNames": [
+    "Gregor",
+    "Johann"
+  ],
+  "lastName": "Mendel",
+  "title": "Gregor Mendel",
+  "occupations": [
+    "biologist",
+    "botanist",
+    "priest"
+  ],
+  "countries": [
+    "at"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1822-07-20",
+      "place": "Hynčice (République tchèque)",
+      "sources": [
+        {
+          "title": "Gregor Mendel",
+          "publisher": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Gregor_Mendel"
+        }
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1884-01-06",
+      "place": "Brno (République tchèque)",
+      "sources": [
+        {
+          "title": "Gregor Mendel",
+          "publisher": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Gregor_Mendel"
+        }
+      ]
+    }
+  ]
+}

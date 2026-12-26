@@ -1,0 +1,42 @@
+{
+  "firstNames": [
+    "Charles",
+    "Robert"
+  ],
+  "lastName": "Darwin",
+  "title": "Charles Darwin",
+  "occupations": [
+    "biologist",
+    "geologist",
+    "writer"
+  ],
+  "countries": [
+    "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1809-02-12",
+      "place": "Shrewsbury (Angleterre)",
+      "sources": [
+        {
+          "title": "Charles Darwin",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charles_Darwin"
+        }
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1882-04-19",
+      "place": "Downe (Angleterre)",
+      "sources": [
+        {
+          "title": "Charles Darwin",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charles_Darwin"
+        }
+      ]
+    }
+  ]
+}

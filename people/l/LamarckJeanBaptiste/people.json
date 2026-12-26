@@ -1,0 +1,44 @@
+{
+  "firstNames": [
+    "Jean-Baptiste"
+  ],
+  "lastName": "Lamarck",
+  "title": "Jean-Baptiste de Lamarck",
+  "pseudonyms": [
+    "Jean-Baptiste Lamarck"
+  ],
+  "occupations": [
+    "biologist",
+    "botanist",
+    "writer"
+  ],
+  "countries": [
+    "fr"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1744-08-01",
+      "place": "Bazentin (Somme)",
+      "sources": [
+        {
+          "title": "Jean-Baptiste de Lamarck",
+          "publisher": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_de_Lamarck"
+        }
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1829-12-18",
+      "place": "Paris",
+      "sources": [
+        {
+          "title": "Jean-Baptiste de Lamarck",
+          "publisher": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_de_Lamarck"
+        }
+      ]
+    }
+  ]
+}

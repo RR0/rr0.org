@@ -3,10 +3,6 @@
   "language": "fr",
   "title": "La rencontre du Zimbabwe",
   "speakers": {
-    "Enfant": {
-      "role": "interviewee",
-      "title": "Enfant"
-    },
     "MackJohnE": {
       "role": "interviewer",
       "by": {
@@ -14,9 +10,9 @@
       },
       "title": "John E. Mack"
     },
-    "AutreEnfant": {
+    "Fille2": {
       "role": "interviewee",
-      "title": "Autre enfant"
+      "title": "Fille 2"
     }
   },
   "transcription": {
@@ -25,36 +21,28 @@
   },
   "segments": [
     {
-      "speaker": "Enfant",
-      "text": "Ils avaient des yeux noirs et des pupilles blanches."
+      "speaker": "MackJohnE",
+      "text": "Pourquoi qu'est-ce qui était malfaisants en eux, dis ce que tu entends par malfaisants ?"
+    },
+    {
+      "speaker": "Fille2",
+      "text": "Ils étaient malfaisants parce qu'ils n'arrêtaient pas de me fixer."
     },
     {
       "speaker": "MackJohnE",
-      "text": "Il était à côté de l'objet argenté ?"
+      "text": "Te fixer, comme pour faire quoi ?"
     },
     {
-      "speaker": "Enfant",
-      "text": "Non il était dessus."
-    },
-    {
-      "speaker": "MackJohnE",
-      "text": "Il t'a regardé ?"
-    },
-    {
-      "speaker": "Enfant",
-      "text": "Oui il m'a foutu les jetons j'ai arrêté de le regarder."
+      "speaker": "Fille2",
+      "text": "Comme s'ils voulaient me venir me prendre."
     },
     {
       "speaker": "MackJohnE",
-      "text": "Il t'a foutu les jetons ?<br>Là sur ton dessin, on le voit debout."
+      "text": "Comme s'ils voulaient venir te prendre c'est le sentiment que tu as eu ?"
     },
     {
-      "speaker": "Enfant",
-      "text": "Oui je l'ai dessiné debout parce que je ne sais pas le dessiner assis (et l'enfant rigole)."
-    },
-    {
-      "speaker": "AutreEnfant",
-      "text": "(au tableau, dessinant ce qu'elle a vu) Je pensais que c'était la fin du monde, peut-être qu'ils venaient nous dire que c'était la fin du monde."
+      "speaker": "Fille2",
+      "text": "Oui."
     }
   ]
 }

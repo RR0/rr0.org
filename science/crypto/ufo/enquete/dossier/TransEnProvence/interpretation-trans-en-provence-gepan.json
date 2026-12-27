@@ -35,6 +35,25 @@
     "title": "Renato Nicolaï (déposition du 9 janvier 1981)"
   },
   "account": {
+    "physicalTraces": [
+      {
+        "value": {
+          "id": "trace-ring",
+          "kind": "imprint",
+          "title": {
+            "fr": "Deux cercles concentriques de 2,20 m et 2,40 m de diamètre, la couronne entre eux large de 10 cm",
+            "en": "Two concentric circles 2.20 m and 2.40 m in diameter, the crown between them 10 cm wide",
+            "es": "Dos círculos concéntricos de 2,20 m y 2,40 m de diámetro, con una corona de 10 cm de ancho entre ellos",
+            "it": "Due cerchi concentrici di 2,20 m e 2,40 m di diametro, con una corona larga 10 cm tra loro"
+          }
+        },
+        "basis": "established",
+        "source": {
+          "document": "Velasco, Report on the Analysis of Anomalous Physical Traces, 1990",
+          "url": "https://rr0.org/time/1/9/9/0/Velasco_TransEnProvence/"
+        }
+      }
+    ],
     "observerOccupation": {
       "fr": "ancien employé de la S.C.N.I., en invalidité (cœur)",
       "en": "former S.C.N.I. employee, on a disability pension (heart)",

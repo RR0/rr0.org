@@ -23,6 +23,26 @@
   "title": "Anne-Marie Delpeuch"
  },
  "account": {
+  "physicalTraces": [
+   {
+    "value": {
+     "id": "trace-grass",
+     "kind": "vegetation",
+     "title": {
+      "fr": "Herbe légèrement jaunie, sur 4 à 5 m, derrière la haie",
+      "en": "Grass slightly yellowed, over 4 to 5 m, behind the hedge",
+      "es": "Hierba ligeramente amarillenta, en 4 a 5 m, detrás del seto",
+      "it": "Erba leggermente ingiallita, su 4-5 m, dietro la siepe"
+     }
+    },
+    "basis": "stated",
+    "rationale": "Seen by the gendarmes that afternoon, of whom no report was found; La Montagne of 1 September 1967 says that no trace was found, the place having been trodden by the cows.",
+    "source": {
+     "document": "RR0, dossier Cussac",
+     "url": "https://rr0.org/science/crypto/ufo/enquete/dossier/Cussac/"
+    }
+   }
+  ],
   "observerAgeYears": 9,
   "source": "on-site",
   "followedUp": true
@@ -11628,6 +11648,7 @@
     "model": {
      "id": "ufoathome-cussac-being"
     },
+    "being": true,
     "track": [
      {
       "t": 0,
@@ -11673,6 +11694,7 @@
     "model": {
      "id": "ufoathome-cussac-being"
     },
+    "being": true,
     "track": [
      {
       "t": 0,
@@ -11718,6 +11740,7 @@
     "model": {
      "id": "ufoathome-cussac-being"
     },
+    "being": true,
     "track": [
      {
       "t": 0,
@@ -11763,6 +11786,7 @@
     "model": {
      "id": "ufoathome-cussac-being"
     },
+    "being": true,
     "track": [
      {
       "t": 0,

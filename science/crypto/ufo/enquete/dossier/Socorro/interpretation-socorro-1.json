@@ -2674,12 +2674,12 @@
   "relief": {
    "src": "observer-socorro.relief.zip",
    "takenOn": "2026-12-26",
-   "attribution": "Relief © Mapterhorn (USGS 3DEP lidar, 21st century)"
+   "attribution": "Relief © Mapterhorn (USGS 3DEP lidar, 21st century); beyond, © AWS Open Data (SRTM, ETOPO1)"
   },
   "imagery": {
-   "src": "interpretation-socorro-1.imagery.zip",
-   "takenOn": "2026-11-29",
-   "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+   "src": "observer-socorro.imagery.zip",
+   "takenOn": "2026-10-20",
+   "attribution": "Imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community · USFS NLCD TCC 1985"
   },
   "roads": {
    "src": "observer-socorro.roads.json",

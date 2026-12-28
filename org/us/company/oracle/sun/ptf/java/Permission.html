@@ -41,13 +41,13 @@
         nom cible suffit à désigner ces permissions, on les appelle permissions "nommées".</li>
     </ul>
     <p>Une permission définie par ces trois composantes peut ensuite être accordée à un acteur identifié par son <a
-        href="#codesource">origine de code</a>, qui encapsule l'URL de la provenance du code (y compris pour du code
+        href="/org/us/company/oracle/sun/ptf/java/api/se/security/JCA.html#OrigineDeCode">origine de code</a>, qui encapsule l'URL de la provenance du code (y compris pour du code
       local) et/ou un certificat (il est donc possible de définir des permissions pour des acteurs ne disposant pas de
       certificat).
     </p>
     <p><span class="attention">Toute application Java (y compris les applets) aura
   <i>toujours</i> le droit de <i>lire</i> le système de fichier à
-  partir du niveau défini par l'URL de leur <a href="#codesource">origine
+  partir du niveau défini par l'URL de leur <a href="/org/us/company/oracle/sun/ptf/java/api/se/security/JCA.html#OrigineDeCode">origine
   de code</a> (sous-répertoires y compris donc). Elle n'aura <i>jamais</i>
   besoin d'une quelconque permission pour cela. Ne placez donc pas de ressources
   sensibles (données confidentielles, exécutables) dans le répertoire
@@ -89,15 +89,15 @@
   <section>
     <h3>Domaine de Protection</h3>
     <p>Un domaine de protection représente un modèle similaire à celui de la sanbox de Java 1.1, où l'identification par
-      CODEBASE serait étendue au concept d'<a href="#codesource">origine de code</a>.</p>
-    <p>Un domaine de protection associe un ensemble de <a href="#permission">permissions</a> à une <a
-        href="#codesource">origine de code</a> donnée.</p>
+      CODEBASE serait étendue au concept d'<a href="/org/us/company/oracle/sun/ptf/java/api/se/security/JCA.html#OrigineDeCode">origine de code</a>.</p>
+    <p>Un domaine de protection associe un ensemble de <a href="#ACLPermissions">permissions</a> à une <a
+        href="/org/us/company/oracle/sun/ptf/java/api/se/security/JCA.html#OrigineDeCode">origine de code</a> donnée.</p>
     <p>Il existe typiquement deux catégories de domaines de protection :</p>
     <ul>
       <li>le <b>domaine "système"</b>, capable d'accéder aux ressources de la machine</li>
       <li>le <b>domaine "applicatif"</b>, nécessitant parfois de recourir momentanément au fonctionnalités offertes au
         domaine système (de la même manière que sous Unix on passe momentanément "root" pour effectuer certaines
-        opérations utilisateur) au travers d'une <a href="#privileged">exécution privilégiée</a>.
+        opérations utilisateur) au travers d'une <a href="#BlocsEtActionsPrivilegies">exécution privilégiée</a>.
       </li>
     </ul>
     <h4><b class="titre4">Contexte de Sécurité</b></h4>

@@ -41,18 +41,18 @@
   <h4>Identité</h4>
   <p>Les identités sont représentées par des classes implémentant <code>java.security.Principal</code>. depuis Java 2
     (dans Java 1, la classe <code>java.security.Identity</code> implémentait cette interface et fournissait diverses
-    méthodes permettant d'associer des <a href="#cle">clés</a> et <a
+    méthodes permettant d'associer des <a href="#Cles">clés</a> et <a
         href="/tech/info/soft/sec/auth/cert">certificats</a> à cette identité. Java 2 a rendu
-    cette dernière classe obsolète avec l'apparition de la <a href="#keystore">base de clés</a> <code>java.security.Keystore</code>,
+    cette dernière classe obsolète avec l'apparition de la <a href="#BaseDeCles">base de clés</a> <code>java.security.Keystore</code>,
     qui permet d'associer clés et <a
         href="/tech/info/soft/sec/auth/cert">certificats</a> à partir d'un alias unique -- alias
     qu'un objet de type <span class="code"><code>java.security.Principal</code></span> peut fournir via sa méthode
     <code>getName()</code>. La classe <code>java.security.Identity</code> est donc obsolète à partir de Java 2, ainsi
     que ses dérivées <code>java.security.IdentityScope</code> et <code>java.security.Signer</code>.)</p>
   <h4>Clés</h4>
-  <p>Le concept de <a href="#cle">clé</a> est représenté par l'interface <code>java.security.Key</code>, dont dérivent
+  <p>Le concept de <a href="#Cles">clé</a> est représenté par l'interface <code>java.security.Key</code>, dont dérivent
     les interfaces <code>java.security.PublicKey</code> (<a href="/tech/info/soft/sec/auth/PublicKey.html">clé publique</a>) et <code>java.security.PrivateKey</code>
-    (<a href="#cleprivee">clé privée</a>).</p>
+    (<a href="/tech/info/soft/sec/auth/PrivateKey.html">clé privée</a>).</p>
   <p>Clé publique et clé privée peuvent être associées dans un objet <code>java.security.KeyPair</code>. Ces paires de
     clés peuvent être générées à l'aide d'un générateur de paires de clés spécifique à un algorithme. Par exemple :</p>
   <pre><code>
@@ -61,10 +61,9 @@ KeyPairGenerator myKeyPairGenerator = KeyPairGenerator.getInstance("DSA");
   </code></pre>
   <p>Toute génération de paire de clé s'effectue sur la base de deux critères :</p>
   <ul>
-    <li>la <a href="#keystrength">taille de la clé</a> (un entier représentant le nombre de bits sur lesquels coder la
+    <li>la taille de la clé (un entier représentant le nombre de bits sur lesquels coder la
       clé, compatible avec l'algorithme du générateur de clés).</li>
-    <li>une source aléatoire, permettant de garantir l'unicité de la clé. Cette source est en fait pseudo-aléatoire (<a
-        href="#PRNG">PRNG</a>) et représentée par la classe <code>java.security.SecureRandom</code>, dérivable par
+    <li>une source aléatoire, permettant de garantir l'unicité de la clé. Cette source est en fait pseudo-aléatoire (PRNG) et représentée par la classe <code>java.security.SecureRandom</code>, dérivable par
       divers fournisseurs. </li>
   </ul>
   <p>Par exemple :</p>
@@ -77,7 +76,7 @@ myKeyPairGenerator.initialize(1024, myPRNG);
   <pre><code>
 KeyPair myKeyPair = myKeyPairGenerator.genKeyPair();
   </code></pre>
-  <p>Ces clés sont <a href="#opaque">opaques</a>. L'accès transparent aux données d'une clé s'effectue via l'interface
+  <p>Ces clés sont opaques. L'accès transparent aux données d'une clé s'effectue via l'interface
     <span class="code">java.security.spec.KeySpec</span>.</p>
   <h4>Condensé de message</h4>
   <p>Un condensé de message est initialisé à partir d'une fabrique, en fonction de son algorithme (SHA, MD5). Par
@@ -170,15 +169,15 @@ byte[] donneesCondense1et2 = monCondense.digest();</code></pre>
     ?</p>
   <h4><b class="titre4">Domaine de Protection</b></h4>
   <p>Un domaine de protection représente un modèle similaire à celui de la sanbox de Java 1.1, où l'identification par
-    CODEBASE serait étendue au concept d'<a href="#codesource">origine de code</a>.</p>
-  <p>Un domaine de protection associe un ensemble de <a href="/org/us/company/oracle/sun/ptf/java/Permission.html">permissions</a> à une <a href="#codesource">origine
+    CODEBASE serait étendue au concept d'<a href="#OrigineDeCode">origine de code</a>.</p>
+  <p>Un domaine de protection associe un ensemble de <a href="/org/us/company/oracle/sun/ptf/java/Permission.html">permissions</a> à une <a href="#OrigineDeCode">origine
     de code</a> donnée.</p>
   <p>Il existe typiquement deux catégories de domaines de protection :</p>
   <ul>
     <li>le <b>domaine "système"</b>, capable d'accéder aux ressources de la machine</li>
     <li>le <b>domaine "applicatif"</b>, nécessitant parfois de recourir momentanément au fonctionnalités offertes au
       domaine système (de la même manière que sous Unix on passe momentanément "root" pour effectuer certaines
-      opérations utilisateur) au travers d'une <a href="#privileged">exécution privilégiée</a>.
+      opérations utilisateur) au travers d'une <a href="#BlocsEtActionsPrivilegies">exécution privilégiée</a>.
     </li>
   </ul>
   <h4><b class="titre4">Contexte de Sécurité</b></h4>
@@ -217,8 +216,8 @@ byte[] donneesCondense1et2 = monCondense.digest();</code></pre>
   <p>Une base de clés (<i>Key Store</i>) constitue un référentiel de clés et certificats.</p>
   <p>Une entrée de la base de clés peut être :</p>
   <ul>
-    <li>une <a href="#clesecrete">clé secrète</a></li>
-    <li>une chaînes de <a href="/tech/info/soft/sec/auth/cert">certificats</a> associée à une <a href="#cleprivee">clé privée</a></li>
+    <li>une <a href="/tech/info/soft/sec/privacy/crypto/Symetrique.html">clé secrète</a></li>
+    <li>une chaînes de <a href="/tech/info/soft/sec/auth/cert">certificats</a> associée à une <a href="/tech/info/soft/sec/auth/PrivateKey.html">clé privée</a></li>
     <li>un <a href="/tech/info/soft/sec/auth/cert">certificat</a> associé à une <a href="/tech/info/soft/sec/auth/PublicKey.html">clé publique</a></li>
   </ul>
   <p>Cette base est représentée par la classe <code>java.security.KeyStore</code> et son mode de persistance peut être

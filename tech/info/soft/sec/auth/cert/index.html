@@ -28,7 +28,7 @@
       class="code">maFabrique.generateCertificate
     (telInputStream)</span>) un objet de type <code>java.security.cert.Certificate</code>, que l'on pourra interpréter (<i>cast</i>)
       selon les cas comme des <code>java.security.cert.X509Certificate</code> ou autre.</li>
-    <li>d'une <a href="#keystore">base de clés</a>, qui peut fournir une instance de certificat à partir de son alias.
+    <li>d'une <a href="/org/us/company/oracle/sun/ptf/java/api/se/security/JCA.html#BaseDeCles">base de clés</a>, qui peut fournir une instance de certificat à partir de son alias.
     </li>
   </ul>
   <p>Le package des certificats définit également une classe <a
@@ -40,19 +40,19 @@
     Cette classe n'est cependant pas jamais instanciée, et dérivable par différents fournisseurs souhaitant fournir une
     implémentation de certificats <a
       href="X509.html">X.509</a>. </p>
-  <p>Afin de pouvoir valider d'autres certificats, la plate-forme Java [1.2+] (<a href="#JDK">JDK</a> ou <a href="#JRE">JRE</a>/<a
+  <p>Afin de pouvoir valider d'autres certificats, la plate-forme Java [1.2+] (JDK ou JRE/<a
     href="/org/us/company/oracle/sun/ptf/java/JPI.html">plugin</a>) inclut — comme les <a
     href="../../../proj/design/arch/web/client">navigateurs</a> — une liste de certificats identifiant au moins une <a
     href="CA.html">CA</a>, en l'occurrence <a
     href="/org/us/company/Verisign.html">Verisign</a>.</p>
-  <p>Cette base de certificats "racines" se trouve dans une <a href="#keystore">base de clés</a> (KeyStore) de nom
+  <p>Cette base de certificats "racines" se trouve dans une <a href="/org/us/company/oracle/sun/ptf/java/api/se/security/JCA.html#BaseDeCles">base de clés</a> (KeyStore) de nom
     <code>cacerts</code>, située dans le sous-répertoire <code>lib/security/</code> de la plate-forme. Dans un premier
     temps, il est peu probable que vous ayez a accéder à cette base. <span class="attention">Cependant, il est recommandé de changer
   son mot de passe par défaut (<code>changeit</code>) afin d'éviter
   que quelqu'un ne remplace à votre insu les certificats de confiance installés
   sur votre machine.</span></p>
   <p>La génération d'un tel certificat s'effectue via l'option <code>-genkey</code> de <code>keytool</code>. Sont alors
-    stockées dans la <a href="#keystore">base de clés</a> (<code>%HOME%\.keystore</code> par défaut) une nouvelle clé
+    stockées dans la <a href="/org/us/company/oracle/sun/ptf/java/api/se/security/JCA.html#BaseDeCles">base de clés</a> (<code>%HOME%\.keystore</code> par défaut) une nouvelle clé
     privée et une nouvelle clé publique associée, ainsi qu'un certificat (<a
       href="X509.html">X.509</a> v1 uniquement pour l'instant) auto-signé certifiant la valeur de sa propre
     clé-publique. A chacune de ces identités générées est associé un alias qui peut être spécifié à <code>keytool</code>

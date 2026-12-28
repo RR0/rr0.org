@@ -10,7 +10,7 @@
   <p>Cette introduction détaillée sur les opérations internes de WebKit et Gecko est le résultat de beaucoup de
     recherches menées par la développeuse israélienne Tali Garsiel. Durant quelques années, elle a examiné l'ensemble
     des données publiées que l'interne des navigateurs
-    <small>(voir les <a href="#Resources">ressources</a>)</small>
+    <small>(voir les <a href="#Ressources">ressources</a>)</small>
     et passé beaucoup de temps à lire le code source de navigateurs. Elle écrit :
   </p>
   <blockquote>
@@ -172,12 +172,12 @@
     href="#DOM">DOM</a> dans un arbre appelé "arbre de contenu". Le moteur analysera syntaxiquement les données de
     style, qu'elles viennent de fichiers CSS externes ou d'éléments de style dans le contenu. Les informations de style,
     couplées aux instructions visuelles du HTML, seront utilisés pour créer un autre arbre : l'<a
-      href="#Render_tree_construction">arbre de rendu</a>.</p>
+      href="#ConstructionDeLarbreDeRendu">arbre de rendu</a>.</p>
   <p>L'arbre de rendu contient des rectangles avec des attributs visuels comme la couleur et les dimensions. Les
     rectangles sont dans le bon ordre pour être affichés à l'écran.</p>
-  <p>Après sa construction, l'arbre de rendu passe par un processus de "<a href="#layout">layout</a>". Cela veut dire
+  <p>Après sa construction, l'arbre de rendu passe par un processus de "<a href="#MiseEnPage">layout</a>". Cela veut dire
     donner à chaque nœud les coordonnées exactes de là où il devrait apparaître à l'écran. L'étape suivante est de <a
-      href="#Painting">peindre</a>&ndash;l'arbre de rendu va être traversé et chaque nœud sera dessiné en utilisant la
+      href="#Dessin">peindre</a>&ndash;l'arbre de rendu va être traversé et chaque nœud sera dessiné en utilisant la
     couche de backend IU.</p>
   <p>Il est important de comprendre qu'il s'agit d'un processus progressif. Pour une meilleure expérience utilisateur,
     le moteur de rendu essaiera d'afficher du contenu à l'écran aussi tôt que possible. Il n'attendra pas que tout le
@@ -1042,7 +1042,7 @@ RenderObject* RenderObject::createObject(Node* node, RenderStyle* style)
   <h4 id="The_flow_of_constructing_the_tree">Le flux de construction de l'arbre</h4>
   <p>
     Dans Firefox, la présentation est abonnée aux mises-à-jour du DOM. La présentation la création d'images au <code>
-    FrameConstructor</code> et le constructeur résoud le style (voir <a href="#style">calcul du style</a>) et crée une
+    FrameConstructor</code> et le constructeur résoud le style (voir <a href="#CalculDeStyle">calcul du style</a>) et crée une
     image.
   </p>
   <p>

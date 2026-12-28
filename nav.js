@@ -1,3 +1,14 @@
+/*
+ * The build sets the base URL to the directory of the page: from any other page than its index, a "#section" link would
+ * then leave to that index. Basing on the page itself resolves relative links the same way and keeps anchors in the page.
+ */
+{
+  const base = document.querySelector("base[href]")
+  if (base && location.pathname.startsWith(base.getAttribute("href"))) {
+    base.href = location.pathname + location.search
+  }
+}
+
 const setTemporaryViewTransitionNames = async ($el, name, vtPromise) => {
   $el.style.viewTransitionName = name // Set view-transition-name values on the clicked link
   await vtPromise

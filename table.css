@@ -55,6 +55,11 @@ table:has(> caption) > thead {
   }
 }
 
+/* The target of a link stops below the sticky caption and header too (see scroll-padding-top in rr0.css). */
+tbody [id] {
+  scroll-margin-top: var(--sticky-height, 0px);
+}
+
 @keyframes leave-before-last-row {
   to {
     transform: translateY(calc(-1 * var(--leave-by, var(--last-row-height))));

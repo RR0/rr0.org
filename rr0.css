@@ -53,6 +53,11 @@ html, body {
   scroll-behavior: smooth;
 }
 
+/* The target of a link stops below what stays at the top of the page, instead of being hidden by it. */
+html {
+  scroll-padding-top: calc(var(--sticky-top) + 0.5rem);
+}
+
 .people-icon {
   width: 1em;
   height: 1em;
@@ -778,13 +783,7 @@ dl.bullet dd {
 }
 
 .anchor {
-  position: relative;
-  top: calc((var(--title-height) + 0.5rem) * -1);
   cursor: default;
-}
-
-.index-anchor {
-  top: calc((var(--title-height) + 1.5rem) * -1);
 }
 
 @media (pointer: coarse) {

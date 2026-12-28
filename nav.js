@@ -211,3 +211,43 @@ if (appMode("standalone") || appMode("fullscreen") || appMode("minimal-ui") || n
     })
   }
 }
+
+/*
+ * Table captions and headers stick to the top of the page (see table.css), which only a script can tell the heights of: a
+ * caption of several lines, below which the header must stick, and the last row, before which both must leave. A caption
+ * that would hide too much of the screen doesn't stick.
+ */
+{
+  const maxScreenShare = 0.2
+  const measure = table => {
+    const {caption, tHead, rows, style} = table
+    let captionHeight = 0
+    if (caption) {
+      const height = caption.offsetHeight
+      const sticks = height <= window.innerHeight * maxScreenShare
+      caption.classList.toggle("too-high", !sticks)
+      captionHeight = sticks ? height : 0
+    }
+    const lastRow = rows[rows.length - 1]
+    const heights = {
+      "--caption-height": `${captionHeight}px`,
+      "--sticky-height": `${captionHeight + (tHead?.offsetHeight ?? 0)}px`,
+      "--last-row-height": `${lastRow && lastRow.parentElement !== tHead ? lastRow.offsetHeight : 0}px`
+    }
+    if (Object.entries(heights).every(([name, height]) => style.getPropertyValue(name) === height)) {
+      return
+    }
+    // An animation keeps the range it was created with: it must be created again for each new heights.
+    table.classList.remove("measured")
+    void table.offsetHeight
+    Object.entries(heights).forEach(([name, height]) => style.setProperty(name, height))
+    table.classList.add("measured")
+  }
+  const resized = new ResizeObserver(entries => entries.forEach(({target}) => measure(target)))
+  const observeTables = () => document.querySelectorAll("table:has(> caption, > thead)").forEach(table => resized.observe(table))
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", observeTables)
+  } else {
+    observeTables()
+  }
+}

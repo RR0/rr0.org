@@ -6,11 +6,58 @@ table {
     font-size: 0.8em;
     color: dimgray;
     background-color: #d3d3d3;
+    line-height: var(--caption-line-height);
+    position: sticky;
+    top: var(--sticky-top);
+    z-index: 9;
     margin: 0;
     caption-side: top;
     vertical-align: middle;
     width: 0;
     min-width: 100%;
+
+    &.too-high {
+      position: static; /* Would hide too much of the screen (see nav.js) */
+    }
+  }
+}
+
+/* The header sticks below the caption. Without JavaScript, that caption is assumed to be a single line. */
+table:has(> caption) > thead {
+  top: calc(var(--sticky-top) + var(--caption-height, var(--caption-line-height)));
+}
+
+/* A caption or header alone above no readable row is useless: both leave with the last row but one, instead of staying
+   until the end of the table. The heights are measured by nav.js; without them, or in a browser without scroll-driven
+   animations, they stay until the end. */
+@supports (animation-timeline: view()) {
+  table {
+    view-timeline: --table block;
+    view-timeline-inset: var(--sticky-top) 0px;
+  }
+
+  table.measured > caption:not(.too-high), table.measured > thead {
+    animation: leave-before-last-row linear both;
+    animation-timeline: --table;
+    animation-range: exit-crossing calc(100% - var(--sticky-height) - var(--last-row-height)) exit-crossing calc(100% - var(--sticky-height));
+  }
+
+  /* The end of the table then pushes the header, but would push the caption only once it reaches it: until then, the
+     caption goes on moving by the height of the header, so that both leave as a single block. */
+  table.measured > caption:not(.too-high) {
+    --leave-by: calc(var(--last-row-height) + var(--sticky-height) - var(--caption-height));
+
+    animation-range-end: exit-crossing calc(100% - var(--caption-height));
+  }
+
+  .scrollable table {
+    view-timeline-inset: 0px;
+  }
+}
+
+@keyframes leave-before-last-row {
+  to {
+    transform: translateY(calc(-1 * var(--leave-by, var(--last-row-height))));
   }
 }
 
@@ -39,6 +86,7 @@ thead {
 
 table {
   --header-background-color: light-dark(#e8e8e8, #2f2f2f);
+  --caption-line-height: 1.5rem;
 
   border-collapse: separate;
   border-spacing: 0;
@@ -74,6 +122,14 @@ table.no-border {
    box rather than below the page header. */
 .scrollable {
   max-height: calc(100vh - 8rem);
+
+  caption {
+    top: 0;
+  }
+
+  table:has(> caption) > thead {
+    top: var(--caption-height, var(--caption-line-height));
+  }
 
   thead {
     top: 0;

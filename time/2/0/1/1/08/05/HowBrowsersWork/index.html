@@ -163,7 +163,7 @@
   <a href="#Render_tree_construction">render tree</a>.</p>
 <p>The render tree contains rectangles with visual attributes like color and dimensions. The rectangles are in the right
   order to be displayed on the screen.</p>
-<p>After the construction of the render tree it goes through a "<a href="#layout">layout</a>" process. This means giving
+<p>After the construction of the render tree it goes through a "<a href="#Layout">layout</a>" process. This means giving
   each node the exact coordinates where it should appear on the screen. The next stage is <a
     href="#Painting">painting</a>-the render tree will be traversed and each node will be painted using the UI backend
   layer.</p>
@@ -901,7 +901,7 @@ class RenderObject{
 <p>
   Each renderer represents a rectangular area usually corresponding to a node's CSS box, as described by the CSS2 spec.
   It includes geometric information like width, height and position. <br> The box type is affected by the "display"
-  value of the style attribute that is relevant to the node (see the <a href="#style_computation">style computation</a>
+  value of the style attribute that is relevant to the node (see the <a href="#Style_Computation">style computation</a>
   section). Here is WebKit code for deciding what type of renderer should be created for a DOM node, according to the
   display attribute:
 <pre class="prettyprint">

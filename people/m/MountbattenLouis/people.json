@@ -8,5 +8,22 @@
   ],
   "countries": [
     "uk"
+  ],
+  "events": [
+    {
+      "type": "image",
+      "url": "portrait.jpg",
+      "name": "Mountbatten en 1943",
+      "time": "1943",
+      "sources": [
+        {
+          "title": "Admiral Lord Louis Mountbatten, 1943. TR1230",
+          "url": "https://fr.wikipedia.org/wiki/Fichier:Admiral_Lord_Louis_Mountbatten,_1943._TR1230_%28cropped%29.jpg",
+          "publication": {
+            "publisher": "Imperial War Museums / Wikimedia Commons"
+          }
+        }
+      ]
+    }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "title": "Engels",
   "lastName": "Engels",
   "firstNames": [
     "Friedrich"
@@ -10,5 +9,43 @@
   ],
   "countries": [
     "de"
+  ],
+  "events": [
+    {
+      "type": "image",
+      "url": "portrait.gif",
+      "name": "Engels"
+    },
+    {
+      "type": "birth",
+      "time": "1820-11-28",
+      "place": "Barmen (Allemagne)",
+      "sources": [
+        {
+          "title": "Friedrich Engels",
+          "url": "https://en.wikipedia.org/wiki/Friedrich_Engels",
+          "publication": {
+            "publisher": "Wikipedia"
+          }
+        }
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1895-08-05",
+      "place": "Londres (Royaume-Uni)",
+      "notes": [
+        "d'un cancer de l'œsophage"
+      ],
+      "sources": [
+        {
+          "title": "Friedrich Engels",
+          "url": "https://en.wikipedia.org/wiki/Friedrich_Engels",
+          "publication": {
+            "publisher": "Wikipedia"
+          }
+        }
+      ]
+    }
   ]
 }

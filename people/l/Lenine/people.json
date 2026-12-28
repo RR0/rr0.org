@@ -1,8 +1,56 @@
 {
+  "lastName": "Lénine",
+  "firstNames": [
+    "Vladimir",
+    "Ilitch"
+  ],
+  "pseudonyms": [
+    "Oulianov, Vladimir Ilitch"
+  ],
   "occupations": [
-    "politician"
+    "politician",
+    "lawyer",
+    "writer"
   ],
   "countries": [
     "su"
+  ],
+  "events": [
+    {
+      "type": "image",
+      "url": "portrait.gif",
+      "name": "Lénine"
+    },
+    {
+      "type": "birth",
+      "time": "1870-04-22",
+      "place": "Simbirsk (Russie)",
+      "sources": [
+        {
+          "title": "Vladimir Lenin",
+          "url": "https://en.wikipedia.org/wiki/Vladimir_Lenin",
+          "publication": {
+            "publisher": "Wikipedia"
+          }
+        }
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1924-01-21",
+      "place": "Gorki Leninskie (Russie)",
+      "notes": [
+        "d'une maladie des vaisseaux sanguins, selon la cause officielle"
+      ],
+      "sources": [
+        {
+          "title": "Vladimir Lenin",
+          "url": "https://en.wikipedia.org/wiki/Vladimir_Lenin",
+          "publication": {
+            "publisher": "Wikipedia"
+          }
+        }
+      ]
+    }
   ]
 }

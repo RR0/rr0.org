@@ -1,0 +1,47 @@
+{
+  "lastName": "Marx",
+  "firstNames": [
+    "Karl"
+  ],
+  "occupations": [
+    "philosopher",
+    "journalist",
+    "writer"
+  ],
+  "countries": [
+    "de"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1818-05-05",
+      "place": "Trèves (Allemagne)",
+      "sources": [
+        {
+          "title": "Karl Marx",
+          "url": "https://en.wikipedia.org/wiki/Karl_Marx",
+          "publication": {
+            "publisher": "Wikipedia"
+          }
+        }
+      ]
+    },
+    {
+      "type": "death",
+      "time": "1883-03-14",
+      "place": "Londres (Royaume-Uni)",
+      "notes": [
+        "d'une bronchite et d'une pleurésie"
+      ],
+      "sources": [
+        {
+          "title": "Karl Marx",
+          "url": "https://en.wikipedia.org/wiki/Karl_Marx",
+          "publication": {
+            "publisher": "Wikipedia"
+          }
+        }
+      ]
+    }
+  ]
+}

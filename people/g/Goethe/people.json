@@ -21,6 +21,20 @@
       "type": "death",
       "time": "1832-03-22",
       "place": "Weimar (Allemagne)"
+    },
+    {
+      "type": "image",
+      "url": "portrait.jpg",
+      "name": "Goethe",
+      "sources": [
+        {
+          "title": "Johann Wolfgang von Goethe",
+          "url": "https://www.imdb.com/name/nm0324473/bio/",
+          "publication": {
+            "publisher": "IMDb"
+          }
+        }
+      ]
     }
   ]
 }

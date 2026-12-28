@@ -1,0 +1,27 @@
+{
+  "lastName": "Fox",
+  "firstNames": [
+    "Ann",
+    "Leah"
+  ],
+  "surname": "Leah",
+  "gender": "female",
+  "countries": [
+    "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1813-04-08",
+      "place": "comté de Rockland (New York)"
+    },
+    {
+      "type": "death",
+      "time": "1890-11-01",
+      "place": "New York (New York)",
+      "notes": [
+        "suite à une inflammation du cœur, chez elle"
+      ]
+    }
+  ]
+}

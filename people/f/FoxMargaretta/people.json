@@ -1,0 +1,23 @@
+{
+  "lastName": "Fox",
+  "firstNames": [
+    "Margaretta"
+  ],
+  "surname": "Maggie",
+  "gender": "female",
+  "countries": [
+    "ca",
+    "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1833-10-07",
+      "place": "Consecon (Ontario, Canada)"
+    },
+    {
+      "type": "death",
+      "time": "1893-03-08"
+    }
+  ]
+}

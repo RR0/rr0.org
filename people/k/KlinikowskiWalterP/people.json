@@ -1,0 +1,35 @@
+{
+  "lastName": "Klinikowski",
+  "firstNames": [
+    "Walter",
+    "P."
+  ],
+  "occupations": [
+    "military"
+  ],
+  "countries": [
+    "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1921-12-25",
+      "place": "Catasauqua (Pennsylvanie)"
+    },
+    {
+      "type": "death",
+      "time": "2011-02-14",
+      "place": "El Paso (Texas)",
+      "sources": [
+        {
+          "title": "Obituary",
+          "url": "https://www.legacy.com/obituaries/mcall/obituary.aspx?n=walter-p-klinikowski&pid=148794723#fbLoggedOut",
+          "publication": {
+            "publisher": "Morning Call",
+            "time": "2011-02-22"
+          }
+        }
+      ]
+    }
+  ]
+}

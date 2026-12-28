@@ -1,0 +1,52 @@
+{
+  "lastName": "Shuttlewood",
+  "firstNames": [
+    "Arthur"
+  ],
+  "occupations": [
+    "journalist",
+    "ufologist",
+    "ufoWitness",
+    "writer"
+  ],
+  "countries": [
+    "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1920",
+      "place": "Chelmsford (Essex, Angleterre)"
+    },
+    {
+      "type": "death",
+      "time": "1996",
+      "place": "Warminster (Angleterre)",
+      "sources": [
+        {
+          "authors": [
+            "Rickard, Robert"
+          ],
+          "title": "obituary",
+          "publication": {
+            "publisher": "Fortean Times",
+            "time": "1997-03"
+          },
+          "index": "n° 96, p. 42"
+        },
+        {
+          "authors": [
+            "Goodman, Kevin",
+            "Dewey, Steve"
+          ],
+          "title": "Arthur Shuttlewood (1920 - 1996)",
+          "url": "https://www.ufo-warminster.co.uk/information/shuttlewood_bio.htm",
+          "publication": {
+            "publisher": "UFO Warminster",
+            "time": "2006"
+          }
+        }
+      ]
+    }
+  ]
+}

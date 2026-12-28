@@ -28,7 +28,7 @@ export interface UpdatesSectionOptions {
 }
 
 /**
- * Writes the "Mises à jour" section of the home page: for each of the last days the site's pages changed, the
+ * Writes the "Mises à jour" menu of the home page (a button of its header, opening a scrollable panel): for each of the last days the site's pages changed, the
  * pages changed that day, linked.
  *
  * The days come from git (the date of each commit touching a page), plus today for the pages changed but not
@@ -216,14 +216,17 @@ export class UpdatesSection {
     const items = [...byDay].map(([day, files]) => {
       const links = files.slice(0, max).map(file => this.reference(file))
       const more = files.length > max ? ` et ${files.length - max} autres pages` : ""
-      return `    <li><time data-context="none">${day}</time>&nbsp;: ${links.join(", ")}${more}.</li>`
+      return `      <li data-day="${day}" data-count="${files.length}"><time data-context="none">${day}</time>&nbsp;: ${links.join(", ")}${more}.</li>`
     })
-    return `<section class="updates">
-  <h2>Mises à jour</h2>
-  <ul>
+    return `<div class="updates">
+  <button popovertarget="updates" type="button">Mises à jour <span class="badge" hidden></span></button>
+  <div id="updates" popover>
+    <ul>
 ${items.join("\n")}
-  </ul>
-</section>
+    </ul>
+  </div>
+  <script src="/UpdatesBadge.mjs" type="module"></script>
+</div>
 `
   }
 

@@ -1,0 +1,39 @@
+{
+  "lastName": "Harrison",
+  "firstNames": [
+    "Albert",
+    "Alonzo"
+  ],
+  "surname": "Al",
+  "occupations": [
+    "psychologist",
+    "teacher"
+  ],
+  "countries": [
+    "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1940-04-21",
+      "place": "Fall River (Massachusetts)"
+    },
+    {
+      "type": "death",
+      "time": "2015-02-09",
+      "sources": [
+        {
+          "title": "Albert Alonzo Harrison",
+          "url": "https://www.davisenterprise.com/obits/albert-alonzo-harrison",
+          "publication": {
+            "publisher": "Davis Enterprise"
+          }
+        },
+        {
+          "title": "Albert Harrison, 1940-2015",
+          "url": "https://web.archive.org/web/20160621222826/https://www.seti.org/seti-institute/al-harrison-1949-2015"
+        }
+      ]
+    }
+  ]
+}

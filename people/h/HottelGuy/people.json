@@ -1,0 +1,38 @@
+{
+  "lastName": "Hottel",
+  "firstNames": [
+    "Guy",
+    "Llewellyn"
+  ],
+  "occupations": [
+    "policeman"
+  ],
+  "countries": [
+    "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1902-03-12",
+      "place": "New Market (Virginie)"
+    },
+    {
+      "type": "death",
+      "time": "1990-06-06",
+      "place": "Lewes (Delaware)",
+      "notes": [
+        "d'une affection cardiaque, alors en soins chez lui"
+      ],
+      "sources": [
+        {
+          "title": "Guy L. Hottel, 1902-1990",
+          "url": "https://www.shorpy.com/node/4464",
+          "publication": {
+            "publisher": "Shorpy",
+            "time": "2008-09-16"
+          }
+        }
+      ]
+    }
+  ]
+}

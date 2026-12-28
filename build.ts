@@ -26,7 +26,10 @@ import {
 } from "ssg-api"
 import { getRR0Options } from "./RR0Options"
 import { rr0DefaultCopyright } from "./RR0DefaultCopyright"
+import { type RR0DataType, RR0EventFactory, TypedDataFactory } from "@rr0/data"
+import { DataCounts, DataCountsReplaceCommand } from "./DataCounts"
 import { UpdatesSection } from "./UpdatesSection"
+import { ChronologyCounts, ChronologyCountsReplaceCommand } from "./ChronologyCounts"
 import { CodePresentationFactory } from "./CodePresentationFactory"
 import { buildCodePresentation } from "./code/build"
 import { ChromeDiagramRenderer } from "./DiagramRenderer"
@@ -143,7 +146,7 @@ const copies = copiesArg ? copiesArg : [
   "science/crypto/ufo/enquete/dossier/**/playback.*.json", "science/crypto/ufo/enquete/dossier/**/sky-test-*.json",
   // The interview files <rr0-interview> reads, beside the page that shows them.
   "**/interview*.json",
-  "nav.js", "tag/**/*.mjs"
+  "nav.js", "UpdatesBadge.mjs", "tag/**/*.mjs"
 ]
 const outDir = "out"
 const filesToCopy = async (patterns: string[]): Promise<string[]> => {
@@ -186,7 +189,7 @@ const directoryPages = [
 ]
 getRR0Options().then(async ({mail, dataOptions, siteBaseUrl, sourceRegistryFileName, directoryOptions}) => {
   await buildCodePresentation(outDir)
-  // The home page's first section: the pages changed on the last days.
+  // The home page's header menu: the pages changed on the last days.
   const updatesFragment = "updates.html"
   if (args.updates === "false") {
     console.log("UpdatesSection: skipped (--updates false), home page updates left as they were")
@@ -206,6 +209,8 @@ getRR0Options().then(async ({mail, dataOptions, siteBaseUrl, sourceRegistryFileN
   ]
   const pageReplacers = [new BaseReplaceCommand("/"),
     new SsiEchoVarReplaceCommand("copyright", [rr0DefaultCopyright]),
+    new ChronologyCountsReplaceCommand(ChronologyCounts.read()),
+    new DataCountsReplaceCommand(DataCounts.read()),
     new StringEchoVarReplaceCommand(),
     new AngularExpressionReplaceCommand(),
     new SsiIfReplaceCommand(),
@@ -246,6 +251,11 @@ getRR0Options().then(async ({mail, dataOptions, siteBaseUrl, sourceRegistryFileN
     mappings: mappings,
     contentReplacers: [...pageReplacers, ...contentsReplacers]
   })
+  // The index.json of an org/ directory states what it is about, which is not always an organization (see DataCounts).
+  const dataFactories = generator.dataService.factories
+  for (const type of ["place", "product", "project", "directory"]) {
+    dataFactories.push(new TypedDataFactory(new RR0EventFactory(), type as RR0DataType, ["index"]))
+  }
   try {
     await generator.generate(args)
   } finally {

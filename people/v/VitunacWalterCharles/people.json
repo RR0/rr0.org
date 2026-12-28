@@ -1,0 +1,36 @@
+{
+  "lastName": "Vitunac",
+  "firstNames": [
+    "Walter",
+    "Charles"
+  ],
+  "occupations": [
+    "military",
+    "pilot"
+  ],
+  "countries": [
+    "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1919-10-08",
+      "place": "Pittsburgh (Pennsylvanie)"
+    },
+    {
+      "type": "death",
+      "time": "2011-11-27",
+      "place": "Fort Pierce (Floride)",
+      "sources": [
+        {
+          "title": "Obituary",
+          "url": "https://www.legacy.com/obituaries/palmbeachpost/obituary.aspx?pid=154825665",
+          "publication": {
+            "publisher": "Palm Beach Post",
+            "time": "2011-11-30"
+          }
+        }
+      ]
+    }
+  ]
+}

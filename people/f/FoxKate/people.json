@@ -1,0 +1,26 @@
+{
+  "lastName": "Fox",
+  "firstNames": [
+    "Catherine"
+  ],
+  "surname": "Kate",
+  "pseudonyms": [
+    "Katie Fox"
+  ],
+  "gender": "female",
+  "countries": [
+    "ca",
+    "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1837-03-27",
+      "place": "Consecon (Ontario, Canada)"
+    },
+    {
+      "type": "death",
+      "time": "1892-07-02"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "lastName": "Constable",
+  "firstNames": [
+    "Trevor",
+    "James"
+  ],
+  "url": "https://www.trevorconstable.com",
+  "occupations": [
+    "ufologist",
+    "writer",
+    "sailor"
+  ],
+  "countries": [
+    "nz",
+    "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1925",
+      "place": "Nouvelle Zélande"
+    },
+    {
+      "type": "death",
+      "time": "2016-03-31",
+      "place": "Californie",
+      "sources": [
+        {
+          "title": "Trevor James Constable",
+          "url": "https://www.legacy.com/obituaries/dailybreeze/obituary.aspx?pid=179529075",
+          "publication": {
+            "publisher": "Legacy"
+          }
+        }
+      ]
+    }
+  ]
+}

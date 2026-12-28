@@ -1,0 +1,26 @@
+{
+  "lastName": "Asimov",
+  "firstNames": [
+    "Isaac"
+  ],
+  "url": "https://www.asimovonline.com",
+  "occupations": [
+    "writer",
+    "biochemist"
+  ],
+  "countries": [
+    "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1920-01-02",
+      "place": "Petrovichi (Russie)"
+    },
+    {
+      "type": "death",
+      "time": "1992-04-06",
+      "place": "New York (New York)"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "lastName": "Smith",
+  "firstNames": [
+    "Joseph"
+  ],
+  "occupations": [
+    "priest"
+  ],
+  "countries": [
+    "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1805-12-23",
+      "place": "Sharon (comté de Windsor, Vermont)"
+    },
+    {
+      "type": "death",
+      "time": "1844-06-27",
+      "place": "Carthage (Illinois)",
+      "notes": [
+        "assassiné ainsi que son frère Hyrum par une foule d'émeutiers"
+      ]
+    }
+  ]
+}

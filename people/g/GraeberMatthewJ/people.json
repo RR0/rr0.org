@@ -1,0 +1,41 @@
+{
+  "lastName": "Graeber",
+  "firstNames": [
+    "Matthew",
+    "J."
+  ],
+  "surname": "Matt",
+  "occupations": [
+    "ufologist",
+    "artist",
+    "military"
+  ],
+  "countries": [
+    "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1942-01-20",
+      "place": "Philadelphie (Pennsylvanie)"
+    },
+    {
+      "type": "death",
+      "time": "2015-03-06",
+      "place": "East Norriton (Pennsylvanie)",
+      "notes": [
+        "après une longue maladie, à l'hôpital Mercy"
+      ],
+      "sources": [
+        {
+          "title": "Matthew J. Graeber (1942-2015)",
+          "url": "https://www.legacy.com/us/obituaries/timesherald/name/matthew-graeber-obituary?pid=174343196",
+          "publication": {
+            "publisher": "The Times Herald",
+            "time": "2015-03-08"
+          }
+        }
+      ]
+    }
+  ]
+}

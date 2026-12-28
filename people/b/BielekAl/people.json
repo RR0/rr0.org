@@ -1,0 +1,30 @@
+{
+  "lastName": "Bielek",
+  "firstNames": [
+    "Alfred",
+    "D."
+  ],
+  "surname": "Al",
+  "countries": [
+    "us"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1927-03-27",
+      "place": "New York (New York)"
+    },
+    {
+      "type": "death",
+      "time": "2011-10-10",
+      "place": "Guadalajara (Mexique)",
+      "sources": [
+        {
+          "authors": [
+            "Grybos, Rich"
+          ]
+        }
+      ]
+    }
+  ]
+}

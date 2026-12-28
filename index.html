@@ -11,20 +11,80 @@
   .contents {
     margin-top: 1em;
   }
-  .columns .updates {
-    column-span: all;
+  /* In the header: with it, scrolls away on a narrow screen and stays on a wide one. */
+  .updates {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: var(--title-height);
+    display: flex;
+    align-items: center;
+    padding-right: var(--margin);
+    z-index: 102;
   }
-  .updates li > :first-child {
+  .updates button {
+    font: inherit;
+    color: var(--link-color);
+    background: var(--background-color);
+    border: 1px solid currentColor;
+    border-radius: .3em;
+    padding: .2em .7em;
+    cursor: pointer;
+  }
+  .updates button::after {
+    content: " ▾";
+  }
+  .updates .badge {
+    display: inline-block;
+    min-width: 1.6em;
+    padding: 0 .45em;
+    border-radius: .8em;
+    font-size: .8em;
+    line-height: 1.6;
+    text-align: center;
+    color: white;
+    background: #c62828;
+  }
+  .updates .badge[hidden] {
+    display: none;
+  }
+  #updates {
+    position: fixed;
+    inset: calc(var(--title-height) - .5rem) var(--margin) auto auto;
+    width: min(40rem, 100vw - 2 * var(--margin));
+    max-height: calc(100vh - var(--title-height) - 1rem);
+    overflow: auto;
+    overscroll-behavior: contain;
+    margin: 0;
+    padding: .5rem 1rem;
+    color: var(--color);
+    background: var(--background-color);
+    border: 1px solid #999;
+    border-radius: .3em;
+    box-shadow: 0 .5em 1.5em rgba(0, 0, 0, .3);
+  }
+  #updates ul {
+    margin: 0;
+    padding-left: 1.2em;
+  }
+  #updates li > :first-child {
     font-weight: bold;
+  }
+  @media (min-width: 60em) {
+    .updates {
+      position: fixed;
+    }
   }
 </style>
 <!--#include virtual="/header-end.html" -->
+<!--#include virtual="/updates.html" -->
 <div class="columns">
-  <!--#include virtual="/updates.html" -->
   <section>
     <h2><a href="time">Chronologie</a></h2>
-    <p><span class="count">${timeFilesCount}</span> pages de faits étudiés par ce site. La plupart des autres sections
+    <p><span class="count">${chronologyPagesCount}</span> pages de faits étudiés par ce site. La plupart des autres sections
       s'y réfère pour en proposer des commentaires, analyses.</p>
+    <p><span class="count">${documentsCount}</span> documents (articles, livres, rapports…) traduits et en version
+      originale.</p>
   </section>
   <section>
     <h2><a href="croyance">Croyance</a></h2>
@@ -39,12 +99,12 @@
   </section>
   <section>
     <h2><a href="org">Organisations</a></h2>
-    <p><span class="count">${orgFilesCount}</span> organisations humaines au sein large, depuis les pays/états jusqu'aux
+    <p><span class="count">${organizationsCount}</span> organisations humaines au sein large, depuis les pays/états jusqu'aux
       associations, en passant par les organisations non-gouvernementales.</p>
   </section>
   <section>
     <h2><a href="people">Personnes</a></h2>
-    <p><span class="count">${peopleFilesCount}</span> personnes mentionnées dans ce site et pour lesquelles une page
+    <p><span class="count">${peopleCount}</span> personnes mentionnées dans ce site et pour lesquelles une page
       biographique a été rédigée. Des sous-sections permettent de les filtrer par occupation. Comme pour la chronologie,
       diverses autres sections peuvent donc s'y référer pour détailler certaines personnalités de tel ou tel milieu (<a
         href="/people/ufologues.html">ufologique</a>, <a href="/people/scientifiques.html">scientifique</a>, <a

@@ -190,6 +190,21 @@ nav > ul {
     white-space: nowrap;
   }
 
+  /* The search field is as wide as the other links let it be, and only collapses when they need the room. */
+  #main-nav > ul > li.search {
+    flex: 0 1 13em;
+    min-width: 4em;
+    box-sizing: border-box;
+  }
+
+  #main-nav > ul > li.search:focus-within {
+    flex-shrink: 0;
+  }
+
+  #main-nav > ul > li.search rr0-input-search {
+    width: 100%;
+  }
+
   #main-nav .outline {
     top: 100%;
     white-space: normal;

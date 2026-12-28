@@ -1,0 +1,26 @@
+{
+  "name": "Goethe",
+  "lastName": "von Goethe",
+  "firstNames": [
+    "Johann",
+    "Wolfgang"
+  ],
+  "occupations": [
+    "writer"
+  ],
+  "countries": [
+    "de"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1749-08-28",
+      "place": "Francfort (Allemagne)"
+    },
+    {
+      "type": "death",
+      "time": "1832-03-22",
+      "place": "Weimar (Allemagne)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "lastName": "Leslie",
+  "firstNames": [
+    "Desmond"
+  ],
+  "occupations": [
+    "writer",
+    "ufologist"
+  ],
+  "countries": [
+    "uk"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "time": "1921"
+    },
+    {
+      "type": "death",
+      "time": "2001",
+      "place": "Antibes (France)",
+      "notes": [
+        "dans sa demeure"
+      ],
+      "sources": [
+        {
+          "authors": [
+            "Hoare, Philip"
+          ],
+          "title": "Obituary: Desmond Leslie",
+          "url": "https://findarticles.com/p/articles/mi_qn4158/is_20010310/ai_n14377784",
+          "publication": {
+            "publisher": "The Independent",
+            "time": "2001-03-10"
+          }
+        }
+      ]
+    }
+  ]
+}

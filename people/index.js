@@ -16,7 +16,11 @@ if (form) {
   window.findPeople = (_e) => {
     const value = normalize(textInput.value)
     const listEl = document.querySelector("#searchForm + ul")
-    let found = 0
+    // Several names (pseudonyms, surnames) can lead to the same people's page. The witnesses who only have a case page
+    // are listed but not counted, so that the total is the number of biographies the home page states.
+    const pageOf = child => child.querySelector("a[href^='/people/']")?.getAttribute("href")
+    const countPages = children => new Set(children.map(pageOf).filter(Boolean)).size
+    const foundChildren = []
     const selectedCountries = countryInputs.filter(countryInput => countryInput.checked)
       .map(countryInput => countryInput.id)
     const selectedOccupations = occupationInputs.filter(occupationInput => occupationInput.checked)
@@ -30,13 +34,17 @@ if (form) {
       const matchText = normalize(child.textContent).indexOf(value) >= 0
       if (matchText && matchCountry && matchOccupation) {
         child.style.display = "list-item"
-        found++
+        foundChildren.push(child)
       } else {
         child.style.display = "none"
       }
     }
     const output = form.querySelector("output")
-    output.textContent = `${found > 0 ? found : "Aucune"} nom${found > 1 ? "s" : ""} / ${listEl.children.length}`
+    const found = foundChildren.length
+    const peopleCount = countPages(foundChildren)
+    const allChildren = Array.from(listEl.children)
+    const peopleText = peopleCount > 0 ? ` (${peopleCount} personne${peopleCount > 1 ? "s" : ""} sur ${countPages(allChildren)})` : ""
+    output.textContent = `${found > 0 ? found : "Aucun"} nom${found > 1 ? "s" : ""} / ${allChildren.length}${peopleText}`
   }
 
   window.setAll = function (type, value) {

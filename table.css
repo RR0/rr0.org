@@ -3,9 +3,11 @@
 
 table {
   caption {
+    /* The title of the whole table: bolder, and a step further from the page than the headers of its columns */
     font-size: 0.8em;
-    color: dimgray;
-    background-color: #d3d3d3;
+    font-weight: 600;
+    color: var(--caption-color);
+    background-color: var(--caption-background-color);
     line-height: var(--caption-line-height);
     position: sticky;
     top: var(--sticky-top);
@@ -91,6 +93,8 @@ thead {
 
 table {
   --header-background-color: light-dark(#e8e8e8, #2f2f2f);
+  --caption-background-color: light-dark(#d3d3d3, #424242);
+  --caption-color: light-dark(#444, #d8d8d8); /* 6.5:1 and 7:1 on their background */
   --caption-line-height: 1.5rem;
 
   border-collapse: separate;

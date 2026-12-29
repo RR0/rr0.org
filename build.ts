@@ -101,7 +101,7 @@ const siteContentRoots = [
     "politique/**/*.html",
     "science/**/*.html",
     "tech/**/*.html",
-    "udb/*.html",
+    // Not udb/: that page has its own build (npm run build in udb/), which this one would overwrite.
     "js/**/*.html"
   ]
 const contentRoots = (cliContents ? cliContents : siteContentRoots).concat(mandatoryRoots)

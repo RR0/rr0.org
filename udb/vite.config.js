@@ -1,3 +1,4 @@
+import { statSync } from 'node:fs'
 import { loadEnv } from 'vite'
 
 /**
@@ -17,9 +18,28 @@ function mapsApiKey (mode) {
   }
 }
 
+/**
+ * The site's directives that this page uses, which the site build would replace.
+ */
+function siteDirectives () {
+  return {
+    name: 'rr0-site-directives',
+    transformIndexHtml (html, { filename }) {
+      const modified = statSync(filename).mtime
+      const date = modified.toLocaleDateString('fr', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
+      const time = modified.toLocaleTimeString('fr', { hour: '2-digit', minute: '2-digit' })
+      return html
+        .replace(/<!--#config timefmt=.*?-->/g, '')
+        .replace(/<!--#flastmod .*?-->/g, `${date} à ${time} `)
+        .replace('<!--#echo var="copyright" -->', '<a href="/GFDL.html">RR0</a>')
+        .replace('<!--#echo var="author" -->', '')
+    }
+  }
+}
+
 export default ({ mode }) => ({
   base: 'udb',
-  plugins: [mapsApiKey(mode)],
+  plugins: [mapsApiKey(mode), siteDirectives()],
   build: {
     outDir: '../out/udb',
     target: 'esnext',

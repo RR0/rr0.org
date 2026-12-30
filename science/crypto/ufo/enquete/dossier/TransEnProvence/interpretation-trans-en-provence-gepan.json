@@ -106,6 +106,15 @@
         "publisher": "GEPAN, CNES",
         "time": "1983-03-01"
       }
+    },
+    {
+      "title": "Phénomène d'ovni à Trans en Provence",
+      "url": "https://www.ina.fr/ina-eclaire-actu/video/rac03019325/phenomene-d-ovni-a-trans-en-provence",
+      "publication": {
+        "publisher": "FR3 Nice, Côte d'Azur Actualités (INA)",
+        "time": "1984-01-03"
+      },
+      "index": "00:48–01:30"
     }
   ],
   "timeline": {
@@ -700,7 +709,7 @@
         "es": "Plataforma de tierra",
         "it": "Piattaforma di terra"
       },
-      "color": "#5c5846",
+      "color": "#887657",
       "eastM": 18.4,
       "northM": -24.1,
       "headingDeg": 200.0,
@@ -709,7 +718,10 @@
         "lengthM": 16.2,
         "heightM": 1.45
       },
-     "localEdit": {"eastM":18.4,"northM":-24.1}
+     "localEdit": {"eastM":18.4,"northM":-24.1},
+      "surfaces": {
+        "ground": "leafLitter"
+      }
     },
     {
       "id": "level-2",
@@ -726,9 +738,12 @@
       "sizeM": {
         "widthM": 120.0,
         "lengthM": 5.8,
-        "heightM": 1.3
+        "heightM": 0.6
       },
-     "localEdit": {"eastM":22.1,"northM":-13.8}
+     "localEdit": {"eastM":22.1,"northM":-13.8},
+      "surfaces": {
+        "wall": "rubble"
+      }
     },
     {
       "id": "level-3",
@@ -747,7 +762,10 @@
         "lengthM": 7.5,
         "heightM": 0.7
       },
-     "localEdit": {"eastM":24.4,"northM":-7.5}
+     "localEdit": {"eastM":24.4,"northM":-7.5},
+      "surfaces": {
+        "wall": "rubble"
+      }
     },
     {
       "id": "level-4",
@@ -766,7 +784,10 @@
         "lengthM": 6.5,
         "heightM": 0.1
       },
-     "localEdit": {"eastM":26.8,"northM":-1.0}
+     "localEdit": {"eastM":26.8,"northM":-1.0},
+      "surfaces": {
+        "wall": "rubble"
+      }
     },
     {
       "id": "pump-house",
@@ -787,7 +808,10 @@
         "heightM": 1.3
       },
       "color": "#a9a395",
-     "localEdit": {"eastM":0.5,"northM":1.4,"matchSurvey":true}
+     "localEdit": {"eastM":0.5,"northM":1.4,"matchSurvey":true},
+      "surfaces": {
+        "wall": "concrete"
+      }
     },
     {
       "id": "cabin",
@@ -798,17 +822,26 @@
         "es": "Cabaña de piedra",
         "it": "Capanno di pietra"
       },
-      "eastM": 17.3,
-      "northM": -3.5,
+      "eastM": 16.5,
+      "northM": -3.05,
       "headingDeg": 20.0,
       "floors": 1,
       "sizeM": {
-        "widthM": 5.0,
-        "lengthM": 3.2,
-        "heightM": 2.4
+        "widthM": 7,
+        "lengthM": 3.775,
+        "heightM": 2.85
       },
       "color": "#9b9484",
-     "localEdit": {"eastM":17.3,"northM":-3.5,"matchSurvey":true}
+     "localEdit": {"eastM":17.3,"northM":-3.5,"matchSurvey":true},
+      "model": {
+        "id": "ufoathome-trans-en-provence-site-cabin"
+      },
+      "surfaces": {
+        "wall": "rubble"
+      },
+      "facade": {
+        "color": "#b3a78e"
+      }
     },
     {
       "id": "house",
@@ -824,12 +857,15 @@
       "headingDeg": 20.0,
       "floors": 2,
       "sizeM": {
-        "widthM": 11.0,
-        "lengthM": 9.0,
-        "heightM": 6.0
+        "widthM": 10.873,
+        "lengthM": 8.99,
+        "heightM": 6
       },
       "color": "#d8d0bf",
-     "localEdit": {"eastM":-0.1,"northM":-19.1,"matchSurvey":true}
+     "localEdit": {"eastM":-0.1,"northM":-19.1,"matchSurvey":true},
+      "model": {
+        "id": "ufoathome-trans-en-provence-site-house"
+      }
     },
     {
       "id": "tree-1",
@@ -1049,13 +1085,13 @@
         "es": "Árbol",
         "it": "Albero"
       },
-      "eastM": 12.4,
-      "northM": -2.6,
-      "color": "#6b7549",
+      "eastM": 11.02,
+      "northM": -1.88,
+      "color": "#815839",
       "sizeM": {
-        "widthM": 2.3,
-        "lengthM": 2.3,
-        "heightM": 4.2
+        "widthM": 3.3,
+        "lengthM": 3.3,
+        "heightM": 5.1
       },
      "localEdit": {"eastM":12.4,"northM":-2.6,"matchSurvey":true}
     },
@@ -1391,13 +1427,13 @@
         "es": "Árbol",
         "it": "Albero"
       },
-      "eastM": 14.5,
-      "northM": -12.7,
-      "color": "#6b7549",
+      "eastM": 9.15,
+      "northM": -9.5,
+      "color": "#815839",
       "sizeM": {
-        "widthM": 2.6,
-        "lengthM": 2.6,
-        "heightM": 4.8
+        "widthM": 3.3,
+        "lengthM": 3.3,
+        "heightM": 6.35
       },
      "localEdit": {"eastM":14.5,"northM":-12.7,"matchSurvey":true}
     },
@@ -1410,13 +1446,13 @@
         "es": "Árbol",
         "it": "Albero"
       },
-      "eastM": 20.0,
-      "northM": -15.2,
-      "color": "#6b7549",
+      "eastM": 17.15,
+      "northM": -13.11,
+      "color": "#815839",
       "sizeM": {
-        "widthM": 2.4,
-        "lengthM": 2.4,
-        "heightM": 4.3
+        "widthM": 2.65,
+        "lengthM": 2.65,
+        "heightM": 4.35
       },
      "localEdit": {"eastM":20.0,"northM":-15.2,"matchSurvey":true}
     },
@@ -1429,13 +1465,13 @@
         "es": "Árbol",
         "it": "Albero"
       },
-      "eastM": 9.2,
-      "northM": -9.9,
-      "color": "#6b7549",
+      "eastM": 6.2,
+      "northM": -8.11,
+      "color": "#815839",
       "sizeM": {
-        "widthM": 2.8,
-        "lengthM": 2.8,
-        "heightM": 5.0
+        "widthM": 3.7,
+        "lengthM": 3.7,
+        "heightM": 5.3
       },
      "localEdit": {"eastM":9.2,"northM":-9.9,"matchSurvey":true}
     },
@@ -2664,6 +2700,190 @@
         "heightM": 9.0
       },
      "localEdit": {"eastM":95.0,"northM":110.0}
+    },
+    {
+      "id": "steps",
+      "kind": "building",
+      "title": {
+        "fr": "Escalier de la plate-forme",
+        "en": "Platform steps",
+        "es": "Escalera de la plataforma",
+        "it": "Scala della piattaforma"
+      },
+      "headingDeg": 20,
+      "surfaces": {
+        "wall": "rubble"
+      },
+      "color": "#90826b",
+      "eastM": 9.25,
+      "northM": -14.05,
+     "localEdit": {"eastM":9.25,"northM":-14.05},
+      "sizeM": {
+        "widthM": 1.18,
+        "lengthM": 3.66,
+        "heightM": 2.88
+      },
+      "model": {
+        "id": "ufoathome-trans-en-provence-site-steps"
+      }
+    },
+    {
+      "id": "doorstep",
+      "kind": "building",
+      "title": {
+        "fr": "Escalier du cabanon",
+        "en": "Cabin steps",
+        "es": "Escalera de la cabaña",
+        "it": "Scala del capanno"
+      },
+      "headingDeg": 20,
+      "surfaces": {
+        "wall": "rubble"
+      },
+      "color": "#90826b",
+      "eastM": 14.61,
+      "northM": -9.1,
+     "localEdit": {"eastM":14.61,"northM":-9.1},
+      "sizeM": {
+        "widthM": 1.18,
+        "lengthM": 2.26,
+        "heightM": 1.71
+      },
+      "model": {
+        "id": "ufoathome-trans-en-provence-site-doorstep"
+      }
+    },
+    {
+      "id": "scrub-3",
+      "kind": "shrub",
+      "title": {
+        "fr": "Broussailles",
+        "en": "Scrub",
+        "es": "Matorral",
+        "it": "Sterpaglia"
+      },
+      "model": {
+        "id": "jungle-jim-tree-bush"
+      },
+      "headingDeg": 166,
+      "color": "#797043",
+      "sizeM": {
+        "widthM": 1.11,
+        "lengthM": 1.08,
+        "heightM": 0.71
+      },
+      "eastM": 12.18,
+      "northM": -12.15
+    },
+    {
+      "id": "scrub-5",
+      "kind": "shrub",
+      "title": {
+        "fr": "Broussailles",
+        "en": "Scrub",
+        "es": "Matorral",
+        "it": "Sterpaglia"
+      },
+      "model": {
+        "id": "jungle-jim-tree-bush"
+      },
+      "headingDeg": 312,
+      "color": "#606133",
+      "sizeM": {
+        "widthM": 1.81,
+        "lengthM": 1.75,
+        "heightM": 1.15
+      },
+      "eastM": 18.28,
+      "northM": -14.1
+    },
+    {
+      "id": "scrub-8",
+      "kind": "shrub",
+      "title": {
+        "fr": "Broussailles",
+        "en": "Scrub",
+        "es": "Matorral",
+        "it": "Sterpaglia"
+      },
+      "model": {
+        "id": "jungle-jim-tree-bush"
+      },
+      "headingDeg": 171,
+      "color": "#58512c",
+      "sizeM": {
+        "widthM": 1.65,
+        "lengthM": 1.6,
+        "heightM": 1.05
+      },
+      "eastM": 29.49,
+      "northM": -18.39
+    },
+    {
+      "id": "scrub-11",
+      "kind": "shrub",
+      "title": {
+        "fr": "Broussailles",
+        "en": "Scrub",
+        "es": "Matorral",
+        "it": "Sterpaglia"
+      },
+      "model": {
+        "id": "jungle-jim-tree-bush"
+      },
+      "headingDeg": 30,
+      "color": "#797043",
+      "sizeM": {
+        "widthM": 1.26,
+        "lengthM": 1.22,
+        "heightM": 0.8
+      },
+      "eastM": 42.71,
+      "northM": -22.99
+    },
+    {
+      "id": "scrub-15",
+      "kind": "shrub",
+      "title": {
+        "fr": "Broussailles",
+        "en": "Scrub",
+        "es": "Matorral",
+        "it": "Sterpaglia"
+      },
+      "model": {
+        "id": "jungle-jim-tree-bush"
+      },
+      "headingDeg": 322,
+      "color": "#797043",
+      "sizeM": {
+        "widthM": 1.96,
+        "lengthM": 1.9,
+        "heightM": 1.25
+      },
+      "eastM": 15.51,
+      "northM": -15.86
+    },
+    {
+      "id": "scrub-16",
+      "kind": "shrub",
+      "title": {
+        "fr": "Broussailles",
+        "en": "Scrub",
+        "es": "Matorral",
+        "it": "Sterpaglia"
+      },
+      "model": {
+        "id": "jungle-jim-tree-bush"
+      },
+      "headingDeg": 35,
+      "color": "#58512c",
+      "sizeM": {
+        "widthM": 1.88,
+        "lengthM": 1.82,
+        "heightM": 1.2
+      },
+      "eastM": 20.28,
+      "northM": -17.38
     }
   ],
   "weatherTrack": {

@@ -1093,7 +1093,7 @@
         "lengthM": 3.3,
         "heightM": 5.1
       },
-     "localEdit": {"eastM":12.4,"northM":-2.6,"matchSurvey":true}
+     "localEdit": {"eastM":11.02,"northM":-1.88,"matchSurvey":true}
     },
     {
       "id": "tree-13",
@@ -1435,7 +1435,7 @@
         "lengthM": 3.3,
         "heightM": 6.35
       },
-     "localEdit": {"eastM":14.5,"northM":-12.7,"matchSurvey":true}
+     "localEdit": {"eastM":9.15,"northM":-9.5,"matchSurvey":true}
     },
     {
       "id": "tree-31",
@@ -1454,7 +1454,7 @@
         "lengthM": 2.65,
         "heightM": 4.35
       },
-     "localEdit": {"eastM":20.0,"northM":-15.2,"matchSurvey":true}
+     "localEdit": {"eastM":17.15,"northM":-13.11,"matchSurvey":true}
     },
     {
       "id": "tree-32",
@@ -1473,7 +1473,7 @@
         "lengthM": 3.7,
         "heightM": 5.3
       },
-     "localEdit": {"eastM":9.2,"northM":-9.9,"matchSurvey":true}
+     "localEdit": {"eastM":6.2,"northM":-8.11,"matchSurvey":true}
     },
     {
       "id": "tree-33",
@@ -2773,7 +2773,8 @@
         "heightM": 0.71
       },
       "eastM": 12.18,
-      "northM": -12.15
+      "northM": -12.15,
+      "localEdit": {"eastM":12.18,"northM":-12.15}
     },
     {
       "id": "scrub-5",
@@ -2795,7 +2796,8 @@
         "heightM": 1.15
       },
       "eastM": 18.28,
-      "northM": -14.1
+      "northM": -14.1,
+      "localEdit": {"eastM":18.28,"northM":-14.1}
     },
     {
       "id": "scrub-8",
@@ -2817,7 +2819,8 @@
         "heightM": 1.05
       },
       "eastM": 29.49,
-      "northM": -18.39
+      "northM": -18.39,
+      "localEdit": {"eastM":29.49,"northM":-18.39}
     },
     {
       "id": "scrub-11",
@@ -2839,7 +2842,8 @@
         "heightM": 0.8
       },
       "eastM": 42.71,
-      "northM": -22.99
+      "northM": -22.99,
+      "localEdit": {"eastM":42.71,"northM":-22.99}
     },
     {
       "id": "scrub-15",
@@ -2861,7 +2865,8 @@
         "heightM": 1.25
       },
       "eastM": 15.51,
-      "northM": -15.86
+      "northM": -15.86,
+      "localEdit": {"eastM":15.51,"northM":-15.86}
     },
     {
       "id": "scrub-16",
@@ -2883,7 +2888,8 @@
         "heightM": 1.2
       },
       "eastM": 20.28,
-      "northM": -17.38
+      "northM": -17.38,
+      "localEdit": {"eastM":20.28,"northM":-17.38}
     }
   ],
   "weatherTrack": {

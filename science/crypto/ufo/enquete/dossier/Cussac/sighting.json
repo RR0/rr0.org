@@ -12740,42 +12740,58 @@
      "id": "ufoathome-cussac-being"
     },
     "being": true,
-    "track": [
-     {
-      "t": 0,
-      "eastM": -73.2,
-      "northM": 20.4,
-      "onGround": true,
-      "sizeM": {
-       "widthM": 0.45,
-       "lengthM": 0.3,
-       "heightM": 1.05
+    "track": {
+     "value": [
+      {
+       "t": 0,
+       "eastM": -73.2,
+       "northM": 20.4,
+       "onGround": true,
+       "sizeM": {
+        "widthM": 0.45,
+        "lengthM": 0.3,
+        "heightM": 1.05
+       },
+       "attitude": {
+        "headingDeg": 315.9
+       },
+       "appearance": {
+        "color": "#14161a",
+        "albedo": 0.05
+       }
       },
-      "attitude": {
-       "headingDeg": 315.9
+      {
+       "t": 3000,
+       "eastM": -73.2,
+       "northM": 20.4,
+       "onGround": true
       },
-      "appearance": {
-       "color": "#14161a",
-       "albedo": 0.05
+      {
+       "t": 4100,
+       "eastM": -73.2,
+       "northM": 20.4,
+       "altitudeAboveGroundM": 7,
+       "attitude": {
+        "pitchDeg": 0
+       }
+      },
+      {
+       "t": 5000,
+       "eastM": -78,
+       "northM": 25.3,
+       "altitudeAboveGroundM": 4,
+       "attitude": {
+        "pitchDeg": -140
+       }
+      },
+      {
+       "t": 5200,
+       "present": false
       }
-     },
-     {
-      "t": 3000,
-      "eastM": -73.2,
-      "northM": 20.4,
-      "onGround": true
-     },
-     {
-      "t": 5000,
-      "eastM": -78,
-      "northM": 25.3,
-      "altitudeAboveGroundM": 0
-     },
-     {
-      "t": 5200,
-      "present": false
-     }
-    ],
+     ],
+     "basis": "derived",
+     "rationale": "Said: straight up, then head first into the top of the sphere. ASSUMED: how high it went (two metres over the sphere), how it was tilted as it dived, and the second each took."
+    },
     "explains": [
      "silhouette-1"
     ]
@@ -12786,42 +12802,58 @@
      "id": "ufoathome-cussac-being"
     },
     "being": true,
-    "track": [
-     {
-      "t": 0,
-      "eastM": -71.3,
-      "northM": 26.2,
-      "onGround": true,
-      "sizeM": {
-       "widthM": 0.45,
-       "lengthM": 0.3,
-       "heightM": 1.1
+    "track": {
+     "value": [
+      {
+       "t": 0,
+       "eastM": -71.3,
+       "northM": 26.2,
+       "onGround": true,
+       "sizeM": {
+        "widthM": 0.45,
+        "lengthM": 0.3,
+        "heightM": 1.1
+       },
+       "attitude": {
+        "headingDeg": 262.7
+       },
+       "appearance": {
+        "color": "#14161a",
+        "albedo": 0.05
+       }
       },
-      "attitude": {
-       "headingDeg": 262.7
+      {
+       "t": 6000,
+       "eastM": -71.3,
+       "northM": 26.2,
+       "onGround": true
       },
-      "appearance": {
-       "color": "#14161a",
-       "albedo": 0.05
+      {
+       "t": 7100,
+       "eastM": -71.3,
+       "northM": 26.2,
+       "altitudeAboveGroundM": 7,
+       "attitude": {
+        "pitchDeg": 0
+       }
+      },
+      {
+       "t": 8000,
+       "eastM": -78,
+       "northM": 25.3,
+       "altitudeAboveGroundM": 4,
+       "attitude": {
+        "pitchDeg": -140
+       }
+      },
+      {
+       "t": 8200,
+       "present": false
       }
-     },
-     {
-      "t": 6000,
-      "eastM": -71.3,
-      "northM": 26.2,
-      "onGround": true
-     },
-     {
-      "t": 8000,
-      "eastM": -78,
-      "northM": 25.3,
-      "altitudeAboveGroundM": 0
-     },
-     {
-      "t": 8200,
-      "present": false
-     }
-    ],
+     ],
+     "basis": "derived",
+     "rationale": "Said: straight up, then head first into the top of the sphere. ASSUMED: how high it went (two metres over the sphere), how it was tilted as it dived, and the second each took."
+    },
     "explains": [
      "silhouette-2"
     ]
@@ -12832,42 +12864,58 @@
      "id": "ufoathome-cussac-being"
     },
     "being": true,
-    "track": [
-     {
-      "t": 0,
-      "eastM": -77.7,
-      "northM": 14.3,
-      "onGround": true,
-      "sizeM": {
-       "widthM": 0.45,
-       "lengthM": 0.3,
-       "heightM": 1
+    "track": {
+     "value": [
+      {
+       "t": 0,
+       "eastM": -77.7,
+       "northM": 14.3,
+       "onGround": true,
+       "sizeM": {
+        "widthM": 0.45,
+        "lengthM": 0.3,
+        "heightM": 1
+       },
+       "attitude": {
+        "headingDeg": 358.5
+       },
+       "appearance": {
+        "color": "#14161a",
+        "albedo": 0.05
+       }
       },
-      "attitude": {
-       "headingDeg": 358.5
+      {
+       "t": 9000,
+       "eastM": -77.7,
+       "northM": 14.3,
+       "onGround": true
       },
-      "appearance": {
-       "color": "#14161a",
-       "albedo": 0.05
+      {
+       "t": 10100,
+       "eastM": -77.7,
+       "northM": 14.3,
+       "altitudeAboveGroundM": 7,
+       "attitude": {
+        "pitchDeg": 0
+       }
+      },
+      {
+       "t": 11000,
+       "eastM": -78,
+       "northM": 25.3,
+       "altitudeAboveGroundM": 4,
+       "attitude": {
+        "pitchDeg": -140
+       }
+      },
+      {
+       "t": 11200,
+       "present": false
       }
-     },
-     {
-      "t": 9000,
-      "eastM": -77.7,
-      "northM": 14.3,
-      "onGround": true
-     },
-     {
-      "t": 11000,
-      "eastM": -78,
-      "northM": 25.3,
-      "altitudeAboveGroundM": 0
-     },
-     {
-      "t": 11200,
-      "present": false
-     }
-    ],
+     ],
+     "basis": "derived",
+     "rationale": "Said: straight up, then head first into the top of the sphere. ASSUMED: how high it went (two metres over the sphere), how it was tilted as it dived, and the second each took."
+    },
     "explains": [
      "silhouette-3"
     ]

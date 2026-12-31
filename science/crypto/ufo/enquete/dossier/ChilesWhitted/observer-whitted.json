@@ -1901,7 +1901,14 @@
               "t": 0,
               "azimuthDeg": 43.28,
               "altitudeDeg": 0.98,
-              "distanceM": 701.4,
+              "distanceM": {
+                "value": 701.4,
+                "basis": "assumed",
+                "rationale": {
+                  "en": "The two men never agreed on it, one under a thousand feet and the other several times that. This one follows from the drawing only once a thickness of 5.4 m is supposed, which neither of them gave.",
+                  "fr": "Les deux hommes ne se sont jamais accordés dessus, l'un à moins de mille pieds, l'autre à plusieurs fois cela. Celle-ci ne découle du dessin qu'en supposant une épaisseur de 5,4 m, qu'aucun des deux n'a donnée."
+                }
+              },
               "attitude": {
                 "headingDeg": 205.6,
                 "pitchDeg": 0
@@ -1934,7 +1941,14 @@
               "t": 1000,
               "azimuthDeg": 46.6,
               "altitudeDeg": 1.01,
-              "distanceM": 481,
+              "distanceM": {
+                "value": 481,
+                "basis": "assumed",
+                "rationale": {
+                  "en": "As at t=0.",
+                  "fr": "Comme à t=0."
+                }
+              },
               "attitude": {
                 "headingDeg": 183.7,
                 "pitchDeg": 0
@@ -1944,7 +1958,14 @@
               "t": 2000,
               "azimuthDeg": 55.63,
               "altitudeDeg": 1.1,
-              "distanceM": 259,
+              "distanceM": {
+                "value": 259,
+                "basis": "assumed",
+                "rationale": {
+                  "en": "As at t=0.",
+                  "fr": "Comme à t=0."
+                }
+              },
               "attitude": {
                 "headingDeg": 193.2,
                 "pitchDeg": 0
@@ -1954,7 +1975,14 @@
               "t": 2800,
               "azimuthDeg": 69.41,
               "altitudeDeg": 7.28,
-              "distanceM": 207.8,
+              "distanceM": {
+                "value": 207.8,
+                "basis": "assumed",
+                "rationale": {
+                  "en": "As at t=0.",
+                  "fr": "Comme à t=0."
+                }
+              },
               "attitude": {
                 "headingDeg": 171.8,
                 "pitchDeg": 0
@@ -1964,7 +1992,14 @@
               "t": 3500,
               "azimuthDeg": 86.99,
               "altitudeDeg": 14.45,
-              "distanceM": 183,
+              "distanceM": {
+                "value": 183,
+                "basis": "assumed",
+                "rationale": {
+                  "en": "As at t=0.",
+                  "fr": "Comme à t=0."
+                }
+              },
               "attitude": {
                 "headingDeg": 167.2,
                 "pitchDeg": 0
@@ -1974,7 +2009,14 @@
               "t": 5000,
               "azimuthDeg": 91.15,
               "altitudeDeg": 29.1,
-              "distanceM": 374.1,
+              "distanceM": {
+                "value": 374.1,
+                "basis": "assumed",
+                "rationale": {
+                  "en": "As at t=0.",
+                  "fr": "Comme à t=0."
+                }
+              },
               "attitude": {
                 "headingDeg": 170.8,
                 "pitchDeg": 0
@@ -1984,7 +2026,14 @@
               "t": 6200,
               "azimuthDeg": 90.78,
               "altitudeDeg": 45.82,
-              "distanceM": 935.3,
+              "distanceM": {
+                "value": 935.3,
+                "basis": "assumed",
+                "rationale": {
+                  "en": "As at t=0.",
+                  "fr": "Comme à t=0."
+                }
+              },
               "attitude": {
                 "headingDeg": 170.4,
                 "pitchDeg": 0

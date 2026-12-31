@@ -11,6 +11,10 @@
       "role": "interviewer",
       "title": "Terry Davis"
     },
+    "wolf": {
+      "role": "interviewer",
+      "title": "Pat Wolf"
+    },
     "CashBetty": {
       "role": "witness",
       "by": {
@@ -32,16 +36,20 @@
     "cashOrLandrum": {
       "role": "witness",
       "title": "Betty Cash ou Vickie Landrum"
+    },
+    "cashAndLandrum": {
+      "role": "witness",
+      "title": "Betty Cash et Vickie Landrum"
     }
   },
   "transcription": {
     "method": "manual",
-    "note": "Migrated from the dialogue of time/1/9/8/1/08/17/Bergstrom_CashLandrum/index_fr.html."
+    "note": "Migrated from the dialogue of time/1/9/8/1/08/17/Bergstrom_CashLandrum/index_fr.html. Segments 68 and following are translated from the English of interview_en.json. Most speaker codes of the source are detached from their paragraphs, and were paired again by order and by sense. The repetition of the last words of side A at the start of side B has no code, and is given to Vickie Landrum, who said them."
   },
   "segments": [
     {
       "speaker": "camp",
-      "text": "(capitaine de l'<a href=\"/org/us/dod/af/index.html\">USAF</a>) ...le capitaine Davis est ici, qui est our chief claims... Il est notre Claims Officer pour la base to be allowed to just take our little meeting down here on a tape recorder... avez-vous tous une objection à cela ?"
+      "text": "(capitaine de l'<a href=\"/org/us/dod/af/index.html\">USAF</a>) ...le capitaine Davis est ici, qui est notre responsable des réclamations... Il est notre officier des réclamations pour la base, pour que nous puissions simplement enregistrer notre petite réunion ici sur un magnétophone... avez-vous tous une objection à cela ?"
     },
     {
       "speaker": "CashBetty",
@@ -61,7 +69,7 @@
     },
     {
       "speaker": "camp",
-      "text": "Faisons refléter pour archive que nous sommes réunis dans la Bibliothèque Juridique au Bâtiment 2102, le <span class=\"time-resolved\"><a href=\"/time/1/9/8/1/08/\"><time datetime=\"1981-08-17T10:40\" title=\"lundi 17 août 1981 à 10:40\">10:40</time></a></span> et sont présents le capitaine John Camp, le Acting Staff Judge Advocate, le capitaine Terry Davis, le Claims Officer, Melle Pat Wolf, Assistant Claims Officer, et madame, je vous demanderai de vous identifier à votre tour également."
+      "text": "Faisons refléter pour archive que nous sommes réunis dans la Bibliothèque Juridique au Bâtiment 2102, le <span class=\"time-resolved\"><a href=\"/time/1/9/8/1/08/\"><time datetime=\"1981-08-17T10:40\" title=\"lundi 17 août 1981 à 10:40\">10:40</time></a></span> et sont présents le capitaine John Camp, le juge-avocat d'état-major par intérim, le capitaine Terry Davis, l'officier des réclamations, Melle Pat Wolf, adjointe de l'officier des réclamations, et madame, je vous demanderai de vous identifier à votre tour également."
     },
     {
       "speaker": "CashBetty",
@@ -245,7 +253,7 @@
     },
     {
       "speaker": "CashBetty",
-      "text": "Oui... et après être sortis de dîner, nous avons repris la voiture pour commencé à rentrer vers la maison, et avons roulé approximativement... Je dirais peut-être 20 miles, lorsque nous avons repéré cet objet, et nous sommes resté à le regarder, nous ne pouvions identifier ce que c'était, [not ever dreaming that we were going to run... dead into it]. Mais tout d'un coup, lorsque nous sommes sortis sur cette route de campagne, il a [just set down], presque au même niveau que le sommet des arbres. Eh bien, il avait éclairé tout le ciel. Eh bien, il avait été vu aussi loin qu'à 50 miles de distance de l'endroit où nous étions. Mais, sur cette route de campagne, les lumières étaient tellement brillantes, et la chaleur était tellement intense, que je sortis de la voiture. Je ne sais pas quel était mon but à moins que ce ne fut qu'un instinct normal à bien y réfléchir, peut-être que je me sentais plus en sécurité à l'extérieur que je ne le serais à l'intérieur. Mais pour vous dire la vérité, nous pensions que la fin du monde était arrivée. Je veux dire que je ne me suis jamais trouvée dans toute ma vie dans une telle situation. Mais je savais qu'il n'y avait aucune manière de passer en-dessous de la manière dont le feu émanait de sa base."
+      "text": "Oui... et après être sortis de dîner, nous avons repris la voiture pour commencé à rentrer vers la maison, et avons roulé approximativement... Je dirais peut-être 20 miles, lorsque nous avons repéré cet objet, et nous sommes resté à le regarder, nous ne pouvions identifier ce que c'était, sans jamais imaginer que nous allions foncer... droit dedans. Mais tout d'un coup, lorsque nous sommes sortis sur cette route de campagne, il s'est simplement abaissé, presque au même niveau que le sommet des arbres. Eh bien, il avait éclairé tout le ciel. Eh bien, il avait été vu aussi loin qu'à 50 miles de distance de l'endroit où nous étions. Mais, sur cette route de campagne, les lumières étaient tellement brillantes, et la chaleur était tellement intense, que je sortis de la voiture. Je ne sais pas quel était mon but à moins que ce ne fut qu'un instinct normal à bien y réfléchir, peut-être que je me sentais plus en sécurité à l'extérieur que je ne le serais à l'intérieur. Mais pour vous dire la vérité, nous pensions que la fin du monde était arrivée. Je veux dire que je ne me suis jamais trouvée dans toute ma vie dans une telle situation. Mais je savais qu'il n'y avait aucune manière de passer en-dessous de la manière dont le feu émanait de sa base."
     },
     {
       "speaker": "camp",
@@ -306,6 +314,2326 @@
     {
       "speaker": "LandrumVickie",
       "text": "<q>Oui monsieur, mais le feu venait droit en bas vers là...</q> (inintelligible)"
+    },
+    {
+      "speaker": "camp",
+      "text": "De quelle grandeur diriez-vous que cet objet était, pouvez-vous le décrire en des termes qui vous sont familiers ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, la seule chose que je crois pouvoir établir, c'est qu'il était peut-être aussi grand, sinon plus grand, qu'un château d'eau."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, en d'autres termes, il était aussi haut que ça ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oui... absolument."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, là vous parlez de votre château d'eau... municipal de taille standard ?, il existe bien une taille standard, ah, oui, Terry..."
+    },
+    {
+      "speaker": "davis",
+      "text": "Avez-vous dit que c'était au-dessus d'un arbre ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "C'était au-dessus de la route, c'était... ils ont vraiment d'immenses grands pins dans cette région et il était suspendu au-dessus des pins."
+    },
+    {
+      "speaker": "davis",
+      "text": "Donc il a brûlé les arbres."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, (soupirs) ils étaient très bruns, je vous le dirai comme ça."
+    },
+    {
+      "speaker": "davis",
+      "text": "OK."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Il y en a des photos."
+    },
+    {
+      "speaker": "camp",
+      "text": "Melle Landrum, si vous le voulez bien, allez-y et... si vous êtes d'accord avec la description de cet objet, voudriez-vous le signer et le dater aussi ? Hum... maintenant je veux que vous me disiez, une fois sortie de la voiture, ce que vous avez fait et ce qui s'est passé."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "J'ai marché vers l'avant de la voiture, et la lumière était si brillante, et si... la chaleur était si intense, que je ne savais pas s'il fallait courir, remonter dans la voiture, ou quoi, et je suis restée là quelques minutes. Pas trop longtemps parce qu'il faisait si chaud et que la lumière était si brillante. Et ensuite j'ai commencé à remonter dans la voiture, et quand je l'ai fait j'ai dû me servir du bas de mon blouson de cuir. J'ai touché la poignée de la porte, et la poignée était si chaude que je ne pouvais pas la supporter à main nue, alors j'ai pris la poche de mon blouson de cuir pour ouvrir la porte de la voiture et remonter dedans. Et à ce moment-là c'était... du feu en jaillissait puis ça se calmait, quand ça se calmait... ça faisait... je ne sais pas quel genre de son vous dire que ça faisait, ça... semblable à des freins à air comprimé... ou ?... un bruit de souffle."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) Nous allons à une station de radio pour identifier les sons aujourd'hui."
+    },
+    {
+      "speaker": "camp",
+      "text": "Pardon, Melle Landrum, qu'avez-vous dit ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Nous allons à une station de radio pour identifier les sons, quand nous serons de retour à Houston."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Maintenant si vous le voulez bien, quelle autre... quelles autres informations que vous... que vous puissiez nous donner."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, je n'avais pas coupé le moteur de la voiture, je l'avais mise en position parking. La radio jouait en sourdine, mais la voiture s'est complètement éteinte. Je veux dire, c'était comme si quelqu'un avait tourné un interrupteur dessus. Et quand la chose a commencé à s'élever, eh bien nous étions tous horrifiés... eh bien en fait c'est Vicki, je suppose que peut-être j'aurais essayé de continuer en passant dessous, c'est dire à quel point j'avais peur. Mais elle m'a hurlé de m'arrêter, et juste là où elle a mis ses mains, ses empreintes de doigts sont encore sur mon tableau de bord, ça a fait fondre le tableau de bord de la voiture avec ses empreintes incrustées. Donc nous... j'ai finalement réussi à faire démarrer la voiture et il faisait si chaud que j'ai dû mettre la climatisation pour que nous nous rafraîchissions. Et à ce moment-là nous étions tous brûlants. C'était juste... eh bien c'est vraiment quelque chose qu'il faut avoir vécu pour vraiment le décrire."
+    },
+    {
+      "speaker": "camp",
+      "text": "Combien de temps le... cet ovni est-il resté au-dessus de votre véhicule et à quelle hauteur au-dessus était-il ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, ils ont mesuré et je crois que c'était quoi... environ 60 à 80 pieds et nous nous étions arrêtées à environ 130 à 133 pieds de lui... en retrait... de l'objet."
+    },
+    {
+      "speaker": "camp",
+      "text": "Donc c'était environ... vous étiez à 130 pieds de lui... et il était à combien de pieds de hauteur ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "60 à 80 pieds... au-dessus."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, et euh... combien de temps a duré cette observation, combien de temps y avez-vous été exposées ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, je dirais environ 15 à 16, 17 minutes, ça m'a semblé des heures, mais ça n'a pas pu être aussi long parce que quand je suis arrivée à la maison il était dix heures moins dix, ce qui est à environ vingt minutes de route de l'endroit où c'est arrivé."
+    },
+    {
+      "speaker": "camp",
+      "text": "L'avez-vous signalé à des autorités ou quelque chose comme ça à ce moment-là ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Bien sûr que oui."
+    },
+    {
+      "speaker": "camp",
+      "text": "À qui l'avez-vous signalé ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, (soupirs)... nous n'arrêtions pas d'appeler Washington, en fait j'ai toujours le numéro de téléphone. Et ils ont dit qu'ils feraient venir quelqu'un pour vérifier. Eh bien ils ont contacté Bill English de l'A-R-P-O, et il nous a contactées."
+    },
+    {
+      "speaker": "camp",
+      "text": "Qu'est-ce que l'A-R-P-O ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "C'est l'A-P-R-O, c'est euh... euh... de la recherche sur les ovnis euh... ce n'est euh pas, je veux dire ils n'ont pas de moyens de subsistance, autrement que de le faire par eux-mêmes, vous savez, c'est juste comme une organisation qui... euh... parce que ce sont des gens qui se soucient vraiment des gens qui sont blessés."
+    },
+    {
+      "speaker": "camp",
+      "text": "Laissez-moi vous demander, l'avez-vous signalé à des autorités chargées de l'application de la loi."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Ouais, bien sûr."
+    },
+    {
+      "speaker": "camp",
+      "text": "À qui l'avez-vous signalé ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Je ne l'ai signalé à aucun d'entre eux, j'étais trop malade, le temps que j'arrive à la maison, j'avais des cloques partout sur la tête, le visage, le dos, le cou, je brûlais... de l'intérieur vers l'extérieur. C'est Vicki qui a appelé tout le monde et essayé d'obtenir de l'aide pour moi. Parce qu'elle n'arrivait pas à trouver un médecin pour me voir à ce moment-là, et c'est un policier de Dayton qui lui a donné le numéro à appeler, n'est-ce pas Vicki ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Hm hm... et il a dû le chercher et ça lui a pris environ deux jours pour le trouver."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, très bien..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Hm hm... (inintelligible)... Dayton environ deux jours de suite..."
+    },
+    {
+      "speaker": "camp",
+      "text": "Melle Landrum, nous aurons... vous aurez pleinement l'occasion d'y ajouter quelque chose ou de le développer, donc vous aurez l'occasion de parler dans une minute... hum... avez... vous avez mentionné, je crois, à Melle Wolf l'autre jour, vendredi dernier quand vous avez appelé, que vous aviez contacté un membre du Congrès et qu'il vous avait adressées ici, voudriez-vous nous dire en gros comment ça s'est fait ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Ah, oui. Alan Hendry, que je ne connais pas, dont je n'avais jamais entendu parler, d'Atlanta, en Géorgie, m'a contactée et a dit qu'il voulait aider de toutes les manières possibles et c'est lui qui m'a demandé d'écrire à Charles Wilson, à Lloyd Benson et à John... euh... Tower, et il a dit qu'il était certain que je pourrais obtenir de l'aide ainsi. Charles Wilson m'a adressée à un certain M. Glass à Van Nuys, en Californie, qui est un chercheur sur les ovnis ou quelque chose comme ça, mais... Lloyd Benson m'a répondu une lettre vraiment gentille et m'a demandé de venir ici et de vous parler, et il était certain que vous tous essaieriez d'aider de toutes les manières possibles."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, avez-vous une copie de cette lettre aujourd'hui ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Non, je n'en ai pas."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, avez... avez-vous écrit au sénateur Tower ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oui, je l'ai fait."
+    },
+    {
+      "speaker": "camp",
+      "text": "Et quelle réponse, s'il y en a eu une, avez-vous obtenue de lui ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Aucune pour l'instant."
+    },
+    {
+      "speaker": "camp",
+      "text": "Il y a combien de temps que vous avez écrit ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Il y a environ trois semaines."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Et le sénateur Benson vous a recommandé de venir ici et de parler au juge-avocat d'état-major ou de parler à qui ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Il a dit le juge-avocat au bureau des réclamations de la base aérienne de Bergstrom, j'ai... noté, ma mère, j'étais chez elle quand j'ai écrit les lettres, et elle m'a appelée pour me dire que j'avais reçu la lettre et de venir ici."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, auriez-vous la gentillesse de nous envoyer une copie... Melle Wolf, voudriez-vous noter notre adresse ici... voudriez-vous nous envoyer une copie de cette lettre ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oui, j'en serai ravie."
+    },
+    {
+      "speaker": "camp",
+      "text": "Très bien, parfait. OK, hum... maintenant laissez-moi vous demander quelle est la raison de votre venue ici, je sais que vous avez parlé avec le sénateur Benson et qu'il a dit de venir ici, mais que..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(l'interrompant) À cause des hélicoptères."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, voudriez-vous nous parler des hélicoptères maintenant ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oui, il y avait des hélicoptères tout autour de l'objet."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Et c'est le type d'hélicoptères que je n'ai jamais eu l'habitude de voir."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "C'étaient ceux qui avaient deux machins, deux rotors dessus, et il y en avait pas mal. Nous avons continué à rouler sur la route puis nous nous sommes rangées et arrêtées, et j'en ai compté vingt-trois."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, ces hélicoptères avaient-ils un type quelconque de marquages ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oui, ils en avaient bien."
+    },
+    {
+      "speaker": "camp",
+      "text": "Et quel type..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Ils avaient \"<i lang=\"en\">United States Air Force</i>\"."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, et vous dites qu'il y en avait environ 23 ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oui, que j'ai comptés. Vicki dit qu'elle en a compté 26. Qui sait ? Nous étions tous si malades et brûlants et nous avions si chaud et si peur que... que je ne dis pas que nous n'avons pas varié."
+    },
+    {
+      "speaker": "camp",
+      "text": "Est-ce que votre o... Est-ce que l'ovni que vous avez vu avait des marquages que vous pouviez voir ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Pas que je puisse voir, la lumière était si brillante."
+    },
+    {
+      "speaker": "camp",
+      "text": "Maintenant euh... les hélicoptères sont-ils restés avec cet ovni ou... ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oui, ah... en fait, me croiriez-vous si je vous disais que la première chose qui m'est venue à l'esprit concernait les pilotes qui étaient dans les hélicoptères, à cause de la chaleur que nous ressentions là. J'avais peur pour eux, pour vous dire la vérité."
+    },
+    {
+      "speaker": "camp",
+      "text": "À quelle distance environ les hélicoptères étaient-ils de cet objet ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(baissant la voix) Pas très loin."
+    },
+    {
+      "speaker": "camp",
+      "text": "Me donneriez-vous une distance en pieds, ou en longueurs de football, en longueurs de terrain de football ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Je ne pense pas qu'ils seraient... qu'ils étaient aussi loin, peut-être bien, je ne peux pas, je ne dirai pas. Parce qu'à moins que je puisse être sûre je ne vais pas le dire."
+    },
+    {
+      "speaker": "camp",
+      "text": "Euh... quand vous utilisez cette description d'un château d'eau, vous savez, que c'était aussi loin au-dessus du sol ou que c'était, vous savez, aussi grand qu'un château d'eau, avez-vous en tête un château d'eau auquel vous vous référez ? ou que vous utilisez comme étalon ? y en a-t-il un à Clayton, Texas, que vous... ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Vous voulez dire Dayton ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "Dayton, Texas."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Non... je... y a-t-il un château d'eau là-bas ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Il y en a un là-bas."
+    },
+    {
+      "speaker": "colby",
+      "text": "Il y en a deux."
+    },
+    {
+      "speaker": "camp",
+      "text": "Eh bien j'essaie de... il y a différents... il y a un certain nombre de tailles différentes de châteaux d'eau, j'essaie juste d'avoir une idée de la grandeur de l'ovni, et vous dites qu'il fait environ la taille d'un château d'eau, j'essaie juste de dire, est-il aussi grand qu'un château d'eau que vous avez vu, dont vous pourriez me dire où... ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, ouais, j'en ai vu dans tout le pays. Vous savez, qui se dressent bien haut, mais je veux dire qu'il n'y a pas un château d'eau particulier dont je parle. Mais j'en ai juste vu en entrant dans des villes et des choses comme ça. Ils ont de grands châteaux d'eau blancs d'habitude."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Euh... Terry."
+    },
+    {
+      "speaker": "davis",
+      "text": "Qu'avez-vous vu exactement sur le côté des hélicoptères ? qu'est-ce que ça disait exactement ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Euh... \"<i lang=\"en\">United States Air Force</i>\"."
+    },
+    {
+      "speaker": "davis",
+      "text": "Écrit complètement (se racle la gorge) en toutes lettres ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Non."
+    },
+    {
+      "speaker": "davis",
+      "text": "OK, qu'est-ce..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "C'était rond."
+    },
+    {
+      "speaker": "davis",
+      "text": "Non, je veux dire vous avez vu les mots \"<i lang=\"en\">United States Air Force</i>\", tous les mots étaient épelés en entier ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Non."
+    },
+    {
+      "speaker": "davis",
+      "text": "OK, c'est ce que je demande, qu'avez-vous vu exactement ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "Pourquoi ne pas... juste ici sur ce morceau de papier où vous avez mis votre nom et tout... pourquoi ne pas écrire les mots exactement comme vous les avez vus sur les côtés des hélicoptères."
+    },
+    {
+      "speaker": "colby",
+      "text": "(inintelligible) -... qui a atterri à Dayton ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Chhhut. (Pause, écrivant apparemment...)"
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. maintenant vous avez écrit ça en... était-ce en capitales d'imprimerie ?... ou en cursive ?... je voulais que vous me donniez ça exactement comme vous l'avez vu."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Non, c'était en lettres d'imprimerie."
+    },
+    {
+      "speaker": "camp",
+      "text": "En lettres d'imprimerie, OK. Très bien, ah..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(l'interrompant) Voulez-vous que je mette ici <q>en lettres d'imprimerie ?</q>"
+    },
+    {
+      "speaker": "camp",
+      "text": "Non, c'est OK. Pourquoi ne pas juste mettre vos initiales à côté. (pause) OK. ... Maintenant hum... c'étaient ceux du type qui avait deux rotors sur le dessus ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "C'est ça."
+    },
+    {
+      "speaker": "camp",
+      "text": "Maintenant, ah... êtes-vous restées là jusqu'à ce que l'ovni parte ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oui... très certainement."
+    },
+    {
+      "speaker": "camp",
+      "text": "Très bien, et ces hélicoptères l'ont-ils suivi ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oui, bien sûr. En fait, ah... ils ont davantage dérivé vers l'oues..., l'est, l'ouest, ou l'ouest... du côté de Crosby et de l'aéroport Intercontinental, c'est comme ça qu'ils étaient... qu'il se dirigeait et les hélicoptères étaient des deux côtés de lui et on aurait dit qu'ils faisaient de leur mieux pour passer autour de son sommet. C'était irréel. En fait, même en roulant sur la 1960, quand nous nous sommes arrêtées au panneau stop pour tourner sur la 1960... nous avons roulé jusqu'à la First National Bank de Dayton qui, à l'époque, était en construction, et nous pouvions encore voir des hélicoptères arriver. Maintenant, allaient-ils aider les autres équipages ou quoi, je n'ai pas pris le temps de le découvrir."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, maintenant quel type d'effets ou de problèmes avez-vous eus à la suite de ce que vous avez vu ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Vous voulez voir des photos ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "Eh bien si vous en avez, nous aimerions les voir. Si vous vouliez... rappelez-vous, certains de ces documents nous ne pourrons pas les garder, nous vous demanderions, vous savez, de les garder, mais si vous vouliez... s'il y en a que nous pourrions copier par exemple avec une photocopieuse Xerox..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Voilà le premier jour après que c'est arrivé."
+    },
+    {
+      "speaker": "camp",
+      "text": "Je regarde une photographie qui indique que Melle Cash a eu une perte de cheveux importante le long du côté de son... crâne au-dessus de son oreille droite et s'étendant en arrière sur le sommet de sa tête... OK."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Ceci est une photo de l'endroit où c'est arrivé."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, maintenant combien de temps après l'incident avez-vous pris ces photographies ? Je sais que... les photos de vous-même... les photos ont été prises le lendemain ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(parlant en même temps que Camp) Je ne les ai pas prises... Je ne les ai pas prises."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Non, elles ont été faites plus tard, mais il y en avait de faites et celles-là ont été faites à partir d'elles... J'avais d'autres photos... mais j'ai dû les laisser dans mon autre sac à main. En plus j'étais complètement couverte de cloques, en fait j'ai une cicatrice au-dessus de l'œil où une des cloques... à chaque fois qu'elles apparaissaient, elles s'ouvraient et juste... coulaient comme de l'eau... juste de l'eau collante, il n'y avait pas de pus ni rien, vous savez. Mais elles... en fait, je suis restée à l'hôpital pendant un mois, peut-être un peu plus longtemps... au Parkway Hospital de Houston."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, maintenant y a-t-il ah... autre chose que vous aimeriez nous dire à ce sujet ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oui. J'ai eu... j'ai toujours la diarrhée, j'ai toujours l'estomac dérangé, je me sens toujours faible, je suis fatiguée, je n'ai plus d'énergie comme j'en avais avant, j'ai de graves maux de tête... et j'ai... je parie que je pourrais compter sur ma main combien de maux de tête j'avais eus de toute ma vie, jusqu'à ce que ça arrive. Mais... c'est irréel comme ma tête me fait mal. Mon oreille droite me gêne en ce moment même. C'est... le bip... le bip strident que l'objet produisait... c'était juste comme si c'était... c'était assourdissant. C'est dire à quel point c'était strident."
+    },
+    {
+      "speaker": "camp",
+      "text": "Était-ce comme celui d'un avion, vous savez, comme autour d'un avion de ligne à réaction ? Avez-vous déjà volé sur un avion de ligne commercial ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oh oui... bien sûr que oui."
+    },
+    {
+      "speaker": "camp",
+      "text": "Était-ce plus fort ou semblable à ça ? Avez-vous déjà quelque chose qui y ressemblait, auquel vous puissiez le comparer ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Non, non. C'est exactement la raison pour laquelle je vais aller écouter des sons."
+    },
+    {
+      "speaker": "camp",
+      "text": "Je vous demande pardon ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "C'est la raison pour laquelle je vais aller écouter des sons."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Y a-t-il quelque chose que vous puissiez nous dire sur ce que vous avez vu ou ce qui vous est arrivé ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, la seule chose que je sais c'est que j'étais malade dans les 30 minutes après le moment où c'est arrivé, et brûlante, j'étais juste comme si j'avais été couverte de cloques partout, comme si j'étais restée allongée sur une plage, et c'est arrivé dans les 30 minutes après... cet incident. Je me sentais bien avant, puis tout ceci a eu lieu. Le lendemain matin j'étais si malade que je ne pouvais pas... et avide d'eau, je mourais de soif, ou je le croyais. Je me sentais si déshydratée. Je ne pouvais même pas sortir du lit pour aller me chercher un verre d'eau."
+    },
+    {
+      "speaker": "camp",
+      "text": "Aviez-vous une sensation particulière dans la bouche ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Rien qu'une extrême sécheresse..."
+    },
+    {
+      "speaker": "camp",
+      "text": "Avez-vous euh... essayé... OK"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(l'interrompant) ... mes lèvres étaient enflées, mes oreilles avaient enflé d'environ trois fois... eh bien en fait mon corps entier... ma famille ne m'a pas reconnue. Quand ils sont venus à l'hôpital, on leur a dit dans quelle chambre j'étais. Ils ont dit que s'ils n'avaient pas su avec certitude que c'était moi, ils ne m'auraient pas reconnue."
+    },
+    {
+      "speaker": "camp",
+      "text": "Avant cette occasion du 29 décembre 1980, aviez-vous déjà été hospitalisée ou traitée pour des euh... affections ou problèmes ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Bien sûr, j'ai eu une opération du cœur."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, et quand et où était-ce ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "À Birmingham, en Alabama, en mille neuf cent... soixante-seize"
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, d'autres traitements ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Rien d'autre que juste une hystérectomie... quand j'avais 29 ans."
+    },
+    {
+      "speaker": "camp",
+      "text": "Quand vous aviez 29 ans. Maintenant avez-vous déjà été traitée pour une ah... affection médicale qui aurait exigé que vous soyez exposée à des matières radioactives ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Non."
+    },
+    {
+      "speaker": "camp",
+      "text": "Y a-t-il autre chose que vous puissiez nous communiquer ? (pause)"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, non rien d'autre que le fait qu'ils ont fait tous les examens possibles... sur moi, et ils ont dit qu'ils ne pouvaient trouver AUCUN... problème nulle part dans mon corps, qui ait causé que je sois dans cet état"
+    },
+    {
+      "speaker": "camp",
+      "text": "Quand vous dites <q>ils</q>, qui sont ces <q>ils</q> ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Les médecins du Parkway Hospital."
+    },
+    {
+      "speaker": "camp",
+      "text": "Avez... aviez-vous un médecin dont vous pourriez donner le nom ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "J'en ai certainement un maintenant."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, quel est son nom ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Dr Shoney."
+    },
+    {
+      "speaker": "camp",
+      "text": "Dr Shoney ? Voudriez-vous épeler ça s'il vous plaît ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "S-H-O-N-E-Y"
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, exerce-t-il là à Parkway... ou dans Parkway... est-ce que Parkway est à..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Houston."
+    },
+    {
+      "speaker": "camp",
+      "text": "...où que ce soit..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "C'est à Houston."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Avez-vous une meilleure adresse pour le Dr Shoney... vous dites Parkway... est-ce le Parkway Hospital ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(l'interrompant) Oui, hm hm."
+    },
+    {
+      "speaker": "camp",
+      "text": "Je ne le connais pas, c'est la raison pour laquelle j'ai demandé..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(l'interrompant) Il a, ah... eh bien il a aussi un cabinet sur Antoine. Je ne suis pas sûre de l'adresse parce que si je vais le voir pour quoi que ce soit, j'y vais directement en voiture. (glousse)"
+    },
+    {
+      "speaker": "camp",
+      "text": "Je vois. OK. Maintenant ah... vous compren... vous me dites que vous avez actuellement encore de la dysenterie et une certaine perte de l'o..., c'est... perte de l'ouïe, est-ce exact ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "J'ai toujours des maux de tête, j'ai toujours l'estomac dérangé, je ne peux toujours pas prendre de bain chaud, si je le fais, je ressemble de nouveau complètement à une victime de brûlures."
+    },
+    {
+      "speaker": "davis",
+      "text": "OK juste une min... (interruption dans l'enregistrement)"
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, voudriez-vous..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Je ne supporte pas la chaleur"
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Vous êtes... donc... en d'autres termes vous êtes sensible à la chaleur ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "À qui le dites-vous."
+    },
+    {
+      "speaker": "camp",
+      "text": "Et l'exposition à la lumière du soleil ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Je ne supporte pas la lumière du soleil. Je veux dire que c'en est au point où je dois rester dans la maison à moins que ça ne sorte après que ça s'est rafraîchi dans l'après-midi et que le soleil se couche, ou alors je suis au lit malade le lendemain."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Maintenant est-ce que ceci inclut... quelle partie de vos corps est sensible à la chaleur ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Mon corps entier."
+    },
+    {
+      "speaker": "camp",
+      "text": "Le corps entier... OK. Très bien, euh... laissez-moi vous demander, quel âge avez-vous ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Cinquante-deux ans."
+    },
+    {
+      "speaker": "camp",
+      "text": "Cinquante-deux. Très bien euh..."
+    },
+    {
+      "speaker": "davis",
+      "text": "Puis-je poser quelques questions ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "Ouais, pourquoi ne pas poser quelques questions."
+    },
+    {
+      "speaker": "davis",
+      "text": "La seule question... vous avez dit quelque chose à propos de ses mains touchant le tableau de bord de votre voiture..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "C'est ça."
+    },
+    {
+      "speaker": "davis",
+      "text": "Et vous avez dit que quelque chose a fondu ?... le tableau de bord a fondu, est-ce ce que vous avez dit ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, je suppose que le tableau de bord a fondu, ses empreintes de doigts juste là où elle a appuyé sur mon tableau de bord, quand j'ai écrasé mes freins pour sauver, pour éviter de passer dessous... elles sont incrustées dans mon tableau de bord."
+    },
+    {
+      "speaker": "davis",
+      "text": "Et cette voiture est-elle ici aujourd'hui ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Non, elle est en Alabama ; je suis venue en avion."
+    },
+    {
+      "speaker": "davis",
+      "text": "Oh..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Je ne suis pas capable de conduire sur cette distance. Ma mère est descendue ici et m'a ramenée en Alabama parce que je n'étais pas capable de m'occuper de moi-même."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK maintenant... vous avez donné une adresse comme étant à Clayton, Texas."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(l'interrompant) Dayton."
+    },
+    {
+      "speaker": "camp",
+      "text": "Dayton, Texas."
+    },
+    {
+      "speaker": "davis",
+      "text": "Elle vit dans la rue Clayton."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, vivez-vous actuellement en Alabama maintenant ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oui."
+    },
+    {
+      "speaker": "camp",
+      "text": "Quelle est votre adresse là-bas ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "209 48th. Street à Fairfield, Alabama."
+    },
+    {
+      "speaker": "camp",
+      "text": "Fairfield. Je connais un peu l'Alabama."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Vraiment ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "... près de la région, pas Fairfield, mais pas loin."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien en ce moment c'est presque comme être à Birmingham, avant c'était à 12 miles de la ville, c'était très loin dans la campagne."
+    },
+    {
+      "speaker": "camp",
+      "text": "Ouais, Birmingham s'est pas mal agrandie. OK, et ah... est-ce à cause de cet incident que vous êtes retournée en Alabama ou... ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "C'est ça."
+    },
+    {
+      "speaker": "camp",
+      "text": "Maintenant laissez-moi poser quelques questions à Melle Landrum. Ah... y a-t-il des constatations ou quoi que ce soit que vous ayez vu pendant l'observation qui diffère de ce que Melle Cash a vu ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Eh bien, non, mais il y a quelque chose qu'elle n'a pas dit."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, et qu'est-ce que c'est ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "OK ils... quand elle parlait du feu... ah... quand il venait... vous savez, c'était suspendu en l'air, vous savez, au-dessus des arbres... quand le feu descendait, ça s'élevait, et quand le feu se calmait, vous savez... quand le feu s'en allait plus ou moins... c'est là que ça redescendait... et finalement quand une grosse bouffée de feu est descendue et que le son était si strident, c'est là que ça s'est élevé au point de monter et de s'en aller."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Maintenant que vous est-il arrivé, si quelque chose vous est arrivé, à la suite du fait d'être..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Eh bien hum... vous pouvez voir les cicatrices sur mes bras, et quand je sors au soleil vous pouvez voir que ceci est devenu une grosse cloque samedi quand ça... est arrivé. Et euh... mon ophtalmologue a dit qu'il y a une possibilité que d'ici un an ou un an et demi il doive opérer. il y a une possibilité quand il opérera mes yeux, parce que ah... le film a déjà... avait commencé... commencé à se former... vous savez, un film, comme des cataractes, sauf que mes yeux ont été si gravement brûlés qu'ils ont larmoyé pendant environ trois mois. Rien que des larmes qui coulaient, vous savez ?, et ils étaient enflés au point que je pouvais à peine voir. Et il a dit que si elles étaient, n'était... était des cataractes ordinaires, il espérait pouvoir les enlever et que j'aurais encore une partie de ma vue. Mais si ce sont des cataractes incrustées, que je ne reverrai plus jamais."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, laissez-moi vous demander, avez-vous à un moment quelconque regardé directement l'ovni... ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Oui monsieur, oui monsieur."
+    },
+    {
+      "speaker": "camp",
+      "text": "...et pendant combien de temps ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Oh, hum... eh bien je vais vous dire, il hurlait et pleurait et tout ça alors, et je pensais que la fin du monde arrivait, et je croyais que tôt ou tard nous allions devoir rencontrer quelqu'un. Et je lui disais que ah... regarde droit dedans, vous savez, je lui montrais, je ne trouvais pas où était l'objet, vous savez quand je... c'était un peu comme un... aluminium plat, je suppose, vous savez, l'intérieur avait l'air sombre, vous savez, l'objet, et je lui disais de regarder droit à l'intérieur et que s'il voyait un grand homme ce serait Jésus. Et nous étions assis là et je continuais à lui parler de guetter cet homme qui descendrait à l'intérieur. Et je l'ai regardé à partir du moment où elle était... est sortie de la voiture jusqu'à ce qu'elle y remonte, je suis sortie juste quelques minutes et je me suis brûlé le bras sur le dessus de la voiture, et celui-ci a toujours été bien pire que celui-là. Vous savez, je le retenais à l'intérieur et j'avais le bras posé sur la voiture, vous savez, comme quand on retient quelqu'un dans la porte, et hum... mais je suppose que je l'ai regardé... trop longtemps. Parce que j'essayais de le garder calme et de lui montrer quelque chose qui serait plus agréable que ce qu'il voyait."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Maintenant hum... vous avez mentionné le fait que vous aviez subi un type de brûlure ou... quelque chose sous chacun des bras..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) Ouais, vous voyez quand ça s'en va, ça laisse des nœuds comme... et ah... et quand je suis allée chez le médecin là à Houston... je veux dire j'étais malade, j'avais la diarrhée et tout ça, mais je m'occupais de Betty, je m'occupais de Colby, je n'avais pas le temps d'aller chez le médecin, et je n'avais pas le temps de l'emmener lui parce qu'il était comme un petit bébé pendant plus d'un mois. Je veux dire qu'il n'avait aucun contrôle de ses intestins, ou de ses, vous savez, rien, et je m'occupais de lui, et je n'allais pas le quitter. Et hum... alors euh... les médecins là-bas m'ont demandé si j'avais été en contact avec du sumac vénéneux ou du sumac grimpant sur les bras. Et quand finalement... les cloques se sont à peu près éclaircies et sont parties, les endroits ont guéri et ont un aspect affreux. Elles apparaissent encore, et euh... maintenant celles qui apparaissent laissent des nœuds."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, laissez-moi juste dire pour ce magnétophone que sur votre main gauche il y a une... euh... je crois que c'est le métacarcha... métacarpe de la main gauche supérieure, partie de sa main gauche il y a un bleu d'environ la taille d'une pièce de 25 cents, c'est euh... d'un pourpre assez profond, et vous avez dit que samedi dernier ça a tourné... ce dernier..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Ce dernier samedi nous étions dehors au soleil pendant pas mal de temps, et le soleil me fait ça. Exactement comme celle qui a été juste ici, c'était une grosse vieille cloque, vous savez, ça s'en allait et ça ressortait comme une cicatrice. comme ceci."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Et qu'il y a plusieurs cicatrices et cloques sur la partie inférieure de son bras et ses mains. Maintenant ah... laissez-moi vous demander avez..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) Et mes ongles tombent, ils sont, ils sont ils sont revenus maintenant mais ils sont complètement tombés, mes ongles. J'ai gardé les ongles pour un scientifique."
+    },
+    {
+      "speaker": "camp",
+      "text": "Vous dites que vous les avez gardés, les avez-vous remis à des scientifiques ou quelque chose ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Je m'apprête à le faire, je les ai. J'ai étiqueté et nommé chacun d'eux."
+    },
+    {
+      "speaker": "camp",
+      "text": "Très bien, maintenant laissez-moi vous demander... aviez-vous d'autres problèmes de sensibilité de la peau pour le reste de votre vie ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Eh bien ah... nous étions complètement couverts de cloques, et il ah... il a des cicatrices sur le visage là où il avait des cloques d'eau qui pendaient, sur sa petite joue et tout, là de ce côté. Juste un, un seul côté de son visage parce que je... la raison pour laquelle je crois que ce n'est pas de ce côté-ci c'est parce que je serrais ce côté contre moi, je pense que c'est l'autre côté qui a pris, celui qui avait les cloques pendantes parce qu'un côté n'avait pas autant de cloques que l'autre côté."
+    },
+    {
+      "speaker": "camp",
+      "text": "Très bien, laissez-moi demander... juste spécifiquement à votre sujet cependant, d'autres parties de votre corps sont-elles sensibles à la chaleur ou sensibles à la lumière du soleil ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Non, on dirait que ce sont mes yeux et mes bras parce que mes yeux me donnent exactement l'impression d'avoir du sable dedans, et je peux sortir au soleil ou n'importe quoi et ça me donne juste l'impression de vouloir juste y mettre la main et les frotter jusqu'à les faire sortir je suppose, si je ne me forçais pas à arrêter je pourrais juste les frotter jusqu'à ne plus avoir d'yeux du tout."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, maintenant avez-vous subi une quelconque perte de cheveux ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Oui monsieur, j'ai perdu mes cheveux. Mais mes cheveux ne sont tombés qu'environ, c'était environ six semaines après l'incident quand je... environ un mois, environ un mois après l'incident, mes cheveux ont commencé à tomber, et ça vient juste de repousser, je n'ai pas... je veux dire c'est l'aspect que ça a depuis que c'est revenu, j'avais des cheveux doux, dociles, faciles à... je veux dire c'était, c'étaient des cheveux extra-fins, c'était un peu comme des cheveux de bébé, et c'était, c'était plutôt, vous savez, ondulé, bouclé, je pouvais en faire n'importe quoi, après qu'ils sont tombés et revenus, voilà ce que j'ai eu... parce que j'ai honte même d'aller à l'épicerie."
+    },
+    {
+      "speaker": "camp",
+      "text": "Ah... avez-vous, l'une ou l'autre d'entre vous, ressenti... je sais que vous avez mentionné que vous aviez eu de la dysenterie, mais l'une d'entre vous a-t-elle eu des nausées ?"
+    },
+    {
+      "speaker": "cashAndLandrum",
+      "text": "OH... !"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "... Oh... malade ! Vous n'avez... j'étais... je me levais pour aller à la salle de bain, et j'étais... j'étais si malade que je devais m'allonger par terre dans la salle de bain jusqu'à ce que je sois capable de retourner au lit."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Maintenant pouvez-vous nous donner davantage d'informations concernant l'ovni lui-même ?... ce que vous avez vu, ou une meilleure description ou pouvez-vous comparer sa taille à quelque chose ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) Eh bien, il faisait environ la taille d'un ah... je dirais un GRAND château d'eau... hum... pas en haut, vous savez, mais je veux dire que ça descendait un peu comme ça, mais c'était long, ce n'était pas court, c'était long."
+    },
+    {
+      "speaker": "camp",
+      "text": "Combien de flammes, de flammes séparées avez-vous vues sortant du dessous, 1, 2, 3... ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) Eh bien il y avait tant, il y avait tant... tellement de lumière, qu'honnêtement je n'en voyais qu'une seule, je veux dire il y avait juste... comme la flamme qui descend, vous savez ? ... juste comme, juste comme une fusée... juste comme quand on tire une fusée ou quelque chose, vous savez comment la flamme descend ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "Ouais, combien de flammes séparées avez-vous vues, avez-vous vu plus d'une flamme à la fois ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Non, je ne cherchais pas ça. J'avais trop peur... disons-le comme ça, parce que je ne vais pas dire que je n'avais pas peur, parce que (glousse) j'avais peur, je suppose que je suis une lâche, mais j'avais peur."
+    },
+    {
+      "speaker": "camp",
+      "text": "(à Betty Cash) OK, vous rappelez-vous si vous avez vu plus d'une flamme à la fois ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Je ne regardais pas les flammes, je cherchais une issue."
+    },
+    {
+      "speaker": "camp",
+      "text": "Je comprends. Ah... la raison pour laquelle je demande... avait-il un seul moteur ou plusieurs moteurs ou... d'après ce que vous pouviez en dire ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "J'aurais souhaité qu'ils me demandent ça quand j'étais sous hypnose. (pause)"
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Avant cet incident, Melle Landrum, aviez-vous été traitée pour une maladie ou des problèmes ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Non monsieur."
+    },
+    {
+      "speaker": "camp",
+      "text": "Avez-vous été à l'opéra... ah, à l'hôpital pour une opération ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Eh bien ah, il y a environ vingt... trois ans, il y a 22 ans, j'ai eu une hystérectomie. À part ça, je n'ai jamais rien eu de vraiment grave jusqu'à ceci."
+    },
+    {
+      "speaker": "camp",
+      "text": "Maintenant voudriez-vous s'il vous plaît nous donner votre adresse et votre âge ?, votre adresse actuelle."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Mon adresse actuelle est 506 West Clayton, Dayton, Texas. Le code postal est 77535, et j'ai 57 ans."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Hum... Terry, avez-vous des questions ?... Oh, une autre question : qui est le médecin qui vous traite ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Ah... le Dr Chandler à Liberty."
+    },
+    {
+      "speaker": "camp",
+      "text": "Liberty, Texas ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Hm hm... et il n'est qu'ophtalmologue, mais il... j'ai toute confiance en lui parce qu'il a un médecin qui travaille avec lui qui est euh... est un (inintelligible) un des meilleurs je pense, qui euh... et il m'a dit que quand il ne pourrait plus rien faire pour mes yeux que quand il sentirait qu'il n'était pas capable de me donner ce dont j'avais besoin il me confierait à ce médecin et euh... on ne peut rien demander de mieux que ça."
+    },
+    {
+      "speaker": "camp",
+      "text": "Laissez-moi vous demander concernant les problèmes de peau, et votre perte de cheveux, avez-vous parlé de ça à un autre médecin ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Non, à personne d'autre qu'euh le docteur... (à Betty Cash) comment s'appelle-t-il ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Shoney."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Le Dr Shoney... ouais j'ai parlé au Dr Shoney."
+    },
+    {
+      "speaker": "camp",
+      "text": "Est-ce le même médecin que Melle Cash voyait ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Oui, mais je ne l'ai jamais vu en tant que patiente, j'étais simplement si souvent là avec Betty et je lui ai parlé, mais ah, ce médecin qui m'a vue était... (à Betty) comment s'appelait-il ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Easley."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "... qui a dit ça à propos du..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oh, euh... Easley, le Dr Easley, radiologue au Medical Center de Houston."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "... au Medical Center."
+    },
+    {
+      "speaker": "camp",
+      "text": "Où ? ... à Houston ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Hm hm."
+    },
+    {
+      "speaker": "camp",
+      "text": "Vous a-t-il dit quelque chose ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Non monsieur, personne ne m'a jamais rien dit. Sauf que mon médecin de famille m'a dit qu'il ne pouvait pas me soigner parce qu'il n'y connaissait rien et qu'il ne... qu'il me ferait plus de mal que de bien et qu'il n'allait pas le faire."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, maintenant avez-vous eu à payer des factures de médecin à la suite de ceci."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Oui monsieur !"
+    },
+    {
+      "speaker": "camp",
+      "text": "Pouvez-vous nous donner une idée de combien vous avez eu en fait de factures de médecin... Melle Landrum ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Voyons... (pause) Je dirais approximativement environ six ou sept cents dollars pour mes yeux et ceux de Colby."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, très bien... et vous Melle Cash ? Pouvez-vous nous donner... ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "J'imagine que la mienne a été d'environ dix mille dollars, ou plus."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK... (Fin de la face \"A\" de la cassette)"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "... sept cents dollars pour mes yeux et ceux de Colby."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, très bien... et vous Melle Cash ? Pouvez-vous nous donner... ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "J'imagine que la mienne a été d'environ dix mille dollars, ou plus."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK... très bien maintenant laissez-moi vous demander ah... et encore une fois me donneriez-vous juste une description physique de base de vous-même, taille et poids, cela vous dérangerait-il de faire ça pour moi Melle Cash ?, juste pour l'archive."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien je suis censée mesurer cinq pieds cinq pouces et demi, mais je pense que je rétrécis avec l'âge (rires)... et je pèse 112 livres... maintenant, parce que j'ai perdu du poids."
+    },
+    {
+      "speaker": "camp",
+      "text": "Quel était votre poids au moment de l'incident ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "118."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, et vous Melle Landrum, voudriez-vous vous décrire ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Eh bien, je mesure cinq pieds exactement et je pèse euh... eh bien je pèse environ 138 livres."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, et combien... avez-vous subi une perte de poids ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Hum... eh bien, oui monsieur, parce que je pesais cent... environ 162 livres, j'étais trop lourde, alors c'est... je suppose que ma perte de poids m'a fait un peu de bien. (glousse) question (inintelligible)."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK."
+    },
+    {
+      "speaker": "colby",
+      "text": "Où sont les toilettes ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "... les toilettes ?... hum... voudriez-vous l'emmener..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) mais maintenant le petit garçon, maintenant il est passé d'une taille... je veux dire... il euh... il était dans un jean 6 mince et ça lui allait parfaitement, et quand je suis allée lui acheter des vêtements l'autre jour, et que je les lui ai mis, j'ai dû revenir à un jean 5 mince..."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) ... Mais ce qui est si terrible là-dedans, maintenant voici ce que le médecin de Houston m'a dit et un autre... hum... même ce Dr Rank du Wisconsin... il m'a dit la même chose, qu'il y a une possibilité que dans les prochaines, il dirait sans risque dans les prochaines huit à douze années Colby développe une forme de leucémie, qui ne serait pas une leucémie, mais... et s'il était traité pour une leucémie ça pourrait le tuer."
+    },
+    {
+      "speaker": "camp",
+      "text": "Qui était le médecin qui vous disait ça ?"
+    },
+    {
+      "speaker": "cashAndLandrum",
+      "text": "Oh... ah... n'était-ce pas le Dr Shoney et un certain Dr Peter Rank a dit qu'il y a une possibilité parce qu'ils ne... je veux dire, personne ne sait quelle quantité de radiation il pourrait avoir absorbée, ou de quel type ça pouvait être, mais il fallait que ce soit de la radiation pour nous avoir brûlés comme nous avons été brûlés."
+    },
+    {
+      "speaker": "camp",
+      "text": "Laissez-moi vous demander Melle Landrum, y a-t-il des antécédents de ah... cancer dans votre famille ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Non."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, avez-vous déjà eu un parent ou un parent par le sang qui ait eu un cancer ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Non... non."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, ... Melle Cash... ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Non."
+    },
+    {
+      "speaker": "camp",
+      "text": "Très bien maintenant..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) J'avais un fils qui était diabétique, ma mère était diabétique, mais il n'y a jamais eu de cancer."
+    },
+    {
+      "speaker": "camp",
+      "text": "Maintenant aidez-moi avec... est-ce Coby ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Hm hm."
+    },
+    {
+      "speaker": "camp",
+      "text": "Comment épelez-vous..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "C-O-L-B-Y."
+    },
+    {
+      "speaker": "camp",
+      "text": "Colby, C-O-L-B-Y."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "C'est ça."
+    },
+    {
+      "speaker": "camp",
+      "text": "Maintenant est-ce que... de qui est-il le fils ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "C'est mon... hum... Le nom de son père est Paul Landrum c'est mon fils, c'est mon fils du milieu et lui et sa femme ont divorcé quand Colby avait sept mois et il ne pouvait pas s'occuper de lui, et euh... sa mère ne voulait pas de lui... alors..."
+    },
+    {
+      "speaker": "camp",
+      "text": "(l'interrompant) OK, donc Colby est votre petit-fils qui vit avec vous."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "C'est ça, j'en ai la garde, il est sous ma responsabilité ; il est à moi... vous savez ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, vivez-vous avec quelqu'un d'autre ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Mon mari."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, et quel est son nom ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Son nom est Art (inintelligible) Wilson Landrum... Senior."
+    },
+    {
+      "speaker": "camp",
+      "text": "Très bien. y a-t-il autre chose que vous puissiez tous... nous dire qui... à propos de l'incident pour autant que... quelqu'un d'autre au sein de l'Air Force ou au sein du gouvernement vous a-t-il contactées... à propos de cet incident ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Non. Et j'ai écrit à Charles Wilson, il m'a répondu une lettre de fin de non-recevoir et je l'ai retournée et lui ai écrit une lettre en réponse."
+    },
+    {
+      "speaker": "camp",
+      "text": "Vous dites une lettre de fin de non-recevoir... ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Hein !... Eh bien c'était un truc disant que les ovnis avaient été abandonnés depuis mille neuf cent soixante-treize je crois que ça disait, et il m'a donné toute une liste de qui je POURRAIS contacter... et je l'ai retournée et je lui ai dit exactement ce que je ressentais et je..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, j'ai dit une chose... je suis restée couchée dans cet hôpital et j'ai souffert ces treize jours avant même de tout dire franchement à mon médecin."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "J'ai dit à Colby de ne le dire à personne..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "... parce que je ne voulais pas que quelqu'un pense que j'étais folle parce que je n'avais jamais cru à des choses comme ça. Mais il n'y avait certainement pas de petits hommes verts aux oreilles pointues."
+    },
+    {
+      "speaker": "camp",
+      "text": "Avez-vous vu quelqu'un ?"
+    },
+    {
+      "speaker": "cashAndLandrum",
+      "text": "Non nous n'avons vu personne... non."
+    },
+    {
+      "speaker": "camp",
+      "text": "Laissez-moi parler à Colby une minute. Colby, quel âge as-tu ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Sept ans."
+    },
+    {
+      "speaker": "camp",
+      "text": "'K... rapprochons-nous un peu ici pour nous assurer que nous enregistrons bien tout ce que tu dis sur cette bande, OK ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "OK."
+    },
+    {
+      "speaker": "camp",
+      "text": "Maintenant, pourquoi ne pas me dire ce que tu as vu... cette nuit-là."
+    },
+    {
+      "speaker": "colby",
+      "text": "Je ne sais pas ce que c'était, mais tout ce que je sais c'est que c'était un type d'objet."
+    },
+    {
+      "speaker": "camp",
+      "text": "De quelle couleur était-il ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Plutôt rouge jaunâtre."
+    },
+    {
+      "speaker": "camp",
+      "text": "Rouge jaunâtre ?... et euh... combien de temps l'as-tu vu ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Euh... pendant environ... c'est resté là pendant environ... 15 à 20 minutes."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, maintenant que s'est-il passé quand tu l'as vu ?... qu'est-ce que tu as ressenti ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "(pause)... Je me suis juste... demandé ce que c'était... assis là à me demander ce que c'était."
+    },
+    {
+      "speaker": "camp",
+      "text": "Qu'est-il arrivé à ton corps quand tu l'as regardé ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Je n'ai rien senti jusqu'à ce que je me lève le lendemain matin."
+    },
+    {
+      "speaker": "camp",
+      "text": "Que s'est-il passé le lendemain matin ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "J'avais juste... un mauvais virus."
+    },
+    {
+      "speaker": "camp",
+      "text": "Un mauvais virus ? Pourquoi ne pas me dire ce qui s'est passé... es-tu allé aux toilettes... que s'est-il passé quand tu es allé aux toilettes ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Liquide... c'était tout liquide."
+    },
+    {
+      "speaker": "camp",
+      "text": "C'était tout liquide ? Et ton estomac ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Ça faisait juste vraiment très mal."
+    },
+    {
+      "speaker": "camp",
+      "text": "As-tu vomi ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Euh... me souviens pas si je l'ai fait ou pas."
+    },
+    {
+      "speaker": "camp",
+      "text": "Qu'est-il arrivé à tes cheveux ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Juste un petit... un tout petit endroit a commencé à tomber."
+    },
+    {
+      "speaker": "camp",
+      "text": "As-tu perdu tous tes cheveux ou juste une partie ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Une partie."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK..."
+    },
+    {
+      "speaker": "colby",
+      "text": "(poursuivant) ... même pas vraiment une partie, juste cet endroit juste là."
+    },
+    {
+      "speaker": "camp",
+      "text": "C'est ça... Le haut de ta tête ? ... juste ici, le sommet du crâne ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Hm hm..."
+    },
+    {
+      "speaker": "camp",
+      "text": "(poursuivant) ... sur la partie tout en haut de ta tête ? Et tes yeux ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Ils... chaque fois que je vais dans la piscine, ils commencent... à devenir vraiment rouges."
+    },
+    {
+      "speaker": "camp",
+      "text": "La piscine ? Qu'arrive-t-il à ta peau quand tu vas à la lumière du soleil ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Un coup de soleil."
+    },
+    {
+      "speaker": "camp",
+      "text": "Est-ce que ça brûle vraiment vite après que tu as été là dehors ?, ou dois-tu être dehors un certain temps ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Je dois être là dehors pendant environ une heure ou 30 minutes."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK... qu'est-il arrivé à ton visage quand tu... plus tard après que tu as vu cette chose dans le ciel... que t'est-il arrivé ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Je ne me souviens pas... c'était il y a si longtemps."
+    },
+    {
+      "speaker": "camp",
+      "text": "C'était il y a quoi ?, six mois ?... As-tu eu un problème avec une cloque sur le côté de ton visage ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "(pause)... oui... un petit peu."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, que s'est-il passé ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Elles ont commencé à éclater... euh... chaque fois que j'allais au soleil elles éclataient."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Es-tu encore malade ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Quelquefois... ce matin... mon estomac commençait à faire mal ce matin... quand je mangeais... suis allé au Dairy Queen pour manger."
+    },
+    {
+      "speaker": "camp",
+      "text": "Et quand tu vas aux toilettes ? As-tu encore des problèmes que ce soit vraiment mou ?"
+    },
+    {
+      "speaker": "colby",
+      "text": "Mmmmmmmm."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, très bien. Merci Colby... Hum... concernant Colby, avez-vous eu des dépenses pour son traitement ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Rien d'autre que ses yeux, je le soigne à la maison pour la simple raison que hum... voyez-vous j'ai toujours travaillé, et euh... quand je suis devenue telle que je ne pouvais plus travailler... avec ce que gagne mon mari... il a un bon emploi, comparé à ce que, vous savez... pas comparé à ce que certaines personnes ont, mais son salaire net est de 243 $ par semaine, le temps que nous payions le loyer, les factures et notre traite de voiture et l'essence pour qu'il aille et revienne du travail, il reste très peu pour les courses et encore bien moins pour les factures médicales... alors je le soigne à la maison, ou je ne le soigne pas, sauf si... s'il devenait vraiment vraiment malade parce qu'ils n'ont pas pu trouver ce qui n'allait pas chez Betty, et je ne vais pas lui faire traverser tout ça... tout ça à moins qu'ils n'aboutissent à quelque chose avec lequel ils peuvent le soigner, sans le soigner pour tout ce qu'il y a dans le livre."
+    },
+    {
+      "speaker": "camp",
+      "text": "Laissez-moi vous demander, votre relation encore une fois... était juste une relation d'amies ? ou êtes-vous parentes par le sang ?"
+    },
+    {
+      "speaker": "cashAndLandrum",
+      "text": "Amies..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Je travaillais après le travail, dans un petit établissement qu'elle avait là-bas sur la... et nous déménagions, en train de déménager vers un endroit plus grand, et nous étions juste sorties faire un tour en voiture, vous savez comme font les amis, et nous sommes tombées sur cette chose, et exactement comme j'ai écrit au euh... Congrès, et euh... ce que je ressens, que si notre gouvernement ne sait pas ce qu'était ce qui nous a blessés... nous sommes en mauvaise posture... parce qu'il fallait que ce soit fabriqué par l'homme."
+    },
+    {
+      "speaker": "camp",
+      "text": "Hm hm... pourquoi dites-vous qu'il fallait que ce soit fabriqué par l'homme ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Eh bien, je ne pense pas que quelqu'un... ne pense pas qu'il y ait des petits hommes verts là-haut pour en fabriquer un."
+    },
+    {
+      "speaker": "camp",
+      "text": "Donc vous ne croyez pas à la vie sur d'autres planètes."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Certainement pas."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK... et vous Melle Cash ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Je n'y ai jamais cru non plus."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Donc il est juste de dire alors, voyons si vous êtes d'accord avec ceci, que vous ah... avez vu cet objet dans le ciel et qu'il était accompagné de quelques hélicoptères que vous croyez être de l'<i lang=\"en\">United States Air Force</i>... et..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) Je ne dis pas que c'est de l'Air Force... je n'ai vu aucun signe... aucun nom dessus ni rien, j'étais trop occupée, comme j'ai dit avec le bébé, et quand nous avons arrêté de les regarder et tout, il me montrait, vous savez, le genre, et, mais ils avaient les doubles rotors dessus, et quand nous avons eu notre hum... journée rodéo d'aéronefs, il y en avait un exactement comme celui que nous avons vu qui s'est posé à Dayton avec un chargement de euh... Garde nationale qui allait défiler dans la parade ce soir-là, et je suis allée là-haut et j'ai parlé à l'hélicoptère... je veux dire je n'ai pas dit un mot, nous parlions juste de euh... la forme d'un hélicoptère et tout, c'était tout simplement étonnant. Et j'ai dit, est-ce que ces choses volent encore ? Et il a dit nous avons été appelés la nuit du 29 par le bureau du shérif du comté de Harris..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Comté de Montgomery... Comté de Montgomery."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Le bureau du shérif du comté de Montgomery, et quand une certaine personne ah... l'a confronté à ça, il lui a dit qu'il avait entendu parler de l'incident mais qu'ils n'avaient pas été appelés. Mais c'est exactement ce qu'il m'a dit, et j'ai son autographe parce que, vous savez, un petit garçon là-haut derrière, j'ai eu son autographe, et il est juste là."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, l'avez-vous avec vous ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Est-ce que j'ai apporté ça avec moi ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Ouais, j'espère que oui."
+    },
+    {
+      "speaker": "camp",
+      "text": "Pourquoi ne pas nous donner tout ce que vous avez apporté avec vous qui soit lié à ceci, ah... à ce que vous avez vu, et s'il y a moyen que nous en fassions des copies alors nous essaierons."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(fouillant dans des affaires) Je ne suis pas sûre que Don m'ait donné ça..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "C'est dans une enveloppe rouge... zut... je ne lui ai pas demandé ça, il m'a dit ça et ensuite je suppose qu'il s'est dit qu'il avait dit ce qu'il ne fallait pas... mais euh... ce n'est pas ça... non..."
+    },
+    {
+      "speaker": "davis",
+      "text": "Est-ce une photo du type d'hélicoptère ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Quoi ?"
+    },
+    {
+      "speaker": "davis",
+      "text": "... du type d'hélicoptère que vous avez vu ?"
+    },
+    {
+      "speaker": "cashAndLandrum",
+      "text": "Non, c'en est un qu'ils vont sortir en 1981."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "L'as-tu ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Hein ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Dans ton sac à main... c'était dedans, avec ces photos."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Quelqu'un... j'espère que nous ne sommes pas parties en le laissant..."
+    },
+    {
+      "speaker": "colby",
+      "text": "Reste juste ici."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Nous n'avons pas apporté le tien ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "... ouais, j'ai le mien, dans la voiture."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Puis-je aller dehors et revenir ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "Bien sûr..."
+    },
+    {
+      "speaker": "wolf",
+      "text": "Connaissez-vous le chemin pour sortir ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "Melle Landrum, venez... OK..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(partant) ... J'ai mon, euh..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Attendez, attendez, attendez, attendez, le voici, le voici- (rires)"
+    },
+    {
+      "speaker": "camp",
+      "text": "(appelant d'une voix forte) Elle a trouvé... Melle Landrum !"
+    },
+    {
+      "speaker": "wolf",
+      "text": "Je devrais pouvoir lire le (inintelligible) sur la machine."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, Melle Wolf, voudriez-vous prendre les photographies que ah... elle nous a montrées."
+    },
+    {
+      "speaker": "wolf",
+      "text": "(à Betty Cash et Vickie Landrum) Puis-je prendre celles que vous avez apportées ici aujourd'hui ? **** (Tous parlant en même temps)"
+    },
+    {
+      "speaker": "camp",
+      "text": "... et ah... les documents... je comprends..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "... (inintelligible) à la maison, je suis désolée... je ne suis pas vraiment fière de celle-là..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "C'est comme..."
+    },
+    {
+      "speaker": "camp",
+      "text": "Je comprends..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Je viens juste d'enlever ma perruque il y a environ un mois..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "C'est comme l'hélicoptère qui avait l'air... et ceci est euh... vous voyez ceci ici ? ..."
+    },
+    {
+      "speaker": "davis",
+      "text": "Maintenant vous voyez que ça dit <i lang=\"en\">Army National Guard</i>..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) Eh bien, je veux dire ceci... j'ai pris ces photos ici moi-même, parce que je voulais satisfaire, parce que quand celui-ci a commencé à passer au-dessus... vous savez, de Dayton, je vivais juste là au bord de Dayton, il a failli faire une crise parce qu'il pensait que la chose revenait pour l'attraper."
+    },
+    {
+      "speaker": "davis",
+      "text": "Maintenant vous voyez, ça dit <i lang=\"en\">Army National Guard</i>, et un grand..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Ouais mais..."
+    },
+    {
+      "speaker": "davis",
+      "text": "... insigne du Texas..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Je sais..."
+    },
+    {
+      "speaker": "davis",
+      "text": "... avez-vous vu ça du tout, était-ce sur le... ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(catégorique) Non je ne l'ai pas vu !, parce que je n'étais pas dans la ville de Dayton à ce moment-là. **** (Tous parlant en même temps)"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Elle n'a pas, elle n'a pas vu celui-ci..."
+    },
+    {
+      "speaker": "davis",
+      "text": "Non, non, non, non..."
+    },
+    {
+      "speaker": "camp",
+      "text": "Attendez une seconde... Nous parlions de la nuit en question, la nuit où vous avez supposément vu l'objet dans le ciel, l'ovni."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Non, non."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "La seule chose... je... la seule chose que je puisse vous dire c'est que, pour moi ils, ils ressemblaient exactement à ça, et je ne pouvais rien voir dessus."
+    },
+    {
+      "speaker": "camp",
+      "text": "Comment avez-vous pu les compter de nuit ?... est-ce qu'ils..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Eh bien, comme je dis, j'en ai peut-être compté plus ou moins, mais je disais : un, deux, trois, parce qu'ils arrivaient, je veux dire, même quand nous sommes arrivées là-bas euh à la hum, banque nous pouvions regarder en arrière et il y en avait certains qui étaient, étaient en train d'aller comme... ils allaient vers ça. Je veux dire que certains d'entre eux n'étaient pas du type à double rotor, certains d'entre eux étaient de l'autre type, je veux dire juste un... comme, vous savez ils n'étaient pas tout à fait aussi grands, mais ce qui a attiré nos yeux c'étaient ceux qui avaient les doubles rotors là-haut."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Ils ont un aspect bizarre."
+    },
+    {
+      "speaker": "davis",
+      "text": "OK..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Eh bien ils l'avaient vraiment !"
+    },
+    {
+      "speaker": "davis",
+      "text": "Celui à double rotor était celui sur lequel vous avez vu \"<i lang=\"en\">U.S. Air Force</i>\"... ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "C'est ça."
+    },
+    {
+      "speaker": "davis",
+      "text": "... et ça... vous ne vous êtes pas souvenue avoir vu quoi que ce soit comme... qui ressemblait à une silhouette de l'État du Texas ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Non."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK... Pat, voyez si nous pouvons faire ah... des copies de..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) Eh bien, je veux dire, ça m'est égal que vous ayez ça parce que le pilote m'a dit que..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(l'interrompant) Eh bien moi pas... parce que celui-là est à moi."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(à Betty Cash) Non... ce dont je parle c'est que ça m'est égal qu'il ait une copie."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oh... non ça ne me dérange pas qu'il ait une copie."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK... non, je vais le rendre."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Mais... ah... ah... il m'a dit ça et quand j'ai appelé cette certaine personne... et euh... il a dit, essayez d'avoir son autographe... et euh... quand j'ai dit... écoutez... la manière dont je m'y suis prise, j'ai dit eh bien Seigneur alléluia, quelqu'un a vraiment... enfin... vraiment quelqu'un qui, qui savait vraiment que quelque chose était là-haut, vous savez, et il dit : <q>que voulez-vous dire ?</q>. Et j'ai dit parce que nous étions celles qui avons été blessées cette nuit-là. Et ensuite quand ce type a appelé, eh bien il en avait juste entendu parler, il n'avait pas..."
+    },
+    {
+      "speaker": "davis",
+      "text": "(interruption dans l'enregistrement) Que fait votre mari ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Il travaille à la Richmond Tank Company à Shelby."
+    },
+    {
+      "speaker": "davis",
+      "text": "Quel est son emploi, que... ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "C'est un... hum... il dirige un... euh, euh, euh, maintenant attendez, laissez-moi... hum... (rire nerveux)... en tout cas..."
+    },
+    {
+      "speaker": "colby",
+      "text": "Frein."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Il faisait des travaux de freins, et maintenant ils l'ont mis là où ah, il est assez âgé pour qu'il ne fasse que marcher en passant les tests sur tous les wagons, ils appellent ça un type de tests, vous savez, où ils testent les freins, et s'il y a des fuites, eh bien alors il dit à quelqu'un où ça se produit."
+    },
+    {
+      "speaker": "davis",
+      "text": "A-t-il un quelconque type d'assurance médicale ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Oui monsieur, mais vous ne pouvez trouver aucun médecin pour vous aider à entrer à l'hôpital ni rien."
+    },
+    {
+      "speaker": "davis",
+      "text": "Mais vous aviez bien un type d'assurance médicale."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Oh, oui monsieur."
+    },
+    {
+      "speaker": "davis",
+      "text": "Et vous ? Avez-vous travaillé quelque part ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "J'ai Medicare."
+    },
+    {
+      "speaker": "davis",
+      "text": "OK. Travailliez-vous quelque part à ce moment-là ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Non, non je ne travaillais pas... la raison pour laquelle nous étions juste sorties nous balader."
+    },
+    {
+      "speaker": "davis",
+      "text": "Êtes-vous retraitée, ou... ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Non, je ne suis pas retraitée, je ne suis juste pas capable de retourner travailler."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Eh bien, elle avait bien sa propre affaire."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "J'avais, eh bien James l'avait, pas moi, et j'ai obtenu un divorce."
+    },
+    {
+      "speaker": "davis",
+      "text": "OK, veniez-vous juste d'obtenir un divorce quand c'est arrivé ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "C'est ça."
+    },
+    {
+      "speaker": "davis",
+      "text": "Il y a environ combien de temps ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, je l'avais demandé en janvier, ou février, et je l'avais obtenu en, quoi, juillet ou août."
+    },
+    {
+      "speaker": "camp",
+      "text": "1980 ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oui... c'était environ six - sept mois, quand je l'ai obtenu."
+    },
+    {
+      "speaker": "davis",
+      "text": "Et vous avez obtenu l'affaire que vous... vous et votre mari aviez ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Fermée."
+    },
+    {
+      "speaker": "davis",
+      "text": "Vous l'avez fermée... quel genre d'affaire était-ce ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "C'était un restaurant et une épicerie... on n'arrivait pas à gagner d'argent (rire nerveux)."
+    },
+    {
+      "speaker": "colby",
+      "text": "On peut aller prendre une glace ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, maintenant je vous ai demandé plus tôt, euh... vous êtes venues ici parce que le sénateur Benson avait recommandé que vous veniez ici."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oui."
+    },
+    {
+      "speaker": "camp",
+      "text": "Y a-t-il quelque chose en particulier que vous espérez gagner en venant parler avec hum... nous de l'Air Force, à des gens de l'Air Force ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(catégoriquement) Bien sûr ! C'est le but principal de notre présence ici."
+    },
+    {
+      "speaker": "camp",
+      "text": "Très bien, voudriez-vous... c'est encore une fois à vous de me le dire... pourquoi ne pas me dire ce que vous espérez gagner, Melle Cash."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, j'espère découvrir ce qu'était l'objet, et quel en était le but, d'être là sur la route à ce moment-là, et à Dieu ne plaise je ne veux jamais que quoi que ce soit arrive à quelqu'un de ma famille ou à mes amis, même à vous ou à votre famille, même à un animal, de ce que j'ai dû traverser. Ça me satisferait l'esprit de découvrir ce que c'était et ce que ça faisait là. Je crois que notre gouvernement fédéral... nous DEVONS avoir des secrets, regardons les choses en face, dans une période très dure comme celle que nous traversons en ce moment..."
+    },
+    {
+      "speaker": "colby",
+      "text": "Qui est censé nous protéger ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "...mais les choses qui blessent le peuple américain, alors je pense qu'il est temps qu'elles soient arrêtées."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, Melle Landrum, quels sont vos espoirs ou aspirations en venant et en parlant avec nous aujourd'hui ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, c'est ce que j'espère, il doit y avoir une réponse quelque part, vous savez ?..."
+    },
+    {
+      "speaker": "colby",
+      "text": "C'est ça."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "... Et quel meilleur endroit y a-t-il qu'une partie du gouvernement, parce qu'ils sont censés nous protéger de toute façon, non ? Parce que mon mari est allé là-bas et s'est battu pendant deux ans et demi... il en a retiré deux <i lang=\"en\">purple hearts</i>, et si vous n'êtes pas protégé, pourquoi est-il allé là-bas ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Très bien, maintenant je vais devoir confirmer ce que, ah... je crois que c'est... le représentant Williamson a dit : que depuis 1969 l'Air Force n'est plus... a été l'agence responsable d'enquêter sur les observations d'ovnis... une partie de l'historique que le membre du Congrès vous a donné est correcte... ah... avant 1969 il y avait un Projet Bluebook... lequel Projet Bluebook était en gros juste pour se tenir au courant de toutes les observations... de tous les incidents où des individus avaient vu des ovnis et de ce qui s'était passé. En 1969, ça a été une des choses que le Congrès a dit que l'Air Force ne ferait plus. Puis en 1974 - 1975, le Président des États-Unis de l'époque a recommandé que la NASA, la <i lang=\"en\">National Aeronautics and Space Administration</i>, voie s'il servirait un quelconque intérêt national de rouvrir le Projet Bluebook avec l'idée de faire des recherches sur les ovnis et les événements à mesure qu'ils se produisent aux États-Unis. La réponse en retour de la <i lang=\"en\">National Aeronautics and Space Administration</i> a été de ne pas rouvrir le Projet Bluebook. Maintenant la raison pour laquelle je vous dis ceci c'est qu'une fois que vous m'avez raconté votre histoire aujourd'hui, je suis sans aucun pouvoir pour faire quoi que ce soit ici à ce niveau..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(agitée) Eh bien alors, que pouvons-nous faire ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "OK... Très bien... laissez-moi juste dire que je ne suis pas, ne peux me mettre dans la position de vous conseiller de faire une (glousse) chose ou une autre, mais laissez-moi juste vous dire que, à part entendre votre histoire, je n'ai personne à qui en référer plus haut que cette base ici, à l'exception de l'agence de l'Air Force qui enquêtait autrefois sur les observations d'ovnis et s'en tenait au courant. Maintenant ce bureau, je serai plus qu'heureux de lui transmettre un bref rapport de ce qui s'est passé aujourd'hui et de ce que vous nous avez dit et ce sera à eux de déterminer s'ils prendront ou non une mesure à cet égard. Melle Cash, Melle Landrum, je ne sais pas..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(très agitée) Où... mais où allons-nous ?..."
+    },
+    {
+      "speaker": "camp",
+      "text": "Eh bien..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(très agitée) Qu'est-ce que nous faisons ?"
+    },
+    {
+      "speaker": "davis",
+      "text": "Avez-vous reçu une lettre qui mentionne les Archives nationales, et les organisations qui enquêtent sur les ovnis ?... que vous avez dit avoir reçue de Charles Wilson, je crois ?... avez-vous ça ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Non, je, je l'ai retournée et lui ai écrit une lettre en réponse."
+    },
+    {
+      "speaker": "davis",
+      "text": "Mais avez-vous la lettre qu'il vous a envoyée ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Hein ?... Non, je l'ai retournée et lui ai écrit une lettre au dos de celle-ci..."
+    },
+    {
+      "speaker": "davis",
+      "text": "OK..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "... et la lui ai renvoyée."
+    },
+    {
+      "speaker": "camp",
+      "text": "Melle Landrum, la situation est la suivante, à une époque, le gouvernement fédéral enquêtait sur ces réclamations, ces plaintes sur ce qui s'était passé, mais il y a de tels... il y a un si grand nombre d'organisations privées comme celles avec lesquelles vous avez déjà été en contact qui ont aussi commencé à enquêter, que le Congrès a essentiellement dit qu'il ne sert à rien d'utile d'avoir toutes ces organisations privées enquêtant dessus et d'avoir aussi le gouvernement des États-Unis qui enquête dessus. Maintenant, en d'autres termes il n'y aurait aucune valeur à faire deux rapports et si ces sociétés ou groupes distincts qui enquêtent sur les observations d'ovnis peuvent faire un bon travail en enquêtant dessus alors il n'y a vraiment pas besoin que l'Air Force ou que l'Armée ou quiconque d'autre enquête aussi dessus. Maintenant il semble que vous ayez suscité pas mal d'intérêt de la part de ces autres groupes, je sais que ce monsieur qui a appelé et parlé avec vous, aussi vous allez rencontrer d'autres personnes, et il y avait un scientifique qui a dit qu'il voulait garder vos rognures d'ongles pour les soumettre à des tests... Ah... je peux vous donner une adresse de l'agence à Washington qui enquêtait autrefois sur ces plaintes et ils vous renverront un dossier d'organisations privées telles que celles avec lesquelles vous avez déjà été en contact... (inintelligible, couvert par :)"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) Eh bien, nous n'avons été en contact qu'avec une seule."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, je ne peux pas m'asseoir ici et dire combien il y en a ou où elles sont situées..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant, agitée) Écoutez !... je veux dire... AH..."
+    },
+    {
+      "speaker": "camp",
+      "text": "... (poursuivant) et ils vous enverront un dossier efficace de gens à contacter et, vous savez, peut-être même voudront-ils entrer en contact avec vous concernant ce qui vous est arrivé, et voir ce qu'il y a à faire..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Pour le dire de but en blanc, ce que nous pensions c'est que peut-être vous pourriez nous donner une réponse sur où aller à partir d'ici, ou quoi faire, parce que je vais trouver la réponse..."
+    },
+    {
+      "speaker": "camp",
+      "text": "Eh bien comme j'ai dit..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(poursuivant) ... ça pourrait me prendre une vie entière mais j'ai l'intention de la trouver."
+    },
+    {
+      "speaker": "camp",
+      "text": "Eh bien, mes intentions ne sont en aucune façon de vous frustrer si je peux vous aider... (inintelligible, couvert par :)"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) Vous savez ce que je veux dire cependant..."
+    },
+    {
+      "speaker": "camp",
+      "text": "Oui, je comprends..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "... parce que je vais trouver la réponse, et il fallait que ce soit quelque chose que le gouvernement avait là-haut, vous savez, et j'ai l'intention de la trouver."
+    },
+    {
+      "speaker": "camp",
+      "text": "Eh bien, ce que je vais suggérer c'est ceci... nous préparerons un rapport, et encore une fois, ce ne sera rien de plus que juste une lettre disant que nous vous avons rencontrées aujourd'hui, et que nous avons des copies des enregistrements sur bande de notre conversation ainsi que des photocopies de, vous savez, ce que nous avons pu copier sur le moment, et nous transmettrons ceci à cette agence à Washington qui enquêtait autrefois dessus, ce devra être à eux de voir s'ils vous contactent pour davantage... pour ouvrir une enquête spéciale là-dessus, ou pour correspondre directement avec vous, mais c'est la seule chose que je puisse faire pour vous en ce moment."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, qui est responsable du fait que nous ayons été blessés ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "(pause)... J'ai bien peur de ne pas pouvoir répondre à ça, encore une fois, je, vous savez... sur la base de l'histoire que vous avez dite, vous savez, peut-être aimeriez-vous consulter un avocat civil et voir quelle action il voudrait entreprendre à cet égard, quant à savoir si je peux ou non confirmer ou nier que je n'ai pas cette capacité, ni n'ai cette connaissance, de savoir si oui ou non ça s'est effectivement produit."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Nous avons juste pensé que nous pourrions obtenir des réponses si nous venions ici, et je suppose que nous avons roulé (glousse) toute cette distance pour rien."
+    },
+    {
+      "speaker": "camp",
+      "text": "Eh bien, je peux vous assurer..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, c'était un essai honnête, je veux dire ils ont été gentils, et je l'apprécie."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Je sais, je l'apprécie vraiment, mais je ne veux plus d'euh, euh... enquêteurs me faisant revenir sur l'affaire, parce que euh... le truc c'est que j'ai été hypnotisée, j'ai la bande s'ils veulent écouter la bande, c'est très bien, mais je n'ai plus l'intention de traverser ça."
+    },
+    {
+      "speaker": "camp",
+      "text": "Je comprends. Eh bien je peux vous assurer qu'une bande d'avocats..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) Je ne veux pas, je ne veux pas, et il y a beaucoup de charlatans, vraiment, qui sont euh... censés être de grands manitous des ovnis, et ils ne sont pas à la recherche de la vérité, ils sont après quelque chose... prouver quelque chose qui est irréel, et c'est... ce qui était là-haut était réel, ça nous a blessés, ça ne venait pas de l'espace non plus."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Et ils cherchent une histoire. Et une fois qu'ils gagnent leurs quelques dollars avec leurs histoires, qui ne sont pas vraies neuf fois sur dix, des parties, je peux dire peut-être, si vous avez de la chance, mais euh... ils l'interprètent assez souvent de travers aussi."
+    },
+    {
+      "speaker": "camp",
+      "text": "Eh bien, quelquefois ils cherchent à faire une histoire sensationnelle, ils obtiendront que les gens achètent leur publication, pour la lire, mais mon intérêt là-dedans est, vous savez, je n'ai aucune intention de faire un quelconque type de rapport au journal ou quoi que ce soit, je ferai exactement comme..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(en même temps que Camp ci-dessus :) C'est ça... c'est ça, c'est ça."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Ne mettez pas ça sur son bras, ça lui ferait mal probablement."
+    },
+    {
+      "speaker": "camp",
+      "text": "C'est OK, j'ai moi-même un petit garçon à peu près de ton âge... Ah... mes intentions sont d'entendre ce que vous aviez à dire ce matin et d'essayer de le faire parvenir à une agence de l'Air Force ou une partie de l'Air Force qui pourrait vous aider. Je dois être franc avec vous et vous dire que je ne connais aucune partie de ce type de l'Air Force qui enquête aujourd'hui sur ces plaintes mais, en votre nom, je le transmettrai à cette agence et dirai, regardez voilà ce que ces gens m'ont signalé. Je vous le donne pour que vous décidiez si vous voulez en faire quelque chose ou non, si vous voulez en faire quelque chose alors très bien, mais, vous savez, malheureusement le sénateur Benson en vous adressant ici... nous sommes une agence qui n'a pas enquêté sur les observations d'ovnis depuis presque onze ans. Et ensuite nous avons, en effet, été informés par le Congrès et le Président que nous ne ferions plus ça."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, il ne m'a pas dit de venir ici pour que vous enquêtiez sur un ovni, il a dit de venir ici pour déposer une réclamation."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, maintenant si vous souhaitez déposer une réclamation, nous pouvons vous aider à cet égard."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "C'est pourquoi (inintelligible)... c'est ce que nous voulons faire."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, si vous souhaitez faire ça... Melle Wolf... nous avons les documents et la paperasse pour vous aider à démarrer dans ce sens, mais je dois vous dire dès le début, OK, dans la mesure où je suis un avocat du gouvernement tout comme le capitaine Davis... nous ne pouvons pas vous fournir de conseil juridique..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "... Eh bien, nous n'avons besoin d'aucun conseil juridique."
+    },
+    {
+      "speaker": "camp",
+      "text": "... les formulaires de réclamation sont les formulaires qui, et ils s'expliquent d'eux-mêmes..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Parce que, nous avons la preuve, et quand vous avez la preuve, vous n'avez pas besoin de conseil juridique."
+    },
+    {
+      "speaker": "camp",
+      "text": "Eh bien... c'est... c'est vrai, j'en suis sûr... mais en tout cas, les ah... les formulaires s'expliquent d'eux-mêmes, Melle Wolf vous les donnera et si vous souhaitez aller de l'avant et déposer une réclamation, alors, vous savez nous la traiterons à cet égard, OK ? Maintenant laissez-moi vous demander, souhaitez-vous que je fasse suivre ces informations à Washington ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(catégoriquement) Bien sûr !"
+    },
+    {
+      "speaker": "camp",
+      "text": "... ou que je les retienne et les joigne à votre réclamation ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien, envoyez-les."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "L'un ou l'autre, l'un ou l'autre, (inintelligible)... mieux ce sera pour moi. Ça ne fait aucune différence pour moi."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK. Encore une fois, mes intentions en parlant avec vous aujourd'hui étaient d'en découvrir autant que possible sur ce qui s'est passé..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) Et nous l'apprécions, parce que ah... ah, nous essayons depuis sept, presque huit mois maintenant... ah d'obtenir des réponses dont nous obtenons des morceaux, un peu ici, un peu là jusqu'à, hum... c'est à peu près... comme un puzzle que vous assemblez... et... nous allons l'assembler... il va être assemblé."
+    },
+    {
+      "speaker": "davis",
+      "text": "Nous suggérons que ah... vous preniez conseil auprès d'un avocat civil pour remplir vos formulaires de réclamation et déposer une réclamation."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "OK."
+    },
+    {
+      "speaker": "camp",
+      "text": "Surtout pour que quand vous en viendrez à la traiter, ou une fois qu'elle est soumise, tout ce que vous devez avoir soit là, et toutes les choses pour lesquelles vous pourriez réclamer soient jointes au document de réclamation, et que nous ayons tout, vous savez, sur quoi nous appuyer... maintenant je suis sûr qu'ils exigeront une déclaration écrite sur ce qui vous est arrivé, et si vous voulez, vous pouvez faire référence à la conversation que nous avons eue aujourd'hui... ah... mais je vous assurerai qu'elle recevra la même considération que toute autre réclamation faite contre le gouvernement, pour ce qui est de déterminer si c'est ou non une réclamation que le gouvernement des États-Unis devrait payer, et, vous savez, elle sera traitée avec, vous savez, le même type de considération que nous donnons aux autres... Capitaine Davis, voudriez-vous leur expliquer la procédure de réclamation ?"
+    },
+    {
+      "speaker": "davis",
+      "text": "OK, nous en avons assez pour toutes les deux ?"
+    },
+    {
+      "speaker": "wolf",
+      "text": "Hm hm."
+    },
+    {
+      "speaker": "camp",
+      "text": "... il doit y en avoir un pour chacune de vous... un pour Colby, un pour Eunice Cash, un pour Eunice Landrum."
+    },
+    {
+      "speaker": "davis",
+      "text": "... Et vous en aurez besoin de deux... et vous aurez besoin... Les formulaires s'expliquent d'eux-mêmes, mais vous devrez les signer, tout ceci en original et comme j'ai dit, vous voudrez peut-être consulter un avocat civil pour obtenir le meilleur conseil sur ce qu'il faut faire... mais euh... les formulaires de réclamation s'expliquent vraiment d'eux-mêmes."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "OK."
+    },
+    {
+      "speaker": "colby",
+      "text": "Je veux signer."
+    },
+    {
+      "speaker": "camp",
+      "text": "Je pense que tu devras attendre quelques années avant de savoir comment."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Si ça ne vous dérangeait pas, (inintelligible) voici notre adresse, vous pouvez juste l'envoyer par la poste à Dayton."
+    },
+    {
+      "speaker": "davis",
+      "text": "... Dayton est dans notre..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(inintelligible)"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "J'apprécie que vous preniez votre temps pour écouter, parce que vous seriez surpris que nous ayons... des gens... les médecins même, qui ne veulent pas traiter une personne s'ils pensent que vous avez eu des brûlures par radiation. Vous seriez surpris, et si vous doutez de moi, ayez-en et essayez d'obtenir qu'un médecin vous examine."
+    },
+    {
+      "speaker": "camp",
+      "text": "Je suis sûr que je vous croirai sur parole, Melle Cash."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(rires)"
+    },
+    {
+      "speaker": "davis",
+      "text": "Votre nom commence par un \"C\", C-A-S-H ?"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "C'est ça."
+    },
+    {
+      "speaker": "davis",
+      "text": "OK."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK... Je suis content que vous soyez passées ici aujourd'hui, et encore une fois mes intentions sont de vous aider de toutes les manières possibles du point de vue de vous faire orienter vers la bonne agence de l'Air Force, j'ai aussi l'obligation de vous dire que nous n'avons pas d'agence de ce type pour enquêter ou pour en découvrir davantage, et je dois vous dire ça aussi, parce que je n'ai pas l'autorité ici pour en créer une..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(l'interrompant) C'est ça..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) Si vous ne pouvez pas en trouver une bonne, jetez-le juste à la poubelle."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(rires)"
+    },
+    {
+      "speaker": "camp",
+      "text": "Nous ne ferons pas ça, nous le garderons à coup sûr..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "...parce que nous en avons eu assez de ces..."
+    },
+    {
+      "speaker": "wolf",
+      "text": "Nous aurons besoin que ces formulaires soient remplis, en original et deux copies carbone, mais vous devrez signer les trois exemplaires, OK ?... et quant à votre fils ici, comme vous êtes sa tutrice légale vous signerez..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Remplir chaque formulaire avec deux copies carbone ?"
+    },
+    {
+      "speaker": "wolf",
+      "text": "Oui madame... Hm hm... Mettez les deux carbones dedans et remplissez juste un seul formulaire et ça passera au travers, mais signez bien chacun d'eux."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, merci beaucoup d'être passées."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Eh bien merci, je suis désolée que nous ayons pris votre temps, mais nous devions obtenir..."
+    },
+    {
+      "speaker": "camp",
+      "text": "Mon temps est votre temps."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "C'est la raison pour laquelle j'ai été hypnotisée, parce que, je veux dire, je, je, je savais que je ne mentais pas, et je l'ai fait parce que je voulais que ces autres gens sachent que je ne mentais pas, alors ah..."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, si vous le vouliez bien, ah... juste pour que... puisque nous l'avons mentionnée dans notre conversation, la lettre du sénateur Benson, si vous vouliez bien nous la laisser..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Certainement."
+    },
+    {
+      "speaker": "camp",
+      "text": "... vous savez, ça nous donnerait un document..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "J'apprécie qu'il me l'ait envoyée, c'est plus que ce que nous avons pu obtenir de n'importe qui d'autre... alors j'ai vraiment apprécié qu'il y consacre son temps."
+    },
+    {
+      "speaker": "camp",
+      "text": "OK, eh bien nous apprécions certainement que vous soyez passées... avez-vous besoin d'une quelconque aide pour sortir de la base, ou quoi que ce soit ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Non, je pense que nous pouvons y arriver."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Nous l'avons trouvée. (rires)"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "La seule chose terrible c'est que mes yeux sont mauvais et que je peux à peine voir pour conduire, et elle... elle étant à l'hôpital et tout, elle a oublié qu'elle avait un anniversaire, et quand elle était malade ici il y a quelque temps elle s'est retrouvée avec un permis de conduire périmé !"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oh mon Dieu ! (rires)"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Eh bien, je suppose que je vais devoir conduire pour rentrer aujourd'hui..."
+    },
+    {
+      "speaker": "cashAndLandrum",
+      "text": "(Toutes deux ensemble riant et plaisantant sur le retour en voiture)"
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "... À moins que j'aille en ville et que j'obtienne mon permis de conduire..."
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "(l'interrompant) Vous croyez qu'elle pourrait l'obtenir ici ?"
+    },
+    {
+      "speaker": "camp",
+      "text": "Oh, oui, il y a plusieurs endroits ici et ils vous le feront pendant que vous attendez, il y en a un là-bas sur, qu'est-ce que c'est ? (inintelligible), n'y a-t-il pas un grand centre d'examen là-bas ?"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Elle a vraiment besoin de me ramener en voiture."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Oui, parce que (inintelligible, riant)"
+    },
+    {
+      "speaker": "colby",
+      "text": "(parlant de la conduite)"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "Vous ne voulez pas que Betty conduise avec un permis de conduire périmé."
+    },
+    {
+      "speaker": "camp",
+      "text": "Eh bien, merci..."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "(riant)"
+    },
+    {
+      "speaker": "LandrumVickie",
+      "text": "... Betty, l'a secouée, elle a abandonné... a tourné à gauche avec le clignotant à droite juste là-bas, (rires)."
+    },
+    {
+      "speaker": "CashBetty",
+      "text": "Merci madame, passez tous une bonne journée."
+    },
+    {
+      "speaker": "camp",
+      "text": "Merci madame. (Fin de la cassette)"
     }
   ]
 }
